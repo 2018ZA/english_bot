@@ -1,4 +1,14 @@
 import { z } from 'zod';
+import {
+  GRANULARITIES,
+  OVERVIEW_METRICS,
+  ACTIVITY_METRICS,
+  ACQUISITION_SOURCES,
+  REFERRAL_CHANNELS,
+  REFERRAL_STATUSES,
+  REFERRAL_SORT_FIELDS,
+  type EXPORT_REPORTS,
+} from './constants';
 import { dateSchema, dateTimeSchema, paginationQuerySchema, roleSchema } from './common';
 
 // --- Вход в админку через Telegram Login Widget (ADM-01) ----------------------------------------
@@ -22,7 +32,6 @@ export const adminLoginResponseSchema = z.object({
 
 // --- Периоды и фильтры ---------------------------------------------------------------------------
 
-export const GRANULARITIES = ['hour', 'day', 'week', 'month', 'year'] as const;
 export const granularitySchema = z.enum(GRANULARITIES);
 export type Granularity = z.infer<typeof granularitySchema>;
 
@@ -35,19 +44,6 @@ export const metricValueSchema = z.object({
 });
 export type MetricValue = z.infer<typeof metricValueSchema>;
 
-export const OVERVIEW_METRICS = [
-  'dau_avg',
-  'wau',
-  'mau',
-  'new_users',
-  'churned_users',
-  'returned_users',
-  'churn_rate',
-  'lessons_completed',
-  'avg_time_per_user_s',
-  'bot_blocked_users',
-  'total_users',
-] as const;
 export type OverviewMetric = (typeof OVERVIEW_METRICS)[number];
 
 export const overviewResponseSchema = z.object({
@@ -63,14 +59,6 @@ export const overviewResponseSchema = z.object({
 });
 export type OverviewResponse = z.infer<typeof overviewResponseSchema>;
 
-export const ACTIVITY_METRICS = [
-  'active_users',
-  'wau_rolling',
-  'mau_rolling',
-  'lessons_completed',
-  'sessions',
-  'avg_time_per_user_s',
-] as const;
 export const activityMetricSchema = z.enum(ACTIVITY_METRICS);
 export type ActivityMetric = z.infer<typeof activityMetricSchema>;
 
@@ -132,7 +120,6 @@ export const flowResponseSchema = z.object({
 });
 export type FlowResponse = z.infer<typeof flowResponseSchema>;
 
-export const ACQUISITION_SOURCES = ['organic', 'referral', 'organic_inactive_link'] as const;
 export const acquisitionSourceSchema = z.enum(ACQUISITION_SOURCES);
 
 export const sourcesReportResponseSchema = z.object({
@@ -144,7 +131,6 @@ export const sourcesReportResponseSchema = z.object({
 });
 export type SourcesReportResponse = z.infer<typeof sourcesReportResponseSchema>;
 
-export const RETENTION_DAYS = [1, 7, 14, 30, 60, 90] as const;
 export const retentionQuerySchema = periodQuerySchema.extend({
   cohort: z.enum(['week', 'month']).default('week'),
   mode: z.enum(['classic', 'rolling']).default('classic'),
@@ -174,12 +160,9 @@ export type RetentionResponse = z.infer<typeof retentionResponseSchema>;
 
 // --- Реферальные ссылки (ADM-03, AN-07) ----------------------------------------------------------
 
-export const REFERRAL_CHANNELS = ['telegram_channel', 'blogger', 'ads', 'other'] as const;
 export const referralChannelSchema = z.enum(REFERRAL_CHANNELS);
-export const REFERRAL_STATUSES = ['active', 'paused', 'archived'] as const;
 export const referralStatusSchema = z.enum(REFERRAL_STATUSES);
 export type ReferralStatus = z.infer<typeof referralStatusSchema>;
-export const REFERRAL_CODE_PATTERN = /^[A-Za-z0-9_-]{8,12}$/;
 
 export const createReferralLinkRequestSchema = z.strictObject({
   name: z.string().trim().min(1).max(100),
@@ -222,19 +205,6 @@ export const referralLinkSchema = z.object({
   stats: referralStatsSchema,
 });
 export type ReferralLink = z.infer<typeof referralLinkSchema>;
-
-export const REFERRAL_SORT_FIELDS = [
-  'name',
-  'channel',
-  'code',
-  'status',
-  'created_at',
-  'opens',
-  'unique_users',
-  'new_users',
-  'activated',
-  'retention_d7',
-] as const;
 
 export const referralLinksQuerySchema = paginationQuerySchema.extend({
   q: z.string().trim().max(100).optional(),
@@ -365,14 +335,4 @@ export const importResultSchema = z.object({
 });
 export type ImportResult = z.infer<typeof importResultSchema>;
 
-export const EXPORT_REPORTS = [
-  'overview',
-  'activity',
-  'activity-distribution',
-  'users-flow',
-  'users-sources',
-  'retention',
-  'referral-links',
-  'referral-link-stats',
-] as const;
 export type ExportReport = (typeof EXPORT_REPORTS)[number];

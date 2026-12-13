@@ -375,6 +375,7 @@ export class SessionsService {
           const a = answered.get(i.id) as (typeof given)[number];
           return {
             item_id: i.id,
+            block: i.block,
             is_correct: a.isCorrect,
             answer: a.answer,
             correct_answer: i.correctAnswers[0] ?? '',

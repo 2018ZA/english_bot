@@ -1,34 +1,19 @@
 import { z } from 'zod';
+import { ATTEMPT_KINDS, ITEM_TYPES } from './constants';
 import { dateSchema, dateTimeSchema } from './common';
 
-export const ATTEMPT_KINDS = ['words', 'review', 'grammar', 'grammar_review'] as const;
 export const attemptKindSchema = z.enum(ATTEMPT_KINDS);
 export type AttemptKind = z.infer<typeof attemptKindSchema>;
 
-/** Типы заданий плеера урока (FE-08). */
-export const ITEM_TYPES = [
-  'choice_en_ru',
-  'choice_ru_en',
-  'listening',
-  'spell_letters',
-  'fill_gap',
-  'choose_form',
-  'word_order',
-  'find_error',
-  'translate_choice',
-] as const;
 export const itemTypeSchema = z.enum(ITEM_TYPES);
 export type ItemType = z.infer<typeof itemTypeSchema>;
-
-/** Задания на узнавание и воспроизведение (ТЗ 15.1). */
-export const RECOGNITION_TYPES = ['choice_en_ru', 'choice_ru_en', 'listening'] as const;
-export const PRODUCTION_TYPES = ['spell_letters', 'fill_gap'] as const;
 
 export const startSessionRequestSchema = z.discriminatedUnion('kind', [
   z.strictObject({
     kind: z.literal('words'),
     topic_id: z.number().int().positive(),
-    count: z.union([z.literal(5), z.literal(10), z.literal(15)]).default(10),
+    // Число новых слов: 10 из каталога, 3–15 из плана дня (шкала методиста, BE-13).
+    count: z.number().int().min(1).max(15).default(10),
   }),
   z.strictObject({ kind: z.literal('review') }),
   z.strictObject({ kind: z.literal('grammar'), lesson_id: z.number().int().positive() }),
@@ -82,6 +67,8 @@ export type AttemptItem = z.infer<typeof attemptItemSchema>;
 
 export const answeredItemSchema = z.object({
   item_id: z.number().int(),
+  /** Блок знакомства отвеченного задания: при восстановлении урока карточки не повторяются. */
+  block: z.number().int().nullable(),
   is_correct: z.boolean(),
   answer: z.string(),
   correct_answer: z.string(),
@@ -104,6 +91,7 @@ export const attemptSchema = z.object({
 export type Attempt = z.infer<typeof attemptSchema>;
 
 export const activeSessionResponseSchema = z.object({ attempt: attemptSchema.nullable() });
+export type ActiveSessionResponse = z.infer<typeof activeSessionResponseSchema>;
 
 export const answerRequestSchema = z.strictObject({
   item_id: z.number().int().positive(),

@@ -1,4 +1,4 @@
-import { NICKNAME_MAX, NICKNAME_MIN, NICKNAME_PATTERN } from './user';
+import { NICKNAME_MIN, NICKNAME_MAX, NICKNAME_PATTERN } from './constants';
 
 /**
  * Нормализация ответа перед сравнением (BE-11): NFC, обрезка и схлопывание пробелов,

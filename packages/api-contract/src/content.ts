@@ -104,3 +104,4 @@ export const cheatsheetResponseSchema = z.object({
   title: z.string(),
   cheatsheet_md: z.string(),
 });
+export type CheatsheetResponse = z.infer<typeof cheatsheetResponseSchema>;

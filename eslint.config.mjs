@@ -2,6 +2,7 @@
 import js from '@eslint/js';
 import tseslint from 'typescript-eslint';
 import reactHooks from 'eslint-plugin-react-hooks';
+import i18next from 'eslint-plugin-i18next';
 import prettier from 'eslint-config-prettier';
 import globals from 'globals';
 
@@ -43,10 +44,19 @@ export default tseslint.config(
   {
     files: ['apps/miniapp/src/**/*.{ts,tsx}', 'apps/admin/src/**/*.{ts,tsx}'],
     languageOptions: { globals: { ...globals.browser } },
-    plugins: { 'react-hooks': reactHooks },
+    plugins: { 'react-hooks': reactHooks, i18next },
     rules: {
       ...reactHooks.configs.recommended.rules,
+      // Все тексты интерфейса — из ru.json (FE-02): «сырой» русский или английский текст в JSX — ошибка.
+      'i18next/no-literal-string': [
+        'error',
+        { mode: 'jsx-text-only', 'jsx-components': { exclude: ['Trans'] } },
+      ],
     },
+  },
+  {
+    files: ['apps/miniapp/test/**/*.{ts,tsx}', 'apps/admin/test/**/*.{ts,tsx}'],
+    languageOptions: { globals: { ...globals.browser } },
   },
   {
     files: [

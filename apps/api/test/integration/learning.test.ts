@@ -98,6 +98,14 @@ describe('уроки, XP, серия, рейтинг', () => {
     expect(responses[0].is_correct).toBe(false);
     expect(responses[0].retry_item).not.toBeNull();
 
+    // Восстановление урока: отвеченные задания несут блок знакомства, карточки не повторяются.
+    const restored = await ctx.http.get(`${API}/sessions/active`).set(bearer(u.token));
+    expect(restored.body.attempt.answered.length).toBeGreaterThan(0);
+    for (const a of restored.body.attempt.answered as { item_id: number; block: number | null }[]) {
+      const original = (attempt.items as Item[]).find((i) => i.item_id === a.item_id);
+      if (original) expect(a.block).toBe(original.block);
+    }
+
     // Повторная отправка ответа идемпотентна.
     const replay = await ctx.http
       .post(`${API}/sessions/${attempt.attempt_id}/answers`)

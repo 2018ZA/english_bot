@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--tg-theme-bg-color, #ffffff);
+  color: var(--tg-theme-text-color, #000000);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  overscroll-behavior: none;
+}
+
+/* Английские примеры в теории выделяются стилем (FE-07). */
+.prose-theory em {
+  color: var(--tg-theme-link-color, #2481cc);
+  font-style: normal;
+  font-weight: 600;
+}
+.prose-theory h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 20px 0 8px;
+}
+.prose-theory h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 16px 0 6px;
+}
+.prose-theory p,
+.prose-theory ul,
+.prose-theory ol {
+  margin: 8px 0;
+}
+.prose-theory ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+.prose-theory ol {
+  list-style: decimal;
+  padding-left: 20px;
+}
+.prose-theory table {
+  border-collapse: collapse;
+  min-width: 100%;
+}
+.prose-theory th,
+.prose-theory td {
+  border: 1px solid var(--tg-theme-secondary-bg-color, #e5e5ea);
+  padding: 6px 8px;
+  text-align: left;
+  white-space: nowrap;
+}
+.prose-theory .table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.prose-theory code {
+  background: var(--tg-theme-secondary-bg-color, #f1f1f4);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+/* Анимации отключаются при prefers-reduced-motion (FE-02). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

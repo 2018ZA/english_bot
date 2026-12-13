@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { API_PREFIX } from './constants';
 import {
   activityQuerySchema,
   activityResponseSchema,
@@ -25,7 +26,7 @@ import {
   sourcesReportResponseSchema,
   telegramLoginRequestSchema,
 } from './admin';
-import { API_PREFIX, errorBodySchema, paginated } from './common';
+import { errorBodySchema, paginated } from './common';
 import {
   cheatsheetQuerySchema,
   cheatsheetResponseSchema,

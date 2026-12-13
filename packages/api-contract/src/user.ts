@@ -11,12 +11,6 @@ import {
   timezoneSchema,
 } from './common';
 
-export const NICKNAME_MIN = 3;
-export const NICKNAME_MAX = 20;
-/** Буквы (кириллица, латиница), цифры, пробел, дефис, подчёркивание; без пробелов по краям (BE-05). */
-export const NICKNAME_PATTERN =
-  /^[0-9A-Za-zА-Яа-яЁё_-](?:[0-9A-Za-zА-Яа-яЁё _-]*[0-9A-Za-zА-Яа-яЁё_-])?$/;
-
 export const featuresSchema = z.object({ reminders: z.boolean() });
 
 /** Профиль пользователя. Telegram ID наружу не отдаётся никогда (ТЗ 10.1). */
