@@ -1,0 +1,581 @@
+{
+  "type": "placement",
+  "items": [
+    {
+      "key": "pt-a1-001",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "My name ___ Anna.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "explanation": "to be с he/she/it и существительным в единственном числе — is."
+    },
+    {
+      "key": "pt-a1-002",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "They ___ from Spain.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "explanation": "to be с they — are."
+    },
+    {
+      "key": "pt-a1-003",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "I have ___ apple.",
+      "options": [
+        "an",
+        "a",
+        "any",
+        "many"
+      ],
+      "answers": [
+        "an"
+      ],
+      "explanation": "Перед словом, которое начинается с гласного звука, — an."
+    },
+    {
+      "key": "pt-a1-004",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "She ___ in a bank.",
+      "options": [
+        "works",
+        "work",
+        "working",
+        "is work"
+      ],
+      "answers": [
+        "works"
+      ],
+      "explanation": "Present Simple: с she к глаголу добавляется -s."
+    },
+    {
+      "key": "pt-a1-005",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "___ you like coffee?",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "explanation": "Вопрос в Present Simple с you — Do."
+    },
+    {
+      "key": "pt-a1-006",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "He ___ have a car.",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "not"
+      ],
+      "answers": [
+        "doesn't"
+      ],
+      "explanation": "Отрицание в Present Simple с he — doesn't + глагол."
+    },
+    {
+      "key": "pt-a1-007",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "There ___ two cats in the garden.",
+      "options": [
+        "are",
+        "is",
+        "be",
+        "am"
+      ],
+      "answers": [
+        "are"
+      ],
+      "explanation": "There are — с существительным во множественном числе."
+    },
+    {
+      "key": "pt-a1-008",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "This is ___ book.",
+      "options": [
+        "my",
+        "me",
+        "I",
+        "mine"
+      ],
+      "answers": [
+        "my"
+      ],
+      "explanation": "Перед существительным — притяжательное местоимение my."
+    },
+    {
+      "key": "pt-a1-009",
+      "level": "A1",
+      "type": "translate_choice",
+      "prompt": "Мне 25 лет.",
+      "options": [
+        "I am 25 years old.",
+        "I have 25 years.",
+        "I have 25 years old.",
+        "Me is 25 years old."
+      ],
+      "answers": [
+        "I am 25 years old."
+      ],
+      "explanation": "Возраст в английском — через to be: I am … years old."
+    },
+    {
+      "key": "pt-a1-010",
+      "level": "A1",
+      "type": "translate_choice",
+      "prompt": "Где ты живёшь?",
+      "options": [
+        "Where do you live?",
+        "Where you live?",
+        "Where are you live?",
+        "Where does you live?"
+      ],
+      "answers": [
+        "Where do you live?"
+      ],
+      "explanation": "Вопрос: вопросительное слово + do + подлежащее + глагол."
+    },
+    {
+      "key": "pt-a1-011",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "I get up ___ seven o'clock.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answers": [
+        "at"
+      ],
+      "explanation": "С точным временем — предлог at."
+    },
+    {
+      "key": "pt-a1-012",
+      "level": "A1",
+      "type": "translate_choice",
+      "prompt": "Он сейчас читает книгу.",
+      "options": [
+        "He is reading a book now.",
+        "He reads a book now.",
+        "He reading a book now.",
+        "He is read a book now."
+      ],
+      "answers": [
+        "He is reading a book now."
+      ],
+      "explanation": "Действие сейчас — Present Continuous: is + V-ing."
+    },
+    {
+      "key": "pt-a1-013",
+      "level": "A1",
+      "type": "choose_form",
+      "prompt": "Can you ___ me, please?",
+      "options": [
+        "help",
+        "to help",
+        "helps",
+        "helping"
+      ],
+      "answers": [
+        "help"
+      ],
+      "explanation": "После can — глагол без to и без -s."
+    },
+    {
+      "key": "pt-a1-014",
+      "level": "A1",
+      "type": "translate_choice",
+      "prompt": "Я голоден.",
+      "options": [
+        "I am hungry.",
+        "I have hungry.",
+        "I hungry.",
+        "I am hunger."
+      ],
+      "answers": [
+        "I am hungry."
+      ],
+      "explanation": "Состояние описываем через to be + прилагательное."
+    },
+    {
+      "key": "pt-a2-001",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "I ___ to the cinema last night.",
+      "options": [
+        "went",
+        "go",
+        "have gone",
+        "was go"
+      ],
+      "answers": [
+        "went"
+      ],
+      "explanation": "last night — Past Simple; go → went."
+    },
+    {
+      "key": "pt-a2-002",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "___ you see the match yesterday?",
+      "options": [
+        "Did",
+        "Do",
+        "Were",
+        "Have"
+      ],
+      "answers": [
+        "Did"
+      ],
+      "explanation": "Вопрос в Past Simple — Did + глагол."
+    },
+    {
+      "key": "pt-a2-003",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "When I arrived, they ___ dinner.",
+      "options": [
+        "were having",
+        "are having",
+        "have",
+        "was having"
+      ],
+      "answers": [
+        "were having"
+      ],
+      "explanation": "Процесс в момент прошлого — Past Continuous; they — were."
+    },
+    {
+      "key": "pt-a2-004",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "My brother is ___ than me.",
+      "options": [
+        "taller",
+        "more tall",
+        "tallest",
+        "the tallest"
+      ],
+      "answers": [
+        "taller"
+      ],
+      "explanation": "Сравнительная степень коротких прилагательных: -er + than."
+    },
+    {
+      "key": "pt-a2-005",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "This is the ___ film I have ever seen.",
+      "options": [
+        "best",
+        "better",
+        "most good",
+        "good"
+      ],
+      "answers": [
+        "best"
+      ],
+      "explanation": "Превосходная степень от good — the best."
+    },
+    {
+      "key": "pt-a2-006",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "Look at the clouds! It ___ rain.",
+      "options": [
+        "is going to",
+        "going to",
+        "will to",
+        "is go to"
+      ],
+      "answers": [
+        "is going to"
+      ],
+      "explanation": "Прогноз по видимым признакам — be going to."
+    },
+    {
+      "key": "pt-a2-007",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "I have ___ been to Italy.",
+      "options": [
+        "never",
+        "ever",
+        "yet",
+        "ago"
+      ],
+      "answers": [
+        "never"
+      ],
+      "explanation": "В утверждении об опыте — never; ever — в вопросах."
+    },
+    {
+      "key": "pt-a2-008",
+      "level": "A2",
+      "type": "translate_choice",
+      "prompt": "Она вчера не пришла на работу.",
+      "options": [
+        "She didn't come to work yesterday.",
+        "She didn't came to work yesterday.",
+        "She doesn't come to work yesterday.",
+        "She wasn't come to work yesterday."
+      ],
+      "answers": [
+        "She didn't come to work yesterday."
+      ],
+      "explanation": "Отрицание в Past Simple: didn't + начальная форма."
+    },
+    {
+      "key": "pt-a2-009",
+      "level": "A2",
+      "type": "translate_choice",
+      "prompt": "Я собираюсь купить новую машину.",
+      "options": [
+        "I'm going to buy a new car.",
+        "I'm going buy a new car.",
+        "I going to buy a new car.",
+        "I'm go to buy a new car."
+      ],
+      "answers": [
+        "I'm going to buy a new car."
+      ],
+      "explanation": "План — am going to + глагол."
+    },
+    {
+      "key": "pt-a2-010",
+      "level": "A2",
+      "type": "choose_form",
+      "prompt": "There isn't ___ milk in the fridge.",
+      "options": [
+        "any",
+        "some",
+        "many",
+        "a"
+      ],
+      "answers": [
+        "any"
+      ],
+      "explanation": "В отрицании с неисчисляемым существительным — any."
+    },
+    {
+      "key": "pt-a2-011",
+      "level": "A2",
+      "type": "translate_choice",
+      "prompt": "Ты уже закончил?",
+      "options": [
+        "Have you finished yet?",
+        "Did you finished yet?",
+        "Have you finish yet?",
+        "Has you finished yet?"
+      ],
+      "answers": [
+        "Have you finished yet?"
+      ],
+      "explanation": "yet в вопросе — маркер Present Perfect: have + V3."
+    },
+    {
+      "key": "pt-b1-001",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "I ___ here since 2015.",
+      "options": [
+        "have lived",
+        "live",
+        "lived",
+        "am living"
+      ],
+      "answers": [
+        "have lived"
+      ],
+      "explanation": "since + действие продолжается до сих пор — Present Perfect."
+    },
+    {
+      "key": "pt-b1-002",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "I ___ him last week.",
+      "options": [
+        "saw",
+        "have seen",
+        "see",
+        "was see"
+      ],
+      "answers": [
+        "saw"
+      ],
+      "explanation": "last week — точное время в прошлом, Past Simple."
+    },
+    {
+      "key": "pt-b1-003",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "will stay",
+        "would stay",
+        "stayed",
+        "stay will"
+      ],
+      "answers": [
+        "will stay"
+      ],
+      "explanation": "Реальное условие о будущем: if + Present Simple, will + глагол."
+    },
+    {
+      "key": "pt-b1-004",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "If I ___ rich, I would travel the world.",
+      "options": [
+        "were",
+        "am",
+        "will be",
+        "would be"
+      ],
+      "answers": [
+        "were"
+      ],
+      "explanation": "Нереальное условие: if + Past Simple (were), would + глагол."
+    },
+    {
+      "key": "pt-b1-005",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "This bridge ___ in 1890.",
+      "options": [
+        "was built",
+        "built",
+        "is building",
+        "has built"
+      ],
+      "answers": [
+        "was built"
+      ],
+      "explanation": "Пассив в прошлом: was + V3."
+    },
+    {
+      "key": "pt-b1-006",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "English ___ in many countries.",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking",
+        "spoken"
+      ],
+      "answers": [
+        "is spoken"
+      ],
+      "explanation": "Пассив в настоящем: is + V3."
+    },
+    {
+      "key": "pt-b1-007",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "I enjoy ___ in the mountains.",
+      "options": [
+        "walking",
+        "to walk",
+        "walk",
+        "walked"
+      ],
+      "answers": [
+        "walking"
+      ],
+      "explanation": "После enjoy — герундий (V-ing)."
+    },
+    {
+      "key": "pt-b1-008",
+      "level": "B1",
+      "type": "choose_form",
+      "prompt": "She decided ___ a new job.",
+      "options": [
+        "to find",
+        "finding",
+        "find",
+        "found"
+      ],
+      "answers": [
+        "to find"
+      ],
+      "explanation": "После decide — инфинитив с to."
+    },
+    {
+      "key": "pt-b1-009",
+      "level": "B1",
+      "type": "translate_choice",
+      "prompt": "Тебе не обязательно приходить завтра.",
+      "options": [
+        "You don't have to come tomorrow.",
+        "You mustn't come tomorrow.",
+        "You don't must come tomorrow.",
+        "You haven't come tomorrow."
+      ],
+      "answers": [
+        "You don't have to come tomorrow."
+      ],
+      "explanation": "«Не обязательно» — don't have to; mustn't — запрет."
+    },
+    {
+      "key": "pt-b1-010",
+      "level": "B1",
+      "type": "translate_choice",
+      "prompt": "Он, должно быть, дома: свет горит.",
+      "options": [
+        "He must be at home — the lights are on.",
+        "He must to be at home — the lights are on.",
+        "He musts be at home — the lights are on.",
+        "He mustn't be at home — the lights are on."
+      ],
+      "answers": [
+        "He must be at home — the lights are on."
+      ],
+      "explanation": "Уверенное предположение — must be."
+    },
+    {
+      "key": "pt-b1-011",
+      "level": "B1",
+      "type": "translate_choice",
+      "prompt": "Если бы я знал ответ, я бы тебе сказал.",
+      "options": [
+        "If I knew the answer, I would tell you.",
+        "If I would know the answer, I would tell you.",
+        "If I know the answer, I would tell you.",
+        "If I knew the answer, I will tell you."
+      ],
+      "answers": [
+        "If I knew the answer, I would tell you."
+      ],
+      "explanation": "Второй тип условия: if + Past Simple, would + глагол."
+    }
+  ]
+}

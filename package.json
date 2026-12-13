@@ -1,0 +1,47 @@
+{
+  "name": "english-bot",
+  "private": true,
+  "description": "Telegram Mini App для изучения английского: слова по темам, времена, модальные глаголы, рейтинг и админ-аналитика",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22 <23",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "build": "pnpm -r --workspace-concurrency=4 build",
+    "build:packages": "pnpm --filter \"./packages/**\" build",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:coverage": "pnpm -r test:coverage",
+    "check:env": "node tools/scripts/check-env-example.mjs",
+    "db:migrate": "pnpm --filter @english-bot/api db:migrate",
+    "db:seed": "pnpm --filter @english-bot/api db:seed",
+    "content:validate": "pnpm --filter @english-bot/content-schema validate:content",
+    "content:import": "pnpm --filter @english-bot/api content:import",
+    "dev:api": "pnpm --filter @english-bot/api dev",
+    "dev:worker": "pnpm --filter @english-bot/api dev:worker",
+    "dev:miniapp": "pnpm --filter @english-bot/miniapp dev",
+    "dev:admin": "pnpm --filter @english-bot/admin dev",
+    "openapi:check": "pnpm --filter @english-bot/api openapi:check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^22.20.8",
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.0.0",
+    "prettier": "^3.6.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@swc/core",
+      "esbuild"
+    ]
+  }
+}

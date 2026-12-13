@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+playwright-report
+test-results
+.turbo
+*.tsbuildinfo
+tools/content-pipeline/.cache
+tools/content-pipeline/out

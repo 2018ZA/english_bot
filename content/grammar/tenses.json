@@ -1,0 +1,4040 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "tenses",
+      "slug": "present-simple",
+      "title": "Present Simple",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "section_cheatsheet_md": "| Время | + | − | ? | Когда |\n| --- | --- | --- | --- | --- |\n| Present Simple | She works. | She doesn't work. | Does she work? | привычки, факты, расписания |\n| Present Continuous | She is working. | She isn't working. | Is she working? | сейчас, временно, договорённости |\n| Present Perfect | She has worked. | She hasn't worked. | Has she worked? | результат сейчас, опыт, «уже/ещё не» |\n| Present Perfect Continuous | She has been working. | She hasn't been working. | Has she been working? | длится до сих пор, важна длительность |\n| Past Simple | She worked. | She didn't work. | Did she work? | факт в прошлом, время названо |\n| Past Continuous | She was working. | She wasn't working. | Was she working? | процесс в момент прошлого |\n| Past Perfect | She had worked. | She hadn't worked. | Had she worked? | раньше другого события в прошлом |\n| Past Perfect Continuous | She had been working. | She hadn't been working. | Had she been working? | длилось до момента в прошлом |\n| Future Simple | She will work. | She won't work. | Will she work? | решение сейчас, прогноз, обещание |\n| be going to | She is going to work. | She isn't going to work. | Is she going to work? | план, прогноз по признакам |\n| Future Continuous | She will be working. | She won't be working. | Will she be working? | процесс в момент будущего |\n| Future Perfect | She will have worked. | She won't have worked. | Will she have worked? | завершится к сроку |\n| Future Perfect Continuous | She will have been working. | She won't have been working. | Will she have been working? | будет длиться к сроку |\n\nV-s — глагол с окончанием -s (he/she/it), V2 — прошедшая форма, V3 — третья форма (причастие), V-ing — форма с -ing.",
+      "theory_md": "## Когда используем {#usage}\n- Привычки и регулярные действия: *I drink coffee every morning.*\n- Факты: *Water boils at 100 °C.*\n- Расписания: *The train leaves at seven.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | I/you/we/they + V; he/she/it + V-s | She works. |\n| − | don't / doesn't + V | She doesn't work. |\n| ? | Do / Does + подлежащее + V? | Does she work? |\n\nПосле does и doesn't глагол без -s: *Does he play? He doesn't play.*\n\n## Маркеры времени {#markers}\nalways, usually, often, sometimes, never, every day, on Mondays. Наречия частоты ставим перед смысловым глаголом, но после am/is/are: *He is always late.*\n\n## Примеры {#examples}\n- I live in Kazan. — Я живу в Казани.\n- My brother doesn't eat meat. — Мой брат не ест мясо.\n- Do you speak English? — Ты говоришь по-английски?\n- The shop opens at nine. — Магазин открывается в девять.\n\n## Типичные ошибки {#mistakes}\n- Забываем -s: ~~He like~~ → He likes.\n- Вопрос без do/does: ~~You like tea?~~ → Do you like tea?\n- Лишний to be: ~~I am work~~ → I work. Am/is/are нужны перед прилагательным или существительным: *I am tired. I am a teacher.*",
+      "exercises": [
+        {
+          "key": "present-simple-01",
+          "type": "choose_form",
+          "prompt": "She ___ to work by bus.",
+          "options": [
+            "go",
+            "goes",
+            "is go",
+            "going"
+          ],
+          "answers": [
+            "goes"
+          ],
+          "explanation": "С he/she/it в Present Simple к глаголу добавляется -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-02",
+          "type": "choose_form",
+          "prompt": "My parents ___ in a small town.",
+          "options": [
+            "lives",
+            "live",
+            "is live",
+            "living"
+          ],
+          "answers": [
+            "live"
+          ],
+          "explanation": "Подлежащее во множественном числе (they) — глагол без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-03",
+          "type": "choose_form",
+          "prompt": "___ your sister like pizza?",
+          "options": [
+            "Do",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "answers": [
+            "Does"
+          ],
+          "explanation": "Вопрос с he/she/it строится с Does.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-04",
+          "type": "choose_form",
+          "prompt": "Tom doesn't ___ coffee.",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking",
+            "drank"
+          ],
+          "answers": [
+            "drink"
+          ],
+          "explanation": "После doesn't глагол стоит в начальной форме, без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-05",
+          "type": "choose_form",
+          "prompt": "I ___ a teacher.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "do"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "Перед существительным нужен глагол to be: I am a teacher.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-simple-06",
+          "type": "word_order",
+          "prompt": "Она не любит молоко.",
+          "options": [
+            "milk",
+            "doesn't",
+            "like",
+            "she"
+          ],
+          "answers": [
+            "she doesn't like milk"
+          ],
+          "explanation": "Отрицание с she: doesn't + глагол без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-07",
+          "type": "word_order",
+          "prompt": "Где ты живёшь?",
+          "options": [
+            "you",
+            "where",
+            "live",
+            "do"
+          ],
+          "answers": [
+            "where do you live"
+          ],
+          "explanation": "Вопрос: вопросительное слово + do + подлежащее + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-08",
+          "type": "word_order",
+          "prompt": "Он всегда опаздывает.",
+          "options": [
+            "always",
+            "late",
+            "he",
+            "is"
+          ],
+          "answers": [
+            "he is always late"
+          ],
+          "explanation": "Наречие частоты ставится после is.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-09",
+          "type": "word_order",
+          "prompt": "Твой брат играет в шахматы?",
+          "options": [
+            "brother",
+            "does",
+            "play",
+            "your",
+            "chess"
+          ],
+          "answers": [
+            "does your brother play chess"
+          ],
+          "explanation": "Вопрос с he/she/it: Does + подлежащее + глагол без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-10",
+          "type": "find_error",
+          "prompt": "My sister work in a hospital.",
+          "options": [
+            "My",
+            "sister",
+            "work",
+            "in",
+            "a",
+            "hospital"
+          ],
+          "answers": [
+            "work"
+          ],
+          "explanation": "My sister = she, поэтому нужен глагол с -s: works.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-11",
+          "type": "find_error",
+          "prompt": "Does he plays tennis?",
+          "options": [
+            "Does",
+            "he",
+            "plays",
+            "tennis"
+          ],
+          "answers": [
+            "plays"
+          ],
+          "explanation": "После does глагол без -s: Does he play?",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-12",
+          "type": "find_error",
+          "prompt": "I am live in Moscow.",
+          "options": [
+            "I",
+            "am",
+            "live",
+            "in",
+            "Moscow"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "Am не нужен перед смысловым глаголом: I live in Moscow.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-simple-13",
+          "type": "find_error",
+          "prompt": "They doesn't eat meat.",
+          "options": [
+            "They",
+            "doesn't",
+            "eat",
+            "meat"
+          ],
+          "answers": [
+            "doesn't"
+          ],
+          "explanation": "С they используем don't: They don't eat meat.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-14",
+          "type": "translate_choice",
+          "prompt": "Вода кипит при 100 градусах.",
+          "options": [
+            "Water boils at 100 degrees.",
+            "Water boil at 100 degrees.",
+            "Water is boil at 100 degrees.",
+            "Water boiling at 100 degrees."
+          ],
+          "answers": [
+            "Water boils at 100 degrees."
+          ],
+          "explanation": "Факт — Present Simple; water = it, глагол с -s.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "present-simple-15",
+          "type": "translate_choice",
+          "prompt": "Ты говоришь по-английски?",
+          "options": [
+            "Do you speak English?",
+            "You speak English?",
+            "Are you speak English?",
+            "Does you speak English?"
+          ],
+          "answers": [
+            "Do you speak English?"
+          ],
+          "explanation": "В вопросе нужен вспомогательный do перед подлежащим.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-simple-16",
+          "type": "translate_choice",
+          "prompt": "Магазин открывается в девять.",
+          "options": [
+            "The shop opens at nine.",
+            "The shop open at nine.",
+            "The shop opening at nine.",
+            "The shop does opens at nine."
+          ],
+          "answers": [
+            "The shop opens at nine."
+          ],
+          "explanation": "Расписание — Present Simple; the shop = it, нужен -s.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "present-continuous",
+      "title": "Present Continuous",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\n- Действие идёт прямо сейчас: *She is cooking now.*\n- Временная ситуация: *I'm living with friends this month.*\n- Договорённость на ближайшее будущее: *We're meeting at six tonight.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | am/is/are + V-ing | I'm reading. |\n| − | am/is/are + not + V-ing | He isn't sleeping. |\n| ? | Am/Is/Are + подлежащее + V-ing? | Are you listening? |\n\nПравописание: make → making, sit → sitting, lie → lying.\n\n## Маркеры времени {#markers}\nnow, right now, at the moment, today, this week, Look!, Listen!\n\n## Глаголы состояния {#stative}\nknow, like, love, want, need, understand, believe обычно не ставим в Continuous: ~~I am knowing~~ → I know.\n\n## Примеры {#examples}\n- I'm watching a film now. — Я сейчас смотрю фильм.\n- They aren't working today. — Они сегодня не работают.\n- Is it raining? — Идёт дождь?\n- Listen! The baby is crying. — Послушай! Ребёнок плачет.\n\n## Типичные ошибки {#mistakes}\n- Пропуск to be: ~~I reading~~ → I am reading.\n- Continuous с глаголами состояния: ~~She is wanting tea~~ → She wants tea.\n- Вопрос без инверсии: ~~You are coming?~~ → Are you coming?",
+      "exercises": [
+        {
+          "key": "present-continuous-01",
+          "type": "choose_form",
+          "prompt": "Look! It ___.",
+          "options": [
+            "is snowing",
+            "snows",
+            "snowing",
+            "snow"
+          ],
+          "answers": [
+            "is snowing"
+          ],
+          "explanation": "Look! — действие происходит сейчас: is + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-continuous-02",
+          "type": "choose_form",
+          "prompt": "I ___ to music right now.",
+          "options": [
+            "am listening",
+            "listen",
+            "listening",
+            "is listening"
+          ],
+          "answers": [
+            "am listening"
+          ],
+          "explanation": "right now — Present Continuous; с I используем am.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-03",
+          "type": "choose_form",
+          "prompt": "They ___ TV at the moment.",
+          "options": [
+            "are watching",
+            "is watching",
+            "watch",
+            "watching"
+          ],
+          "answers": [
+            "are watching"
+          ],
+          "explanation": "at the moment — Present Continuous; с they — are.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-04",
+          "type": "choose_form",
+          "prompt": "I ___ the answer.",
+          "options": [
+            "know",
+            "am knowing",
+            "knowing",
+            "is know"
+          ],
+          "answers": [
+            "know"
+          ],
+          "explanation": "know — глагол состояния, в Continuous не употребляется.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-continuous-05",
+          "type": "choose_form",
+          "prompt": "She ___ today because she is ill.",
+          "options": [
+            "isn't working",
+            "doesn't working",
+            "not working",
+            "isn't work"
+          ],
+          "answers": [
+            "isn't working"
+          ],
+          "explanation": "Отрицание: isn't + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-06",
+          "type": "word_order",
+          "prompt": "Что ты делаешь?",
+          "options": [
+            "are",
+            "doing",
+            "what",
+            "you"
+          ],
+          "answers": [
+            "what are you doing"
+          ],
+          "explanation": "Вопрос: What + are + you + doing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-07",
+          "type": "word_order",
+          "prompt": "Он не спит.",
+          "options": [
+            "sleeping",
+            "isn't",
+            "he"
+          ],
+          "answers": [
+            "he isn't sleeping"
+          ],
+          "explanation": "Отрицание: isn't + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-08",
+          "type": "word_order",
+          "prompt": "Идёт дождь?",
+          "options": [
+            "it",
+            "is",
+            "raining"
+          ],
+          "answers": [
+            "is it raining"
+          ],
+          "explanation": "Вопрос: Is + it + V-ing. Подлежащее it обязательно.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-09",
+          "type": "word_order",
+          "prompt": "Почему ты смеёшься?",
+          "options": [
+            "laughing",
+            "why",
+            "are",
+            "you"
+          ],
+          "answers": [
+            "why are you laughing"
+          ],
+          "explanation": "Вопрос: Why + are + you + V-ing.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-continuous-10",
+          "type": "find_error",
+          "prompt": "She are cooking dinner now.",
+          "options": [
+            "She",
+            "are",
+            "cooking",
+            "dinner",
+            "now"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "С she используем is: She is cooking.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-11",
+          "type": "find_error",
+          "prompt": "He is siting on the sofa.",
+          "options": [
+            "He",
+            "is",
+            "siting",
+            "on",
+            "the",
+            "sofa"
+          ],
+          "answers": [
+            "siting"
+          ],
+          "explanation": "Краткий ударный слог: согласная удваивается — sitting.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-continuous-12",
+          "type": "find_error",
+          "prompt": "I am wanting a cup of tea.",
+          "options": [
+            "I",
+            "am",
+            "wanting",
+            "a",
+            "cup",
+            "of",
+            "tea"
+          ],
+          "answers": [
+            "wanting"
+          ],
+          "explanation": "want — глагол состояния: I want a cup of tea.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-continuous-13",
+          "type": "find_error",
+          "prompt": "Listen! Somebody sings in the next room.",
+          "options": [
+            "Listen",
+            "Somebody",
+            "sings",
+            "in",
+            "the",
+            "next",
+            "room"
+          ],
+          "answers": [
+            "sings"
+          ],
+          "explanation": "Listen! — действие сейчас: Somebody is singing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Я сейчас работаю.",
+          "options": [
+            "I am working now.",
+            "I working now.",
+            "I am work now.",
+            "I are working now."
+          ],
+          "answers": [
+            "I am working now."
+          ],
+          "explanation": "Нужны и am, и V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "present-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Ты меня слушаешь?",
+          "options": [
+            "Are you listening to me?",
+            "Do you listening to me?",
+            "You are listening to me?",
+            "Are you listen to me?"
+          ],
+          "answers": [
+            "Are you listening to me?"
+          ],
+          "explanation": "Вопрос: are ставится перед подлежащим, глагол с -ing.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Сегодня вечером мы встречаемся с Анной.",
+          "options": [
+            "We are meeting Anna tonight.",
+            "We meeting Anna tonight.",
+            "We are meet Anna tonight.",
+            "We is meeting Anna tonight."
+          ],
+          "answers": [
+            "We are meeting Anna tonight."
+          ],
+          "explanation": "Договорённость на ближайшее будущее — Present Continuous.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "present-simple-vs-present-continuous",
+      "title": "Present Simple vs Present Continuous",
+      "level": "A2",
+      "sort_order": 3,
+      "is_comparison": true,
+      "theory_md": "## В чём разница {#difference}\n| Present Simple | Present Continuous |\n| --- | --- |\n| обычно, регулярно, факты | прямо сейчас, временно |\n| I work in a bank. | I'm working from home this week. |\n| She plays the piano (умеет, играет регулярно). | She's playing the piano (прямо сейчас). |\n\n## Формулы {#formula}\n| Форма | Present Simple | Present Continuous |\n| --- | --- | --- |\n| + | She works. | She is working. |\n| − | She doesn't work. | She isn't working. |\n| ? | Does she work? | Is she working? |\n\n## Маркеры {#markers}\nSimple: every day, usually, often, never, on Fridays. Continuous: now, at the moment, today, this week, Look!\n\n## Глаголы состояния {#stative}\nknow, like, want, need, believe, understand — только Simple, даже если речь о «сейчас»: *I understand you now.*\n\n## Примеры {#examples}\n- He usually walks to work, but today he's taking a taxi. — Обычно он ходит пешком, но сегодня едет на такси.\n- What do you do? — I'm a nurse. — Кем ты работаешь? — Я медсестра.\n- What are you doing? — I'm writing a letter. — Что ты делаешь? — Пишу письмо.\n\n## Типичные ошибки {#mistakes}\n- В русском одно время на оба случая — ищите маркер: «обычно» → Simple, «сейчас» → Continuous.\n- ~~What do you do now?~~ о действии в момент речи → What are you doing now?\n- ~~I'm liking it~~ → I like it.",
+      "exercises": [
+        {
+          "key": "present-simple-vs-present-continuous-01",
+          "type": "choose_form",
+          "prompt": "He usually ___ to work, but today he is driving.",
+          "options": [
+            "walks",
+            "is walking",
+            "walk",
+            "walking"
+          ],
+          "answers": [
+            "walks"
+          ],
+          "explanation": "usually — регулярное действие, Present Simple.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-02",
+          "type": "choose_form",
+          "prompt": "Be quiet! The baby ___.",
+          "options": [
+            "is sleeping",
+            "sleeps",
+            "sleep",
+            "sleeping"
+          ],
+          "answers": [
+            "is sleeping"
+          ],
+          "explanation": "Be quiet! — действие происходит сейчас.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-03",
+          "type": "choose_form",
+          "prompt": "I ___ what you mean.",
+          "options": [
+            "understand",
+            "am understanding",
+            "understanding",
+            "understands"
+          ],
+          "answers": [
+            "understand"
+          ],
+          "explanation": "understand — глагол состояния, только Simple.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-04",
+          "type": "choose_form",
+          "prompt": "Water ___ at 0 degrees.",
+          "options": [
+            "freezes",
+            "is freezing",
+            "freeze",
+            "freezing"
+          ],
+          "answers": [
+            "freezes"
+          ],
+          "explanation": "Научный факт — Present Simple.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-05",
+          "type": "choose_form",
+          "prompt": "This week Anna ___ at her parents' house.",
+          "options": [
+            "is staying",
+            "stay",
+            "staying",
+            "are staying"
+          ],
+          "answers": [
+            "is staying"
+          ],
+          "explanation": "this week — временная ситуация, Present Continuous.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-06",
+          "type": "word_order",
+          "prompt": "Что ты сейчас делаешь?",
+          "options": [
+            "now",
+            "doing",
+            "what",
+            "you",
+            "are"
+          ],
+          "answers": [
+            "what are you doing now"
+          ],
+          "explanation": "now — действие в момент речи, Continuous.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-07",
+          "type": "word_order",
+          "prompt": "Кем работает твой брат?",
+          "options": [
+            "does",
+            "your",
+            "do",
+            "what",
+            "brother"
+          ],
+          "answers": [
+            "what does your brother do"
+          ],
+          "explanation": "Вопрос о профессии — Present Simple: What does … do?",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-08",
+          "type": "word_order",
+          "prompt": "Я не понимаю этот вопрос.",
+          "options": [
+            "don't",
+            "understand",
+            "this",
+            "I",
+            "question"
+          ],
+          "answers": [
+            "I don't understand this question"
+          ],
+          "explanation": "understand — глагол состояния, только Simple.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-09",
+          "type": "word_order",
+          "prompt": "Ты на этой неделе работаешь из дома?",
+          "options": [
+            "you",
+            "working",
+            "week",
+            "this",
+            "home",
+            "are",
+            "from"
+          ],
+          "answers": [
+            "are you working from home this week"
+          ],
+          "explanation": "this week — временная ситуация, Continuous.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-10",
+          "type": "find_error",
+          "prompt": "I am knowing her very well.",
+          "options": [
+            "I",
+            "am",
+            "knowing",
+            "her",
+            "very",
+            "well"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: I know her very well.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-11",
+          "type": "find_error",
+          "prompt": "Look! The bus comes.",
+          "options": [
+            "Look",
+            "The",
+            "bus",
+            "comes"
+          ],
+          "answers": [
+            "comes"
+          ],
+          "explanation": "Look! — сейчас: The bus is coming.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-12",
+          "type": "find_error",
+          "prompt": "He usually having lunch at one.",
+          "options": [
+            "He",
+            "usually",
+            "having",
+            "lunch",
+            "at",
+            "one"
+          ],
+          "answers": [
+            "having"
+          ],
+          "explanation": "usually — привычка, Present Simple: He usually has lunch.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-13",
+          "type": "find_error",
+          "prompt": "Why are you laugh?",
+          "options": [
+            "Why",
+            "are",
+            "you",
+            "laugh"
+          ],
+          "answers": [
+            "laugh"
+          ],
+          "explanation": "В Continuous после are нужна форма с -ing: laughing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Обычно я пью чай, но сегодня пью кофе.",
+          "options": [
+            "I usually drink tea, but today I'm drinking coffee.",
+            "I'm usually drinking tea, but today I drink coffee.",
+            "I usually drinks tea, but today I'm drinking coffee.",
+            "I usually drinking tea, but today I'm drinking coffee."
+          ],
+          "answers": [
+            "I usually drink tea, but today I'm drinking coffee."
+          ],
+          "explanation": "«Обычно» — Simple, «сегодня, в отличие от обычного» — Continuous.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Он мне нравится.",
+          "options": [
+            "I like him.",
+            "I am liking him.",
+            "He likes me.",
+            "I liking him."
+          ],
+          "answers": [
+            "I like him."
+          ],
+          "explanation": "like — глагол состояния; «он мне нравится» = I like him.",
+          "rule_anchor": "stative"
+        },
+        {
+          "key": "present-simple-vs-present-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Посмотри, идёт снег!",
+          "options": [
+            "Look, it's snowing!",
+            "Look, it snows!",
+            "Look, it snowing!",
+            "Look, it is snow!"
+          ],
+          "answers": [
+            "Look, it's snowing!"
+          ],
+          "explanation": "Look! — маркер действия в момент речи.",
+          "rule_anchor": "markers"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "past-simple",
+      "title": "Past Simple",
+      "level": "A2",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nЗаконченное действие в прошлом, время названо или понятно: *I saw him yesterday.* Цепочка событий: *He came home, had dinner and went to bed.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | V-ed / V2 | She worked. We went. |\n| − | didn't + V | She didn't work. |\n| ? | Did + подлежащее + V? | Did she work? |\n\nПравильные глаголы: +ed (play → played, stop → stopped, study → studied). Неправильные учим: go → went, see → saw, buy → bought.\n\n## to be в прошлом {#was-were}\nI/he/she/it was, you/we/they were. Отрицание и вопрос без did: *Was it cold? We weren't at home.*\n\n## Маркеры времени {#markers}\nyesterday, last week, two days ago, in 2020, when I was a child.\n\n## Примеры {#examples}\n- I visited my grandma last Sunday. — Я навестил бабушку в прошлое воскресенье.\n- We didn't watch TV yesterday. — Вчера мы не смотрели телевизор.\n- Did you buy bread? — Ты купил хлеб?\n\n## Типичные ошибки {#mistakes}\n- Двойное прошедшее: ~~Did you went?~~ → Did you go?\n- ~~I didn't saw~~ → I didn't see.\n- Did с to be: ~~Did you be tired?~~ → Were you tired?",
+      "exercises": [
+        {
+          "key": "past-simple-01",
+          "type": "choose_form",
+          "prompt": "We ___ to the sea last summer.",
+          "options": [
+            "went",
+            "go",
+            "goed",
+            "have gone"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "last summer — Past Simple; go — неправильный глагол: went.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-02",
+          "type": "choose_form",
+          "prompt": "She ___ her keys yesterday.",
+          "options": [
+            "lost",
+            "loses",
+            "losed",
+            "has lost"
+          ],
+          "answers": [
+            "lost"
+          ],
+          "explanation": "yesterday — маркер Past Simple; lose — неправильный глагол: lost.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-03",
+          "type": "choose_form",
+          "prompt": "Did you ___ the news?",
+          "options": [
+            "hear",
+            "heard",
+            "hearing",
+            "hears"
+          ],
+          "answers": [
+            "hear"
+          ],
+          "explanation": "После did глагол в начальной форме.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-04",
+          "type": "choose_form",
+          "prompt": "I ___ at home last night.",
+          "options": [
+            "was",
+            "were",
+            "did",
+            "am"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "to be в прошлом с I — was.",
+          "rule_anchor": "was-were"
+        },
+        {
+          "key": "past-simple-05",
+          "type": "choose_form",
+          "prompt": "They ___ the film. It was boring.",
+          "options": [
+            "didn't like",
+            "didn't liked",
+            "don't liked",
+            "not liked"
+          ],
+          "answers": [
+            "didn't like"
+          ],
+          "explanation": "Отрицание: didn't + начальная форма.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-06",
+          "type": "word_order",
+          "prompt": "Когда ты приехал?",
+          "options": [
+            "you",
+            "arrive",
+            "when",
+            "did"
+          ],
+          "answers": [
+            "when did you arrive"
+          ],
+          "explanation": "Вопрос: When + did + подлежащее + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-07",
+          "type": "word_order",
+          "prompt": "Мы его не видели.",
+          "options": [
+            "didn't",
+            "him",
+            "we",
+            "see"
+          ],
+          "answers": [
+            "we didn't see him"
+          ],
+          "explanation": "Отрицание: didn't + see (не saw).",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-08",
+          "type": "word_order",
+          "prompt": "Ты был дома в субботу?",
+          "options": [
+            "home",
+            "were",
+            "Saturday",
+            "on",
+            "at",
+            "you"
+          ],
+          "answers": [
+            "were you at home on Saturday"
+          ],
+          "explanation": "Вопрос с to be: Were + you, без did.",
+          "rule_anchor": "was-were"
+        },
+        {
+          "key": "past-simple-09",
+          "type": "word_order",
+          "prompt": "Ты купил хлеб?",
+          "options": [
+            "bread",
+            "did",
+            "you",
+            "any",
+            "buy"
+          ],
+          "answers": [
+            "did you buy any bread"
+          ],
+          "explanation": "Вопрос: Did + подлежащее + начальная форма.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-10",
+          "type": "find_error",
+          "prompt": "I buyed a new phone last week.",
+          "options": [
+            "I",
+            "buyed",
+            "a",
+            "new",
+            "phone",
+            "last",
+            "week"
+          ],
+          "answers": [
+            "buyed"
+          ],
+          "explanation": "buy — неправильный глагол: bought.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-11",
+          "type": "find_error",
+          "prompt": "Did she called you yesterday?",
+          "options": [
+            "Did",
+            "she",
+            "called",
+            "you",
+            "yesterday"
+          ],
+          "answers": [
+            "called"
+          ],
+          "explanation": "После did глагол без -ed: Did she call?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-12",
+          "type": "find_error",
+          "prompt": "They was very tired after the trip.",
+          "options": [
+            "They",
+            "was",
+            "very",
+            "tired",
+            "after",
+            "the",
+            "trip"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "С they — were.",
+          "rule_anchor": "was-were"
+        },
+        {
+          "key": "past-simple-13",
+          "type": "find_error",
+          "prompt": "We didn't went out last night.",
+          "options": [
+            "We",
+            "didn't",
+            "went",
+            "out",
+            "last",
+            "night"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "После didn't — начальная форма: didn't go.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-14",
+          "type": "translate_choice",
+          "prompt": "Я вчера был занят.",
+          "options": [
+            "I was busy yesterday.",
+            "I were busy yesterday.",
+            "I did busy yesterday.",
+            "I am busy yesterday."
+          ],
+          "answers": [
+            "I was busy yesterday."
+          ],
+          "explanation": "to be в прошлом с I — was.",
+          "rule_anchor": "was-were"
+        },
+        {
+          "key": "past-simple-15",
+          "type": "translate_choice",
+          "prompt": "Ты позвонил маме?",
+          "options": [
+            "Did you call your mum?",
+            "Did you called your mum?",
+            "Do you called your mum?",
+            "Were you call your mum?"
+          ],
+          "answers": [
+            "Did you call your mum?"
+          ],
+          "explanation": "Вопрос в прошлом: Did + начальная форма глагола.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-16",
+          "type": "translate_choice",
+          "prompt": "Три года назад они жили в Самаре.",
+          "options": [
+            "Three years ago they lived in Samara.",
+            "Three years ago they live in Samara.",
+            "Three years ago they have lived in Samara.",
+            "Three years ago they were live in Samara."
+          ],
+          "answers": [
+            "Three years ago they lived in Samara."
+          ],
+          "explanation": "ago — маркер Past Simple.",
+          "rule_anchor": "markers"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "future-simple",
+      "title": "Future Simple (will / going to)",
+      "level": "A2",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## will {#will}\n- Решение в момент речи: *I'll open the window.*\n- Прогноз-мнение: *I think it will rain.*\n- Обещание, предложение помощи: *I'll help you.*\n\n## going to {#going-to}\n- План, решённый заранее: *I'm going to buy a car.*\n- Прогноз по признакам: *Look at the clouds! It's going to rain.*\n\n## Формулы {#formula}\n| Форма | will | going to |\n| --- | --- | --- |\n| + | will + V | am/is/are going to + V |\n| − | won't + V | am/is/are not going to + V |\n| ? | Will + подлежащее + V? | Am/Is/Are + подлежащее + going to + V? |\n\n## Маркеры времени {#markers}\ntomorrow, next week, in two days, soon, I think, probably.\n\n## Примеры {#examples}\n- I'll call you later. — Я позвоню тебе позже.\n- We're going to visit Kazan in May. — В мае мы собираемся в Казань.\n- Will you come to the party? — Ты придёшь на вечеринку?\n\n## Типичные ошибки {#mistakes}\n- will + to: ~~I will to go~~ → I will go.\n- will после when/if о будущем: ~~when I will come~~ → when I come.\n- Пропуск to be: ~~I going to~~ → I'm going to.",
+      "exercises": [
+        {
+          "key": "future-simple-01",
+          "type": "choose_form",
+          "prompt": "Wait, I ___ help you with your bag.",
+          "options": [
+            "will",
+            "am going",
+            "going to",
+            "will to"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Решение, принятое в момент речи, — will.",
+          "rule_anchor": "will"
+        },
+        {
+          "key": "future-simple-02",
+          "type": "choose_form",
+          "prompt": "Look at those clouds! It ___ rain.",
+          "options": [
+            "is going to",
+            "will to",
+            "going to",
+            "is go to"
+          ],
+          "answers": [
+            "is going to"
+          ],
+          "explanation": "Прогноз по видимым признакам — be going to.",
+          "rule_anchor": "going-to"
+        },
+        {
+          "key": "future-simple-03",
+          "type": "choose_form",
+          "prompt": "We ___ to fly to Sochi in July. We bought the tickets yesterday.",
+          "options": [
+            "are going",
+            "will",
+            "go",
+            "are go"
+          ],
+          "answers": [
+            "are going"
+          ],
+          "explanation": "Заранее решённый план — be going to.",
+          "rule_anchor": "going-to"
+        },
+        {
+          "key": "future-simple-04",
+          "type": "choose_form",
+          "prompt": "I'll call you when I ___ home.",
+          "options": [
+            "get",
+            "will get",
+            "am going to get",
+            "got"
+          ],
+          "answers": [
+            "get"
+          ],
+          "explanation": "После when в значении будущего используем Present Simple.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-simple-05",
+          "type": "choose_form",
+          "prompt": "I think she ___ the exam.",
+          "options": [
+            "will pass",
+            "will passes",
+            "will to pass",
+            "will passing"
+          ],
+          "answers": [
+            "will pass"
+          ],
+          "explanation": "I think + will + начальная форма глагола.",
+          "rule_anchor": "will"
+        },
+        {
+          "key": "future-simple-06",
+          "type": "word_order",
+          "prompt": "Ты придёшь на вечеринку?",
+          "options": [
+            "the",
+            "come",
+            "will",
+            "to",
+            "you",
+            "party"
+          ],
+          "answers": [
+            "will you come to the party"
+          ],
+          "explanation": "Вопрос: Will + подлежащее + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-simple-07",
+          "type": "word_order",
+          "prompt": "Мы не собираемся продавать дом.",
+          "options": [
+            "going",
+            "the",
+            "we",
+            "sell",
+            "to",
+            "house",
+            "are",
+            "not"
+          ],
+          "answers": [
+            "we are not going to sell the house"
+          ],
+          "explanation": "Отрицание: are not going to + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-simple-08",
+          "type": "word_order",
+          "prompt": "Что ты собираешься делать?",
+          "options": [
+            "you",
+            "to",
+            "going",
+            "do",
+            "are",
+            "what"
+          ],
+          "answers": [
+            "what are you going to do"
+          ],
+          "explanation": "Вопрос о планах: What + are + you + going to + do.",
+          "rule_anchor": "going-to"
+        },
+        {
+          "key": "future-simple-09",
+          "type": "word_order",
+          "prompt": "Думаю, пойдёт дождь.",
+          "options": [
+            "think",
+            "I",
+            "rain",
+            "will",
+            "it"
+          ],
+          "answers": [
+            "I think it will rain"
+          ],
+          "explanation": "Прогноз-мнение после I think — will.",
+          "rule_anchor": "will"
+        },
+        {
+          "key": "future-simple-10",
+          "type": "find_error",
+          "prompt": "I will to send you the photos tonight.",
+          "options": [
+            "I",
+            "will",
+            "to",
+            "send",
+            "you",
+            "the",
+            "photos",
+            "tonight"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После will частица to не нужна.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-simple-11",
+          "type": "find_error",
+          "prompt": "She are going to start a new job.",
+          "options": [
+            "She",
+            "are",
+            "going",
+            "to",
+            "start",
+            "a",
+            "new",
+            "job"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "С she — is going to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-simple-12",
+          "type": "find_error",
+          "prompt": "Call me when you will arrive.",
+          "options": [
+            "Call",
+            "me",
+            "when",
+            "you",
+            "will",
+            "arrive"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После when о будущем — Present Simple: when you arrive.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-simple-13",
+          "type": "find_error",
+          "prompt": "He won't comes tomorrow.",
+          "options": [
+            "He",
+            "won't",
+            "comes",
+            "tomorrow"
+          ],
+          "answers": [
+            "comes"
+          ],
+          "explanation": "После won't — начальная форма: won't come.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-simple-14",
+          "type": "translate_choice",
+          "prompt": "Думаю, завтра будет солнечно.",
+          "options": [
+            "I think it will be sunny tomorrow.",
+            "I think it will sunny tomorrow.",
+            "I think it is be sunny tomorrow.",
+            "I think it will to be sunny tomorrow."
+          ],
+          "answers": [
+            "I think it will be sunny tomorrow."
+          ],
+          "explanation": "Прогноз-мнение: will + be + прилагательное.",
+          "rule_anchor": "will"
+        },
+        {
+          "key": "future-simple-15",
+          "type": "translate_choice",
+          "prompt": "Мы собираемся пожениться летом.",
+          "options": [
+            "We are going to get married in summer.",
+            "We going to get married in summer.",
+            "We are going get married in summer.",
+            "We will to get married in summer."
+          ],
+          "answers": [
+            "We are going to get married in summer."
+          ],
+          "explanation": "План — be going to + глагол; нужны и are, и to.",
+          "rule_anchor": "going-to"
+        },
+        {
+          "key": "future-simple-16",
+          "type": "translate_choice",
+          "prompt": "Я не скажу ему.",
+          "options": [
+            "I won't tell him.",
+            "I don't will tell him.",
+            "I willn't tell him.",
+            "I won't to tell him."
+          ],
+          "answers": [
+            "I won't tell him."
+          ],
+          "explanation": "Отрицание: won't (= will not) + глагол без to.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "present-perfect",
+      "title": "Present Perfect",
+      "level": "A2",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\n- Результат важен сейчас: *I've lost my keys* (их нет).\n- Опыт без указания времени: *Have you ever been to Paris?*\n- Действие длится до сих пор (с for/since): *We've known each other for ten years.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | have/has + V3 | She has finished. |\n| − | haven't/hasn't + V3 | She hasn't finished. |\n| ? | Have/Has + подлежащее + V3? | Has she finished? |\n\nV3 — третья форма: worked, seen, done, been, written.\n\n## Маркеры времени {#markers}\never, never, already, just, yet, today, this week, for, since. Already и just ставим перед V3, yet — в конце отрицаний и вопросов.\n\n## Примеры {#examples}\n- I've just eaten. — Я только что поел.\n- Have you finished the report yet? — Ты уже закончил отчёт?\n- She has never seen snow. — Она никогда не видела снег.\n- They've lived here since 2019. — Они живут здесь с 2019 года.\n\n## Типичные ошибки {#mistakes}\n- С точным временем в прошлом нельзя: ~~I have seen him yesterday~~ → I saw him yesterday.\n- has для he/she/it: ~~She have done~~ → She has done.\n- «Живу здесь пять лет»: ~~I live here for five years~~ → I've lived here for five years.",
+      "exercises": [
+        {
+          "key": "present-perfect-01",
+          "type": "choose_form",
+          "prompt": "I ___ my homework. Can I go out now?",
+          "options": [
+            "have finished",
+            "has finished",
+            "have finish",
+            "finishing"
+          ],
+          "answers": [
+            "have finished"
+          ],
+          "explanation": "Результат важен сейчас: have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-02",
+          "type": "choose_form",
+          "prompt": "She ___ never been to London.",
+          "options": [
+            "has",
+            "have",
+            "is",
+            "did"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "С she — has + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-03",
+          "type": "choose_form",
+          "prompt": "Have you ___ sushi?",
+          "options": [
+            "ever eaten",
+            "ever ate",
+            "ever eat",
+            "eaten ever"
+          ],
+          "answers": [
+            "ever eaten"
+          ],
+          "explanation": "Опыт: ever стоит перед V3 (eat — ate — eaten).",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-04",
+          "type": "choose_form",
+          "prompt": "We have lived here ___ 2018.",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "ago"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "since + момент начала (год, день), for + период.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-05",
+          "type": "choose_form",
+          "prompt": "I haven't read this book ___.",
+          "options": [
+            "yet",
+            "already",
+            "ever",
+            "just"
+          ],
+          "answers": [
+            "yet"
+          ],
+          "explanation": "yet — «ещё не», в конце отрицания.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-06",
+          "type": "word_order",
+          "prompt": "Я только что видел Тома.",
+          "options": [
+            "have",
+            "just",
+            "seen",
+            "Tom",
+            "I"
+          ],
+          "answers": [
+            "I have just seen Tom"
+          ],
+          "explanation": "just стоит между have и V3.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-07",
+          "type": "word_order",
+          "prompt": "Ты когда-нибудь был в Китае?",
+          "options": [
+            "you",
+            "been",
+            "ever",
+            "have",
+            "China",
+            "to"
+          ],
+          "answers": [
+            "have you ever been to China"
+          ],
+          "explanation": "Опыт: Have + you + ever + been.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-08",
+          "type": "word_order",
+          "prompt": "Она ещё не позвонила.",
+          "options": [
+            "called",
+            "she",
+            "yet",
+            "hasn't"
+          ],
+          "answers": [
+            "she hasn't called yet"
+          ],
+          "explanation": "yet ставится в конце отрицания.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-09",
+          "type": "word_order",
+          "prompt": "Мы знаем друг друга десять лет.",
+          "options": [
+            "for",
+            "years",
+            "have",
+            "we",
+            "other",
+            "known",
+            "each",
+            "ten"
+          ],
+          "answers": [
+            "we have known each other for ten years"
+          ],
+          "explanation": "Состояние длится до сих пор — Present Perfect с for.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-perfect-10",
+          "type": "find_error",
+          "prompt": "He have already done his homework.",
+          "options": [
+            "He",
+            "have",
+            "already",
+            "done",
+            "his",
+            "homework"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "С he — has.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-11",
+          "type": "find_error",
+          "prompt": "Have you ever went to Italy?",
+          "options": [
+            "Have",
+            "you",
+            "ever",
+            "went",
+            "to",
+            "Italy"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "Нужна третья форма: Have you ever been to Italy?",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-12",
+          "type": "find_error",
+          "prompt": "She has wrote three books.",
+          "options": [
+            "She",
+            "has",
+            "wrote",
+            "three",
+            "books"
+          ],
+          "answers": [
+            "wrote"
+          ],
+          "explanation": "После has нужна третья форма: write — wrote — written.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-13",
+          "type": "find_error",
+          "prompt": "I have known him since five years.",
+          "options": [
+            "I",
+            "have",
+            "known",
+            "him",
+            "since",
+            "five",
+            "years"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for: for five years.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-14",
+          "type": "translate_choice",
+          "prompt": "Я потерял телефон (и сейчас его у меня нет).",
+          "options": [
+            "I have lost my phone.",
+            "I have lose my phone.",
+            "I has lost my phone.",
+            "I am lost my phone."
+          ],
+          "answers": [
+            "I have lost my phone."
+          ],
+          "explanation": "Результат в настоящем — have + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "present-perfect-15",
+          "type": "translate_choice",
+          "prompt": "Он уже ушёл.",
+          "options": [
+            "He has already left.",
+            "He has already leave.",
+            "He already has leaving.",
+            "He have already left."
+          ],
+          "answers": [
+            "He has already left."
+          ],
+          "explanation": "Порядок: has + already + третья форма (leave — left — left).",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-16",
+          "type": "translate_choice",
+          "prompt": "Я живу в этом городе с детства.",
+          "options": [
+            "I have lived in this city since I was a child.",
+            "I live in this city since I was a child.",
+            "I am living in this city since I was a child.",
+            "I have lived in this city for I was a child."
+          ],
+          "answers": [
+            "I have lived in this city since I was a child."
+          ],
+          "explanation": "Состояние с прошлого до сих пор — Present Perfect + since.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "past-simple-vs-present-perfect",
+      "title": "Past Simple vs Present Perfect",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": true,
+      "theory_md": "## В чём разница {#difference}\n| Past Simple | Present Perfect |\n| --- | --- |\n| Время прошло и названо: yesterday, in 2020 | Время не названо: важен результат, опыт или период до сих пор |\n| I lost my keys yesterday. | I've lost my keys (их нет сейчас). |\n| I went to Rome in 2019. | I've been to Rome (опыт). |\n\n## Формулы {#formula}\n| Форма | Past Simple | Present Perfect |\n| --- | --- | --- |\n| + | She called. | She has called. |\n| − | She didn't call. | She hasn't called. |\n| ? | Did she call? | Has she called? |\n\n## Маркеры {#markers}\nPast Simple: yesterday, ago, last…, in 2015. Present Perfect: ever, never, just, already, yet, since, for (до сих пор), this week.\n\n## Вопрос When {#when}\nС When? — только Past Simple: *When did you arrive?*\n\n## Примеры {#examples}\n- Have you ever tried kimchi? — Yes, I tried it last year. — Ты пробовал кимчи? — Да, в прошлом году.\n- She has worked here since May. — Она работает здесь с мая.\n- She worked here for two years and then left. — Она проработала здесь два года и ушла.\n\n## Типичные ошибки {#mistakes}\nВ русском «сделал» — одна форма. Есть точное время — Past Simple: ~~I've finished it yesterday~~ → I finished it yesterday. Разговор часто начинается с Present Perfect (опыт), а детали идут в Past Simple.",
+      "exercises": [
+        {
+          "key": "past-simple-vs-present-perfect-01",
+          "type": "choose_form",
+          "prompt": "I ___ him two days ago.",
+          "options": [
+            "met",
+            "have met",
+            "has met",
+            "meet"
+          ],
+          "answers": [
+            "met"
+          ],
+          "explanation": "ago — точное время в прошлом, Past Simple.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-02",
+          "type": "choose_form",
+          "prompt": "Have you ever ___ to Japan?",
+          "options": [
+            "been",
+            "went",
+            "go",
+            "was"
+          ],
+          "answers": [
+            "been"
+          ],
+          "explanation": "Опыт: have + ever + V3 (been).",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-03",
+          "type": "choose_form",
+          "prompt": "When ___ you arrive in Moscow?",
+          "options": [
+            "did",
+            "have",
+            "has",
+            "do"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "С When — Past Simple.",
+          "rule_anchor": "when"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-04",
+          "type": "choose_form",
+          "prompt": "We ___ in this flat since 2020.",
+          "options": [
+            "have lived",
+            "lived",
+            "live",
+            "are living"
+          ],
+          "answers": [
+            "have lived"
+          ],
+          "explanation": "since — действие длится до сих пор, Present Perfect.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-05",
+          "type": "choose_form",
+          "prompt": "Shakespeare ___ many plays.",
+          "options": [
+            "wrote",
+            "has written",
+            "writes",
+            "have written"
+          ],
+          "answers": [
+            "wrote"
+          ],
+          "explanation": "Период жизни автора закончился — Past Simple.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-06",
+          "type": "word_order",
+          "prompt": "Я уже прочитал эту книгу.",
+          "options": [
+            "this",
+            "book",
+            "have",
+            "already",
+            "I",
+            "read"
+          ],
+          "answers": [
+            "I have already read this book"
+          ],
+          "explanation": "already — маркер Present Perfect, стоит перед V3.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-07",
+          "type": "word_order",
+          "prompt": "Когда ты начал учить английский?",
+          "options": [
+            "did",
+            "you",
+            "start",
+            "English",
+            "when",
+            "learning"
+          ],
+          "answers": [
+            "when did you start learning English"
+          ],
+          "explanation": "С When — Past Simple.",
+          "rule_anchor": "when"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-08",
+          "type": "word_order",
+          "prompt": "Она ещё не ответила на моё письмо.",
+          "options": [
+            "my",
+            "email",
+            "she",
+            "yet",
+            "answered",
+            "hasn't"
+          ],
+          "answers": [
+            "she hasn't answered my email yet"
+          ],
+          "explanation": "yet — Present Perfect, в конце отрицания.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-09",
+          "type": "word_order",
+          "prompt": "Ты когда-нибудь пробовал индийскую еду?",
+          "options": [
+            "food",
+            "Indian",
+            "have",
+            "ever",
+            "you",
+            "tried"
+          ],
+          "answers": [
+            "have you ever tried Indian food"
+          ],
+          "explanation": "Опыт без указания времени — Present Perfect.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-10",
+          "type": "find_error",
+          "prompt": "I have bought this jacket last week.",
+          "options": [
+            "I",
+            "have",
+            "bought",
+            "this",
+            "jacket",
+            "last",
+            "week"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "last week — точное время, нужен Past Simple: I bought.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-11",
+          "type": "find_error",
+          "prompt": "She has left the company in March.",
+          "options": [
+            "She",
+            "has",
+            "left",
+            "the",
+            "company",
+            "in",
+            "March"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "in March — время названо, Past Simple: She left.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-12",
+          "type": "find_error",
+          "prompt": "I haven't seen him since two weeks.",
+          "options": [
+            "I",
+            "haven't",
+            "seen",
+            "him",
+            "since",
+            "two",
+            "weeks"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for two weeks.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-13",
+          "type": "find_error",
+          "prompt": "Have you ever ate octopus?",
+          "options": [
+            "Have",
+            "you",
+            "ever",
+            "ate",
+            "octopus"
+          ],
+          "answers": [
+            "ate"
+          ],
+          "explanation": "После have нужна третья форма: eat — ate — eaten.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-14",
+          "type": "translate_choice",
+          "prompt": "Я никогда не был в Лондоне.",
+          "options": [
+            "I have never been to London.",
+            "I have never went to London.",
+            "I has never been to London.",
+            "I didn't never been to London."
+          ],
+          "answers": [
+            "I have never been to London."
+          ],
+          "explanation": "Жизненный опыт — have + never + been.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-15",
+          "type": "translate_choice",
+          "prompt": "Он позвонил мне час назад.",
+          "options": [
+            "He called me an hour ago.",
+            "He has called me an hour ago.",
+            "He has call me an hour ago.",
+            "He calls me an hour ago."
+          ],
+          "answers": [
+            "He called me an hour ago."
+          ],
+          "explanation": "ago — маркер Past Simple, время названо.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-simple-vs-present-perfect-16",
+          "type": "translate_choice",
+          "prompt": "Она работает здесь с мая.",
+          "options": [
+            "She has worked here since May.",
+            "She works here since May.",
+            "She worked here since May.",
+            "She is working here since May."
+          ],
+          "answers": [
+            "She has worked here since May."
+          ],
+          "explanation": "Действие идёт с прошлого до сих пор — Present Perfect + since.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "past-continuous",
+      "title": "Past Continuous",
+      "level": "A2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\n- Действие длилось в определённый момент прошлого: *At 8 pm I was having dinner.*\n- Длительное действие прервано коротким (Past Simple): *I was walking home when it started to rain.*\n- Два параллельных процесса: *She was reading while he was cooking.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | was/were + V-ing | They were sleeping. |\n| − | wasn't/weren't + V-ing | He wasn't listening. |\n| ? | Was/Were + подлежащее + V-ing? | Were you working? |\n\n## Маркеры времени {#markers}\nat 5 o'clock yesterday, at that moment, all evening, this time yesterday, when, while. После while обычно Continuous, после when — короткое действие в Past Simple.\n\n## Примеры {#examples}\n- What were you doing at ten last night? — Что ты делал вчера в десять вечера?\n- The phone rang while I was taking a shower. — Телефон зазвонил, когда я был в душе.\n- We weren't sleeping. — Мы не спали.\n\n## Типичные ошибки {#mistakes}\n- was с they/we/you: ~~They was playing~~ → They were playing.\n- Короткое действие в Continuous: ~~When I was arriving, she was cooking~~ → When I arrived, she was cooking.\n- Глаголы состояния: ~~I was knowing~~ → I knew.",
+      "exercises": [
+        {
+          "key": "past-continuous-01",
+          "type": "choose_form",
+          "prompt": "This time yesterday we ___ on the beach.",
+          "options": [
+            "were lying",
+            "was lying",
+            "are lying",
+            "were lie"
+          ],
+          "answers": [
+            "were lying"
+          ],
+          "explanation": "this time yesterday — процесс в момент прошлого; we — were.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-continuous-02",
+          "type": "choose_form",
+          "prompt": "I was reading when the lights ___ out.",
+          "options": [
+            "went",
+            "go",
+            "goes",
+            "was going"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "Короткое действие, прервавшее процесс, — Past Simple.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-continuous-03",
+          "type": "choose_form",
+          "prompt": "Someone stole her bag while she ___ for the bus.",
+          "options": [
+            "was waiting",
+            "were waiting",
+            "is waiting",
+            "waiting"
+          ],
+          "answers": [
+            "was waiting"
+          ],
+          "explanation": "while + длительный процесс; she — was.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-continuous-04",
+          "type": "choose_form",
+          "prompt": "___ you sleeping when I called?",
+          "options": [
+            "Were",
+            "Was",
+            "Did",
+            "Are"
+          ],
+          "answers": [
+            "Were"
+          ],
+          "explanation": "Вопрос: Were + you + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-05",
+          "type": "choose_form",
+          "prompt": "They ___ watching TV, they were playing chess.",
+          "options": [
+            "weren't",
+            "wasn't",
+            "didn't",
+            "aren't"
+          ],
+          "answers": [
+            "weren't"
+          ],
+          "explanation": "Отрицание с they: weren't + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-06",
+          "type": "word_order",
+          "prompt": "Что ты делал в шесть?",
+          "options": [
+            "doing",
+            "were",
+            "at",
+            "you",
+            "six",
+            "what"
+          ],
+          "answers": [
+            "what were you doing at six"
+          ],
+          "explanation": "Вопрос: What + were + you + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-07",
+          "type": "word_order",
+          "prompt": "Я не слушал учителя.",
+          "options": [
+            "wasn't",
+            "the",
+            "listening",
+            "I",
+            "teacher",
+            "to"
+          ],
+          "answers": [
+            "I wasn't listening to the teacher"
+          ],
+          "explanation": "Отрицание: wasn't + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-08",
+          "type": "word_order",
+          "prompt": "Ты спал, когда я позвонил?",
+          "options": [
+            "called",
+            "sleeping",
+            "I",
+            "you",
+            "were",
+            "when"
+          ],
+          "answers": [
+            "were you sleeping when I called"
+          ],
+          "explanation": "Процесс — Continuous, короткое действие — Past Simple.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-continuous-09",
+          "type": "word_order",
+          "prompt": "С кем ты разговаривал?",
+          "options": [
+            "talking",
+            "who",
+            "to",
+            "were",
+            "you"
+          ],
+          "answers": [
+            "who were you talking to"
+          ],
+          "explanation": "Вопрос: Who + were + you + talking + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-10",
+          "type": "find_error",
+          "prompt": "We was walking in the park at noon.",
+          "options": [
+            "We",
+            "was",
+            "walking",
+            "in",
+            "the",
+            "park",
+            "at",
+            "noon"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "С we — were.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-11",
+          "type": "find_error",
+          "prompt": "She were cooking when I arrived.",
+          "options": [
+            "She",
+            "were",
+            "cooking",
+            "when",
+            "I",
+            "arrived"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "С she — was.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-12",
+          "type": "find_error",
+          "prompt": "I was knowing the answer.",
+          "options": [
+            "I",
+            "was",
+            "knowing",
+            "the",
+            "answer"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: I knew the answer.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-continuous-13",
+          "type": "find_error",
+          "prompt": "They were play football when it started to rain.",
+          "options": [
+            "They",
+            "were",
+            "play",
+            "football",
+            "when",
+            "it",
+            "started",
+            "to",
+            "rain"
+          ],
+          "answers": [
+            "play"
+          ],
+          "explanation": "В Continuous после were нужна форма с -ing: playing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Вчера в восемь я смотрел фильм.",
+          "options": [
+            "At eight yesterday I was watching a film.",
+            "At eight yesterday I were watching a film.",
+            "At eight yesterday I am watching a film.",
+            "At eight yesterday I was watch a film."
+          ],
+          "answers": [
+            "At eight yesterday I was watching a film."
+          ],
+          "explanation": "Процесс в момент прошлого — was + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Когда я позвонил, она спала.",
+          "options": [
+            "When I called, she was sleeping.",
+            "When I was calling, she slept.",
+            "When I called, she sleeping.",
+            "When I called, she were sleeping."
+          ],
+          "answers": [
+            "When I called, she was sleeping."
+          ],
+          "explanation": "Короткое действие (позвонил) — Past Simple, процесс (спала) — Past Continuous.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Мы не работали в тот момент.",
+          "options": [
+            "We weren't working at that moment.",
+            "We wasn't working at that moment.",
+            "We didn't working at that moment.",
+            "We weren't work at that moment."
+          ],
+          "answers": [
+            "We weren't working at that moment."
+          ],
+          "explanation": "Отрицание: weren't + V-ing.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "future-continuous",
+      "title": "Future Continuous",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\n- Действие будет в процессе в определённый момент будущего: *This time tomorrow I'll be flying to Sochi.*\n- Само собой разумеющееся будущее: *I'll be seeing Anna at work anyway.*\n- Вежливый вопрос о планах: *Will you be using the car tonight?*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will be + V-ing | She'll be working. |\n| − | won't be + V-ing | She won't be working. |\n| ? | Will + подлежащее + be + V-ing? | Will she be working? |\n\n## Маркеры времени {#markers}\nthis time tomorrow, at 10 o'clock tomorrow, at this time next week, all day tomorrow.\n\n## Примеры {#examples}\n- Don't call at nine — we'll be having dinner. — Не звони в девять: мы будем ужинать.\n- At noon tomorrow I'll be sitting in a meeting. — Завтра в полдень я буду на совещании.\n- Will you be working on Saturday? — Ты будешь работать в субботу?\n\n## Типичные ошибки {#mistakes}\n- Пропуск be: ~~I will working~~ → I will be working.\n- Глаголы состояния: ~~I'll be knowing~~ → I'll know.\n- После when/if — настоящее время: ~~when you will arrive~~ → when you arrive.",
+      "exercises": [
+        {
+          "key": "future-continuous-01",
+          "type": "choose_form",
+          "prompt": "This time tomorrow I ___ on the beach.",
+          "options": [
+            "will be lying",
+            "will lying",
+            "will be lie",
+            "am lying"
+          ],
+          "answers": [
+            "will be lying"
+          ],
+          "explanation": "this time tomorrow — процесс в момент будущего: will be + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-continuous-02",
+          "type": "choose_form",
+          "prompt": "Don't call me at eight — I ___ dinner.",
+          "options": [
+            "will be having",
+            "will having",
+            "will be have",
+            "have been having"
+          ],
+          "answers": [
+            "will be having"
+          ],
+          "explanation": "В восемь я буду в процессе ужина.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-continuous-03",
+          "type": "choose_form",
+          "prompt": "___ you be using the printer this afternoon?",
+          "options": [
+            "Will",
+            "Are",
+            "Do",
+            "Have"
+          ],
+          "answers": [
+            "Will"
+          ],
+          "explanation": "Вопрос: Will + подлежащее + be + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-continuous-04",
+          "type": "choose_form",
+          "prompt": "At 10 am tomorrow she ___ an exam.",
+          "options": [
+            "will be taking",
+            "will be take",
+            "will taking",
+            "is be taking"
+          ],
+          "answers": [
+            "will be taking"
+          ],
+          "explanation": "Конкретный момент будущего — will be + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-continuous-05",
+          "type": "choose_form",
+          "prompt": "I ___ the results tomorrow.",
+          "options": [
+            "will know",
+            "will be knowing",
+            "will knowing",
+            "am knowing"
+          ],
+          "answers": [
+            "will know"
+          ],
+          "explanation": "know — глагол состояния, Continuous не используем.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-continuous-06",
+          "type": "word_order",
+          "prompt": "Ты будешь работать в субботу?",
+          "options": [
+            "be",
+            "on",
+            "Saturday",
+            "will",
+            "you",
+            "working"
+          ],
+          "answers": [
+            "will you be working on Saturday"
+          ],
+          "explanation": "Вопрос: Will + you + be + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-continuous-07",
+          "type": "word_order",
+          "prompt": "Я буду ждать тебя у входа.",
+          "options": [
+            "will",
+            "at",
+            "the",
+            "you",
+            "be",
+            "entrance",
+            "I",
+            "for",
+            "waiting"
+          ],
+          "answers": [
+            "I will be waiting for you at the entrance"
+          ],
+          "explanation": "Процесс в будущем: will be + V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-continuous-08",
+          "type": "word_order",
+          "prompt": "Что ты будешь делать в восемь?",
+          "options": [
+            "doing",
+            "be",
+            "you",
+            "what",
+            "eight",
+            "will",
+            "at"
+          ],
+          "answers": [
+            "what will you be doing at eight"
+          ],
+          "explanation": "Вопрос о процессе в момент будущего.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-continuous-09",
+          "type": "word_order",
+          "prompt": "Ты будешь пользоваться машиной вечером?",
+          "options": [
+            "the",
+            "using",
+            "you",
+            "be",
+            "car",
+            "will",
+            "tonight"
+          ],
+          "answers": [
+            "will you be using the car tonight"
+          ],
+          "explanation": "Вежливый вопрос о планах — Future Continuous.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-continuous-10",
+          "type": "find_error",
+          "prompt": "I will be work all day tomorrow.",
+          "options": [
+            "I",
+            "will",
+            "be",
+            "work",
+            "all",
+            "day",
+            "tomorrow"
+          ],
+          "answers": [
+            "work"
+          ],
+          "explanation": "После will be — V-ing: working.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-continuous-11",
+          "type": "find_error",
+          "prompt": "I'll be knowing the results tomorrow.",
+          "options": [
+            "I'll",
+            "be",
+            "knowing",
+            "the",
+            "results",
+            "tomorrow"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: I'll know.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-continuous-12",
+          "type": "find_error",
+          "prompt": "Will you be use the car tonight?",
+          "options": [
+            "Will",
+            "you",
+            "be",
+            "use",
+            "the",
+            "car",
+            "tonight"
+          ],
+          "answers": [
+            "use"
+          ],
+          "explanation": "После be — V-ing: using.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-continuous-13",
+          "type": "find_error",
+          "prompt": "This time next week they will be lieing on the beach.",
+          "options": [
+            "This",
+            "time",
+            "next",
+            "week",
+            "they",
+            "will",
+            "be",
+            "lieing",
+            "on",
+            "the",
+            "beach"
+          ],
+          "answers": [
+            "lieing"
+          ],
+          "explanation": "lie → lying (ie меняется на y).",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Завтра в шесть я буду работать.",
+          "options": [
+            "At six tomorrow I will be working.",
+            "At six tomorrow I will working.",
+            "At six tomorrow I am be working.",
+            "At six tomorrow I will be work."
+          ],
+          "answers": [
+            "At six tomorrow I will be working."
+          ],
+          "explanation": "Процесс в момент будущего: will be + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Не приходи в семь: мы будем смотреть матч.",
+          "options": [
+            "Don't come at seven — we will be watching the match.",
+            "Don't come at seven — we will watching the match.",
+            "Don't come at seven — we will be watch the match.",
+            "Don't come at seven — we are be watching the match."
+          ],
+          "answers": [
+            "Don't come at seven — we will be watching the match."
+          ],
+          "explanation": "В семь мы будем в процессе: will be + V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Ты будешь пользоваться ноутбуком вечером?",
+          "options": [
+            "Will you be using the laptop tonight?",
+            "Will you using the laptop tonight?",
+            "Are you be using the laptop tonight?",
+            "Will you be use the laptop tonight?"
+          ],
+          "answers": [
+            "Will you be using the laptop tonight?"
+          ],
+          "explanation": "Вежливый вопрос о планах: Will + you + be + V-ing.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "past-perfect",
+      "title": "Past Perfect",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nДействие произошло раньше другого момента или действия в прошлом: *When I arrived, the train had left* (поезд ушёл до моего прихода).\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | had + V3 | She had finished. |\n| − | hadn't + V3 | She hadn't finished. |\n| ? | Had + подлежащее + V3? | Had she finished? |\n\nHad одинаков для всех лиц.\n\n## Маркеры времени {#markers}\nby the time, before, after, already, just, never… before, by 5 o'clock yesterday.\n\n## Past Simple или Past Perfect {#sequence}\nЕсли события идут по порядку, хватит Past Simple: *I came home and cooked dinner.* Past Perfect нужен, когда «возвращаемся назад»: *I cooked the fish that I had bought.*\n\n## Примеры {#examples}\n- By the time we got to the cinema, the film had started. — Когда мы добрались до кино, фильм уже начался.\n- I had never seen the sea before that trip. — До той поездки я никогда не видел моря.\n- Had you met him before the party? — Ты был знаком с ним до вечеринки?\n\n## Типичные ошибки {#mistakes}\n- Present Perfect в рассказе о прошлом: ~~When I came, he has left~~ → he had left.\n- Неверная V3: ~~had went~~ → had gone.",
+      "exercises": [
+        {
+          "key": "past-perfect-01",
+          "type": "choose_form",
+          "prompt": "When we arrived, the film ___.",
+          "options": [
+            "had already started",
+            "has already started",
+            "already starts",
+            "had already start"
+          ],
+          "answers": [
+            "had already started"
+          ],
+          "explanation": "Фильм начался раньше нашего прихода — had + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-02",
+          "type": "choose_form",
+          "prompt": "She ___ never flown before 2015.",
+          "options": [
+            "had",
+            "has",
+            "was",
+            "did"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "never… before + момент в прошлом — Past Perfect.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-03",
+          "type": "choose_form",
+          "prompt": "By the time I got home, my family ___ dinner.",
+          "options": [
+            "had eaten",
+            "has eaten",
+            "had ate",
+            "eats"
+          ],
+          "answers": [
+            "had eaten"
+          ],
+          "explanation": "by the time + прошлое — had + V3 (eat — ate — eaten).",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-04",
+          "type": "choose_form",
+          "prompt": "I didn't recognise her because she ___ her hair.",
+          "options": [
+            "had cut",
+            "has cut",
+            "had cutted",
+            "have cut"
+          ],
+          "answers": [
+            "had cut"
+          ],
+          "explanation": "Стрижка была раньше встречи — had + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-05",
+          "type": "choose_form",
+          "prompt": "___ you ever been abroad before you moved to Spain?",
+          "options": [
+            "Had",
+            "Have",
+            "Did",
+            "Were"
+          ],
+          "answers": [
+            "Had"
+          ],
+          "explanation": "Опыт до момента в прошлом — Had + подлежащее + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-06",
+          "type": "word_order",
+          "prompt": "Он уже ушёл (к тому моменту).",
+          "options": [
+            "already",
+            "he",
+            "left",
+            "had"
+          ],
+          "answers": [
+            "he had already left"
+          ],
+          "explanation": "already стоит между had и V3.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-07",
+          "type": "word_order",
+          "prompt": "Я никогда раньше не видел такого большого дома.",
+          "options": [
+            "a",
+            "such",
+            "never",
+            "I",
+            "seen",
+            "had",
+            "before",
+            "big",
+            "house"
+          ],
+          "answers": [
+            "I had never seen such a big house before"
+          ],
+          "explanation": "never… before о прошлом — маркер Past Perfect.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-08",
+          "type": "word_order",
+          "prompt": "Она не закончила отчёт (к тому времени).",
+          "options": [
+            "the",
+            "she",
+            "hadn't",
+            "report",
+            "finished"
+          ],
+          "answers": [
+            "she hadn't finished the report"
+          ],
+          "explanation": "Отрицание: hadn't + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-09",
+          "type": "word_order",
+          "prompt": "Ты поел к тому времени?",
+          "options": [
+            "you",
+            "eaten",
+            "by",
+            "then",
+            "had"
+          ],
+          "answers": [
+            "had you eaten by then"
+          ],
+          "explanation": "Вопрос: Had + подлежащее + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-10",
+          "type": "find_error",
+          "prompt": "When I arrived the party has already finished.",
+          "options": [
+            "When",
+            "I",
+            "arrived",
+            "the",
+            "party",
+            "has",
+            "already",
+            "finished"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "Рассказ о прошлом — had already finished.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "past-perfect-11",
+          "type": "find_error",
+          "prompt": "They had went home before the rain started.",
+          "options": [
+            "They",
+            "had",
+            "went",
+            "home",
+            "before",
+            "the",
+            "rain",
+            "started"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "V3 от go — gone: had gone.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-12",
+          "type": "find_error",
+          "prompt": "She was tired because she has worked all day.",
+          "options": [
+            "She",
+            "was",
+            "tired",
+            "because",
+            "she",
+            "has",
+            "worked",
+            "all",
+            "day"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "Причина в прошлом — had worked.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-13",
+          "type": "find_error",
+          "prompt": "I realised that I had forget my keys.",
+          "options": [
+            "I",
+            "realised",
+            "that",
+            "I",
+            "had",
+            "forget",
+            "my",
+            "keys"
+          ],
+          "answers": [
+            "forget"
+          ],
+          "explanation": "V3 от forget — forgotten.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-14",
+          "type": "translate_choice",
+          "prompt": "Поезд уже ушёл, когда мы приехали на вокзал.",
+          "options": [
+            "The train had already left when we got to the station.",
+            "The train has already left when we got to the station.",
+            "The train already leaves when we got to the station.",
+            "The train had already leave when we got to the station."
+          ],
+          "answers": [
+            "The train had already left when we got to the station."
+          ],
+          "explanation": "Поезд ушёл раньше нашего приезда.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-15",
+          "type": "translate_choice",
+          "prompt": "К пяти часам мы закончили работу.",
+          "options": [
+            "We had finished the work by five o'clock.",
+            "We have finished the work by five o'clock.",
+            "We had finish the work by five o'clock.",
+            "We finishing the work by five o'clock."
+          ],
+          "answers": [
+            "We had finished the work by five o'clock."
+          ],
+          "explanation": "by + момент в прошлом — had + V3.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-16",
+          "type": "translate_choice",
+          "prompt": "Я не узнал его, потому что он сильно изменился.",
+          "options": [
+            "I didn't recognise him because he had changed a lot.",
+            "I didn't recognise him because he has changed a lot.",
+            "I didn't recognise him because he had change a lot.",
+            "I don't recognise him because he had changed a lot."
+          ],
+          "answers": [
+            "I didn't recognise him because he had changed a lot."
+          ],
+          "explanation": "Он изменился раньше, чем я его увидел, — had + V3.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "future-perfect",
+      "title": "Future Perfect",
+      "level": "B2",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nДействие завершится к определённому моменту в будущем: *By June I will have finished the course.* Важен результат «к сроку».\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will have + V3 | She'll have left. |\n| − | won't have + V3 | She won't have left. |\n| ? | Will + подлежащее + have + V3? | Will she have left? |\n\n## Маркеры времени {#markers}\nby tomorrow, by Friday, by the end of the year, by the time you come, by then. by = «не позже, к».\n\n## Примеры {#examples}\n- By 2030 I will have paid off the loan. — К 2030 году я выплачу кредит.\n- Come at eight — I will have cooked dinner by then. — Приходи в восемь: к тому времени я приготовлю ужин.\n- Will you have finished the report by Monday? — Ты закончишь отчёт к понедельнику?\n- They won't have arrived by noon. — К полудню они ещё не приедут.\n\n## Типичные ошибки {#mistakes}\n- Пропуск have: ~~I will finished~~ → I will have finished.\n- has после will: ~~She will has done~~ → She will have done.\n- После by the time — настоящее время: ~~by the time you will come~~ → by the time you come.\n- by ≠ until: by Friday = не позже пятницы.",
+      "exercises": [
+        {
+          "key": "future-perfect-01",
+          "type": "choose_form",
+          "prompt": "By next Friday I ___ the book.",
+          "options": [
+            "will have read",
+            "will read have",
+            "will has read",
+            "have will read"
+          ],
+          "answers": [
+            "will have read"
+          ],
+          "explanation": "Завершится к сроку — will have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-02",
+          "type": "choose_form",
+          "prompt": "She ___ her work by six, so we can meet then.",
+          "options": [
+            "will have finished",
+            "will have finish",
+            "will finished",
+            "has will finished"
+          ],
+          "answers": [
+            "will have finished"
+          ],
+          "explanation": "После will have нужна третья форма: finished.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-03",
+          "type": "choose_form",
+          "prompt": "By the time you ___, we will have cleaned the flat.",
+          "options": [
+            "come",
+            "will come",
+            "will have come",
+            "came"
+          ],
+          "answers": [
+            "come"
+          ],
+          "explanation": "После by the time о будущем — Present Simple.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-04",
+          "type": "choose_form",
+          "prompt": "They will have built the bridge ___ the end of the year.",
+          "options": [
+            "by",
+            "until",
+            "since",
+            "for"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "by — «к» (не позже). until с завершённым результатом не используется.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-perfect-05",
+          "type": "choose_form",
+          "prompt": "___ you have finished by Monday?",
+          "options": [
+            "Will",
+            "Have",
+            "Do",
+            "Are"
+          ],
+          "answers": [
+            "Will"
+          ],
+          "explanation": "Вопрос: Will + подлежащее + have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-06",
+          "type": "word_order",
+          "prompt": "Я закончу этот проект к вечеру.",
+          "options": [
+            "finished",
+            "project",
+            "the",
+            "by",
+            "I",
+            "evening",
+            "this",
+            "will",
+            "have"
+          ],
+          "answers": [
+            "I will have finished this project by the evening"
+          ],
+          "explanation": "will have + V3, затем by + срок.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-07",
+          "type": "word_order",
+          "prompt": "Они построят новый стадион к 2030 году.",
+          "options": [
+            "2030",
+            "stadium",
+            "by",
+            "will",
+            "built",
+            "a",
+            "they",
+            "new",
+            "have"
+          ],
+          "answers": [
+            "they will have built a new stadium by 2030"
+          ],
+          "explanation": "Результат к сроку — will have + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-perfect-08",
+          "type": "word_order",
+          "prompt": "Она не вернётся к понедельнику.",
+          "options": [
+            "won't",
+            "by",
+            "returned",
+            "she",
+            "have",
+            "Monday"
+          ],
+          "answers": [
+            "she won't have returned by Monday"
+          ],
+          "explanation": "Отрицание: won't have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-09",
+          "type": "word_order",
+          "prompt": "Ты закончишь к пяти?",
+          "options": [
+            "five",
+            "finished",
+            "by",
+            "have",
+            "you",
+            "will"
+          ],
+          "answers": [
+            "will you have finished by five"
+          ],
+          "explanation": "Вопрос: Will + you + have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-10",
+          "type": "find_error",
+          "prompt": "By June I will has saved enough money.",
+          "options": [
+            "By",
+            "June",
+            "I",
+            "will",
+            "has",
+            "saved",
+            "enough",
+            "money"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "После will — всегда have.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-11",
+          "type": "find_error",
+          "prompt": "We will have finish the repairs by Sunday.",
+          "options": [
+            "We",
+            "will",
+            "have",
+            "finish",
+            "the",
+            "repairs",
+            "by",
+            "Sunday"
+          ],
+          "answers": [
+            "finish"
+          ],
+          "explanation": "После will have — V3: finished.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-12",
+          "type": "find_error",
+          "prompt": "The film will have ended since ten o'clock.",
+          "options": [
+            "The",
+            "film",
+            "will",
+            "have",
+            "ended",
+            "since",
+            "ten",
+            "o'clock"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Срок в будущем — by ten o'clock.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-perfect-13",
+          "type": "find_error",
+          "prompt": "She will have went home by midnight.",
+          "options": [
+            "She",
+            "will",
+            "have",
+            "went",
+            "home",
+            "by",
+            "midnight"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "V3 от go — gone: will have gone.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-14",
+          "type": "translate_choice",
+          "prompt": "К концу года я прочитаю 20 книг.",
+          "options": [
+            "I will have read 20 books by the end of the year.",
+            "I will have readed 20 books by the end of the year.",
+            "I have read 20 books by the end of the year.",
+            "I will had read 20 books by the end of the year."
+          ],
+          "answers": [
+            "I will have read 20 books by the end of the year."
+          ],
+          "explanation": "Результат к сроку в будущем — will have + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-perfect-15",
+          "type": "translate_choice",
+          "prompt": "К твоему приходу я уже уйду.",
+          "options": [
+            "I will have left by the time you come.",
+            "I will have left by the time you will come.",
+            "I have left by the time you come.",
+            "I will left by the time you come."
+          ],
+          "answers": [
+            "I will have left by the time you come."
+          ],
+          "explanation": "will have + V3; после by the time — Present Simple.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-16",
+          "type": "translate_choice",
+          "prompt": "Они не закончат ремонт к лету.",
+          "options": [
+            "They won't have finished the repairs by summer.",
+            "They won't finished the repairs by summer.",
+            "They don't have finished the repairs by summer.",
+            "They won't has finished the repairs by summer."
+          ],
+          "answers": [
+            "They won't have finished the repairs by summer."
+          ],
+          "explanation": "Отрицание: won't have + V3.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "level": "B1",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\n- Действие началось в прошлом и продолжается сейчас, важна длительность: *I've been learning English for two years.*\n- Процесс недавно закончился, виден след: *You're wet. Have you been running?*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | have/has been + V-ing | She has been working. |\n| − | haven't/hasn't been + V-ing | She hasn't been working. |\n| ? | Have/Has + подлежащее + been + V-ing? | Has she been working? |\n\n## Маркеры времени {#markers}\nfor (two hours), since (Monday, 2020), all day, lately, recently, How long…?\n\n## Perfect или Perfect Continuous {#vs-perfect}\nРезультат, количество → Present Perfect: *I've written three emails.* Процесс, длительность → Continuous: *I've been writing emails all morning.* Глаголы состояния — только Present Perfect: *I've known him for years.*\n\n## Примеры {#examples}\n- How long have you been waiting? — Сколько ты уже ждёшь?\n- It has been raining since morning. — Дождь идёт с утра.\n- We've been living here for five years. — Мы живём здесь пять лет.\n\n## Типичные ошибки {#mistakes}\n- «Я учу английский два года»: ~~I learn / am learning English for two years~~ → I've been learning English for two years.\n- has для he/she/it: ~~He have been~~ → He has been.",
+      "exercises": [
+        {
+          "key": "present-perfect-continuous-01",
+          "type": "choose_form",
+          "prompt": "I ___ for the bus for twenty minutes.",
+          "options": [
+            "have been waiting",
+            "am waiting",
+            "wait",
+            "has been waiting"
+          ],
+          "answers": [
+            "have been waiting"
+          ],
+          "explanation": "Длится до сих пор + for — have been + V-ing.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-perfect-continuous-02",
+          "type": "choose_form",
+          "prompt": "It ___ since early morning.",
+          "options": [
+            "has been raining",
+            "is raining",
+            "have been raining",
+            "rains"
+          ],
+          "answers": [
+            "has been raining"
+          ],
+          "explanation": "since + длится до сих пор; it — has.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-continuous-03",
+          "type": "choose_form",
+          "prompt": "How long ___ you been studying Spanish?",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "do"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Вопрос: How long + have + you + been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-continuous-04",
+          "type": "choose_form",
+          "prompt": "I ___ him for ten years.",
+          "options": [
+            "have known",
+            "have been knowing",
+            "know",
+            "am knowing"
+          ],
+          "answers": [
+            "have known"
+          ],
+          "explanation": "know — глагол состояния, только Present Perfect.",
+          "rule_anchor": "vs-perfect"
+        },
+        {
+          "key": "present-perfect-continuous-05",
+          "type": "choose_form",
+          "prompt": "She's tired because she ___ all day.",
+          "options": [
+            "has been working",
+            "have been working",
+            "works",
+            "has been work"
+          ],
+          "answers": [
+            "has been working"
+          ],
+          "explanation": "След процесса виден сейчас — has been + V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "present-perfect-continuous-06",
+          "type": "word_order",
+          "prompt": "Сколько ты уже ждёшь?",
+          "options": [
+            "long",
+            "you",
+            "been",
+            "waiting",
+            "how",
+            "have"
+          ],
+          "answers": [
+            "how long have you been waiting"
+          ],
+          "explanation": "Вопрос о длительности: How long + have + you + been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-continuous-07",
+          "type": "word_order",
+          "prompt": "Мы живём здесь с 2019 года.",
+          "options": [
+            "have",
+            "we",
+            "living",
+            "been",
+            "since",
+            "2019",
+            "here"
+          ],
+          "answers": [
+            "we have been living here since 2019"
+          ],
+          "explanation": "Длится до сих пор — have been + V-ing + since.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-continuous-08",
+          "type": "word_order",
+          "prompt": "Он плохо себя чувствует в последнее время.",
+          "options": [
+            "feeling",
+            "been",
+            "well",
+            "hasn't",
+            "lately",
+            "he"
+          ],
+          "answers": [
+            "he hasn't been feeling well lately"
+          ],
+          "explanation": "lately — маркер Present Perfect Continuous.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-continuous-09",
+          "type": "word_order",
+          "prompt": "Я всё утро пишу письма.",
+          "options": [
+            "writing",
+            "have",
+            "all",
+            "morning",
+            "emails",
+            "been",
+            "I"
+          ],
+          "answers": [
+            "I have been writing emails all morning"
+          ],
+          "explanation": "Процесс и длительность — Continuous.",
+          "rule_anchor": "vs-perfect"
+        },
+        {
+          "key": "present-perfect-continuous-10",
+          "type": "find_error",
+          "prompt": "She have been learning French since May.",
+          "options": [
+            "She",
+            "have",
+            "been",
+            "learning",
+            "French",
+            "since",
+            "May"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "С she — has been.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "present-perfect-continuous-11",
+          "type": "find_error",
+          "prompt": "I am waiting for you for an hour!",
+          "options": [
+            "I",
+            "am",
+            "waiting",
+            "for",
+            "you",
+            "for",
+            "an",
+            "hour"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "Длится уже час — have been waiting.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-perfect-continuous-12",
+          "type": "find_error",
+          "prompt": "They have been playing tennis since two hours.",
+          "options": [
+            "They",
+            "have",
+            "been",
+            "playing",
+            "tennis",
+            "since",
+            "two",
+            "hours"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for two hours.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "present-perfect-continuous-13",
+          "type": "find_error",
+          "prompt": "I have been knowing Anna since school.",
+          "options": [
+            "I",
+            "have",
+            "been",
+            "knowing",
+            "Anna",
+            "since",
+            "school"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: I have known Anna.",
+          "rule_anchor": "vs-perfect"
+        },
+        {
+          "key": "present-perfect-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Я учу английский уже три года.",
+          "options": [
+            "I have been learning English for three years.",
+            "I am learning English for three years.",
+            "I learn English for three years.",
+            "I have been learning English since three years."
+          ],
+          "answers": [
+            "I have been learning English for three years."
+          ],
+          "explanation": "Длится до сих пор + период — have been + V-ing + for.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-perfect-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Почему у тебя мокрые волосы? Ты плавал?",
+          "options": [
+            "Why is your hair wet? Have you been swimming?",
+            "Why is your hair wet? Are you swimming?",
+            "Why is your hair wet? Have you swimming?",
+            "Why is your hair wet? Do you been swimming?"
+          ],
+          "answers": [
+            "Why is your hair wet? Have you been swimming?"
+          ],
+          "explanation": "Процесс закончился, след виден сейчас.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "present-perfect-continuous-16",
+          "type": "translate_choice",
+          "prompt": "С утра идёт снег.",
+          "options": [
+            "It has been snowing since the morning.",
+            "It is snowing since the morning.",
+            "It has been snowing for the morning.",
+            "It snows since the morning."
+          ],
+          "answers": [
+            "It has been snowing since the morning."
+          ],
+          "explanation": "since + момент начала, действие продолжается.",
+          "rule_anchor": "markers"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "past-perfect-continuous",
+      "title": "Past Perfect Continuous",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nДлительное действие продолжалось до определённого момента в прошлом: *She had been working there for ten years before she left.* Часто объясняет причину: *His eyes were red because he had been crying.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | had been + V-ing | They had been waiting. |\n| − | hadn't been + V-ing | They hadn't been waiting. |\n| ? | Had + подлежащее + been + V-ing? | Had they been waiting? |\n\n## Маркеры времени {#markers}\nfor, since, all day, how long, before, when, by the time.\n\n## Past Perfect или Continuous {#vs-past-perfect}\nРезультат или количество — Past Perfect: *She had written two letters.* Процесс и длительность — Continuous: *She had been writing letters for hours.* Глаголы состояния — только Past Perfect: *They had known each other for years.*\n\n## Примеры {#examples}\n- We had been driving for six hours when the car broke down. — Мы ехали уже шесть часов, когда сломалась машина.\n- How long had you been living in Omsk before you moved? — Сколько ты прожил в Омске до переезда?\n- The ground was wet. It had been raining. — Земля была мокрой: шёл дождь.\n\n## Типичные ошибки {#mistakes}\n- Past Continuous вместо этого времени с for: ~~I was waiting for two hours when he came~~ → I had been waiting for two hours when he came.\n- Пропуск been: ~~had waiting~~ → had been waiting.",
+      "exercises": [
+        {
+          "key": "past-perfect-continuous-01",
+          "type": "choose_form",
+          "prompt": "I ___ for an hour when the doctor finally called me.",
+          "options": [
+            "had been waiting",
+            "have been waiting",
+            "had waiting",
+            "am waiting"
+          ],
+          "answers": [
+            "had been waiting"
+          ],
+          "explanation": "Длилось час до момента в прошлом — had been + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-continuous-02",
+          "type": "choose_form",
+          "prompt": "Her eyes were red because she ___.",
+          "options": [
+            "had been crying",
+            "has been crying",
+            "had been cry",
+            "is crying"
+          ],
+          "answers": [
+            "had been crying"
+          ],
+          "explanation": "Причина состояния в прошлом — длительный процесс до него.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-continuous-03",
+          "type": "choose_form",
+          "prompt": "How long ___ they been living there before they moved?",
+          "options": [
+            "had",
+            "have",
+            "were",
+            "did"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Вопрос: How long + had + подлежащее + been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-continuous-04",
+          "type": "choose_form",
+          "prompt": "She ___ him for years before they got married.",
+          "options": [
+            "had known",
+            "had been knowing",
+            "has known",
+            "knows"
+          ],
+          "answers": [
+            "had known"
+          ],
+          "explanation": "know — глагол состояния, только Past Perfect.",
+          "rule_anchor": "vs-past-perfect"
+        },
+        {
+          "key": "past-perfect-continuous-05",
+          "type": "choose_form",
+          "prompt": "By the time he retired, he ___ at the factory for 40 years.",
+          "options": [
+            "had been working",
+            "has been working",
+            "is working",
+            "had been work"
+          ],
+          "answers": [
+            "had been working"
+          ],
+          "explanation": "by the time + прошлое, длительность — had been + V-ing.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-continuous-06",
+          "type": "word_order",
+          "prompt": "Сколько ты к тому моменту уже ждал?",
+          "options": [
+            "long",
+            "had",
+            "waiting",
+            "been",
+            "you",
+            "how"
+          ],
+          "answers": [
+            "how long had you been waiting"
+          ],
+          "explanation": "Вопрос: How long + had + you + been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-continuous-07",
+          "type": "word_order",
+          "prompt": "Они (к тому времени) работали там недолго.",
+          "options": [
+            "hadn't",
+            "there",
+            "working",
+            "been",
+            "long",
+            "they"
+          ],
+          "answers": [
+            "they hadn't been working there long"
+          ],
+          "explanation": "Отрицание: hadn't been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-continuous-08",
+          "type": "word_order",
+          "prompt": "Земля была мокрой, потому что шёл дождь.",
+          "options": [
+            "it",
+            "was",
+            "the",
+            "ground",
+            "been",
+            "raining",
+            "had",
+            "because",
+            "wet"
+          ],
+          "answers": [
+            "the ground was wet because it had been raining"
+          ],
+          "explanation": "Причина в прошлом — had been + V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-continuous-09",
+          "type": "word_order",
+          "prompt": "Ты (к тому моменту) долго ждал?",
+          "options": [
+            "you",
+            "had",
+            "been",
+            "waiting",
+            "long"
+          ],
+          "answers": [
+            "had you been waiting long"
+          ],
+          "explanation": "Вопрос: Had + you + been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-continuous-10",
+          "type": "find_error",
+          "prompt": "I had been wait for an hour when the bus came.",
+          "options": [
+            "I",
+            "had",
+            "been",
+            "wait",
+            "for",
+            "an",
+            "hour",
+            "when",
+            "the",
+            "bus",
+            "came"
+          ],
+          "answers": [
+            "wait"
+          ],
+          "explanation": "После had been — V-ing: waiting.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "past-perfect-continuous-11",
+          "type": "find_error",
+          "prompt": "He was tired because he has been running.",
+          "options": [
+            "He",
+            "was",
+            "tired",
+            "because",
+            "he",
+            "has",
+            "been",
+            "running"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "Рассказ о прошлом — had been running.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-continuous-12",
+          "type": "find_error",
+          "prompt": "They had been knowing each other for years.",
+          "options": [
+            "They",
+            "had",
+            "been",
+            "knowing",
+            "each",
+            "other",
+            "for",
+            "years"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: had known.",
+          "rule_anchor": "vs-past-perfect"
+        },
+        {
+          "key": "past-perfect-continuous-13",
+          "type": "find_error",
+          "prompt": "We had been living in Kazan since five years before we moved.",
+          "options": [
+            "We",
+            "had",
+            "been",
+            "living",
+            "in",
+            "Kazan",
+            "since",
+            "five",
+            "years",
+            "before",
+            "we",
+            "moved"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for five years.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "past-perfect-continuous-14",
+          "type": "translate_choice",
+          "prompt": "Я работал там уже три года, когда меня повысили.",
+          "options": [
+            "I had been working there for three years when I was promoted.",
+            "I have been working there for three years when I was promoted.",
+            "I had been work there for three years when I was promoted.",
+            "I am working there for three years when I was promoted."
+          ],
+          "answers": [
+            "I had been working there for three years when I was promoted."
+          ],
+          "explanation": "Длилось до момента в прошлом — had been + V-ing.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-continuous-15",
+          "type": "translate_choice",
+          "prompt": "Он был грязный, потому что чинил машину.",
+          "options": [
+            "He was dirty because he had been repairing the car.",
+            "He was dirty because he has been repairing the car.",
+            "He was dirty because he had been repair the car.",
+            "He was dirty because he is repairing the car."
+          ],
+          "answers": [
+            "He was dirty because he had been repairing the car."
+          ],
+          "explanation": "Причина состояния в прошлом — процесс до него.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "past-perfect-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Как долго вы встречались до свадьбы?",
+          "options": [
+            "How long had you been dating before the wedding?",
+            "How long have you been dating before the wedding?",
+            "How long had you been date before the wedding?",
+            "How long were you been dating before the wedding?"
+          ],
+          "answers": [
+            "How long had you been dating before the wedding?"
+          ],
+          "explanation": "Длительность до события в прошлом.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "future-perfect-continuous",
+      "title": "Future Perfect Continuous",
+      "level": "B2",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nПоказываем, как долго действие будет длиться к определённому моменту в будущем: *By May I will have been working here for ten years.* Время редкое, обычно с for.\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will have been + V-ing | She'll have been studying. |\n| − | won't have been + V-ing | She won't have been studying. |\n| ? | Will + подлежащее + have been + V-ing? | Will she have been studying? |\n\n## Маркеры времени {#markers}\nby + момент + for + период: by next year… for five years; by the time…, by then, in May.\n\n## Future Perfect или Continuous {#vs-future-perfect}\nРезультат к сроку — Future Perfect: *By six I'll have written the report.* Длительность к сроку — Continuous: *By six I'll have been writing it for five hours.*\n\n## Примеры {#examples}\n- In June we will have been living here for three years. — В июне будет три года, как мы здесь живём.\n- By the time you arrive, I will have been waiting for two hours. — К твоему приезду я прожду уже два часа.\n- Next month she will have been teaching for 20 years. — В следующем месяце будет 20 лет, как она преподаёт.\n\n## Типичные ошибки {#mistakes}\n- Пропуск been или have: ~~will have working~~, ~~will been working~~ → will have been working.\n- will после by the time: ~~by the time you will arrive~~ → by the time you arrive.\n- Глаголы состояния: ~~will have been knowing~~ → will have known.",
+      "exercises": [
+        {
+          "key": "future-perfect-continuous-01",
+          "type": "choose_form",
+          "prompt": "By next month I ___ here for a year.",
+          "options": [
+            "will have been working",
+            "will be working",
+            "will have working",
+            "have been working"
+          ],
+          "answers": [
+            "will have been working"
+          ],
+          "explanation": "Длительность к сроку в будущем — will have been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-02",
+          "type": "choose_form",
+          "prompt": "By 9 pm she ___ for six hours.",
+          "options": [
+            "will have been studying",
+            "will have studying",
+            "will been studying",
+            "has been studying"
+          ],
+          "answers": [
+            "will have been studying"
+          ],
+          "explanation": "Нужны все три части: will have been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-03",
+          "type": "choose_form",
+          "prompt": "By the time you ___, I will have been waiting for an hour.",
+          "options": [
+            "arrive",
+            "will arrive",
+            "arrived",
+            "will have arrived"
+          ],
+          "answers": [
+            "arrive"
+          ],
+          "explanation": "После by the time о будущем — Present Simple.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-continuous-04",
+          "type": "choose_form",
+          "prompt": "In 2027 we will have been living here ___ ten years.",
+          "options": [
+            "for",
+            "since",
+            "by",
+            "during"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Длительность — for + период.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-perfect-continuous-05",
+          "type": "choose_form",
+          "prompt": "By six I ___ three reports.",
+          "options": [
+            "will have written",
+            "will have been writing",
+            "will be write",
+            "have will written"
+          ],
+          "answers": [
+            "will have written"
+          ],
+          "explanation": "Количество, результат — Future Perfect, а не Continuous.",
+          "rule_anchor": "vs-future-perfect"
+        },
+        {
+          "key": "future-perfect-continuous-06",
+          "type": "word_order",
+          "prompt": "В мае будет пять лет, как я здесь работаю.",
+          "options": [
+            "five",
+            "been",
+            "working",
+            "here",
+            "I",
+            "for",
+            "years",
+            "will",
+            "May",
+            "have",
+            "in"
+          ],
+          "answers": [
+            "in May I will have been working here for five years"
+          ],
+          "explanation": "will have been + V-ing + for + период.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-perfect-continuous-07",
+          "type": "word_order",
+          "prompt": "Как долго ты будешь учиться к тому времени?",
+          "options": [
+            "you",
+            "been",
+            "have",
+            "will",
+            "then",
+            "how",
+            "studying",
+            "by",
+            "long"
+          ],
+          "answers": [
+            "how long will you have been studying by then"
+          ],
+          "explanation": "Вопрос: How long + will + you + have been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-08",
+          "type": "word_order",
+          "prompt": "К тому времени она будет работать здесь уже месяц.",
+          "options": [
+            "month",
+            "here",
+            "working",
+            "a",
+            "she",
+            "for",
+            "been",
+            "have",
+            "will"
+          ],
+          "answers": [
+            "she will have been working here for a month"
+          ],
+          "explanation": "Длительность к моменту в будущем.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-perfect-continuous-09",
+          "type": "word_order",
+          "prompt": "К полудню мы будем ехать уже три часа.",
+          "options": [
+            "three",
+            "we",
+            "hours",
+            "noon",
+            "by",
+            "will",
+            "driving",
+            "have",
+            "for",
+            "been"
+          ],
+          "answers": [
+            "by noon we will have been driving for three hours"
+          ],
+          "explanation": "by + срок, затем will have been + V-ing + for + период.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-perfect-continuous-10",
+          "type": "find_error",
+          "prompt": "By June I will have been work here for a year.",
+          "options": [
+            "By",
+            "June",
+            "I",
+            "will",
+            "have",
+            "been",
+            "work",
+            "here",
+            "for",
+            "a",
+            "year"
+          ],
+          "answers": [
+            "work"
+          ],
+          "explanation": "После will have been — V-ing: working.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-11",
+          "type": "find_error",
+          "prompt": "Next year they will has been living in Spain for a decade.",
+          "options": [
+            "Next",
+            "year",
+            "they",
+            "will",
+            "has",
+            "been",
+            "living",
+            "in",
+            "Spain",
+            "for",
+            "a",
+            "decade"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "После will — have.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-12",
+          "type": "find_error",
+          "prompt": "By the time we arrive she will have been cooking since three hours.",
+          "options": [
+            "By",
+            "the",
+            "time",
+            "we",
+            "arrive",
+            "she",
+            "will",
+            "have",
+            "been",
+            "cooking",
+            "since",
+            "three",
+            "hours"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for three hours.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "future-perfect-continuous-13",
+          "type": "find_error",
+          "prompt": "In May I will have been knowing her for ten years.",
+          "options": [
+            "In",
+            "May",
+            "I",
+            "will",
+            "have",
+            "been",
+            "knowing",
+            "her",
+            "for",
+            "ten",
+            "years"
+          ],
+          "answers": [
+            "knowing"
+          ],
+          "explanation": "know — глагол состояния: will have known.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-continuous-14",
+          "type": "translate_choice",
+          "prompt": "К пятнице я буду писать эту книгу уже два года.",
+          "options": [
+            "By Friday I will have been writing this book for two years.",
+            "By Friday I will be writing this book for two years.",
+            "By Friday I will have been write this book for two years.",
+            "By Friday I have been writing this book for two years."
+          ],
+          "answers": [
+            "By Friday I will have been writing this book for two years."
+          ],
+          "explanation": "Длительность к сроку — will have been + V-ing.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "future-perfect-continuous-15",
+          "type": "translate_choice",
+          "prompt": "В октябре будет десять лет, как они женаты.",
+          "options": [
+            "In October they will have been married for ten years.",
+            "In October they will have been being married for ten years.",
+            "In October they will be married since ten years.",
+            "In October they have been married for ten years."
+          ],
+          "answers": [
+            "In October they will have been married for ten years."
+          ],
+          "explanation": "be married — состояние, поэтому will have been + прилагательное.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "future-perfect-continuous-16",
+          "type": "translate_choice",
+          "prompt": "Когда ты вернёшься, я буду ждать уже три часа.",
+          "options": [
+            "When you come back, I will have been waiting for three hours.",
+            "When you will come back, I will have been waiting for three hours.",
+            "When you come back, I will have been wait for three hours.",
+            "When you come back, I have been waiting for three hours."
+          ],
+          "answers": [
+            "When you come back, I will have been waiting for three hours."
+          ],
+          "explanation": "После when — Present Simple; длительность — will have been + V-ing.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    }
+  ]
+}
