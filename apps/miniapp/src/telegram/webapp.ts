@@ -87,6 +87,15 @@ export function webApp(): TelegramWebApp | null {
   return app && app.initData ? app : null;
 }
 
+/**
+ * Открыто ли приложение внутри клиента Telegram. Вне его (ссылка dev:link в браузере)
+ * telegram-web-app.js всё равно создаёт MainButton, но платформа — `unknown` и кнопка не видна.
+ */
+export function insideTelegram(): boolean {
+  const app = webApp();
+  return Boolean(app && app.platform && app.platform !== 'unknown');
+}
+
 export function supports(feature: keyof typeof MIN_VERSION): boolean {
   const app = webApp();
   return Boolean(app?.isVersionAtLeast?.(MIN_VERSION[feature]));

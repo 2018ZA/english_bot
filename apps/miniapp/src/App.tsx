@@ -109,10 +109,26 @@ const TABS = [
   { to: '/profile', key: 'profile', icon: '👤' },
 ] as const;
 
+/** Высота нижней навигации с безопасной зоной: над ней встаёт DOM-кнопка главного действия. */
+const TAB_BAR_HEIGHT = 'calc(57px + var(--safe-bottom, 0px))';
+
 function TabBar() {
   const { t } = useTranslation();
   const { pathname } = useLocation();
-  if (!TABS.some((tab) => tab.to === pathname)) return null;
+  const visible = TABS.some((tab) => tab.to === pathname);
+  useEffect(() => {
+    const root = document.documentElement.style;
+    const clear = () => {
+      root.removeProperty('--tabbar-h');
+      root.removeProperty('--tabbar-safe');
+    };
+    if (!visible) return clear();
+    // Безопасную зону уже занимает навигация: кнопке над ней своя не нужна.
+    root.setProperty('--tabbar-h', TAB_BAR_HEIGHT);
+    root.setProperty('--tabbar-safe', '0px');
+    return clear;
+  }, [visible]);
+  if (!visible) return null;
   return (
     <nav className="fixed inset-x-0 bottom-0 z-20 border-t border-bg-secondary bg-bg pb-[var(--safe-bottom,0px)]">
       <ul className="mx-auto flex max-w-xl">

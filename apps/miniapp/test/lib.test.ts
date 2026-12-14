@@ -80,7 +80,7 @@ describe('статистика', () => {
   it('форматирует точность и ось графика', () => {
     expect(formatAccuracy(null, '—')).toBe('—');
     expect(formatAccuracy(0.874, '—')).toBe('87%');
-    expect([0, 7, 30, 101, 499].map(niceMax)).toEqual([10, 10, 50, 200, 500]);
+    expect([0, 3, 7, 30, 101, 499].map(niceMax)).toEqual([10, 10, 10, 50, 200, 500]);
   });
 });
 

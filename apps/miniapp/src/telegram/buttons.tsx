@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { supports, webApp } from './webapp';
+import { insideTelegram, supports, webApp } from './webapp';
 
 interface MainActionProps {
   text: string;
@@ -11,8 +11,9 @@ interface MainActionProps {
 }
 
 function nativeMainButton() {
-  const app = webApp();
-  return app?.MainButton ?? null;
+  // Вне Telegram объект MainButton есть, но кнопка не рисуется: нужна кнопка на странице.
+  if (!insideTelegram()) return null;
+  return webApp()?.MainButton ?? null;
 }
 
 /**
@@ -55,7 +56,8 @@ export function MainAction({
 
   if (native || hidden) return null;
   return (
-    <div className="fixed inset-x-0 bottom-0 z-30 bg-bg/95 px-4 pt-2 pb-[calc(var(--safe-bottom,0px)+12px)] backdrop-blur">
+    // Над нижней навигацией, если она есть (--tabbar-h выставляет TabBar), иначе у края экрана.
+    <div className="fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-30 bg-bg/95 px-4 pt-2 pb-[calc(var(--tabbar-safe,var(--safe-bottom,0px))+12px)] backdrop-blur">
       <button
         type="button"
         data-testid="main-action"

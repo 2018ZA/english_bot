@@ -9,16 +9,38 @@
 import { createHmac } from 'node:crypto';
 import { parseArgs } from 'node:util';
 
-const { values } = parseArgs({
-  options: {
-    id: { type: 'string', default: '100001' },
-    name: { type: 'string', default: 'Dev' },
-    lang: { type: 'string', default: 'ru' },
-    start: { type: 'string' },
-    url: { type: 'string' },
-    admin: { type: 'boolean', default: false },
-  },
-});
+const USAGE = `Ссылка для открытия Mini App или админки в браузере с подписанным initData.
+
+  pnpm dev:link [--id 100001] [--name Dev] [--lang ru] [--start <start_param>] [--url <адрес>] [--admin]
+
+  --admin  адрес по умолчанию http://localhost:5174/admin/ вместо http://localhost:5173/
+Нужны DEV_BOT_TOKEN и AUTH_DEV_MODE=true в .env.`;
+
+let values;
+try {
+  ({ values } = parseArgs({
+    options: {
+      id: { type: 'string', default: '100001' },
+      name: { type: 'string', default: 'Dev' },
+      lang: { type: 'string', default: 'ru' },
+      start: { type: 'string' },
+      url: { type: 'string' },
+      admin: { type: 'boolean', default: false },
+      help: { type: 'boolean', short: 'h', default: false },
+    },
+  }));
+} catch (error) {
+  console.error(`${error.message}\n\n${USAGE}`);
+  process.exit(2);
+}
+if (values.help) {
+  console.log(USAGE);
+  process.exit(0);
+}
+if (!/^\d+$/.test(values.id)) {
+  console.error(`--id должен быть числом Telegram ID, получено «${values.id}»`);
+  process.exit(2);
+}
 
 const token = process.env.DEV_BOT_TOKEN;
 if (!token) {

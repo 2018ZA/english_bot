@@ -37,9 +37,10 @@ export function formatAccuracy(value: number | null, dash: string): string {
   return value === null ? dash : `${Math.round(value * 100)}%`;
 }
 
-/** «Красивый» верхний предел оси графика: 1, 2, 5 × 10^n. */
+/** «Красивый» верхний предел оси графика: 10, 20, 50 × 10^n (не меньше 10). */
 export function niceMax(value: number): number {
-  if (value <= 0) return 10;
+  // Не меньше 10: подпись середины шкалы (max / 2) всегда целая — не «3» вместо 2,5.
+  if (value <= 10) return 10;
   const power = 10 ** Math.floor(Math.log10(value));
   for (const step of [1, 2, 5, 10]) if (value <= step * power) return step * power;
   return 10 * power;
