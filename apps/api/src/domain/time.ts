@@ -1,4 +1,4 @@
-import { DateTime } from 'luxon';
+import { DateTime, IANAZone } from 'luxon';
 
 /** Часовой пояс рейтинга и отчётов по умолчанию (ТЗ US-07, AS-01). */
 export const MOSCOW_TZ = 'Europe/Moscow';
@@ -34,4 +34,23 @@ export function dateRange(from: string, to: string): string[] {
 
 export function toIso(date: Date): string {
   return date.toISOString().replace(/\.\d{3}Z$/, 'Z');
+}
+
+/**
+ * Пояс годится для отчётов, если его смещение от UTC всегда кратно часу: агрегаты хранятся по
+ * часам UTC (AN-02), и в поясе со смещением +5:30 час и даже день отчёта съехали бы на полчаса.
+ * Проверяются смещения за прошлый, текущий и следующий годы — с учётом перехода на летнее время.
+ */
+export function isReportTimezone(tz: string, now = new Date()): boolean {
+  if (!IANAZone.isValidZone(tz)) return false;
+  const zone = IANAZone.create(tz);
+  const year = now.getUTCFullYear();
+  for (let y = year - 1; y <= year + 1; y++) {
+    for (let m = 0; m < 12; m++) {
+      for (const day of [1, 15]) {
+        if (zone.offset(Date.UTC(y, m, day)) % 60 !== 0) return false;
+      }
+    }
+  }
+  return true;
 }

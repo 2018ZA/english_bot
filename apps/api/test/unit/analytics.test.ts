@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { isReportTimezone } from '../../src/domain/time';
 import {
   buildIntervals,
   changePct,
@@ -126,5 +127,19 @@ describe('retentionCells (AN-06)', () => {
   it('начало когорты', () => {
     expect(cohortStart('2026-11-05', 'week')).toBe('2026-11-02');
     expect(cohortStart('2026-11-05', 'month')).toBe('2026-11-01');
+  });
+});
+
+describe('isReportTimezone (AN-02)', () => {
+  it('принимает пояса со смещением, кратным часу, в том числе с летним временем', () => {
+    expect(isReportTimezone('Europe/Moscow')).toBe(true);
+    expect(isReportTimezone('Europe/Berlin')).toBe(true);
+    expect(isReportTimezone('UTC')).toBe(true);
+  });
+  it('отклоняет неизвестные пояса и смещения +5:30, +5:45, −3:30', () => {
+    expect(isReportTimezone('Mars/Base')).toBe(false);
+    expect(isReportTimezone('Asia/Kolkata')).toBe(false);
+    expect(isReportTimezone('Asia/Kathmandu')).toBe(false);
+    expect(isReportTimezone('America/St_Johns')).toBe(false);
   });
 });

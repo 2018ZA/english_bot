@@ -79,11 +79,12 @@ export class AnalyticsService {
 
   // --- AN-04: Дашборд -------------------------------------------------------------------------
 
-  async overview(p: Period): Promise<OverviewResponse> {
+  /** `cache: false` — посчитать заново, минуя кеш (сверка AN-09). */
+  async overview(p: Period, opts: { cache?: boolean } = {}): Promise<OverviewResponse> {
     this.validatePeriod(p);
     const tz = await this.timezone();
     const cacheKey = `report:overview:${tz}:${p.from}:${p.to}`;
-    const cached = await this.redis.get(cacheKey);
+    const cached = opts.cache === false ? null : await this.redis.get(cacheKey);
     if (cached) return JSON.parse(cached) as OverviewResponse;
 
     const prev = previousPeriod(p.from, p.to);
@@ -240,7 +241,7 @@ export class AnalyticsService {
     now: Date,
   ) {
     const intervals = buildIntervals(p.from, p.to, granularity, tz, now);
-    const values = await this.intervalValues(intervals, metric);
+    const values = await this.intervalValues(intervals, metric, tz);
     return intervals.map((i, idx) => ({
       start: i.start,
       value: values[idx] ?? 0,
@@ -249,10 +250,15 @@ export class AnalyticsService {
   }
 
   /** Значения метрики по всем интервалам одним запросом. */
-  private async intervalValues(intervals: Interval[], metric: ActivityMetric): Promise<number[]> {
+  private async intervalValues(
+    intervals: Interval[],
+    metric: ActivityMetric,
+    tz: string,
+  ): Promise<number[]> {
     if (intervals.length === 0) return [];
     const starts = intervals.map((i) => i.startUtc);
     const ends = intervals.map((i) => i.endUtc);
+    const params: unknown[] = [starts, ends];
     const grid = 'unnest($1::timestamptz[], $2::timestamptz[]) WITH ORDINALITY AS i(s, e, idx)';
     let query: string;
     switch (metric) {
@@ -263,10 +269,12 @@ export class AnalyticsService {
         break;
       case 'wau_rolling':
       case 'mau_rolling': {
-        const days = metric === 'wau_rolling' ? 7 : 30;
+        // Окно — N локальных суток: при переходе на летнее время это не N × 24 часа.
+        params.push(tz, metric === 'wau_rolling' ? 7 : 30);
         query = `SELECT i.idx, COUNT(DISTINCT h.user_id)::int AS v FROM ${grid}
                  LEFT JOIN user_activity_hourly h
-                   ON h.hour_utc >= i.e - interval '${days} days' AND h.hour_utc < i.e AND ${LEARNING}
+                   ON h.hour_utc >= ((i.e AT TIME ZONE $3) - make_interval(days => $4::int)) AT TIME ZONE $3
+                  AND h.hour_utc < i.e AND ${LEARNING}
                  GROUP BY i.idx`;
         break;
       }
@@ -289,7 +297,7 @@ export class AnalyticsService {
                  FROM ${grid}`;
         break;
     }
-    const { rows } = await this.pool.query<{ idx: string; v: number }>(query, [starts, ends]);
+    const { rows } = await this.pool.query<{ idx: string; v: number }>(query, params);
     const out = new Array<number>(intervals.length).fill(0);
     for (const r of rows) out[Number(r.idx) - 1] = Number(r.v);
     return out;

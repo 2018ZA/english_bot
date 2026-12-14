@@ -94,6 +94,11 @@ describe('админка, отчёты и фоновые задачи', () => {
       .set(bearer(admin))
       .send({ report_timezone: 'Mars/Base' });
     expect(tz.status).toBe(422);
+    const halfHour = await ctx.http
+      .patch(`${API}/admin/settings`)
+      .set(bearer(admin))
+      .send({ report_timezone: 'Asia/Kolkata' });
+    expect(halfHour.status).toBe(422);
     const log = await ctx.http
       .get(`${API}/admin/audit-log?action=settings_updated`)
       .set(bearer(admin));

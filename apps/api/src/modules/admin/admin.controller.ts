@@ -27,12 +27,12 @@ import {
   retentionQuerySchema,
 } from '@english-bot/api-contract';
 import type { Response } from 'express';
-import { IANAZone } from 'luxon';
 import { memoryStorage } from 'multer';
 import type { z } from 'zod';
 import { Errors } from '../../common/app-error';
 import { type AuthUser, CurrentUser, Roles } from '../../common/auth';
 import { IdParam, ZBody, ZQuery } from '../../common/zod';
+import { isReportTimezone } from '../../domain/time';
 import { DB, type Db } from '../../infra/database';
 import { Queues } from '../../infra/queues';
 import { SettingsService } from '../settings/settings.service';
@@ -156,9 +156,14 @@ export class AdminController {
     @CurrentUser() user: AuthUser,
     @ZBody(patchSettingsRequestSchema) body: z.infer<typeof patchSettingsRequestSchema>,
   ) {
-    if (body.report_timezone !== undefined && !IANAZone.isValidZone(body.report_timezone)) {
+    if (body.report_timezone !== undefined && !isReportTimezone(body.report_timezone)) {
       throw Errors.validation(
-        [{ field: 'report_timezone', issue: 'Неизвестный часовой пояс' }],
+        [
+          {
+            field: 'report_timezone',
+            issue: 'Неизвестный пояс или смещение от UTC не кратно часу',
+          },
+        ],
         422,
       );
     }
