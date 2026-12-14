@@ -21,6 +21,12 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['test/setup.ts'],
     include: ['test/**/*.test.{ts,tsx}'],
-    coverage: { provider: 'v8', include: ['src/**'], exclude: ['src/main.tsx'] },
+    coverage: {
+      provider: 'v8',
+      include: ['src/**'],
+      exclude: ['src/main.tsx'],
+      // Нижняя граница текущего покрытия: не даёт ему тихо снижаться.
+      thresholds: { lines: 55, functions: 60, branches: 75, statements: 55 },
+    },
   },
 });
