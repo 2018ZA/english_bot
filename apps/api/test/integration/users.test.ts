@@ -172,6 +172,17 @@ describe('auth, onboarding, profile', () => {
     );
     expect(rows[0].telegram_id).toBeNull();
     expect(rows[0].deleted_at).not.toBeNull();
+    // События сохраняются по внутреннему ID (ТЗ 10.1, BE-17).
+    const kept = await ctx.pool.query<{ n: number }>(
+      'SELECT COUNT(*)::int AS n FROM events WHERE user_id = $1',
+      [u.userId],
+    );
+    expect(kept.rows[0]?.n).toBeGreaterThan(0);
+    const deleted = await ctx.pool.query<{ user_id: number | null; props: { user_hash?: string } }>(
+      "SELECT user_id, props FROM events WHERE name = 'account_deleted' ORDER BY id DESC LIMIT 1",
+    );
+    expect(deleted.rows[0]?.user_id).toBeNull();
+    expect(deleted.rows[0]?.props.user_hash).toMatch(/^[0-9a-f]{32}$/);
     // Повторный вход создаёт нового пользователя.
     const again = await login(ctx, 1008);
     expect(again.body.is_new).toBe(true);

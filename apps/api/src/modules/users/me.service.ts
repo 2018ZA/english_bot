@@ -4,7 +4,7 @@ import { and, eq, ne, sql } from 'drizzle-orm';
 import { createHmac } from 'node:crypto';
 import { AppError } from '../../common/app-error';
 import { APP_CONFIG, type AppConfig } from '../../config/config';
-import { events, lessonAttempts, type UserRow, userLifecycleEvents, users } from '../../db/schema';
+import { lessonAttempts, type UserRow, userLifecycleEvents, users } from '../../db/schema';
 import { checkNickname } from '../../domain/nickname';
 import { addDays, dateRange, localDate } from '../../domain/time';
 import { DB, type Db } from '../../infra/database';
@@ -143,8 +143,8 @@ export class MeService {
         .update(lessonAttempts)
         .set({ status: 'expired', updatedAt: now })
         .where(and(eq(lessonAttempts.userId, userId), eq(lessonAttempts.status, 'active')));
-      // События обезличиваются (AN-01): user_id → NULL; account_deleted хранит хэш внутреннего ID.
-      await tx.update(events).set({ userId: null }).where(eq(events.userId, userId));
+      // События и агрегаты остаются по внутреннему ID (ТЗ 10.1, BE-17; ADR-0010): после очистки
+      // telegram_id и псевдонима он ни с кем не связан. account_deleted хранит только хэш ID.
       await this.events.write(tx, {
         userId: null,
         name: 'account_deleted',
