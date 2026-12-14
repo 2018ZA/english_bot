@@ -121,6 +121,7 @@ async function bootstrap(): Promise<void> {
     Sentry.captureException(err, { tags: { job: job?.name } });
   });
 
+  metrics.trackQueues([queues.jobs, queues.tts]);
   const metricsServer = startMetricsServer(metrics, config.METRICS_PORT);
   logger.info({ tz: currentTz, tts: config.TTS_PROVIDER }, 'worker запущен');
 

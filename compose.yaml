@@ -142,9 +142,99 @@ services:
     restart: unless-stopped
     logging: *logging
 
+  # --- Мониторинг (INF-04): docker compose --profile monitoring up -d ---------------------------
+  # Наружу ничего не публикуется; Grafana — только на 127.0.0.1 (доступ через SSH-туннель).
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitoring]
+    entrypoint: ['/bin/sh', '-c']
+    command:
+      - |
+        mkdir -p /prometheus/targets
+        printf '[{"targets":["https://%s/api/v1/health","https://%s/"]}]' "$$DOMAIN" "$$DOMAIN" \
+          > /prometheus/targets/uptime.json
+        exec /bin/prometheus --config.file=/etc/prometheus/prometheus.yml \
+          --storage.tsdb.path=/prometheus --storage.tsdb.retention.time=30d
+    environment:
+      DOMAIN: ${DOMAIN:?}
+    volumes:
+      - ./infra/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus_data:/prometheus
+    restart: unless-stopped
+    logging: *logging
+
+  alertmanager:
+    image: prom/alertmanager:v0.28.1
+    profiles: [monitoring]
+    entrypoint: ['/bin/sh', '-c']
+    command:
+      - |
+        if [ -z "$$ALERT_TELEGRAM_BOT_TOKEN" ] || [ -z "$$ALERT_TELEGRAM_CHAT_ID" ]; then
+          echo 'alertmanager: задайте ALERT_TELEGRAM_BOT_TOKEN и ALERT_TELEGRAM_CHAT_ID в .env.monitoring' >&2
+          exit 1
+        fi
+        mkdir -p /tmp/alertmanager
+        printf '%s' "$$ALERT_TELEGRAM_BOT_TOKEN" > /tmp/alertmanager/bot_token
+        sed "s/__CHAT_ID__/$$ALERT_TELEGRAM_CHAT_ID/" /etc/alertmanager/alertmanager.yml.tmpl \
+          > /tmp/alertmanager/alertmanager.yml
+        exec /bin/alertmanager --config.file=/tmp/alertmanager/alertmanager.yml \
+          --storage.path=/alertmanager --cluster.listen-address=
+    env_file:
+      - path: .env.monitoring
+        required: false
+    volumes:
+      - ./infra/monitoring/alertmanager.yml.tmpl:/etc/alertmanager/alertmanager.yml.tmpl:ro
+      - alertmanager_data:/alertmanager
+    restart: unless-stopped
+    logging: *logging
+
+  blackbox:
+    image: prom/blackbox-exporter:v0.27.0
+    profiles: [monitoring]
+    command: ['--config.file=/etc/blackbox/blackbox.yml']
+    volumes:
+      - ./infra/monitoring/blackbox.yml:/etc/blackbox/blackbox.yml:ro
+    restart: unless-stopped
+    logging: *logging
+
+  # Только textfile-коллектор: метрики бэкапа из /backups/metrics.
+  node-exporter:
+    image: prom/node-exporter:v1.9.1
+    profiles: [monitoring]
+    command:
+      - --collector.disable-defaults
+      - --collector.textfile
+      - --collector.textfile.directory=/textfile
+    volumes:
+      - ${BACKUP_DIR:-./backups}/metrics:/textfile:ro
+    restart: unless-stopped
+    logging: *logging
+
+  grafana:
+    image: grafana/grafana:12.1.1
+    profiles: [monitoring]
+    environment:
+      GF_USERS_ALLOW_SIGN_UP: 'false'
+      GF_ANALYTICS_REPORTING_ENABLED: 'false'
+    env_file:
+      - path: .env.monitoring
+        required: false
+    ports:
+      - '127.0.0.1:3001:3000'
+    volumes:
+      - ./infra/monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana_data:/var/lib/grafana
+    restart: unless-stopped
+    logging: *logging
+
 volumes:
   pgdata:
   static:
   redisdata:
   caddy_data:
   caddy_config:
+  prometheus_data:
+  alertmanager_data:
+  grafana_data:

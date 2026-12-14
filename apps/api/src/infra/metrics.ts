@@ -1,7 +1,7 @@
 import http from 'node:http';
-import { Counter, Histogram, Registry, collectDefaultMetrics } from 'prom-client';
+import { Counter, Gauge, Histogram, Registry, collectDefaultMetrics } from 'prom-client';
 
-/** Метрики Prometheus (INF-06). Отдаются на отдельном порту, наружу не публикуются. */
+/** Метрики Prometheus (INF-04). Отдаются на отдельном порту, наружу не публикуются. */
 export class Metrics {
   readonly registry = new Registry();
   readonly httpDuration = new Histogram({
@@ -47,6 +47,35 @@ export class Metrics {
   constructor(withDefaults = true) {
     if (withDefaults) collectDefaultMetrics({ register: this.registry });
   }
+
+  /**
+   * Длина очередей BullMQ по состояниям (INF-04): считается при каждом опросе Prometheus.
+   * `failed` — упавшие после всех повторов задачи, на них настроен алерт.
+   */
+  trackQueues(queues: QueueLike[]): void {
+    new Gauge({
+      name: 'bullmq_queue_jobs',
+      help: 'Задачи в очередях BullMQ по состояниям',
+      labelNames: ['queue', 'state'] as const,
+      registers: [this.registry],
+      async collect() {
+        this.reset();
+        for (const queue of queues) {
+          const counts = await queue.getJobCounts(...QUEUE_STATES);
+          for (const state of QUEUE_STATES) {
+            this.set({ queue: queue.name, state }, counts[state] ?? 0);
+          }
+        }
+      },
+    });
+  }
+}
+
+export const QUEUE_STATES = ['waiting', 'active', 'delayed', 'failed', 'completed'] as const;
+
+export interface QueueLike {
+  name: string;
+  getJobCounts(...states: string[]): Promise<Record<string, number>>;
 }
 
 /** Метрики Prometheus на отдельном порту, наружу не публикуются (INF-04). */

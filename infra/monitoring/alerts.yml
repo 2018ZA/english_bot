@@ -1,0 +1,70 @@
+# Пороги алертов из INF-04 и INF-05. Алерты уходят в Telegram-чат команды (alertmanager).
+groups:
+  - name: api
+    rules:
+      - alert: High5xxRate
+        expr: |
+          sum(rate(http_errors_total[5m]))
+            / clamp_min(sum(rate(http_request_duration_seconds_count[5m])), 1e-9) > 0.02
+        for: 5m
+        labels: { severity: critical }
+        annotations:
+          summary: 'Ошибки 5xx: {{ $value | humanizePercentage }} запросов за 5 минут (порог 2%)'
+
+      - alert: SlowUserEndpoints
+        expr: |
+          histogram_quantile(0.95, sum by (le) (
+            rate(http_request_duration_seconds_bucket{route!~"/api/v1/(admin|health|telegram).*"}[5m])
+          )) > 0.3
+        for: 10m
+        labels: { severity: warning }
+        annotations:
+          summary: 'p95 пользовательских методов {{ $value | humanizeDuration }} дольше 10 минут (порог 300 мс)'
+
+      - alert: HealthDown
+        expr: probe_success{job="uptime"} == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: '{{ $labels.instance }} не отвечает 2 минуты'
+
+      - alert: ApiTargetDown
+        expr: up{job=~"api|worker"} == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: 'Prometheus не может опросить {{ $labels.job }} ({{ $labels.instance }})'
+
+  - name: worker
+    rules:
+      - alert: WorkerJobsFailing
+        # Ошибки периодических задач + прирост упавших задач в очередях (в том числе tts).
+        expr: |
+          sum(increase(job_runs_total{result="error"}[1h])) > 10
+            or sum(delta(bullmq_queue_jobs{state="failed"}[1h])) > 10
+        labels: { severity: warning }
+        annotations:
+          summary: 'За час упало {{ $value | humanize }} задач worker (порог 10)'
+
+  - name: backup
+    rules:
+      - alert: BackupMissing
+        expr: |
+          time() - backup_last_success_timestamp > 26 * 3600
+            or backup_last_run_success == 0
+        labels: { severity: critical }
+        annotations:
+          summary: 'Бэкап БД не выполнен (последний успешный — {{ $value | humanizeDuration }} назад или последний запуск упал)'
+
+      - alert: BackupMetricAbsent
+        expr: absent(backup_last_success_timestamp)
+        for: 26h
+        labels: { severity: critical }
+        annotations:
+          summary: 'Нет метрики бэкапа: контейнер backup не работает или дампов ещё не было'
+
+      - alert: RestoreCheckFailed
+        expr: backup_restore_check_success == 0
+        labels: { severity: critical }
+        annotations:
+          summary: 'Ежемесячная проверка восстановления из бэкапа не прошла'
