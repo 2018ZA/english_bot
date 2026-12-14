@@ -69,6 +69,47 @@ export class Metrics {
       },
     });
   }
+
+  /**
+   * Состояние фоновых задач из job_state (INF-04, AN-09): время последнего успеха и итог сверки.
+   * Читается из БД при опросе, поэтому переживает перезапуск worker. Метрики сверки
+   * публикуются, только если она включена: иначе старая запись дала бы алерт о давности.
+   */
+  trackJobState(db: QueryLike, opts: { reconcile: boolean }): void {
+    new Gauge({
+      name: 'job_last_success_timestamp_seconds',
+      help: 'Время последнего успешного выполнения фоновой задачи',
+      // Не «job»: эта метка занята целью Prometheus и была бы переименована в exported_job.
+      labelNames: ['job_name'] as const,
+      registers: [this.registry],
+      async collect() {
+        const { rows } = await db.query<{ name: string; at: number }>(
+          'SELECT name, EXTRACT(EPOCH FROM last_success_at)::float8 AS at FROM job_state',
+        );
+        this.reset();
+        for (const r of rows) {
+          if (r.name === 'analytics_reconcile' && !opts.reconcile) continue;
+          this.set({ job_name: r.name }, Number(r.at));
+        }
+      },
+    });
+    if (!opts.reconcile) return;
+    new Gauge({
+      name: 'analytics_reconciliation_failed_checks',
+      help: 'Расхождения отчётов с контрольными SQL на последней сверке (AN-09)',
+      registers: [this.registry],
+      async collect() {
+        const { rows } = await db.query<{ failed: string | null }>(
+          "SELECT details->>'failed' AS failed FROM job_state WHERE name = 'analytics_reconcile'",
+        );
+        this.set(Number(rows[0]?.failed ?? 0));
+      },
+    });
+  }
+}
+
+export interface QueryLike {
+  query<R extends Record<string, unknown>>(sql: string): Promise<{ rows: R[] }>;
 }
 
 export const QUEUE_STATES = ['waiting', 'active', 'delayed', 'failed', 'completed'] as const;

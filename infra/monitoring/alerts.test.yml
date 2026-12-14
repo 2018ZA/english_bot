@@ -1,0 +1,67 @@
+# Модульные тесты правил алертов: promtool test rules alerts.test.yml (запускается в CI).
+rule_files: [alerts.yml]
+evaluation_interval: 1m
+tests:
+  - name: сверка аналитики нашла расхождения
+    interval: 1m
+    input_series:
+      - series: 'analytics_reconciliation_failed_checks{job="worker"}'
+        values: '0 0 3 3 3'
+    alert_rule_test:
+      - eval_time: 1m
+        alertname: AnalyticsReconciliationFailed
+        exp_alerts: []
+      - eval_time: 3m
+        alertname: AnalyticsReconciliationFailed
+        exp_alerts:
+          - exp_labels: { severity: warning, job: worker }
+            exp_annotations:
+              summary: 'Сверка аналитики: 3 расхождений с контрольными SQL (подробности в логах worker и job_state)'
+
+  - name: сверка давно не выполнялась, агрегаты свежие
+    interval: 1h
+    input_series:
+      - series: 'analytics_reconciliation_failed_checks{job="worker"}'
+        values: '0x300'
+      - series: 'job_last_success_timestamp_seconds{job="worker",job_name="analytics_reconcile"}'
+        values: '0x300'
+      - series: 'job_last_success_timestamp_seconds{job="worker",job_name="aggregate_hourly"}'
+        values: '0+3600x300'
+    alert_rule_test:
+      - eval_time: 100h
+        alertname: AnalyticsReconciliationStale
+        exp_alerts: []
+      - eval_time: 200h
+        alertname: AnalyticsReconciliationStale
+        exp_alerts:
+          - exp_labels: { severity: warning, job: worker, job_name: analytics_reconcile }
+            exp_annotations:
+              { summary: 'Еженедельная сверка аналитики не выполнялась больше 8 дней' }
+      - eval_time: 200h
+        alertname: AggregatesStale
+        exp_alerts: []
+
+  - name: без включённой сверки алерт о её давности молчит
+    interval: 1h
+    input_series:
+      - series: 'job_last_success_timestamp_seconds{job="worker",job_name="aggregate_hourly"}'
+        values: '0+3600x300'
+    alert_rule_test:
+      - eval_time: 200h
+        alertname: AnalyticsReconciliationStale
+        exp_alerts: []
+
+  - name: агрегаты не обновляются
+    interval: 1m
+    input_series:
+      - series: 'job_last_success_timestamp_seconds{job="worker",job_name="aggregate_hourly"}'
+        values: '0x120'
+    alert_rule_test:
+      - eval_time: 50m
+        alertname: AggregatesStale
+        exp_alerts: []
+      - eval_time: 80m
+        alertname: AggregatesStale
+        exp_alerts:
+          - exp_labels: { severity: warning, job: worker, job_name: aggregate_hourly }
+            exp_annotations: { summary: 'Агрегаты аналитики не обновлялись 1h 20m 0s' }

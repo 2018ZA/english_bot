@@ -10,6 +10,11 @@ import type { SettingsService } from '../modules/settings/settings.service';
 import { aggregateHourly, closeIdleSessions, markJobSuccess } from './aggregates';
 import { syncLifecycle } from './lifecycle';
 import { ensureEventPartitions, expireAttempts } from './maintenance';
+import type { AnalyticsService } from '../modules/admin/analytics.service';
+import { reconcile } from '../modules/admin/reconciliation';
+
+/** Сколько расхождений сверки писать в журнал и job_state. */
+const RECONCILE_SAMPLE = 20;
 
 /** Расписание фоновых задач. Ночные — в поясе отчёта, снимки рейтинга — по Москве (BE-15). */
 export interface ScheduleEntry {
@@ -20,7 +25,7 @@ export interface ScheduleEntry {
   id?: string;
 }
 
-export function schedule(reportTz: string): ScheduleEntry[] {
+export function schedule(reportTz: string, opts: { reconcile?: boolean } = {}): ScheduleEntry[] {
   return [
     { name: 'aggregate_hourly', pattern: '*/5 * * * *' },
     { name: 'expire_attempts', pattern: '*/15 * * * *' },
@@ -43,6 +48,10 @@ export function schedule(reportTz: string): ScheduleEntry[] {
       data: { period: 'month' },
     },
     { name: 'events_partitions', pattern: '0 2 20 * *' },
+    // Сверка AN-09: понедельник, после ночных агрегатов и оттока.
+    ...(opts.reconcile
+      ? [{ name: 'analytics_reconcile' as const, pattern: '0 5 * * 1', tz: reportTz }]
+      : []),
   ];
 }
 
@@ -55,6 +64,7 @@ export class JobRunner {
     private readonly leaderboard: LeaderboardService,
     private readonly metrics: Metrics,
     private readonly logger: Logger,
+    private readonly analytics?: AnalyticsService,
   ) {}
 
   async run(
@@ -146,6 +156,32 @@ export class JobRunner {
       }
       case 'expire_attempts': {
         return { expired: await expireAttempts(this.pool, now) };
+      }
+      case 'analytics_reconcile': {
+        if (!this.analytics) throw new Error('analytics_reconcile: AnalyticsService не передан');
+        const s = await this.settings.get();
+        // По умолчанию — 28 дней, закончившихся позавчера: поздние клиентские события (до 24 ч)
+        // и ночные агрегаты уже учтены.
+        const to =
+          typeof data.to === 'string' ? data.to : addDays(localDate(now, s.report_timezone), -2);
+        const from = typeof data.from === 'string' ? data.from : addDays(to, -27);
+        const results = await reconcile(this.pool, this.analytics, {
+          from,
+          to,
+          timezone: s.report_timezone,
+          churnThresholdDays: s.churn_threshold_days,
+          now,
+        });
+        const failed = results.filter((r) => r.status === 'failed');
+        for (const r of failed.slice(0, RECONCILE_SAMPLE)) {
+          this.logger.warn(r, 'analytics reconciliation mismatch');
+        }
+        const summary = { from, to, checks: results.length, failed: failed.length };
+        await markJobSuccess(this.pool, name, now, {
+          ...summary,
+          sample: failed.slice(0, RECONCILE_SAMPLE),
+        });
+        return summary;
       }
     }
   }

@@ -27,6 +27,8 @@ ENV NODE_ENV=production
 WORKDIR /srv/apps/api
 COPY --from=build --chown=node:node /out ./
 COPY --chown=node:node content /srv/content
+# Контрольные SQL сверки аналитики (AN-09) для задачи analytics_reconcile.
+COPY --chown=node:node docs/analytics/reconciliation /srv/docs/analytics/reconciliation
 USER node
 EXPOSE 3000 9100
 HEALTHCHECK --interval=10s --timeout=3s --start-period=20s --retries=3 \

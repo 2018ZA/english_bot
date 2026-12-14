@@ -16,6 +16,7 @@ export const JOB_NAMES = [
   'leaderboard_reconcile',
   'events_partitions',
   'expire_attempts',
+  'analytics_reconcile',
 ] as const;
 export type JobName = (typeof JOB_NAMES)[number];
 

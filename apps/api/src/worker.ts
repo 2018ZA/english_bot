@@ -19,18 +19,28 @@ import {
   type TtsJob,
   redisConnection,
 } from './infra/queues';
+import { AnalyticsService } from './modules/admin/analytics.service';
 import { LeaderboardService } from './modules/leaderboard/leaderboard.service';
 import { SettingsService } from './modules/settings/settings.service';
 import { installShutdown } from './infra/shutdown';
 import { JobRunner, schedule } from './worker/jobs';
 import { createTtsProcessor } from './worker/tts';
 
-@Module({ imports: [InfraModule, CoreModule] })
+@Module({ imports: [InfraModule, CoreModule], providers: [AnalyticsService] })
 class WorkerModule {}
 
 /** Регистрирует повторяющиеся задачи; повторный вызов обновляет расписание (например, при смене пояса). */
-export async function upsertSchedules(queues: Queues, reportTz: string): Promise<void> {
-  for (const entry of schedule(reportTz)) {
+export async function upsertSchedules(
+  queues: Queues,
+  reportTz: string,
+  opts: { reconcile?: boolean } = {},
+): Promise<void> {
+  const entries = schedule(reportTz, opts);
+  // Выключенная задача снимается с расписания, если была включена раньше.
+  if (!entries.some((e) => e.name === 'analytics_reconcile')) {
+    await queues.jobs.removeJobScheduler('analytics_reconcile');
+  }
+  for (const entry of entries) {
     await queues.jobs.upsertJobScheduler(
       entry.id ?? entry.name,
       { pattern: entry.pattern, tz: entry.tz },
@@ -68,12 +78,21 @@ async function bootstrap(): Promise<void> {
   const metrics = app.get(Metrics);
   const settings = app.get(SettingsService);
   const queues = app.get(Queues);
-  const runner = new JobRunner(pool, db, settings, app.get(LeaderboardService), metrics, logger);
+  const runner = new JobRunner(
+    pool,
+    db,
+    settings,
+    app.get(LeaderboardService),
+    metrics,
+    logger,
+    app.get(AnalyticsService),
+  );
+  const scheduleOpts = { reconcile: config.ANALYTICS_RECONCILE };
   const tts = createTtsProcessor(pool, config, metrics);
   const connection = redisConnection(config.REDIS_URL);
 
   let currentTz = (await settings.get()).report_timezone;
-  await upsertSchedules(queues, currentTz);
+  await upsertSchedules(queues, currentTz, scheduleOpts);
   // Партиции и агрегаты — сразу при старте, не дожидаясь расписания.
   await queues.enqueue('events_partitions', {}, `events_partitions:start:${Date.now()}`);
 
@@ -88,7 +107,7 @@ async function bootstrap(): Promise<void> {
         const tz = (await settings.load(db)).report_timezone;
         if (tz !== currentTz) {
           currentTz = tz;
-          await upsertSchedules(queues, tz);
+          await upsertSchedules(queues, tz, scheduleOpts);
         }
       }
       return result;
@@ -122,6 +141,7 @@ async function bootstrap(): Promise<void> {
   });
 
   metrics.trackQueues([queues.jobs, queues.tts]);
+  metrics.trackJobState(pool, { reconcile: config.ANALYTICS_RECONCILE });
   const metricsServer = startMetricsServer(metrics, config.METRICS_PORT);
   logger.info({ tz: currentTz, tts: config.TTS_PROVIDER }, 'worker запущен');
 

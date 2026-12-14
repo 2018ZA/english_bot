@@ -211,6 +211,7 @@ pnpm dev:link --id 42 --start ref_promo   # новый пользователь,
 | Хранилища | `DATABASE_URL`, `DATABASE_POOL_SIZE`, `REDIS_URL` |
 | Telegram | `BOT_TOKEN`, `BOT_USERNAME`, `MINIAPP_SHORT_NAME`, `MINIAPP_URL`, `TELEGRAM_WEBHOOK_SECRET`, `ADMIN_TELEGRAM_IDS` |
 | Безопасность | `JWT_SECRET` (≥ 32 символов), `CORS_ORIGINS`, `AUTH_DEV_MODE`, `DEV_BOT_TOKEN`, `OPENAPI_PUBLIC` |
+| Аналитика | `ANALYTICS_RECONCILE` — еженедельная сверка отчётов с контрольными SQL (AN-09), включать на стейдже |
 | Озвучка (CNT-04) | `TTS_PROVIDER` (`none`/`google`), `GOOGLE_TTS_API_KEY`, `TTS_VOICE_*`, `TTS_RATE_PER_MIN`, `S3_*`, `CDN_BASE_URL` |
 | Фронтенды (сборка) | `VITE_BOT_USERNAME`, `VITE_SENTRY_DSN`, `VITE_APP_VERSION`, `VITE_DEV_API` |
 | Docker Compose | `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB`, `DOMAIN`, `CADDY_GLOBAL_OPTIONS`, `SITE_ADDRESS`, `BACKUP_DIR`, `BACKUP_KEEP_DAYS` |
@@ -225,6 +226,9 @@ pnpm dev:link --id 42 --start ref_promo   # новый пользователь,
   аналитические формулы, построение урока, остановка процесса, метрики.
 - **Интеграционные тесты** API (`apps/api/test/integration`) поднимают приложение Nest на реальных PostgreSQL и Redis:
   авторизация, онбординг, уроки целиком, рейтинг, события, админка, импорт, отчёты, отток, фоновые задачи.
+  **Сверка аналитики (AN-09)** — детерминированный набор данных и контрольные SQL из
+  [`docs/analytics/reconciliation`](docs/analytics/reconciliation/README.md): каждая метрика отчётов AN-04…AN-07
+  сравнивается с независимым расчётом по сырым событиям, допуск 0 для счётчиков.
   Нужна тестовая БД: по умолчанию `postgres://app:app@localhost:5432/english_bot_test` и Redis `db 15`
   (переопределяются `TEST_DATABASE_URL`, `TEST_REDIS_URL`).
 - **Фронтенды**: тесты компонентов и экранов (Testing Library, jsdom) с моком API, тесты утилит.
@@ -232,7 +236,8 @@ pnpm dev:link --id 42 --start ref_promo   # новый пользователь,
 - **Пороги покрытия** заданы в `vitest.config.ts` каждого пакета; для `apps/api/src/domain` (XP, streak, FSRS, initData,
   атрибуция) — 90% строк. Ниже порога `pnpm test:coverage` падает.
 - **CI** (`.github/workflows/ci.yml`): формат → линт → `check:env` → сборка пакетов → типы → тесты с покрытием →
-  проверка контента → сборка → `openapi:check` → размер бандла; отдельно — сборка Docker-образов.
+  проверка контента → сборка → `openapi:check` → размер бандла; отдельно — проверка и тесты правил алертов
+  (`promtool`) и сборка Docker-образов.
 
 ## Контент
 

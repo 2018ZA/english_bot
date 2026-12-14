@@ -36,6 +36,8 @@ export const envSchema = z
     ADMIN_TELEGRAM_IDS: csv.pipe(z.array(z.string().regex(/^\d+$/))),
     CORS_ORIGINS: csv,
     AUTH_DEV_MODE: bool,
+    /** Еженедельная сверка отчётов с контрольными SQL (AN-09); включается на стейдже. */
+    ANALYTICS_RECONCILE: bool,
     DEV_BOT_TOKEN: z.string().optional(),
     SENTRY_DSN: z.string().optional(),
     OPENAPI_PUBLIC: bool,

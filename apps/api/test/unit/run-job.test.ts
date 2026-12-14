@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { schedule } from '../../src/worker/jobs';
 import { parseJobArgs } from '../../src/scripts/run-job';
 
 describe('run-job: аргументы', () => {
@@ -19,5 +20,16 @@ describe('run-job: аргументы', () => {
     expect(() => parseJobArgs(['churn_nightly', 'not json'])).toThrow('JSON-объект');
     expect(() => parseJobArgs(['churn_nightly', '[1]'])).toThrow('JSON-объект');
     expect(() => parseJobArgs(['churn_nightly', 'null'])).toThrow('JSON-объект');
+  });
+});
+
+describe('schedule: сверка аналитики (AN-09)', () => {
+  it('включается флагом и идёт по понедельникам в поясе отчёта', () => {
+    expect(schedule('Europe/Moscow').some((e) => e.name === 'analytics_reconcile')).toBe(false);
+    expect(schedule('Europe/Berlin', { reconcile: true })).toContainEqual({
+      name: 'analytics_reconcile',
+      pattern: '0 5 * * 1',
+      tz: 'Europe/Berlin',
+    });
   });
 });

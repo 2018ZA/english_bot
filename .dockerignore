@@ -16,3 +16,4 @@ backups
 tools/content-pipeline/.cache
 tools/content-pipeline/out
 docs
+!docs/analytics

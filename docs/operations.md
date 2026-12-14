@@ -130,8 +130,12 @@ compose (`COMPOSE_PROJECT_NAME`), поэтому у них раздельные 
 - Grafana: `ssh -L 3001:localhost:3001 <сервер>` → http://localhost:3001, пользователь `admin`, пароль из `.env.monitoring`.
 - Prometheus (без публикации порта): `docker compose exec prometheus wget -qO- localhost:9090/api/v1/alerts`.
 - Правила алертов: `infra/monitoring/alerts.yml`; после изменения — `docker compose restart prometheus`.
-- Проверка правил локально:
-  `docker run --rm --entrypoint promtool -v "$PWD/infra/monitoring:/m:ro" prom/prometheus:v3.5.0 check rules /m/alerts.yml`.
+- Проверка правил локально (то же делает CI; тесты правил — `alerts.test.yml`):
+  `docker run --rm --entrypoint promtool -v "$PWD/infra/monitoring:/m:ro" -w /m prom/prometheus:v3.5.0 check rules alerts.yml`
+  и `... test rules alerts.test.yml`.
+- Сверка аналитики (AN-09) на стейдже: `ANALYTICS_RECONCILE=true` в `.env`, задача `analytics_reconcile`
+  по понедельникам в 05:00 (пояс отчёта) сверяет 28 дней, закончившихся позавчера. Итог — метрика
+  `analytics_reconciliation_failed_checks` и запись `job_state`; подробности — `docs/analytics/reconciliation/README.md`.
 
 ## Ручной запуск фоновых задач
 
@@ -141,6 +145,7 @@ compose (`COMPOSE_PROJECT_NAME`), поэтому у них раздельные 
 docker compose exec api node dist/scripts/run-job.js leaderboard_reconcile
 docker compose exec api node dist/scripts/run-job.js leaderboard_snapshot '{"period":"week"}'
 docker compose exec api node dist/scripts/run-job.js aggregate_nightly
+docker compose exec api node dist/scripts/run-job.js analytics_reconcile '{"from":"2026-11-01","to":"2026-11-30"}'
 ```
 
 Локально: `pnpm --filter @english-bot/api job:run <задача> [json]`.
@@ -153,6 +158,9 @@ docker compose exec api node dist/scripts/run-job.js aggregate_nightly
 | `High5xxRate` | Sentry: новая ошибка? Логи api по `request_id` из ответа. Совпало с выкаткой — откат |
 | `SlowUserEndpoints` | Grafana → «p95 по маршрутам»: какой маршрут. Нагрузка на БД: `docker compose exec postgres psql -U app -c "select * from pg_stat_activity where state <> 'idle'"` |
 | `WorkerJobsFailing` | `docker compose logs --tail 200 worker`; упавшие задачи видны в очереди `failed`. Задачи идемпотентны — после исправления запустить вручную |
+| `AggregatesStale` | Отчёты админки отстают: `docker compose logs --tail 200 worker`, очередь `jobs` (`bullmq_queue_jobs`). После исправления — `run-job.js aggregate_nightly` |
+| `AnalyticsReconciliationFailed` | Расхождения отчётов с контрольными SQL: `docker compose exec postgres psql -U app -c "select details from job_state where name='analytics_reconcile'"` — какие метрики и периоды. Поздние события → пересчитать `aggregate_nightly`/`churn_recompute` и повторить сверку; иначе ошибка в отчёте — задача в бэклог с примером из `sample` |
+| `AnalyticsReconciliationStale` | Сверка включена, но не проходит: логи worker, ошибки задачи `analytics_reconcile` |
 | `BackupMissing`, `RestoreCheckFailed` | `docker compose logs backup`; доступ к бакету (ключи в `.env.backup`), место на диске; запустить `backup.sh` вручную |
 
 ## Логи

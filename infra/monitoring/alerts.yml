@@ -37,6 +37,28 @@ groups:
 
   - name: worker
     rules:
+      - alert: AggregatesStale
+        # Почасовые агрегаты (AN-02) считаются каждые 5 минут; отчёты админки отстают от событий.
+        expr: time() - job_last_success_timestamp_seconds{job_name="aggregate_hourly"} > 3600
+        for: 10m
+        labels: { severity: warning }
+        annotations:
+          summary: 'Агрегаты аналитики не обновлялись {{ $value | humanizeDuration }}'
+
+      - alert: AnalyticsReconciliationFailed
+        # Еженедельная сверка отчётов с контрольными SQL (AN-09) нашла расхождения.
+        expr: analytics_reconciliation_failed_checks > 0
+        labels: { severity: warning }
+        annotations:
+          summary: 'Сверка аналитики: {{ $value }} расхождений с контрольными SQL (подробности в логах worker и job_state)'
+
+      - alert: AnalyticsReconciliationStale
+        # Метрика есть, только когда сверка включена (ANALYTICS_RECONCILE=true).
+        expr: time() - job_last_success_timestamp_seconds{job_name="analytics_reconcile"} > 8 * 86400
+        labels: { severity: warning }
+        annotations:
+          summary: 'Еженедельная сверка аналитики не выполнялась больше 8 дней'
+
       - alert: WorkerJobsFailing
         # Ошибки периодических задач + прирост упавших задач в очередях (в том числе tts).
         expr: |

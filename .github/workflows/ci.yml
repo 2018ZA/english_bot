@@ -105,6 +105,12 @@ jobs:
       - uses: docker/setup-buildx-action@v3
       - name: Compose file is valid
         run: cp .env.example .env && docker compose config --quiet
+      - name: Alert rules are valid and tested
+        run: |
+          docker run --rm -v "$PWD/infra/monitoring:/m" -w /m --entrypoint promtool \
+            prom/prometheus:v3.5.0 check rules alerts.yml
+          docker run --rm -v "$PWD/infra/monitoring:/m" -w /m --entrypoint promtool \
+            prom/prometheus:v3.5.0 test rules alerts.test.yml
       - name: Build api
         uses: docker/build-push-action@v6
         with:
