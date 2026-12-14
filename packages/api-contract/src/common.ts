@@ -36,6 +36,14 @@ export const paginationQuerySchema = z.strictObject({
   page_size: z.coerce.number().int().min(1).max(100).default(20),
 });
 
+/** Страница списка: `{items, page, page_size, total}`. */
+export interface Paginated<T> {
+  items: T[];
+  page: number;
+  page_size: number;
+  total: number;
+}
+
 export function paginated<T extends z.ZodType>(item: T) {
   return z.object({
     items: z.array(item),

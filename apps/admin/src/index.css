@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Поверхности, текст и роли графиков (палитра проверена на CVD для светлой и тёмной темы). */
+:root {
+  color-scheme: light;
+  --bg: 245 246 248;
+  --panel: 255 255 255;
+  --line: 226 228 233;
+  --text: 25 25 25;
+  --muted: 102 102 102;
+  --brand: 37 125 224;
+  --good: 0 138 23;
+  --bad: 220 53 54;
+  --warn: 196 132 0;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-ink: #191919;
+  --seq-0: #f0f4f9;
+  --seq-1: #cce3fd;
+  --seq-2: #9dc8f7;
+  --seq-3: #6aabf1;
+  --seq-4: #338ced;
+  --seq-5: #2370cd;
+  --seq-6: #0f4a96;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: 17 17 17;
+    --panel: 25 25 25;
+    --line: 56 56 56;
+    --text: 239 239 239;
+    --muted: 156 156 156;
+    --brand: 51 140 237;
+    --good: 10 172 35;
+    --bad: 235 98 99;
+    --warn: 210 142 5;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --series-ink: #efefef;
+    --seq-0: #262626;
+    --seq-1: #0e3d7e;
+    --seq-2: #1757ac;
+    --seq-3: #2370cd;
+    --seq-4: #338ced;
+    --seq-5: #6aabf1;
+    --seq-6: #b6d5f8;
+  }
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+
+table.data {
+  @apply w-full border-collapse text-sm;
+}
+table.data th {
+  @apply whitespace-nowrap border-b border-line px-2 py-2 text-left font-medium text-muted;
+}
+table.data td {
+  @apply whitespace-nowrap border-b border-line px-2 py-2 tabular-nums;
+}

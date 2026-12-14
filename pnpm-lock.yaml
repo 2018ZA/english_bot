@@ -39,6 +39,70 @@ importers:
         specifier: ^8.46.0
         version: 8.75.0(eslint@9.39.5(jiti@1.21.7))(typescript@5.9.3)
 
+  apps/admin:
+    dependencies:
+      '@english-bot/api-contract':
+        specifier: workspace:*
+        version: link:../../packages/api-contract
+      '@tanstack/react-query':
+        specifier: ^5.108.7
+        version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
+      i18next:
+        specifier: ^25.10.10
+        version: 25.10.10(typescript@5.9.3)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+      react-i18next:
+        specifier: ^16.6.6
+        version: 16.6.6(i18next@25.10.10(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
+      react-router:
+        specifier: ^7.18.7
+        version: 7.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    devDependencies:
+      '@testing-library/jest-dom':
+        specifier: ^6.9.1
+        version: 6.9.1
+      '@testing-library/react':
+        specifier: ^16.3.3
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
+      '@vitejs/plugin-react':
+        specifier: ^5.2.0
+        version: 5.2.0(vite@7.3.8(@types/node@22.20.8)(jiti@1.21.7)(terser@5.51.4)(tsx@4.23.16))
+      '@vitest/coverage-v8':
+        specifier: ^3.2.7
+        version: 3.2.7(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16))
+      autoprefixer:
+        specifier: ^10.7.1
+        version: 10.7.1(postcss@8.5.35)
+      jsdom:
+        specifier: ^27.4.0
+        version: 27.4.0(@noble/hashes@1.8.2)
+      postcss:
+        specifier: ^8.5.35
+        version: 8.5.35
+      tailwindcss:
+        specifier: ^3.4.19
+        version: 3.4.19(tsx@4.23.16)
+      typescript:
+        specifier: ~5.9.3
+        version: 5.9.3
+      vite:
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@22.20.8)(jiti@1.21.7)(terser@5.51.4)(tsx@4.23.16)
+      vitest:
+        specifier: ^3.2.7
+        version: 3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16)
+
   apps/api:
     dependencies:
       '@aws-sdk/client-s3':

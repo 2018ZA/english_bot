@@ -29,6 +29,7 @@ export const adminLoginResponseSchema = z.object({
   expires_in: z.number().int(),
   admin: z.object({ id: z.number().int(), role: roleSchema, nickname: z.string() }),
 });
+export type AdminLoginResponse = z.infer<typeof adminLoginResponseSchema>;
 
 // --- Периоды и фильтры ---------------------------------------------------------------------------
 
@@ -278,6 +279,7 @@ export type Settings = z.infer<typeof settingsSchema>;
 export const settingsResponseSchema = settingsSchema.extend({
   recompute: z.object({ churn: z.enum(['queued']) }).optional(),
 });
+export type SettingsResponse = z.infer<typeof settingsResponseSchema>;
 
 export const patchSettingsRequestSchema = z
   .strictObject({
@@ -314,6 +316,7 @@ export const auditLogEntrySchema = z.object({
   payload: z.unknown(),
   created_at: dateTimeSchema,
 });
+export type AuditLogEntry = z.infer<typeof auditLogEntrySchema>;
 
 // --- Импорт контента (ADM-05) --------------------------------------------------------------------
 
