@@ -1,7 +1,13 @@
 import { describe, expect, it, vi } from 'vitest';
 import { AdminApi, ApiError, toQuery } from '../src/api/client';
 import { carryPeriod } from '../src/App';
-import { labelIndexes, niceTicks } from '../src/components/charts/scale';
+import {
+  compact,
+  niceTicks,
+  placeLabels,
+  textWidth,
+  tickFormat,
+} from '../src/components/charts/scale';
 import {
   formatBucket,
   formatChange,
@@ -103,10 +109,34 @@ describe('форматирование', () => {
   it('деления оси и подписи', () => {
     expect(niceTicks(0, 87)).toEqual([0, 25, 50, 75, 100]);
     expect(niceTicks(-30, 50)).toEqual([-40, -20, 0, 20, 40, 60]);
-    const idx = labelIndexes(31, 7);
-    expect(idx.has(0) && idx.has(30)).toBe(true);
-    expect(idx.size).toBeLessThanOrEqual(8);
-    expect(labelIndexes(5, 7).size).toBe(5);
+    // Подписи дробных делений не округляются до соседних значений.
+    const small = niceTicks(0, 1);
+    expect(small.map(tickFormat(small))).toEqual(['0', '0,25', '0,5', '0,75', '1']);
+    const big = [0, 5000, 10000, 15000];
+    expect(tickFormat(big)(15000)).toBe(compact.format(15000));
+  });
+
+  it('подписи оси X не налезают друг на друга и на длинную последнюю', () => {
+    const days = Array.from({ length: 30 }, (_, i) => `${String(i + 1).padStart(2, '0')}.11`);
+    const wide = (i: number) => 44 + (i / 29) * 1000;
+    const shown = [...placeLabels(days, wide)].sort((a, b) => a - b);
+    expect(shown[0]).toBe(0);
+    expect(shown.at(-1)).toBe(29);
+    expect(shown.length).toBeGreaterThan(8);
+    // Узкий график — меньше подписей, но крайние на месте.
+    const narrow = placeLabels(days, (i) => 44 + (i / 29) * 300);
+    expect(narrow.size).toBeLessThan(shown.length);
+    expect(narrow.has(0) && narrow.has(29)).toBe(true);
+
+    // Длинная последняя подпись («неполный интервал») вытесняет соседей, а не перекрывает их.
+    const labels = [...days.slice(0, 29), '30.11 (неполный интервал)'];
+    const x = (i: number) => 44 + (i / 29) * 664;
+    const idx = [...placeLabels(labels, x)].sort((a, b) => a - b);
+    const lastStart = x(29) - textWidth(labels[29] as string);
+    const prev = idx.at(-2) as number;
+    expect(idx.at(-1)).toBe(29);
+    expect(x(prev) + textWidth(labels[prev] as string) / 2).toBeLessThan(lastStart);
+    expect(placeLabels(['a'], x)).toEqual(new Set([0]));
   });
 });
 

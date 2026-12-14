@@ -104,7 +104,9 @@
     "by_hour": "По часу суток",
     "by_weekday": "По дню недели",
     "heatmap": "День недели × час",
-    "rolling_day_only": "Только при шаге «День»"
+    "rolling_day_only": "Только при шаге «День»",
+    "export_series": "CSV: график",
+    "export_heatmap": "CSV: день недели × час"
   },
   "weekdays": ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
   "users": {

@@ -67,10 +67,11 @@ export default function ActivityPage() {
       <header className="flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-xl font-semibold">{t('nav.activity')}</h1>
         <div className="flex gap-2">
-          <ExportButton report="activity" query={seriesQuery} />
+          <ExportButton report="activity" query={seriesQuery} label={t('activity.export_series')} />
           <ExportButton
             report="activity-distribution"
             query={{ ...period, by: 'heatmap', metric: distMetric }}
+            label={t('activity.export_heatmap')}
           />
         </div>
       </header>

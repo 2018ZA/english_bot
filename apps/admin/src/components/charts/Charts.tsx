@@ -1,5 +1,5 @@
-import { type ReactNode, useState } from 'react';
-import { compact, labelIndexes, niceTicks } from './scale';
+import { type ReactNode, type RefObject, useEffect, useRef, useState } from 'react';
+import { compact, niceTicks, placeLabels, tickFormat } from './scale';
 
 export interface Series {
   key: string;
@@ -9,7 +9,8 @@ export interface Series {
   values: (number | null)[];
 }
 
-const W = 720;
+/** Ширина до первого измерения и в средах без ResizeObserver (тесты). */
+const DEFAULT_W = 720;
 const PAD = { top: 12, right: 12, bottom: 28, left: 44 };
 
 /** Легенда: при двух и более рядах цвет никогда не единственный носитель смысла. */
@@ -38,8 +39,38 @@ export function Legend({ items }: { items: { label: string; color: string; dashe
   );
 }
 
-function Tooltip({ x, width, children }: { x: number; width: number; children: ReactNode }) {
-  const left = Math.min(Math.max(0, (x / W) * 100), 100);
+/**
+ * Ширина контейнера в пикселях: viewBox графика совпадает с ней, поэтому текст осей всегда
+ * 11 px, а не растягивается вместе с SVG на широком экране и не мельчит на узком.
+ */
+function useChartWidth(): [RefObject<HTMLDivElement | null>, number] {
+  const ref = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(DEFAULT_W);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(([entry]) => {
+      const w = Math.round(entry?.contentRect.width ?? 0);
+      if (w > 0) setWidth(w);
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+  return [ref, width];
+}
+
+function Tooltip({
+  x,
+  chartWidth,
+  width,
+  children,
+}: {
+  x: number;
+  chartWidth: number;
+  width: number;
+  children: ReactNode;
+}) {
+  const left = Math.min(Math.max(0, (x / chartWidth) * 100), 100);
   return (
     <div
       role="tooltip"
@@ -56,6 +87,7 @@ function Tooltip({ x, width, children }: { x: number; width: number; children: R
 }
 
 function Axis({ ticks, y, x1 }: { ticks: number[]; y: (v: number) => number; x1: number }) {
+  const label = tickFormat(ticks);
   return (
     <g>
       {ticks.map((t) => (
@@ -75,7 +107,7 @@ function Axis({ ticks, y, x1 }: { ticks: number[]; y: (v: number) => number; x1:
             fontSize="11"
             fill="rgb(var(--muted))"
           >
-            {compact.format(t)}
+            {label(t)}
           </text>
         </g>
       ))}
@@ -84,7 +116,7 @@ function Axis({ ticks, y, x1 }: { ticks: number[]; y: (v: number) => number; x1:
 }
 
 function XLabels({ labels, x, y }: { labels: string[]; x: (i: number) => number; y: number }) {
-  const shown = labelIndexes(labels.length, 7);
+  const shown = placeLabels(labels, x);
   return (
     <g>
       {labels.map((l, i) =>
@@ -125,6 +157,7 @@ export function LineChart({
   testId?: string;
 }) {
   const [hover, setHover] = useState<number | null>(null);
+  const [ref, W] = useChartWidth();
   const all = series.flatMap((s) => s.values.filter((v): v is number => v !== null));
   const ticks = niceTicks(Math.min(0, ...all), Math.max(1, ...all));
   const lo = ticks[0] ?? 0;
@@ -152,7 +185,7 @@ export function LineChart({
   };
 
   return (
-    <div className="relative" data-testid={testId}>
+    <div className="relative" data-testid={testId} ref={ref}>
       <Legend items={series} />
       <svg
         viewBox={`0 0 ${W} ${height}`}
@@ -223,7 +256,7 @@ export function LineChart({
         />
       </svg>
       {hover !== null && (
-        <Tooltip x={x(hover)} width={260}>
+        <Tooltip x={x(hover)} chartWidth={W} width={260}>
           <p className="mb-1 font-semibold">{labels[hover]}</p>
           {series.map((s) => (
             <p key={s.key} className="flex items-center gap-1.5">
@@ -261,6 +294,7 @@ export function BarChart({
   testId?: string;
 }) {
   const [hover, setHover] = useState<number | null>(null);
+  const [ref, W] = useChartWidth();
   const ticks = niceTicks(0, Math.max(1, ...values));
   const hi = ticks.at(-1) ?? 1;
   const innerH = height - PAD.top - PAD.bottom;
@@ -269,7 +303,7 @@ export function BarChart({
   const bar = Math.max(2, slot - 2);
   const y = (v: number) => PAD.top + innerH - (v / hi) * innerH;
   return (
-    <div className="relative" data-testid={testId}>
+    <div className="relative" data-testid={testId} ref={ref}>
       <svg
         viewBox={`0 0 ${W} ${height}`}
         className="h-auto w-full"
@@ -302,7 +336,7 @@ export function BarChart({
         <XLabels labels={labels} x={(i) => PAD.left + slot * i + slot / 2} y={height - 8} />
       </svg>
       {hover !== null && (
-        <Tooltip x={PAD.left + slot * hover + slot / 2} width={200}>
+        <Tooltip x={PAD.left + slot * hover + slot / 2} chartWidth={W} width={200}>
           <p className="font-semibold">{labels[hover]}</p>
           <p>
             <span className="text-muted">{valueLabel}:</span>{' '}
@@ -351,6 +385,7 @@ export function FlowChart({
   testId?: string;
 }) {
   const [hover, setHover] = useState<number | null>(null);
+  const [ref, W] = useChartWidth();
   const ticks = niceTicks(
     Math.min(0, ...points.map((p) => -p.churned), ...points.map((p) => p.net)),
     Math.max(1, ...points.map((p) => p.new + p.returned)),
@@ -374,7 +409,7 @@ export function FlowChart({
     { label: names.net, color: 'var(--series-ink)' },
   ];
   return (
-    <div className="relative" data-testid={testId}>
+    <div className="relative" data-testid={testId} ref={ref}>
       <Legend items={legend} />
       <svg
         viewBox={`0 0 ${W} ${height}`}
@@ -436,7 +471,7 @@ export function FlowChart({
         <XLabels labels={points.map((p) => p.label)} x={cx} y={height - 8} />
       </svg>
       {hover !== null && hovered && (
-        <Tooltip x={cx(hover)} width={240}>
+        <Tooltip x={cx(hover)} chartWidth={W} width={240}>
           <p className="mb-1 font-semibold">{hovered.label}</p>
           {(['new', 'returned', 'churned', 'net'] as const).map((k, idx) => (
             <p key={k} className="flex items-center gap-1.5">
@@ -529,7 +564,7 @@ export function Heatmap({
         ))}
       </svg>
       {hover && (
-        <Tooltip x={((left + hover.c * cell) / width) * W} width={200}>
+        <Tooltip x={left + hover.c * cell} chartWidth={width} width={200}>
           <p className="font-semibold">
             {rowLabels[hover.r]}, {String(hover.c).padStart(2, '0')}:00
           </p>

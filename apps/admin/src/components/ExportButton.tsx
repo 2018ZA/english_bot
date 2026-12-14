@@ -9,9 +9,12 @@ import { Button, toast } from './ui';
 export function ExportButton({
   report,
   query,
+  label,
 }: {
   report: ExportReport;
   query: Record<string, string | number | boolean | undefined>;
+  /** Подпись, если на экране несколько выгрузок: по умолчанию «Экспорт CSV». */
+  label?: string;
 }) {
   const { t } = useTranslation();
   const [busy, setBusy] = useState(false);
@@ -28,7 +31,7 @@ export function ExportButton({
   };
   return (
     <Button onClick={() => void run()} disabled={busy} testId={`export-${report}`}>
-      {busy ? t('common.exporting') : t('common.export')}
+      {busy ? t('common.exporting') : (label ?? t('common.export'))}
     </Button>
   );
 }
