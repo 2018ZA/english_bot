@@ -1,0 +1,20 @@
+{
+  "name": "@english-bot/setup-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Настройка бота в Telegram (INF-06): webhook, кнопка меню, команды",
+  "type": "module",
+  "scripts": {
+    "setup": "node --env-file-if-exists=../../.env --import tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^3.2.4",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

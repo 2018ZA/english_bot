@@ -12,3 +12,5 @@ test-results
 *.tsbuildinfo
 tools/content-pipeline/.cache
 tools/content-pipeline/out
+dump.rdb
+backups/

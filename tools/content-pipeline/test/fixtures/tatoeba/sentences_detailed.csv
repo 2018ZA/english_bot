@@ -1,0 +1,21 @@
+1	eng	I like apples.	alice	2010-01-01	2010-01-01
+2	rus	Я люблю яблоки.	boris	2010-01-01	2010-01-01
+3	eng	She eats an apple every day.	alice	2010-01-01	2010-01-01
+4	rus	Она ест яблоко каждый день.	boris	2010-01-01	2010-01-01
+5	eng	I ate the apple.	\N	2010-01-01	2010-01-01
+6	rus	Я съел яблоко.	boris	2010-01-01	2010-01-01
+7	eng	He reads a good book.	carol	2010-01-01	2010-01-01
+8	rus	Он читает хорошую книгу.	carol	2010-01-01	2010-01-01
+9	eng	She often travels abroad.	carol	2010-01-01	2010-01-01
+10	rus	Она часто ездит за границу.	carol	2010-01-01	2010-01-01
+11	eng	I like this book, it is good, I read it every day and I like it a lot.	carol	2010-01-01	2010-01-01
+12	rus	Длинное.	carol	2010-01-01	2010-01-01
+13	eng	I like apples.	dave	2010-01-01	2010-01-01
+14	rus	Мне нравятся яблоки.	dave	2010-01-01	2010-01-01
+15	eng	It will rain tomorrow, according to Tom.	erin	2010-01-01	2010-01-01
+16	rus	По словам Тома, завтра будет дождь.	erin	2010-01-01	2010-01-01
+17	eng	I don't like apples.\tfrank\t2010-01-01\t2010-01-01
+18	rus	Я не люблю яблоки.	frank	2010-01-01	2010-01-01
+19	deu	Ich mag Äpfel.	greta	2010-01-01	2010-01-01
+20	eng	The apple is bad.	hans	2010-01-01	2010-01-01
+21	rus	Яблоко плохое.	hans	2010-01-01	2010-01-01

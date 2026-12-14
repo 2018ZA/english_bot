@@ -1,0 +1,128 @@
+# CI (INF-01): на каждый pull request и push в main.
+# format → lint → check:env → typecheck → test --coverage → build → openapi:check → bundle size.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, types, tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: english_bot_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U app -d english_bot_test"
+          --health-interval 5s --health-timeout 3s --health-retries 20
+      redis:
+        image: redis:7-alpine
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgres://app:app@localhost:5432/english_bot_test
+      TEST_REDIS_URL: redis://localhost:6379/15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Format
+        run: pnpm format:check
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: .env.example is complete
+        run: pnpm check:env
+
+      # Типы приложений ссылаются на собранные d.ts общих пакетов.
+      - name: Build shared packages
+        run: pnpm build:packages
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      # Пороги покрытия заданы в vitest.config.ts пакетов: ниже порога — шаг красный.
+      - name: Test with coverage
+        run: pnpm test:coverage
+
+      - name: Content is valid
+        run: pnpm content:validate
+
+      - name: Build
+        run: pnpm build
+
+      - name: OpenAPI is up to date
+        run: pnpm openapi:check
+
+      - name: Mini App bundle size
+        run: pnpm --filter @english-bot/miniapp size
+
+      - name: Coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: |
+            apps/*/coverage
+            packages/*/coverage
+            tools/*/coverage
+          if-no-files-found: ignore
+          retention-days: 14
+
+  docker:
+    name: Docker images build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Compose file is valid
+        run: cp .env.example .env && docker compose config --quiet
+      - name: Build api
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: infra/docker/api.Dockerfile
+          push: false
+          cache-from: type=gha,scope=api
+          cache-to: type=gha,mode=max,scope=api
+      - name: Build web
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: infra/docker/web.Dockerfile
+          push: false
+          cache-from: type=gha,scope=web
+          cache-to: type=gha,mode=max,scope=web
+      - name: Build backup
+        uses: docker/build-push-action@v6
+        with:
+          context: infra/backup
+          push: false

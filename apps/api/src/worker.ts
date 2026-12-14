@@ -21,6 +21,7 @@ import {
 } from './infra/queues';
 import { LeaderboardService } from './modules/leaderboard/leaderboard.service';
 import { SettingsService } from './modules/settings/settings.service';
+import { installShutdown } from './infra/shutdown';
 import { JobRunner, schedule } from './worker/jobs';
 import { createTtsProcessor } from './worker/tts';
 
@@ -61,7 +62,6 @@ async function bootstrap(): Promise<void> {
   const app = await NestFactory.createApplicationContext(WorkerModule, {
     logger: ['error', 'warn'],
   });
-  app.enableShutdownHooks();
   const logger = app.get<Logger>(LOGGER).child({ component: 'worker' });
   const pool = app.get<Pool>(DB_POOL);
   const db = app.get<Db>(DB);
@@ -124,15 +124,16 @@ async function bootstrap(): Promise<void> {
   const metricsServer = startMetricsServer(metrics, config.METRICS_PORT);
   logger.info({ tz: currentTz, tts: config.TTS_PROVIDER }, 'worker запущен');
 
-  const shutdown = async () => {
-    logger.info('worker останавливается');
-    metricsServer.close();
-    await Promise.allSettled([jobsWorker.close(), ttsWorker.close()]);
-    await app.close();
-    process.exit(0);
-  };
-  process.once('SIGTERM', () => void shutdown());
-  process.once('SIGINT', () => void shutdown());
+  // Сначала воркеры BullMQ дорабатывают текущие задачи, и только потом закрываются БД и Redis.
+  installShutdown({
+    logger,
+    steps: [
+      { name: 'bullmq', run: () => Promise.all([jobsWorker.close(), ttsWorker.close()]) },
+      { name: 'metrics', run: () => new Promise((resolve) => metricsServer.close(resolve)) },
+      { name: 'app', run: () => app.close() },
+      { name: 'sentry', run: () => Sentry.close(2000) },
+    ],
+  });
 }
 
 if (require.main === module) {

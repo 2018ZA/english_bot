@@ -1,0 +1,10 @@
+{"word":"apple","pos":"noun","lang_code":"en","sounds":[{"ipa":"/ˈæp.əl/","tags":["UK"]},{"ipa":"/ˈæpl̩/","tags":["US"]}],"senses":[{"translations":[{"code":"ru","word":"яблоко"},{"code":"de","word":"Apfel"},{"code":"ru","word":"яблоко"}]}]}
+{"word":"eat","pos":"verb","lang_code":"en","sounds":[{"ipa":"/iːt/"}],"translations":[{"code":"ru","word":"есть"},{"code":"ru","word":"кушать"},{"code":"ru","word":"съесть"},{"code":"ru","word":"поесть"}]}
+{"word":"book","pos":"noun","lang_code":"en","sounds":[{"ipa":"[bʊk]","tags":["Received-Pronunciation"]}],"senses":[{"translations":[{"lang_code":"ru","word":"книга"}]}]}
+{"word":"book","pos":"verb","lang_code":"en","sounds":[{"ipa":"/bʊk/"}],"senses":[{"translations":[{"code":"ru","word":"бронировать"}]}]}
+{"word":"read","pos":"verb","lang_code":"en","sounds":[{"ipa":"/ɹiːd/","tags":["US"]}],"senses":[{"translations":[{"code":"ru","word":"читать"}]}]}
+{"word":"travel","pos":"verb","lang_code":"en","senses":[]}
+{"word":"travel","pos":"verb","lang_code":"en","sounds":[{"ipa":"/ˈtræv.əl/"}],"senses":[{"translations":[{"code":"ru","word":"путешествовать"}]}]}
+not json
+{"word":"apple","pos":"noun","lang_code":"fr","senses":[{"translations":[{"code":"ru","word":"ошибка"}]}]}
+{"word":"weather","pos":"noun","lang_code":"en","sounds":[{"ipa":"/ˈwɛð.ə/","tags":["UK"]}],"senses":[{"translations":[{"code":"ru","word":"погода"}]}]}

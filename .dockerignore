@@ -1,0 +1,18 @@
+# Контекст сборки: только исходники. Зависимости и артефакты собираются внутри образа.
+**/node_modules
+**/dist
+**/coverage
+**/.turbo
+**/*.tsbuildinfo
+**/*.log
+.git
+.github
+.env
+.env.*
+!.env.example
+dump.rdb
+**/dump.rdb
+backups
+tools/content-pipeline/.cache
+tools/content-pipeline/out
+docs

@@ -1,0 +1,26 @@
+{
+  "cefrj": {
+    "name": "CEFR-J Wordlist",
+    "version": "1.5",
+    "url": "https://www.cefr-j.org/download.html",
+    "license": "Free for research and commercial use with attribution (Tono Laboratory, TUFS)",
+    "downloaded_at": null,
+    "files": {}
+  },
+  "kaikki": {
+    "name": "Wiktionary via kaikki.org (wiktextract)",
+    "version": null,
+    "url": "https://kaikki.org/dictionary/English/",
+    "license": "CC BY-SA 4.0",
+    "downloaded_at": null,
+    "files": {}
+  },
+  "tatoeba": {
+    "name": "Tatoeba",
+    "version": null,
+    "url": "https://tatoeba.org/en/downloads",
+    "license": "CC BY 2.0 FR / CC0 1.0",
+    "downloaded_at": null,
+    "files": {}
+  }
+}

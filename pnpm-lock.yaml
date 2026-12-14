@@ -347,6 +347,46 @@ importers:
         specifier: ^3.2.4
         version: 3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16)
 
+  tools/content-pipeline:
+    dependencies:
+      '@english-bot/content-schema':
+        specifier: workspace:*
+        version: link:../../packages/content-schema
+    devDependencies:
+      '@types/node':
+        specifier: ^22.20.8
+        version: 22.20.8
+      '@vitest/coverage-v8':
+        specifier: ^3.2.4
+        version: 3.2.7(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16))
+      tsx:
+        specifier: ^4.20.0
+        version: 4.23.16
+      typescript:
+        specifier: ~5.9.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.4
+        version: 3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16)
+
+  tools/setup-bot:
+    devDependencies:
+      '@types/node':
+        specifier: ^22.20.8
+        version: 22.20.8
+      '@vitest/coverage-v8':
+        specifier: ^3.2.4
+        version: 3.2.7(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16))
+      tsx:
+        specifier: ^4.20.0
+        version: 4.23.16
+      typescript:
+        specifier: ~5.9.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.4
+        version: 3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@1.21.7)(jsdom@27.4.0(@noble/hashes@1.8.2))(terser@5.51.4)(tsx@4.23.16)
+
 packages:
 
   '@acemir/cssom@0.9.33':

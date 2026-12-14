@@ -1,0 +1,77 @@
+# Сервис proxy — единственный публичный вход: HTTPS (Let's Encrypt с автопродлением), HTTP → HTTPS.
+#   /api/*   → api:3000 (REST и webhook Telegram)
+#   /admin/  → админка (SPA)
+#   /        → Mini App (SPA)
+# Порт метрик api и worker (9100) наружу не проксируется (INF-04).
+# Глобальные опции из окружения, например `email ops@example.com` для Let's Encrypt.
+{
+	{$CADDY_GLOBAL_OPTIONS}
+}
+
+# SPA (аргумент — miniapp или admin). Статику публикует сервис web (publish-static.sh):
+# HTML текущей версии — /static/current/<app>, ассеты с хешем в имени — общий пул
+# /static/assets/<app>, где лежат и ассеты прошлых версий. Ассеты кешируются навсегда;
+# отсутствующий ассет — 404 без кеша, а не index.html.
+(spa) {
+	@assets path /assets/*
+	handle @assets {
+		root * /static/assets/{args[0]}
+		@exists file
+		header @exists Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+	handle {
+		root * /static/current/{args[0]}
+		header Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}
+
+# Адрес сайта: домен (HTTPS с автоматическим сертификатом) или `:80` для локальной проверки.
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	# Журнал доступа без IP, порта и заголовков клиента (ТЗ 10.1, INF-02).
+	log {
+		output stdout
+		format filter {
+			wrap json
+			fields {
+				request>remote_ip delete
+				request>remote_port delete
+				request>client_ip delete
+				request>headers delete
+				request>tls delete
+				resp_headers delete
+			}
+		}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	handle /api/* {
+		reverse_proxy api:3000 {
+			# При выкатке без простоя DNS отдаёт старый и новый контейнер: повторяем на живом.
+			lb_try_duration 5s
+			fail_duration 10s
+			health_uri /api/v1/health
+			health_interval 5s
+		}
+	}
+
+	redir /admin /admin/ 308
+	handle_path /admin/* {
+		import spa admin
+	}
+
+	handle {
+		import spa miniapp
+	}
+}

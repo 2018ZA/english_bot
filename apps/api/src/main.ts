@@ -12,6 +12,7 @@ import { APP_CONFIG, type AppConfig, ConfigError, loadConfig } from './config/co
 import { LOGGER, type Logger } from './infra/logger';
 import { Metrics, startMetricsServer } from './infra/metrics';
 import { requestContext } from './infra/request-context';
+import { installShutdown } from './infra/shutdown';
 
 export { startMetricsServer };
 
@@ -83,7 +84,6 @@ export function configureApp(app: NestExpressApplication): void {
   });
   app.setGlobalPrefix(API_PREFIX.slice(1));
   app.useGlobalFilters(filter);
-  app.enableShutdownHooks();
 }
 
 async function bootstrap(): Promise<void> {
@@ -106,9 +106,19 @@ async function bootstrap(): Promise<void> {
     });
   }
   const app = await createApp();
-  startMetricsServer(app.get(Metrics), config.METRICS_PORT);
+  const logger = app.get<Logger>(LOGGER);
+  const metricsServer = startMetricsServer(app.get(Metrics), config.METRICS_PORT);
+  // app.close() перестаёт принимать запросы, дожидается текущих и закрывает БД и Redis.
+  installShutdown({
+    logger,
+    steps: [
+      { name: 'http', run: () => app.close() },
+      { name: 'metrics', run: () => new Promise((resolve) => metricsServer.close(resolve)) },
+      { name: 'sentry', run: () => Sentry.close(2000) },
+    ],
+  });
   await app.listen(config.PORT, '0.0.0.0');
-  app.get<Logger>(LOGGER).info({ port: config.PORT }, 'API запущен');
+  logger.info({ port: config.PORT }, 'API запущен');
 }
 
 if (require.main === module) {
