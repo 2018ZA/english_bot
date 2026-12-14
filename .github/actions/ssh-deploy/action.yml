@@ -1,5 +1,5 @@
 name: SSH deploy
-description: Копирует compose.yaml, deploy.sh и Caddyfile на сервер и запускает выкатку тега.
+description: Копирует compose.yaml, deploy.sh и конфигурацию прокси и мониторинга, запускает выкатку тега.
 inputs:
   host: { required: true, description: Сервер }
   user: { required: true, description: Пользователь SSH }
@@ -29,7 +29,8 @@ runs:
         ENVIRONMENT: ${{ inputs.environment }}
       run: |
         ssh_opts=(-i ~/.ssh/id_deploy -o StrictHostKeyChecking=yes)
-        ssh "${ssh_opts[@]}" "$TARGET" "mkdir -p '$DIR/infra/caddy'"
+        ssh "${ssh_opts[@]}" "$TARGET" "mkdir -p '$DIR/infra'"
         scp "${ssh_opts[@]}" compose.yaml infra/deploy/deploy.sh "$TARGET:$DIR/"
-        scp "${ssh_opts[@]}" infra/caddy/Caddyfile "$TARGET:$DIR/infra/caddy/"
+        # Конфигурация прокси и мониторинга монтируется в контейнеры из каталога окружения.
+        scp -r "${ssh_opts[@]}" infra/caddy infra/monitoring "$TARGET:$DIR/infra/"
         ssh "${ssh_opts[@]}" "$TARGET" "cd '$DIR' && REGISTRY='$REGISTRY' ./deploy.sh '$TAG' '$ENVIRONMENT'"

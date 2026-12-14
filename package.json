@@ -4,7 +4,7 @@
   "description": "Telegram Mini App для изучения английского: слова по темам, времена, модальные глаголы, рейтинг и админ-аналитика",
   "packageManager": "pnpm@10.28.0",
   "engines": {
-    "node": ">=22 <23",
+    "node": ">=22.12 <23",
     "pnpm": ">=10"
   },
   "scripts": {
@@ -27,6 +27,7 @@
     "dev:worker": "pnpm --filter @english-bot/api dev:worker",
     "dev:miniapp": "pnpm --filter @english-bot/miniapp dev",
     "dev:admin": "pnpm --filter @english-bot/admin dev",
+    "dev:link": "node --env-file-if-exists=.env tools/scripts/dev-init-data.mjs",
     "openapi:check": "pnpm --filter @english-bot/api openapi:check"
   },
   "devDependencies": {
