@@ -1,0 +1,2786 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "adjectives",
+      "slug": "adjective-position",
+      "title": "Прилагательные: место в предложении",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Перед существительным {#before}\nПрилагательное стоит **перед** существительным и **не меняется** (нет рода, числа, падежа):\n*a big house, big houses, with big houses.*\n\n## После глаголов-связок {#after}\nПосле *be, look, seem, feel, become, get, sound, taste, smell* — прилагательное, а не наречие:\n*You look tired. This soup tastes good. It's getting cold.*\n\n## Типичные ошибки {#mistakes}\n- ~~a house big~~ → a big house.\n- ~~bigs houses~~ → big houses.\n- ~~It smells well.~~ → It smells good.\n- Национальности — с заглавной: *an Italian restaurant.*",
+      "section_cheatsheet_md": "| Тема | Правило | Пример |\n| --- | --- | --- |\n| Место | перед сущ., после be/look/feel | a nice day; you look nice |\n| Сравнительная | -er / more + than | bigger than, more expensive than |\n| Превосходная | the -est / the most | the biggest, the most expensive |\n| Неправильные | good–better–best, bad–worse–worst, far–further–furthest | |\n| as … as | так же … как | as tall as his father |\n| Наречия | прилагательное + ly | quick → quickly; good → well |\n| Частота | перед глаголом, после be | I often read. He is often late. |\n| Порядок | мнение–размер–возраст–форма–цвет–происхождение–материал | a nice old wooden table |\n| -ed / -ing | -ed чувствую, -ing вызывает | I'm bored. The film is boring. |\n| too / enough | too + прил.; прил. + enough | too hot; old enough |\n| so / such | so + прил.; such a + прил. + сущ. | so nice; such a nice day |",
+      "exercises": [
+        {
+          "key": "adjective-position-01",
+          "type": "choose_form",
+          "prompt": "She bought ___.",
+          "options": [
+            "a red dress",
+            "a dress red",
+            "a reds dress",
+            "red a dress"
+          ],
+          "answers": [
+            "a red dress"
+          ],
+          "explanation": "Прилагательное перед существительным.",
+          "rule_anchor": "before"
+        },
+        {
+          "key": "adjective-position-02",
+          "type": "choose_form",
+          "prompt": "They live in ___ houses.",
+          "options": [
+            "oldes",
+            "the olds",
+            "olds",
+            "old"
+          ],
+          "answers": [
+            "old"
+          ],
+          "explanation": "Прилагательное не меняется во мн. ч.",
+          "rule_anchor": "before"
+        },
+        {
+          "key": "adjective-position-03",
+          "type": "choose_form",
+          "prompt": "You look ___. Did you sleep well?",
+          "options": [
+            "tired",
+            "tiredly",
+            "tiring",
+            "tire"
+          ],
+          "answers": [
+            "tired"
+          ],
+          "explanation": "После look — прилагательное.",
+          "rule_anchor": "after"
+        },
+        {
+          "key": "adjective-position-04",
+          "type": "choose_form",
+          "prompt": "This pizza smells ___!",
+          "options": [
+            "deliciously",
+            "delicious",
+            "in a delicious way",
+            "delicious smell"
+          ],
+          "answers": [
+            "delicious"
+          ],
+          "explanation": "После smell — прилагательное.",
+          "rule_anchor": "after"
+        },
+        {
+          "key": "adjective-position-05",
+          "type": "word_order",
+          "prompt": "У него большая собака.",
+          "options": [
+            "big",
+            "a",
+            "dog",
+            "has",
+            "he"
+          ],
+          "answers": [
+            "he has a big dog"
+          ],
+          "explanation": "Прилагательное перед существительным.",
+          "rule_anchor": "before"
+        },
+        {
+          "key": "adjective-position-06",
+          "type": "word_order",
+          "prompt": "Суп хорош на вкус.",
+          "options": [
+            "good",
+            "the",
+            "tastes",
+            "soup"
+          ],
+          "answers": [
+            "the soup tastes good"
+          ],
+          "explanation": "После taste — прилагательное good.",
+          "rule_anchor": "after"
+        },
+        {
+          "key": "adjective-position-07",
+          "type": "word_order",
+          "prompt": "Становится темно.",
+          "options": [
+            "it's",
+            "dark",
+            "getting"
+          ],
+          "answers": [
+            "it's getting dark"
+          ],
+          "explanation": "Get + прилагательное — «становиться».",
+          "rule_anchor": "after"
+        },
+        {
+          "key": "adjective-position-08",
+          "type": "find_error",
+          "prompt": "We stayed in a hotel cheap.",
+          "options": [
+            "We",
+            "stayed",
+            "in",
+            "a",
+            "hotel",
+            "cheap"
+          ],
+          "answers": [
+            "cheap"
+          ],
+          "explanation": "Прилагательное перед существительным: a cheap hotel.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "adjective-position-09",
+          "type": "find_error",
+          "prompt": "They are very kinds people.",
+          "options": [
+            "They",
+            "are",
+            "very",
+            "kinds",
+            "people"
+          ],
+          "answers": [
+            "kinds"
+          ],
+          "explanation": "Прилагательное без -s: kind people.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "adjective-position-10",
+          "type": "find_error",
+          "prompt": "Your idea sounds greatly.",
+          "options": [
+            "Your",
+            "idea",
+            "sounds",
+            "greatly"
+          ],
+          "answers": [
+            "greatly"
+          ],
+          "explanation": "После sound — прилагательное: sounds great.",
+          "rule_anchor": "after"
+        },
+        {
+          "key": "adjective-position-11",
+          "type": "translate_choice",
+          "prompt": "Это интересные книги.",
+          "options": [
+            "These are interesting books.",
+            "These are interesting book.",
+            "These are books interesting.",
+            "These are interestings books."
+          ],
+          "answers": [
+            "These are interesting books."
+          ],
+          "explanation": "Прилагательное без -s, перед существительным.",
+          "rule_anchor": "before"
+        },
+        {
+          "key": "adjective-position-12",
+          "type": "translate_choice",
+          "prompt": "Ты выглядишь счастливым.",
+          "options": [
+            "You look happiness.",
+            "You look happy.",
+            "You are look happy.",
+            "You look happily."
+          ],
+          "answers": [
+            "You look happy."
+          ],
+          "explanation": "Look + прилагательное.",
+          "rule_anchor": "after"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "adverbs-of-frequency",
+      "title": "Наречия частоты",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Шкала {#scale}\nalways (всегда) → usually (обычно) → often (часто) → sometimes (иногда) → rarely / seldom (редко) → never (никогда)\n\n## Место в предложении {#position}\n- **перед смысловым глаголом**: *I often go to the cinema.*\n- **после to be**: *She is always happy.*\n- **после первого вспомогательного**: *I have never been there. You can always call me.*\n- *sometimes* можно и в начале: *Sometimes I walk to work.*\n\n## Вопрос и выражения {#how-often}\n*How often do you…?* — *every day, once a week, twice a month, three times a year.* Эти выражения — **в конце**.",
+      "exercises": [
+        {
+          "key": "adverbs-of-frequency-01",
+          "type": "choose_form",
+          "prompt": "I ___ coffee in the morning.",
+          "options": [
+            "always drink",
+            "am always drink",
+            "drink always",
+            "always am drinking"
+          ],
+          "answers": [
+            "always drink"
+          ],
+          "explanation": "Перед смысловым глаголом.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-02",
+          "type": "choose_form",
+          "prompt": "He ___ late for work.",
+          "options": [
+            "never is",
+            "is never",
+            "never",
+            "does never"
+          ],
+          "answers": [
+            "is never"
+          ],
+          "explanation": "После to be.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-03",
+          "type": "choose_form",
+          "prompt": "I have ___ to Australia.",
+          "options": [
+            "never was",
+            "never be",
+            "never been",
+            "been never"
+          ],
+          "answers": [
+            "never been"
+          ],
+          "explanation": "После вспомогательного have.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-04",
+          "type": "choose_form",
+          "prompt": "How ___ do you go swimming?",
+          "options": [
+            "many",
+            "often",
+            "much",
+            "long"
+          ],
+          "answers": [
+            "often"
+          ],
+          "explanation": "Частота — how often.",
+          "rule_anchor": "how-often"
+        },
+        {
+          "key": "adverbs-of-frequency-05",
+          "type": "word_order",
+          "prompt": "Я обычно встаю в семь.",
+          "options": [
+            "I",
+            "at",
+            "up",
+            "usually",
+            "get",
+            "seven"
+          ],
+          "answers": [
+            "I usually get up at seven"
+          ],
+          "explanation": "Usually перед глаголом.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-06",
+          "type": "word_order",
+          "prompt": "Она редко смотрит телевизор.",
+          "options": [
+            "watches",
+            "she",
+            "TV",
+            "rarely"
+          ],
+          "answers": [
+            "she rarely watches TV"
+          ],
+          "explanation": "Rarely перед глаголом.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-07",
+          "type": "word_order",
+          "prompt": "Мы ходим в театр два раза в год.",
+          "options": [
+            "year",
+            "theatre",
+            "twice",
+            "the",
+            "a",
+            "to",
+            "go",
+            "we"
+          ],
+          "answers": [
+            "we go to the theatre twice a year"
+          ],
+          "explanation": "Выражение частоты — в конце.",
+          "rule_anchor": "how-often"
+        },
+        {
+          "key": "adverbs-of-frequency-08",
+          "type": "find_error",
+          "prompt": "She goes often to the gym.",
+          "options": [
+            "She",
+            "goes",
+            "often",
+            "to",
+            "the",
+            "gym"
+          ],
+          "answers": [
+            "often"
+          ],
+          "explanation": "Перед смысловым глаголом: often goes.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-09",
+          "type": "find_error",
+          "prompt": "They always are busy.",
+          "options": [
+            "They",
+            "always",
+            "are",
+            "busy"
+          ],
+          "answers": [
+            "always"
+          ],
+          "explanation": "После to be: are always busy.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-10",
+          "type": "find_error",
+          "prompt": "I once a week call my mother.",
+          "options": [
+            "I",
+            "once",
+            "a",
+            "week",
+            "call",
+            "my",
+            "mother"
+          ],
+          "answers": [
+            "once"
+          ],
+          "explanation": "Выражение частоты — в конце: I call my mother once a week.",
+          "rule_anchor": "how-often"
+        },
+        {
+          "key": "adverbs-of-frequency-11",
+          "type": "translate_choice",
+          "prompt": "Он никогда не ест мясо.",
+          "options": [
+            "He doesn't never eat meat.",
+            "He never doesn't eat meat.",
+            "He eats never meat.",
+            "He never eats meat."
+          ],
+          "answers": [
+            "He never eats meat."
+          ],
+          "explanation": "Never + утвердительный глагол.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "adverbs-of-frequency-12",
+          "type": "translate_choice",
+          "prompt": "Ты можешь всегда мне позвонить.",
+          "options": [
+            "You can call always me.",
+            "Always you can call me.",
+            "You can always call me.",
+            "You always can call me."
+          ],
+          "answers": [
+            "You can always call me."
+          ],
+          "explanation": "После модального: can always.",
+          "rule_anchor": "position"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "comparatives",
+      "title": "Сравнительная степень",
+      "level": "A2",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Образование {#forms}\n| Прилагательное | Правило | Пример |\n| --- | --- | --- |\n| 1 слог | + er | cheap → cheaper |\n| 1 слог: согласная–гласная–согласная | удвоение | big → bigger, hot → hotter |\n| на -y | y → ier | easy → easier, happy → happier |\n| 2+ слога | more + | more expensive, more interesting |\n| неправильные | | good → better, bad → worse, far → further / farther |\n\n## than {#than}\n*Moscow is bigger **than** Kazan.* После than — местоимение в объектной форме (разговорно) или с глаголом: *He's taller than me / than I am.*\n\n## Типичные ошибки {#mistakes}\n- ~~more bigger~~ → bigger; ~~gooder~~ → better.\n- ~~bigger that~~ → bigger than.\n- Усиление: *much / far / a lot bigger*, а не ~~very bigger~~.",
+      "exercises": [
+        {
+          "key": "comparatives-01",
+          "type": "choose_form",
+          "prompt": "My brother is ___ than me.",
+          "options": [
+            "taller",
+            "tallest",
+            "more taller",
+            "more tall"
+          ],
+          "answers": [
+            "taller"
+          ],
+          "explanation": "Короткое прилагательное: + er.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "comparatives-02",
+          "type": "choose_form",
+          "prompt": "This exam was ___ than the last one.",
+          "options": [
+            "easiest",
+            "easyer",
+            "easier",
+            "more easy"
+          ],
+          "answers": [
+            "easier"
+          ],
+          "explanation": "-y → ier: easier.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "comparatives-03",
+          "type": "choose_form",
+          "prompt": "Your car is ___ than mine.",
+          "options": [
+            "expensiver",
+            "most expensive",
+            "more expensiver",
+            "more expensive"
+          ],
+          "answers": [
+            "more expensive"
+          ],
+          "explanation": "Длинное прилагательное: more.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "comparatives-04",
+          "type": "choose_form",
+          "prompt": "The weather today is ___ than yesterday.",
+          "options": [
+            "badder",
+            "worst",
+            "more bad",
+            "worse"
+          ],
+          "answers": [
+            "worse"
+          ],
+          "explanation": "Bad → worse.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "comparatives-05",
+          "type": "word_order",
+          "prompt": "Сегодня теплее, чем вчера.",
+          "options": [
+            "today",
+            "warmer",
+            "yesterday",
+            "it",
+            "than",
+            "is"
+          ],
+          "answers": [
+            "it is warmer today than yesterday"
+          ],
+          "explanation": "Warm → warmer + than.",
+          "rule_anchor": "than"
+        },
+        {
+          "key": "comparatives-06",
+          "type": "word_order",
+          "prompt": "Этот фильм гораздо лучше.",
+          "options": [
+            "much",
+            "film",
+            "is",
+            "better",
+            "this"
+          ],
+          "answers": [
+            "this film is much better"
+          ],
+          "explanation": "Усиление: much better.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "comparatives-07",
+          "type": "word_order",
+          "prompt": "Она старше своего мужа.",
+          "options": [
+            "older",
+            "her",
+            "is",
+            "she",
+            "husband",
+            "than"
+          ],
+          "answers": [
+            "she is older than her husband"
+          ],
+          "explanation": "Old → older + than.",
+          "rule_anchor": "than"
+        },
+        {
+          "key": "comparatives-08",
+          "type": "find_error",
+          "prompt": "This bag is more heavier than that one.",
+          "options": [
+            "This",
+            "bag",
+            "is",
+            "more",
+            "heavier",
+            "than",
+            "that",
+            "one"
+          ],
+          "answers": [
+            "more"
+          ],
+          "explanation": "Не используем more вместе с -er: heavier.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "comparatives-09",
+          "type": "find_error",
+          "prompt": "My English is gooder now.",
+          "options": [
+            "My",
+            "English",
+            "is",
+            "gooder",
+            "now"
+          ],
+          "answers": [
+            "gooder"
+          ],
+          "explanation": "Good → better.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "comparatives-10",
+          "type": "find_error",
+          "prompt": "Russia is bigger that France.",
+          "options": [
+            "Russia",
+            "is",
+            "bigger",
+            "that",
+            "France"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Сравнение — than.",
+          "rule_anchor": "than"
+        },
+        {
+          "key": "comparatives-11",
+          "type": "translate_choice",
+          "prompt": "Метро быстрее автобуса.",
+          "options": [
+            "The metro is faster than the bus.",
+            "The metro is fastest than the bus.",
+            "The metro is faster that the bus.",
+            "The metro is more fast than the bus."
+          ],
+          "answers": [
+            "The metro is faster than the bus."
+          ],
+          "explanation": "Fast → faster + than.",
+          "rule_anchor": "than"
+        },
+        {
+          "key": "comparatives-12",
+          "type": "translate_choice",
+          "prompt": "Эта задача намного сложнее.",
+          "options": [
+            "This task is very more difficult.",
+            "This task is much more difficult.",
+            "This task is more much difficult.",
+            "This task is much difficulter."
+          ],
+          "answers": [
+            "This task is much more difficult."
+          ],
+          "explanation": "Усиление: much more difficult.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "superlatives",
+      "title": "Превосходная степень",
+      "level": "A2",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Образование {#forms}\n| Прилагательное | Превосходная |\n| --- | --- |\n| 1 слог | the + est: the cheapest |\n| удвоение | the biggest, the hottest |\n| на -y | the easiest, the happiest |\n| 2+ слога | the most + : the most beautiful |\n| неправильные | the best, the worst, the furthest |\n\n## Употребление {#usage}\nВсегда с *the* (или притяжательным: *my best friend*).\nПосле превосходной: **in** + место / группа, **of** + период / число: *the tallest building **in** the world, the best day **of** my life.*\n*the … I've ever seen*: *It's the best film I've ever seen.*\n\n## Типичные ошибки {#mistakes}\n~~the most biggest~~ → the biggest; ~~the most good~~ → the best; ~~best student of the class~~ → the best student in the class.",
+      "exercises": [
+        {
+          "key": "superlatives-01",
+          "type": "choose_form",
+          "prompt": "Everest is ___ mountain in the world.",
+          "options": [
+            "the most high",
+            "higher",
+            "the highiest",
+            "the highest"
+          ],
+          "answers": [
+            "the highest"
+          ],
+          "explanation": "Короткое прилагательное: the + est.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "superlatives-02",
+          "type": "choose_form",
+          "prompt": "This is ___ film I've ever seen.",
+          "options": [
+            "the boringest",
+            "the most boring",
+            "most boring than",
+            "more boring"
+          ],
+          "answers": [
+            "the most boring"
+          ],
+          "explanation": "Длинное прилагательное: the most.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "superlatives-03",
+          "type": "choose_form",
+          "prompt": "She is the best student ___ our class.",
+          "options": [
+            "from",
+            "in",
+            "of",
+            "at"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Группа/место — in.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "superlatives-04",
+          "type": "choose_form",
+          "prompt": "It was the happiest day ___ my life.",
+          "options": [
+            "from",
+            "in",
+            "of",
+            "at"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Период — of.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "superlatives-05",
+          "type": "word_order",
+          "prompt": "Это самый дешёвый отель в городе.",
+          "options": [
+            "in",
+            "hotel",
+            "cheapest",
+            "is",
+            "town",
+            "the",
+            "this",
+            "the"
+          ],
+          "answers": [
+            "this is the cheapest hotel in the town"
+          ],
+          "explanation": "The cheapest + in.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "superlatives-06",
+          "type": "word_order",
+          "prompt": "Он мой лучший друг.",
+          "options": [
+            "my",
+            "best",
+            "friend",
+            "is",
+            "he"
+          ],
+          "answers": [
+            "he is my best friend"
+          ],
+          "explanation": "С притяжательным the не нужен.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "superlatives-07",
+          "type": "word_order",
+          "prompt": "Это была худшая поездка в моей жизни.",
+          "options": [
+            "was",
+            "life",
+            "it",
+            "worst",
+            "the",
+            "trip",
+            "of",
+            "my"
+          ],
+          "answers": [
+            "it was the worst trip of my life"
+          ],
+          "explanation": "Bad → the worst.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "superlatives-08",
+          "type": "find_error",
+          "prompt": "It's the most biggest city in Europe.",
+          "options": [
+            "It's",
+            "the",
+            "most",
+            "biggest",
+            "city",
+            "in",
+            "Europe"
+          ],
+          "answers": [
+            "most"
+          ],
+          "explanation": "Не используем most вместе с -est: the biggest.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "superlatives-09",
+          "type": "find_error",
+          "prompt": "He is the most good player in the team.",
+          "options": [
+            "He",
+            "is",
+            "the",
+            "most",
+            "good",
+            "player",
+            "in",
+            "the",
+            "team"
+          ],
+          "answers": [
+            "good"
+          ],
+          "explanation": "Good → the best.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "superlatives-10",
+          "type": "find_error",
+          "prompt": "July is the hottest month in the year.",
+          "options": [
+            "July",
+            "is",
+            "the",
+            "hottest",
+            "month",
+            "in",
+            "the",
+            "year"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Период — of: of the year.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "superlatives-11",
+          "type": "translate_choice",
+          "prompt": "Это самое красивое место, которое я видел.",
+          "options": [
+            "It's the more beautiful place I've ever seen.",
+            "It's most beautiful place I ever saw it.",
+            "It's the most beautiful place I've ever seen.",
+            "It's the beautifulest place I've ever seen."
+          ],
+          "answers": [
+            "It's the most beautiful place I've ever seen."
+          ],
+          "explanation": "Длинное прилагательное: the most.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "superlatives-12",
+          "type": "translate_choice",
+          "prompt": "Кто самый старший в вашей семье?",
+          "options": [
+            "Who is the oldest in your family?",
+            "Who is the most old in your family?",
+            "Who is oldest of your family?",
+            "Who is the older in your family?"
+          ],
+          "answers": [
+            "Who is the oldest in your family?"
+          ],
+          "explanation": "Old → the oldest + in.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "as-as",
+      "title": "as … as: так же, как",
+      "level": "A2",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Равенство {#equal}\n**as + прилагательное / наречие + as**: *She is **as tall as** her brother.* (такая же высокая)\n*He runs as fast as me.*\n\n## Неравенство {#not}\n**not as (so) … as** = «не такой … как»: *This book is **not as good as** the film.*\nЧасто вежливее, чем «хуже»: *not as expensive as* вместо *cheaper*.\n\n## С существительным и числами {#much}\n*as much money as, as many people as*: *I haven't got as much time as you.*\n*twice as big as* — вдвое больше; *as soon as possible* — как можно скорее.",
+      "exercises": [
+        {
+          "key": "as-as-01",
+          "type": "choose_form",
+          "prompt": "Tom is as ___ as his father now.",
+          "options": [
+            "tallest",
+            "taller",
+            "more tall",
+            "tall"
+          ],
+          "answers": [
+            "tall"
+          ],
+          "explanation": "В as … as — исходная форма прилагательного.",
+          "rule_anchor": "equal"
+        },
+        {
+          "key": "as-as-02",
+          "type": "choose_form",
+          "prompt": "The second film wasn't ___ good as the first.",
+          "options": [
+            "so much",
+            "than",
+            "more",
+            "as"
+          ],
+          "answers": [
+            "as"
+          ],
+          "explanation": "Not as … as.",
+          "rule_anchor": "not"
+        },
+        {
+          "key": "as-as-03",
+          "type": "choose_form",
+          "prompt": "I don't have as ___ free time as you.",
+          "options": [
+            "lot",
+            "much",
+            "more",
+            "many"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Time — неисчисляемое: as much.",
+          "rule_anchor": "much"
+        },
+        {
+          "key": "as-as-04",
+          "type": "choose_form",
+          "prompt": "Their flat is twice as ___ as ours.",
+          "options": [
+            "bigger",
+            "biggest",
+            "more big",
+            "big"
+          ],
+          "answers": [
+            "big"
+          ],
+          "explanation": "Twice as + исходная форма + as.",
+          "rule_anchor": "much"
+        },
+        {
+          "key": "as-as-05",
+          "type": "word_order",
+          "prompt": "Она такая же умная, как её мать.",
+          "options": [
+            "as",
+            "as",
+            "clever",
+            "is",
+            "mother",
+            "her",
+            "she"
+          ],
+          "answers": [
+            "she is as clever as her mother"
+          ],
+          "explanation": "As + прилагательное + as.",
+          "rule_anchor": "equal"
+        },
+        {
+          "key": "as-as-06",
+          "type": "word_order",
+          "prompt": "Позвони мне как можно скорее.",
+          "options": [
+            "me",
+            "possible",
+            "as",
+            "as",
+            "soon",
+            "call"
+          ],
+          "answers": [
+            "call me as soon as possible"
+          ],
+          "explanation": "As soon as possible.",
+          "rule_anchor": "much"
+        },
+        {
+          "key": "as-as-07",
+          "type": "word_order",
+          "prompt": "Сегодня не так холодно, как вчера.",
+          "options": [
+            "as",
+            "as",
+            "not",
+            "cold",
+            "it's",
+            "yesterday"
+          ],
+          "answers": [
+            "it's not as cold as yesterday"
+          ],
+          "explanation": "Not as … as.",
+          "rule_anchor": "not"
+        },
+        {
+          "key": "as-as-08",
+          "type": "find_error",
+          "prompt": "My phone is as expensive than yours.",
+          "options": [
+            "My",
+            "phone",
+            "is",
+            "as",
+            "expensive",
+            "than",
+            "yours"
+          ],
+          "answers": [
+            "than"
+          ],
+          "explanation": "Пара: as … as.",
+          "rule_anchor": "equal"
+        },
+        {
+          "key": "as-as-09",
+          "type": "find_error",
+          "prompt": "He isn't as older as he looks.",
+          "options": [
+            "He",
+            "isn't",
+            "as",
+            "older",
+            "as",
+            "he",
+            "looks"
+          ],
+          "answers": [
+            "older"
+          ],
+          "explanation": "Исходная форма: as old as.",
+          "rule_anchor": "equal"
+        },
+        {
+          "key": "as-as-10",
+          "type": "find_error",
+          "prompt": "There weren't as much people as last year.",
+          "options": [
+            "There",
+            "weren't",
+            "as",
+            "much",
+            "people",
+            "as",
+            "last",
+            "year"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "People — исчисляемое: as many.",
+          "rule_anchor": "much"
+        },
+        {
+          "key": "as-as-11",
+          "type": "translate_choice",
+          "prompt": "Я бегаю так же быстро, как ты.",
+          "options": [
+            "I run as faster as you.",
+            "I run so fast than you.",
+            "I run as fast as you.",
+            "I run as fast like you."
+          ],
+          "answers": [
+            "I run as fast as you."
+          ],
+          "explanation": "As + наречие + as.",
+          "rule_anchor": "equal"
+        },
+        {
+          "key": "as-as-12",
+          "type": "translate_choice",
+          "prompt": "Этот отель не такой удобный, как предыдущий.",
+          "options": [
+            "This hotel isn't so comfortable like the last one.",
+            "This hotel isn't more comfortable as the last one.",
+            "This hotel isn't as comfortable as the last one.",
+            "This hotel isn't as comfortable than the last one."
+          ],
+          "answers": [
+            "This hotel isn't as comfortable as the last one."
+          ],
+          "explanation": "Not as … as.",
+          "rule_anchor": "not"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "adverbs-of-manner",
+      "title": "Наречия образа действия",
+      "level": "A2",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Образование {#forms}\nПрилагательное + **ly**: *slow → slowly, careful → carefully.*\n| Правило | Пример |\n| --- | --- |\n| -y → -ily | easy → easily, happy → happily |\n| -le → -ly | terrible → terribly, gentle → gently |\n| -ic → -ically | automatic → automatically |\n\n## Исключения {#irregular}\n*good → **well**; fast → fast; hard → hard; early → early; late → late.*\nПрилагательные на -ly (friendly, lovely, lonely) наречий не образуют: *in a friendly way.*\n\n## Прилагательное или наречие {#choice}\nНаречие описывает **глагол**: *She sings beautifully.*\nПрилагательное — **существительное** или стоит после связки: *She has a beautiful voice. She looks beautiful.*\nМесто наречия — после глагола и дополнения: *He speaks English well.* (не ~~speaks well English~~)",
+      "exercises": [
+        {
+          "key": "adverbs-of-manner-01",
+          "type": "choose_form",
+          "prompt": "Please drive ___. The road is wet.",
+          "options": [
+            "care",
+            "carefuly",
+            "careful",
+            "carefully"
+          ],
+          "answers": [
+            "carefully"
+          ],
+          "explanation": "Описываем глагол drive — наречие.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "adverbs-of-manner-02",
+          "type": "choose_form",
+          "prompt": "She speaks English very ___.",
+          "options": [
+            "best",
+            "well",
+            "good",
+            "goodly"
+          ],
+          "answers": [
+            "well"
+          ],
+          "explanation": "Good → well.",
+          "rule_anchor": "irregular"
+        },
+        {
+          "key": "adverbs-of-manner-03",
+          "type": "choose_form",
+          "prompt": "He works very ___.",
+          "options": [
+            "harder hard",
+            "hardly",
+            "hardy",
+            "hard"
+          ],
+          "answers": [
+            "hard"
+          ],
+          "explanation": "Hard → hard (hardly — «едва»).",
+          "rule_anchor": "irregular"
+        },
+        {
+          "key": "adverbs-of-manner-04",
+          "type": "choose_form",
+          "prompt": "The children were playing ___.",
+          "options": [
+            "happyly",
+            "happiness",
+            "happy",
+            "happily"
+          ],
+          "answers": [
+            "happily"
+          ],
+          "explanation": "-y → -ily.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "adverbs-of-manner-05",
+          "type": "word_order",
+          "prompt": "Он тихо закрыл дверь.",
+          "options": [
+            "the",
+            "door",
+            "he",
+            "closed",
+            "quietly"
+          ],
+          "answers": [
+            "he closed the door quietly"
+          ],
+          "explanation": "Наречие после дополнения.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "adverbs-of-manner-06",
+          "type": "word_order",
+          "prompt": "Ты хорошо поёшь.",
+          "options": [
+            "sing",
+            "you",
+            "well"
+          ],
+          "answers": [
+            "you sing well"
+          ],
+          "explanation": "Good → well.",
+          "rule_anchor": "irregular"
+        },
+        {
+          "key": "adverbs-of-manner-07",
+          "type": "word_order",
+          "prompt": "Она легко сдала экзамен.",
+          "options": [
+            "easily",
+            "the",
+            "exam",
+            "passed",
+            "she"
+          ],
+          "answers": [
+            "she passed the exam easily"
+          ],
+          "explanation": "Easy → easily.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "adverbs-of-manner-08",
+          "type": "find_error",
+          "prompt": "She sings very good.",
+          "options": [
+            "She",
+            "sings",
+            "very",
+            "good"
+          ],
+          "answers": [
+            "good"
+          ],
+          "explanation": "Описываем глагол sing: She sings very well.",
+          "rule_anchor": "irregular"
+        },
+        {
+          "key": "adverbs-of-manner-09",
+          "type": "find_error",
+          "prompt": "You did the test very bad.",
+          "options": [
+            "You",
+            "did",
+            "the",
+            "test",
+            "very",
+            "bad"
+          ],
+          "answers": [
+            "bad"
+          ],
+          "explanation": "Описываем глагол: badly.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "adverbs-of-manner-10",
+          "type": "find_error",
+          "prompt": "She speaks fluently English.",
+          "options": [
+            "She",
+            "speaks",
+            "fluently",
+            "English"
+          ],
+          "answers": [
+            "fluently"
+          ],
+          "explanation": "Наречие после дополнения: speaks English fluently.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "adverbs-of-manner-11",
+          "type": "translate_choice",
+          "prompt": "Он медленно ехал домой.",
+          "options": [
+            "He drove slow home.",
+            "He drove home slowlily.",
+            "He slowly drove home slowly.",
+            "He drove home slowly."
+          ],
+          "answers": [
+            "He drove home slowly."
+          ],
+          "explanation": "Slow → slowly.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "adverbs-of-manner-12",
+          "type": "translate_choice",
+          "prompt": "Она говорила со мной дружелюбно.",
+          "options": [
+            "She spoke to me friendlily.",
+            "She spoke to me in a friendly way.",
+            "She spoke to me friendly way.",
+            "She spoke to me friendily."
+          ],
+          "answers": [
+            "She spoke to me in a friendly way."
+          ],
+          "explanation": "Friendly — прилагательное: in a friendly way.",
+          "rule_anchor": "irregular"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "too-enough",
+      "title": "too и enough",
+      "level": "A2",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## too {#too}\n**too + прилагательное / наречие** — «слишком» (больше, чем нужно, — проблема):\n*This coffee is too hot to drink.* *too much + неисчисляемое, too many + мн. ч.*\n\n## enough {#enough}\n- **прилагательное / наречие + enough**: *He isn't old enough to drive.*\n- **enough + существительное**: *We have enough money.*\n\n## С инфинитивом и for {#infinitive}\n*too … to do / … enough to do*: *It's too cold to swim.* *She's tall enough to reach.*\n*for + кто*: *This book is too difficult **for me** to read.*\n\n## Не путайте с very {#very}\n*very* — «очень», без оценки проблемы: *It's very hot, but I like it.* *too hot* — уже плохо.",
+      "exercises": [
+        {
+          "key": "too-enough-01",
+          "type": "choose_form",
+          "prompt": "I can't drink this tea. It's ___ hot.",
+          "options": [
+            "so much",
+            "very",
+            "enough",
+            "too"
+          ],
+          "answers": [
+            "too"
+          ],
+          "explanation": "Слишком — проблема: too.",
+          "rule_anchor": "too"
+        },
+        {
+          "key": "too-enough-02",
+          "type": "choose_form",
+          "prompt": "He isn't ___ to watch this film.",
+          "options": [
+            "old too",
+            "too old",
+            "old enough",
+            "enough old"
+          ],
+          "answers": [
+            "old enough"
+          ],
+          "explanation": "Прилагательное + enough.",
+          "rule_anchor": "enough"
+        },
+        {
+          "key": "too-enough-03",
+          "type": "choose_form",
+          "prompt": "We haven't got ___ for a taxi.",
+          "options": [
+            "enough money",
+            "too much money",
+            "too money",
+            "money enough"
+          ],
+          "answers": [
+            "enough money"
+          ],
+          "explanation": "Enough + существительное.",
+          "rule_anchor": "enough"
+        },
+        {
+          "key": "too-enough-04",
+          "type": "choose_form",
+          "prompt": "There were ___ people in the room, so I left.",
+          "options": [
+            "too many",
+            "very",
+            "too much",
+            "enough"
+          ],
+          "answers": [
+            "too many"
+          ],
+          "explanation": "Слишком много + мн. ч.: too many.",
+          "rule_anchor": "too"
+        },
+        {
+          "key": "too-enough-05",
+          "type": "word_order",
+          "prompt": "Здесь слишком шумно для работы.",
+          "options": [
+            "too",
+            "work",
+            "here",
+            "to",
+            "noisy",
+            "it's"
+          ],
+          "answers": [
+            "it's too noisy to work here"
+          ],
+          "explanation": "Too + прилагательное + to.",
+          "rule_anchor": "infinitive"
+        },
+        {
+          "key": "too-enough-06",
+          "type": "word_order",
+          "prompt": "У нас достаточно времени.",
+          "options": [
+            "time",
+            "have",
+            "we",
+            "enough"
+          ],
+          "answers": [
+            "we have enough time"
+          ],
+          "explanation": "Enough + существительное.",
+          "rule_anchor": "enough"
+        },
+        {
+          "key": "too-enough-07",
+          "type": "word_order",
+          "prompt": "Ты говоришь недостаточно громко.",
+          "options": [
+            "loudly",
+            "don't",
+            "you",
+            "enough",
+            "speak"
+          ],
+          "answers": [
+            "you don't speak loudly enough"
+          ],
+          "explanation": "Наречие + enough.",
+          "rule_anchor": "enough"
+        },
+        {
+          "key": "too-enough-08",
+          "type": "find_error",
+          "prompt": "This box is enough big for the books.",
+          "options": [
+            "This",
+            "box",
+            "is",
+            "enough",
+            "big",
+            "for",
+            "the",
+            "books"
+          ],
+          "answers": [
+            "enough"
+          ],
+          "explanation": "Прилагательное перед enough: big enough.",
+          "rule_anchor": "enough"
+        },
+        {
+          "key": "too-enough-09",
+          "type": "find_error",
+          "prompt": "It's too much expensive for me.",
+          "options": [
+            "It's",
+            "too",
+            "much",
+            "expensive",
+            "for",
+            "me"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Too + прилагательное: too expensive.",
+          "rule_anchor": "too"
+        },
+        {
+          "key": "too-enough-10",
+          "type": "find_error",
+          "prompt": "The water is very cold to swim in.",
+          "options": [
+            "The",
+            "water",
+            "is",
+            "very",
+            "cold",
+            "to",
+            "swim",
+            "in"
+          ],
+          "answers": [
+            "very"
+          ],
+          "explanation": "Слишком (нельзя плавать) — too: too cold to swim in.",
+          "rule_anchor": "very"
+        },
+        {
+          "key": "too-enough-11",
+          "type": "translate_choice",
+          "prompt": "Эта задача слишком сложная для меня.",
+          "options": [
+            "This task is too difficult for me.",
+            "This task is very difficult for me to.",
+            "This task is difficult enough for me.",
+            "This task is too much difficult for me."
+          ],
+          "answers": [
+            "This task is too difficult for me."
+          ],
+          "explanation": "Too + прилагательное + for me.",
+          "rule_anchor": "infinitive"
+        },
+        {
+          "key": "too-enough-12",
+          "type": "translate_choice",
+          "prompt": "Он достаточно взрослый, чтобы жить один.",
+          "options": [
+            "He is old enough for live alone.",
+            "He is too old to live alone.",
+            "He is old enough to live alone.",
+            "He is enough old to live alone."
+          ],
+          "answers": [
+            "He is old enough to live alone."
+          ],
+          "explanation": "Прилагательное + enough + to.",
+          "rule_anchor": "infinitive"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "adjective-order",
+      "title": "Порядок прилагательных",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Схема {#order}\n**мнение → размер → возраст → форма → цвет → происхождение → материал → назначение + существительное**\n*a lovely big old round brown Italian wooden dining table*\nНа практике редко больше двух-трёх: *a beautiful old house, a small black leather bag.*\n\n## Запятые и and {#commas}\nПеред существительным прилагательные пишутся без запятых (разные типы).\nДва прилагательных одного типа (часто мнение) — через запятую или and: *a long, boring speech.*\nПосле глагола-связки — and: *The room was small and dark.*\n\n## Памятка {#tip}\nБлиже к существительному — то, что ближе к его сути: материал и назначение почти «часть» предмета (*a leather jacket, a sports car*).",
+      "exercises": [
+        {
+          "key": "adjective-order-01",
+          "type": "choose_form",
+          "prompt": "She was wearing ___.",
+          "options": [
+            "a beautiful long red dress",
+            "a beautiful red long dress",
+            "a long beautiful red dress",
+            "a red long beautiful dress"
+          ],
+          "answers": [
+            "a beautiful long red dress"
+          ],
+          "explanation": "Мнение → размер → цвет.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-02",
+          "type": "choose_form",
+          "prompt": "They live in ___.",
+          "options": [
+            "an old big house",
+            "a big old house",
+            "a big house old",
+            "a house big old"
+          ],
+          "answers": [
+            "a big old house"
+          ],
+          "explanation": "Размер → возраст.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-03",
+          "type": "choose_form",
+          "prompt": "He bought ___.",
+          "options": [
+            "a jacket black leather",
+            "a leather black jacket",
+            "a black leather jacket",
+            "a black jacket leather"
+          ],
+          "answers": [
+            "a black leather jacket"
+          ],
+          "explanation": "Цвет → материал.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-04",
+          "type": "choose_form",
+          "prompt": "The hotel room was ___.",
+          "options": [
+            "small dirty",
+            "small and dirty",
+            "small, and dirty",
+            "dirty small and"
+          ],
+          "answers": [
+            "small and dirty"
+          ],
+          "explanation": "После связки — and.",
+          "rule_anchor": "commas"
+        },
+        {
+          "key": "adjective-order-05",
+          "type": "word_order",
+          "prompt": "У неё маленькая белая собака.",
+          "options": [
+            "small",
+            "white",
+            "a",
+            "she",
+            "dog",
+            "has"
+          ],
+          "answers": [
+            "she has a small white dog"
+          ],
+          "explanation": "Размер → цвет.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-06",
+          "type": "word_order",
+          "prompt": "Это хороший итальянский ресторан.",
+          "options": [
+            "a",
+            "Italian",
+            "nice",
+            "it's",
+            "restaurant"
+          ],
+          "answers": [
+            "it's a nice Italian restaurant"
+          ],
+          "explanation": "Мнение → происхождение.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-07",
+          "type": "word_order",
+          "prompt": "Я купил новые кожаные ботинки.",
+          "options": [
+            "leather",
+            "boots",
+            "I",
+            "new",
+            "bought"
+          ],
+          "answers": [
+            "I bought new leather boots"
+          ],
+          "explanation": "Возраст → материал.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-08",
+          "type": "find_error",
+          "prompt": "We stayed in a wooden lovely cottage.",
+          "options": [
+            "We",
+            "stayed",
+            "in",
+            "a",
+            "wooden",
+            "lovely",
+            "cottage"
+          ],
+          "answers": [
+            "wooden"
+          ],
+          "explanation": "Мнение раньше материала: a lovely wooden cottage.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-09",
+          "type": "find_error",
+          "prompt": "She has long beautiful hair.",
+          "options": [
+            "She",
+            "has",
+            "long",
+            "beautiful",
+            "hair"
+          ],
+          "answers": [
+            "long"
+          ],
+          "explanation": "Мнение раньше размера: beautiful long hair.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-10",
+          "type": "find_error",
+          "prompt": "I found a plastic old box in the garage.",
+          "options": [
+            "I",
+            "found",
+            "a",
+            "plastic",
+            "old",
+            "box",
+            "in",
+            "the",
+            "garage"
+          ],
+          "answers": [
+            "plastic"
+          ],
+          "explanation": "Возраст раньше материала: an old plastic box.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adjective-order-11",
+          "type": "translate_choice",
+          "prompt": "Это был длинный скучный фильм.",
+          "options": [
+            "It was a long, boring film.",
+            "It was a film long boring.",
+            "It was long a boring film.",
+            "It was a boring and long film boring."
+          ],
+          "answers": [
+            "It was a long, boring film."
+          ],
+          "explanation": "Два прилагательных: a long, boring film.",
+          "rule_anchor": "commas"
+        },
+        {
+          "key": "adjective-order-12",
+          "type": "translate_choice",
+          "prompt": "Он ездит на маленькой красной японской машине.",
+          "options": [
+            "He drives a red small Japanese car.",
+            "He drives a small Japanese red car.",
+            "He drives a Japanese red small car.",
+            "He drives a small red Japanese car."
+          ],
+          "answers": [
+            "He drives a small red Japanese car."
+          ],
+          "explanation": "Размер → цвет → происхождение.",
+          "rule_anchor": "order"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "ed-ing-adjectives",
+      "title": "-ed и -ing прилагательные",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| -ed | -ing |\n| --- | --- |\n| что **я чувствую** | что **вызывает** чувство |\n| *I'm bored.* — Мне скучно. | *The lesson is boring.* — Урок скучный. |\n| *She was surprised.* | *The news was surprising.* |\n\n## Частые пары {#pairs}\ninterested / interesting, tired / tiring, excited / exciting, confused / confusing, embarrassed / embarrassing, frightened / frightening, disappointed / disappointing, annoyed / annoying, relaxed / relaxing.\n\n## Ловушка {#trap}\n*I'm boring* — «я зануда» (я вызываю скуку), а не «мне скучно». Про чувства людей — почти всегда -ed.",
+      "exercises": [
+        {
+          "key": "ed-ing-adjectives-01",
+          "type": "choose_form",
+          "prompt": "I'm ___ in history.",
+          "options": [
+            "interesting",
+            "interest",
+            "interested",
+            "interestingly"
+          ],
+          "answers": [
+            "interested"
+          ],
+          "explanation": "Что я чувствую — -ed.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-02",
+          "type": "choose_form",
+          "prompt": "The journey was very ___.",
+          "options": [
+            "tiring",
+            "tired",
+            "tiringly",
+            "tire"
+          ],
+          "answers": [
+            "tiring"
+          ],
+          "explanation": "Поездка вызывает усталость: -ing.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-03",
+          "type": "choose_form",
+          "prompt": "We were ___ when we heard the news.",
+          "options": [
+            "shock",
+            "shocking",
+            "shockingly",
+            "shocked"
+          ],
+          "answers": [
+            "shocked"
+          ],
+          "explanation": "Чувство людей: -ed.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-04",
+          "type": "choose_form",
+          "prompt": "The instructions were really ___. I didn't understand anything.",
+          "options": [
+            "confusing",
+            "confused",
+            "confuse",
+            "confusion"
+          ],
+          "answers": [
+            "confusing"
+          ],
+          "explanation": "Инструкции вызывают путаницу: -ing.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "ed-ing-adjectives-05",
+          "type": "word_order",
+          "prompt": "Мне скучно.",
+          "options": [
+            "I",
+            "bored",
+            "am"
+          ],
+          "answers": [
+            "I am bored"
+          ],
+          "explanation": "Чувство — -ed.",
+          "rule_anchor": "trap"
+        },
+        {
+          "key": "ed-ing-adjectives-06",
+          "type": "word_order",
+          "prompt": "Это захватывающая игра.",
+          "options": [
+            "exciting",
+            "an",
+            "game",
+            "it",
+            "is"
+          ],
+          "answers": [
+            "it is an exciting game"
+          ],
+          "explanation": "Игра вызывает волнение: -ing.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "ed-ing-adjectives-07",
+          "type": "word_order",
+          "prompt": "Он был разочарован результатом.",
+          "options": [
+            "he",
+            "result",
+            "disappointed",
+            "with",
+            "the",
+            "was"
+          ],
+          "answers": [
+            "he was disappointed with the result"
+          ],
+          "explanation": "Чувство — -ed.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "ed-ing-adjectives-08",
+          "type": "find_error",
+          "prompt": "I was very boring at the party, so I left early.",
+          "options": [
+            "I",
+            "was",
+            "very",
+            "boring",
+            "at",
+            "the",
+            "party",
+            "so",
+            "I",
+            "left",
+            "early"
+          ],
+          "answers": [
+            "boring"
+          ],
+          "explanation": "Чувство: I was bored.",
+          "rule_anchor": "trap"
+        },
+        {
+          "key": "ed-ing-adjectives-09",
+          "type": "find_error",
+          "prompt": "The film was really frightened.",
+          "options": [
+            "The",
+            "film",
+            "was",
+            "really",
+            "frightened"
+          ],
+          "answers": [
+            "frightened"
+          ],
+          "explanation": "Фильм пугает: frightening.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-10",
+          "type": "find_error",
+          "prompt": "Are you interesting in football?",
+          "options": [
+            "Are",
+            "you",
+            "interesting",
+            "in",
+            "football"
+          ],
+          "answers": [
+            "interesting"
+          ],
+          "explanation": "Чувство: interested in.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-11",
+          "type": "translate_choice",
+          "prompt": "Мне было так неловко!",
+          "options": [
+            "I was so embarrassing!",
+            "I was so embarrass!",
+            "I so embarrassed!",
+            "I was so embarrassed!"
+          ],
+          "answers": [
+            "I was so embarrassed!"
+          ],
+          "explanation": "Чувство — -ed.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "ed-ing-adjectives-12",
+          "type": "translate_choice",
+          "prompt": "Отпуск был очень расслабляющим.",
+          "options": [
+            "The holiday very relaxing.",
+            "The holiday was very relaxing.",
+            "The holiday was very relaxed.",
+            "The holiday was very relax."
+          ],
+          "answers": [
+            "The holiday was very relaxing."
+          ],
+          "explanation": "Отпуск вызывает расслабление: -ing.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "so-such",
+      "title": "so и such",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| so | such |\n| --- | --- |\n| so + прилагательное / наречие | such (a/an) + (прилагательное) + существительное |\n| *It's so cold.* | *It's such a cold day.* |\n| *She speaks so fast.* | *They are such nice people.* |\n| so much / so many + сущ. | such a lot of + сущ. |\n\n## Результат: so … that {#that}\n*It was **so** hot **that** we stayed inside.* *It was **such** a good film **that** I watched it twice.*\n*that* в разговоре часто опускают.\n\n## Типичные ошибки {#mistakes}\n- ~~so a nice day~~ → such a nice day.\n- ~~such beautiful~~ (без существительного) → so beautiful.\n- С неисчисляемыми и мн. ч. — без a: *such good weather, such clever students.*",
+      "exercises": [
+        {
+          "key": "so-such-01",
+          "type": "choose_form",
+          "prompt": "The film was ___ boring that I fell asleep.",
+          "options": [
+            "such",
+            "very",
+            "such a",
+            "so"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "Прилагательное без существительного: so.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "so-such-02",
+          "type": "choose_form",
+          "prompt": "It was ___ lovely day that we went to the beach.",
+          "options": [
+            "such a",
+            "so",
+            "such",
+            "so a"
+          ],
+          "answers": [
+            "such a"
+          ],
+          "explanation": "Such a + прилагательное + сущ. в ед. ч.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "so-such-03",
+          "type": "choose_form",
+          "prompt": "They are ___ friendly people.",
+          "options": [
+            "such",
+            "so much",
+            "so",
+            "such a"
+          ],
+          "answers": [
+            "such"
+          ],
+          "explanation": "Мн. ч. — such без a.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "so-such-04",
+          "type": "choose_form",
+          "prompt": "I've never seen ___ many people in one place.",
+          "options": [
+            "such a",
+            "very",
+            "such",
+            "so"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "So many + мн. ч.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "so-such-05",
+          "type": "word_order",
+          "prompt": "Она так быстро говорит.",
+          "options": [
+            "fast",
+            "speaks",
+            "so",
+            "she"
+          ],
+          "answers": [
+            "she speaks so fast"
+          ],
+          "explanation": "So + наречие.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "so-such-06",
+          "type": "word_order",
+          "prompt": "Это такой интересный город.",
+          "options": [
+            "interesting",
+            "it's",
+            "such",
+            "an",
+            "city"
+          ],
+          "answers": [
+            "it's such an interesting city"
+          ],
+          "explanation": "Such an + прилагательное + сущ.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "so-such-07",
+          "type": "word_order",
+          "prompt": "Было так холодно, что мы остались дома.",
+          "options": [
+            "that",
+            "we",
+            "so",
+            "it",
+            "cold",
+            "stayed",
+            "was",
+            "home",
+            "at"
+          ],
+          "answers": [
+            "it was so cold that we stayed at home"
+          ],
+          "explanation": "So … that.",
+          "rule_anchor": "that"
+        },
+        {
+          "key": "so-such-08",
+          "type": "find_error",
+          "prompt": "It was so a good party!",
+          "options": [
+            "It",
+            "was",
+            "so",
+            "a",
+            "good",
+            "party"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "Перед a + сущ.: such a good party.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "so-such-09",
+          "type": "find_error",
+          "prompt": "We had such good time in Spain.",
+          "options": [
+            "We",
+            "had",
+            "such",
+            "good",
+            "time",
+            "in",
+            "Spain"
+          ],
+          "answers": [
+            "such"
+          ],
+          "explanation": "Нужен артикль: such a good time.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "so-such-10",
+          "type": "find_error",
+          "prompt": "Your garden is such beautiful!",
+          "options": [
+            "Your",
+            "garden",
+            "is",
+            "such",
+            "beautiful"
+          ],
+          "answers": [
+            "such"
+          ],
+          "explanation": "Без существительного: so beautiful.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "so-such-11",
+          "type": "translate_choice",
+          "prompt": "Какая плохая погода!",
+          "options": [
+            "The weather is so bad!",
+            "It's so a bad weather!",
+            "It's such a bad weather!",
+            "The weather is such bad!"
+          ],
+          "answers": [
+            "The weather is so bad!"
+          ],
+          "explanation": "Weather — неисчисляемое; без сущ. после прилагательного — so.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "so-such-12",
+          "type": "translate_choice",
+          "prompt": "У меня так много работы.",
+          "options": [
+            "I have so many work.",
+            "I have such much work.",
+            "I have so much work.",
+            "I have such a much work."
+          ],
+          "answers": [
+            "I have so much work."
+          ],
+          "explanation": "Work — неисчисляемое: so much.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "adverbs-of-degree",
+      "title": "very, quite, rather, fairly",
+      "level": "B1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Шкала {#scale}\n| Слово | Значение | Пример |\n| --- | --- | --- |\n| extremely, really, very | очень | very good |\n| rather, pretty (разг.) | довольно (заметно) | rather cold |\n| quite | вполне, довольно | quite good |\n| fairly | более-менее | fairly easy |\n| a bit, a little | немного (часто о плохом) | a bit tired |\n\n## Предельные прилагательные {#extreme}\nС *amazing, terrible, exhausted, freezing, delicious* не используем *very*: ~~very amazing~~.\nИспользуем *absolutely, really, completely*: *absolutely delicious*.\n\n## Порядок с артиклем {#order}\n*quite a good film, rather a long time* (quite/rather перед a), но *a very good film, a fairly good film*.",
+      "exercises": [
+        {
+          "key": "adverbs-of-degree-01",
+          "type": "choose_form",
+          "prompt": "The food was absolutely ___.",
+          "options": [
+            "tasty little",
+            "delicious",
+            "good",
+            "nice"
+          ],
+          "answers": [
+            "delicious"
+          ],
+          "explanation": "С absolutely — предельное прилагательное.",
+          "rule_anchor": "extreme"
+        },
+        {
+          "key": "adverbs-of-degree-02",
+          "type": "choose_form",
+          "prompt": "I was ___ exhausted after the marathon.",
+          "options": [
+            "very",
+            "fairly",
+            "absolutely",
+            "a bit"
+          ],
+          "answers": [
+            "absolutely"
+          ],
+          "explanation": "С exhausted — absolutely / really.",
+          "rule_anchor": "extreme"
+        },
+        {
+          "key": "adverbs-of-degree-03",
+          "type": "choose_form",
+          "prompt": "It was ___ good film.",
+          "options": [
+            "quite",
+            "a quite",
+            "quite a",
+            "a very a"
+          ],
+          "answers": [
+            "quite a"
+          ],
+          "explanation": "Quite стоит перед a: quite a good film.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adverbs-of-degree-04",
+          "type": "choose_form",
+          "prompt": "I'm ___ tired. I'll go to bed early.",
+          "options": [
+            "a little bit of",
+            "a bit",
+            "bit",
+            "a bit of"
+          ],
+          "answers": [
+            "a bit"
+          ],
+          "explanation": "A bit + прилагательное.",
+          "rule_anchor": "scale"
+        },
+        {
+          "key": "adverbs-of-degree-05",
+          "type": "word_order",
+          "prompt": "Сегодня довольно холодно.",
+          "options": [
+            "rather",
+            "today",
+            "cold",
+            "it's"
+          ],
+          "answers": [
+            "it's rather cold today"
+          ],
+          "explanation": "Rather — довольно (заметно).",
+          "rule_anchor": "scale"
+        },
+        {
+          "key": "adverbs-of-degree-06",
+          "type": "word_order",
+          "prompt": "Это было совершенно потрясающе.",
+          "options": [
+            "amazing",
+            "was",
+            "it",
+            "absolutely"
+          ],
+          "answers": [
+            "it was absolutely amazing"
+          ],
+          "explanation": "Amazing — с absolutely.",
+          "rule_anchor": "extreme"
+        },
+        {
+          "key": "adverbs-of-degree-07",
+          "type": "word_order",
+          "prompt": "Это довольно простой вопрос.",
+          "options": [
+            "it's",
+            "easy",
+            "question",
+            "fairly",
+            "a"
+          ],
+          "answers": [
+            "it's a fairly easy question"
+          ],
+          "explanation": "A fairly + прилагательное + сущ.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adverbs-of-degree-08",
+          "type": "find_error",
+          "prompt": "The concert was very fantastic.",
+          "options": [
+            "The",
+            "concert",
+            "was",
+            "very",
+            "fantastic"
+          ],
+          "answers": [
+            "very"
+          ],
+          "explanation": "С fantastic — absolutely / really.",
+          "rule_anchor": "extreme"
+        },
+        {
+          "key": "adverbs-of-degree-09",
+          "type": "find_error",
+          "prompt": "It took a quite long time.",
+          "options": [
+            "It",
+            "took",
+            "a",
+            "quite",
+            "long",
+            "time"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Quite перед a: quite a long time.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "adverbs-of-degree-10",
+          "type": "find_error",
+          "prompt": "I'm a bit of tired today.",
+          "options": [
+            "I'm",
+            "a",
+            "bit",
+            "of",
+            "tired",
+            "today"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "A bit + прилагательное без of: a bit tired.",
+          "rule_anchor": "scale"
+        },
+        {
+          "key": "adverbs-of-degree-11",
+          "type": "translate_choice",
+          "prompt": "Я очень замёрз!",
+          "options": [
+            "I'm a bit of freezing!",
+            "I'm fairly freezing!",
+            "I'm absolutely freezing!",
+            "I'm very freezing!"
+          ],
+          "answers": [
+            "I'm absolutely freezing!"
+          ],
+          "explanation": "Freezing — предельное: absolutely.",
+          "rule_anchor": "extreme"
+        },
+        {
+          "key": "adverbs-of-degree-12",
+          "type": "translate_choice",
+          "prompt": "Это была довольно длинная поездка.",
+          "options": [
+            "It was quite a long trip.",
+            "It was quite long a trip.",
+            "It was a quite a long trip.",
+            "It was a quite long trip."
+          ],
+          "answers": [
+            "It was quite a long trip."
+          ],
+          "explanation": "Quite a + прилагательное + сущ.",
+          "rule_anchor": "order"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "comparative-structures",
+      "title": "Сложные сравнения",
+      "level": "B2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Чем …, тем … {#the-the}\n**the + сравнительная …, the + сравнительная …**:\n*The more you practise, the better you get.* *The sooner, the better.*\n\n## Всё больше и больше {#and}\n**сравнительная + and + сравнительная**: *It's getting colder and colder.* *more and more expensive.*\n\n## Степень разницы {#degree}\n| Большая разница | Маленькая разница |\n| --- | --- |\n| much / far / a lot + сравн. | slightly / a bit / a little + сравн. |\n| *far better* | *slightly cheaper* |\n*by far the best* — безусловно лучший.",
+      "exercises": [
+        {
+          "key": "comparative-structures-01",
+          "type": "choose_form",
+          "prompt": "The more you read, ___ your vocabulary becomes.",
+          "options": [
+            "more richer",
+            "the richer",
+            "richer",
+            "the more rich"
+          ],
+          "answers": [
+            "the richer"
+          ],
+          "explanation": "The + сравнительная, the + сравнительная.",
+          "rule_anchor": "the-the"
+        },
+        {
+          "key": "comparative-structures-02",
+          "type": "choose_form",
+          "prompt": "Prices are getting ___.",
+          "options": [
+            "high and higher",
+            "higher and higher",
+            "more high and high",
+            "the higher and higher"
+          ],
+          "answers": [
+            "higher and higher"
+          ],
+          "explanation": "Сравнительная + and + сравнительная.",
+          "rule_anchor": "and"
+        },
+        {
+          "key": "comparative-structures-03",
+          "type": "choose_form",
+          "prompt": "This hotel is ___ more comfortable than the last one.",
+          "options": [
+            "too",
+            "very",
+            "far",
+            "so"
+          ],
+          "answers": [
+            "far"
+          ],
+          "explanation": "Большая разница: far + сравн.",
+          "rule_anchor": "degree"
+        },
+        {
+          "key": "comparative-structures-04",
+          "type": "choose_form",
+          "prompt": "She is ___ the best player in the team.",
+          "options": [
+            "by far",
+            "far much",
+            "very",
+            "so much"
+          ],
+          "answers": [
+            "by far"
+          ],
+          "explanation": "Безусловно лучший — by far the best.",
+          "rule_anchor": "degree"
+        },
+        {
+          "key": "comparative-structures-05",
+          "type": "word_order",
+          "prompt": "Чем раньше, тем лучше.",
+          "options": [
+            "better",
+            "sooner",
+            "the",
+            "the"
+          ],
+          "answers": [
+            "the sooner the better"
+          ],
+          "explanation": "The sooner, the better.",
+          "rule_anchor": "the-the"
+        },
+        {
+          "key": "comparative-structures-06",
+          "type": "word_order",
+          "prompt": "Становится всё теплее и теплее.",
+          "options": [
+            "it's",
+            "warmer",
+            "warmer",
+            "and",
+            "getting"
+          ],
+          "answers": [
+            "it's getting warmer and warmer"
+          ],
+          "explanation": "Warmer and warmer.",
+          "rule_anchor": "and"
+        },
+        {
+          "key": "comparative-structures-07",
+          "type": "word_order",
+          "prompt": "Этот вариант чуть дешевле.",
+          "options": [
+            "slightly",
+            "option",
+            "cheaper",
+            "this",
+            "is"
+          ],
+          "answers": [
+            "this option is slightly cheaper"
+          ],
+          "explanation": "Маленькая разница: slightly.",
+          "rule_anchor": "degree"
+        },
+        {
+          "key": "comparative-structures-08",
+          "type": "find_error",
+          "prompt": "The harder you work, more you earn.",
+          "options": [
+            "The",
+            "harder",
+            "you",
+            "work",
+            "more",
+            "you",
+            "earn"
+          ],
+          "answers": [
+            "more"
+          ],
+          "explanation": "Нужен the во второй части: the more you earn.",
+          "rule_anchor": "the-the"
+        },
+        {
+          "key": "comparative-structures-09",
+          "type": "find_error",
+          "prompt": "Life is getting more and more expensiver.",
+          "options": [
+            "Life",
+            "is",
+            "getting",
+            "more",
+            "and",
+            "more",
+            "expensiver"
+          ],
+          "answers": [
+            "expensiver"
+          ],
+          "explanation": "Длинное прилагательное: more and more expensive.",
+          "rule_anchor": "and"
+        },
+        {
+          "key": "comparative-structures-10",
+          "type": "find_error",
+          "prompt": "This laptop is very better than my old one.",
+          "options": [
+            "This",
+            "laptop",
+            "is",
+            "very",
+            "better",
+            "than",
+            "my",
+            "old",
+            "one"
+          ],
+          "answers": [
+            "very"
+          ],
+          "explanation": "Very не используется со сравнительной: much better.",
+          "rule_anchor": "degree"
+        },
+        {
+          "key": "comparative-structures-11",
+          "type": "translate_choice",
+          "prompt": "Чем старше я становлюсь, тем меньше сплю.",
+          "options": [
+            "More old I get, the less I sleep.",
+            "The older I get, the less I sleep.",
+            "Older I get, less I sleep.",
+            "The older I get, the fewer I sleep."
+          ],
+          "answers": [
+            "The older I get, the less I sleep."
+          ],
+          "explanation": "The + сравн., the + сравн.",
+          "rule_anchor": "the-the"
+        },
+        {
+          "key": "comparative-structures-12",
+          "type": "translate_choice",
+          "prompt": "Английский становится всё легче.",
+          "options": [
+            "English is getting easier and easier.",
+            "English is getting more and more easy and.",
+            "English is getting the easier and easier.",
+            "English is getting easy and easier."
+          ],
+          "answers": [
+            "English is getting easier and easier."
+          ],
+          "explanation": "Сравн. + and + сравн.",
+          "rule_anchor": "and"
+        }
+      ]
+    },
+    {
+      "section": "adjectives",
+      "slug": "hard-hardly",
+      "title": "hard / hardly, late / lately",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": true,
+      "theory_md": "## Пары с разным значением {#pairs}\n| Наречие = прилагательное | Наречие на -ly (другое значение) |\n| --- | --- |\n| hard — усердно, сильно | hardly — едва, почти не |\n| late — поздно | lately — в последнее время |\n| high — высоко | highly — очень, весьма (highly recommended) |\n| near — близко | nearly — почти |\n| free — бесплатно | freely — свободно |\n| deep — глубоко | deeply — глубоко (о чувствах) |\n\n## hardly — отрицательное {#hardly}\n*hardly* уже отрицание: *I can hardly hear you.* (не ~~can't hardly~~)\n*hardly ever* = почти никогда, *hardly anyone* = почти никто.",
+      "exercises": [
+        {
+          "key": "hard-hardly-01",
+          "type": "choose_form",
+          "prompt": "She works very ___ and always gets good marks.",
+          "options": [
+            "hard",
+            "hardly",
+            "hardy",
+            "harder hard"
+          ],
+          "answers": [
+            "hard"
+          ],
+          "explanation": "Усердно — hard.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-02",
+          "type": "choose_form",
+          "prompt": "I can ___ see anything without my glasses.",
+          "options": [
+            "hardy",
+            "not hardly",
+            "hardly",
+            "hard"
+          ],
+          "answers": [
+            "hardly"
+          ],
+          "explanation": "Едва — hardly.",
+          "rule_anchor": "hardly"
+        },
+        {
+          "key": "hard-hardly-03",
+          "type": "choose_form",
+          "prompt": "Have you seen Tom ___?",
+          "options": [
+            "lately",
+            "late",
+            "later late",
+            "latest"
+          ],
+          "answers": [
+            "lately"
+          ],
+          "explanation": "В последнее время — lately.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-04",
+          "type": "choose_form",
+          "prompt": "The restaurant was ___ recommended by my friends.",
+          "options": [
+            "highest",
+            "higher",
+            "high",
+            "highly"
+          ],
+          "answers": [
+            "highly"
+          ],
+          "explanation": "Очень — highly.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-05",
+          "type": "word_order",
+          "prompt": "Я почти никогда не смотрю телевизор.",
+          "options": [
+            "TV",
+            "hardly",
+            "I",
+            "watch",
+            "ever"
+          ],
+          "answers": [
+            "I hardly ever watch TV"
+          ],
+          "explanation": "Hardly ever — почти никогда.",
+          "rule_anchor": "hardly"
+        },
+        {
+          "key": "hard-hardly-06",
+          "type": "word_order",
+          "prompt": "Мы почти опоздали на поезд.",
+          "options": [
+            "missed",
+            "we",
+            "the",
+            "nearly",
+            "train"
+          ],
+          "answers": [
+            "we nearly missed the train"
+          ],
+          "explanation": "Почти — nearly.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-07",
+          "type": "word_order",
+          "prompt": "Дети едут бесплатно.",
+          "options": [
+            "travel",
+            "children",
+            "free"
+          ],
+          "answers": [
+            "children travel free"
+          ],
+          "explanation": "Бесплатно — free.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-08",
+          "type": "find_error",
+          "prompt": "I can't hardly believe it.",
+          "options": [
+            "I",
+            "can't",
+            "hardly",
+            "believe",
+            "it"
+          ],
+          "answers": [
+            "can't"
+          ],
+          "explanation": "Hardly уже отрицание: I can hardly believe it.",
+          "rule_anchor": "hardly"
+        },
+        {
+          "key": "hard-hardly-09",
+          "type": "find_error",
+          "prompt": "He arrived lately to the meeting.",
+          "options": [
+            "He",
+            "arrived",
+            "lately",
+            "to",
+            "the",
+            "meeting"
+          ],
+          "answers": [
+            "lately"
+          ],
+          "explanation": "Поздно — late: arrived late.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-10",
+          "type": "find_error",
+          "prompt": "Birds were flying highly in the sky.",
+          "options": [
+            "Birds",
+            "were",
+            "flying",
+            "highly",
+            "in",
+            "the",
+            "sky"
+          ],
+          "answers": [
+            "highly"
+          ],
+          "explanation": "Высоко — high.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "hard-hardly-11",
+          "type": "translate_choice",
+          "prompt": "Почти никто не пришёл.",
+          "options": [
+            "Nearly nobody didn't come.",
+            "Hardly anyone came.",
+            "Hard anyone came.",
+            "Hardly no one came."
+          ],
+          "answers": [
+            "Hardly anyone came."
+          ],
+          "explanation": "Почти никто — hardly anyone.",
+          "rule_anchor": "hardly"
+        },
+        {
+          "key": "hard-hardly-12",
+          "type": "translate_choice",
+          "prompt": "Он много работает.",
+          "options": [
+            "He hardly works.",
+            "He works hardy.",
+            "He works hard.",
+            "He works hardly."
+          ],
+          "answers": [
+            "He works hard."
+          ],
+          "explanation": "Hard — усердно; hardly — едва.",
+          "rule_anchor": "pairs"
+        }
+      ]
+    }
+  ]
+}

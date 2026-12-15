@@ -4,21 +4,28 @@ import type { SourcesResponse } from '@english-bot/api-contract';
 export const CONTENT_SOURCES: SourcesResponse['items'] = [
   {
     name: 'CEFR-J Wordlist 1.5',
-    what: 'Список слов A1–B2 с уровнями CEFR',
+    what: 'Уровни слов A1–B2 и часть речи',
     license: 'Бесплатно для исследований и коммерческого использования при цитировании',
     citation: 'The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies',
     url: 'https://www.cefr-j.org/download.html',
   },
   {
     name: 'Octanove C1/C2 Vocabulary Profile',
-    what: 'Слова C1–C2 (этап 3)',
+    what: 'Уровни слов C1–C2',
     license: 'CC BY-SA 4.0',
-    citation: 'Octanove Vocabulary Profile C1/C2, Tono Laboratory, TUFS',
-    url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    citation: 'Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs (openlanguageprofiles/olp-en-cefrj)',
+    url: 'https://github.com/openlanguageprofiles/olp-en-cefrj',
+  },
+  {
+    name: 'wordfreq',
+    what: 'Частотность слов: порядок слов внутри уровня',
+    license: 'Данные — CC BY-SA 4.0, код — Apache 2.0',
+    citation: 'Robyn Speer. wordfreq v3 (Zenodo, 2022)',
+    url: 'https://github.com/rspeer/wordfreq',
   },
   {
     name: 'Wiktionary (wiktextract / kaikki.org)',
-    what: 'Транскрипция IPA, часть речи, переводы на русский',
+    what: 'Транскрипция IPA, часть речи, переводы на русский (английский и русский Викисловарь)',
     license: 'CC BY-SA и GFDL',
     citation: 'Wiktionary contributors. Data extracted with wiktextract (Tatu Ylonen), kaikki.org',
     url: 'https://kaikki.org/',

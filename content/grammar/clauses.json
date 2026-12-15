@@ -1,0 +1,3354 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "clauses",
+      "slug": "and-but-or-so",
+      "title": "Союзы and, but, or, so",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meaning}\n| Союз | Значение | Пример |\n| --- | --- | --- |\n| and | и, а также | I like tea and coffee. |\n| but | но, а (противопоставление) | It's cheap but good. |\n| or | или | Tea or coffee? |\n| so | поэтому, так что (результат) | It was late, so I went home. |\n\n## Запятые {#commas}\nПеред *so* и *but*, соединяющими два предложения, обычно ставим запятую: *I was tired, so I went to bed.*\nПеред *and* в коротком перечислении запятая не нужна: *bread, milk and eggs.*\n\n## Отрицание с or {#or}\nПосле отрицания — *or*, а не and: *I don't like tea **or** coffee.* (не люблю ни того, ни другого)",
+      "section_cheatsheet_md": "| Связь | Слова | Пример |\n| --- | --- | --- |\n| Добавление | and, also, too, as well, moreover | She speaks French and German too. |\n| Противопоставление | but, although, however, despite, whereas | Although it rained, we went out. |\n| Причина | because, as, since, because of | I stayed because I was ill. |\n| Результат | so, therefore, as a result | It rained, so we stayed. |\n| Цель | to, so that, in order to | I left early so that I could rest. |\n| Время | when, while, before, after, until, as soon as | Call me when you arrive. |\n| Определение | who, which, that, whose, where | The man who called… |\n| Уступка с -ever | whatever, whoever, wherever | Do whatever you want. |\n| Причастные обороты | V-ing, V3, having V3 | Feeling tired, I left. |",
+      "exercises": [
+        {
+          "key": "and-but-or-so-01",
+          "type": "choose_form",
+          "prompt": "I wanted to go, ___ I was too busy.",
+          "options": [
+            "but",
+            "or",
+            "so",
+            "and"
+          ],
+          "answers": [
+            "but"
+          ],
+          "explanation": "Противопоставление — but.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-02",
+          "type": "choose_form",
+          "prompt": "It was raining, ___ we took a taxi.",
+          "options": [
+            "because",
+            "or",
+            "so",
+            "but"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "Результат — so.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-03",
+          "type": "choose_form",
+          "prompt": "Would you like tea ___ juice?",
+          "options": [
+            "so",
+            "or",
+            "and",
+            "but"
+          ],
+          "answers": [
+            "or"
+          ],
+          "explanation": "Выбор — or.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-04",
+          "type": "choose_form",
+          "prompt": "She doesn't eat meat ___ fish.",
+          "options": [
+            "but",
+            "so",
+            "or",
+            "and"
+          ],
+          "answers": [
+            "or"
+          ],
+          "explanation": "После отрицания — or.",
+          "rule_anchor": "or"
+        },
+        {
+          "key": "and-but-or-so-05",
+          "type": "word_order",
+          "prompt": "Я устал, поэтому пошёл спать.",
+          "options": [
+            "went",
+            "so",
+            "bed",
+            "I",
+            "was",
+            "to",
+            "tired",
+            "I"
+          ],
+          "answers": [
+            "I was tired so I went to bed"
+          ],
+          "explanation": "Результат — so.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-06",
+          "type": "word_order",
+          "prompt": "Он богатый, но несчастный.",
+          "options": [
+            "he",
+            "but",
+            "unhappy",
+            "is",
+            "rich"
+          ],
+          "answers": [
+            "he is rich but unhappy"
+          ],
+          "explanation": "Противопоставление — but.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-07",
+          "type": "word_order",
+          "prompt": "Мы купили хлеб, молоко и яйца.",
+          "options": [
+            "eggs",
+            "bought",
+            "milk",
+            "bread",
+            "and",
+            "we"
+          ],
+          "answers": [
+            "we bought bread milk and eggs"
+          ],
+          "explanation": "Перечисление — and перед последним.",
+          "rule_anchor": "commas"
+        },
+        {
+          "key": "and-but-or-so-08",
+          "type": "find_error",
+          "prompt": "I don't like cats and dogs.",
+          "options": [
+            "I",
+            "don't",
+            "like",
+            "cats",
+            "and",
+            "dogs"
+          ],
+          "answers": [
+            "and"
+          ],
+          "explanation": "После отрицания — or: I don't like cats or dogs.",
+          "rule_anchor": "or"
+        },
+        {
+          "key": "and-but-or-so-09",
+          "type": "find_error",
+          "prompt": "It was cold, but I put on a coat.",
+          "options": [
+            "It",
+            "was",
+            "cold",
+            "but",
+            "I",
+            "put",
+            "on",
+            "a",
+            "coat"
+          ],
+          "answers": [
+            "but"
+          ],
+          "explanation": "Результат: so I put on a coat.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-10",
+          "type": "find_error",
+          "prompt": "We can go by bus so by train.",
+          "options": [
+            "We",
+            "can",
+            "go",
+            "by",
+            "bus",
+            "so",
+            "by",
+            "train"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "Выбор — or: by bus or by train.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-11",
+          "type": "translate_choice",
+          "prompt": "Я позвонил ему, но он не ответил.",
+          "options": [
+            "I called him, and but he didn't answer.",
+            "I called him, or he didn't answer.",
+            "I called him, so he didn't answer.",
+            "I called him, but he didn't answer."
+          ],
+          "answers": [
+            "I called him, but he didn't answer."
+          ],
+          "explanation": "Противопоставление — but.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "and-but-or-so-12",
+          "type": "translate_choice",
+          "prompt": "Было поздно, поэтому мы взяли такси.",
+          "options": [
+            "It was late, or we took a taxi.",
+            "It was late, because we took a taxi.",
+            "It was late, so we took a taxi.",
+            "It was late, but we took a taxi."
+          ],
+          "answers": [
+            "It was late, so we took a taxi."
+          ],
+          "explanation": "Результат — so.",
+          "rule_anchor": "meaning"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "because-so",
+      "title": "because / so / because of",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": true,
+      "theory_md": "## Причина и следствие {#difference}\n| because | so |\n| --- | --- |\n| **причина** («потому что») | **результат** («поэтому») |\n| *I stayed at home because I was ill.* | *I was ill, so I stayed at home.* |\n\n## because of {#because-of}\n*because of + существительное*: *We were late **because of** the traffic.* (не ~~because the traffic~~)\n*because + предложение*: *because there was a lot of traffic.*\n\n## as и since {#as-since}\nВ начале предложения часто — *as / since* (= так как): *As it was late, we went home.*",
+      "exercises": [
+        {
+          "key": "because-so-01",
+          "type": "choose_form",
+          "prompt": "I'm hungry ___ I didn't have breakfast.",
+          "options": [
+            "because of",
+            "so",
+            "because",
+            "so that"
+          ],
+          "answers": [
+            "because"
+          ],
+          "explanation": "Причина + предложение — because.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "because-so-02",
+          "type": "choose_form",
+          "prompt": "I didn't have breakfast, ___ I'm hungry.",
+          "options": [
+            "because",
+            "so",
+            "as",
+            "because of"
+          ],
+          "answers": [
+            "so"
+          ],
+          "explanation": "Результат — so.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "because-so-03",
+          "type": "choose_form",
+          "prompt": "The flight was delayed ___ the fog.",
+          "options": [
+            "so",
+            "as",
+            "because",
+            "because of"
+          ],
+          "answers": [
+            "because of"
+          ],
+          "explanation": "Перед существительным — because of.",
+          "rule_anchor": "because-of"
+        },
+        {
+          "key": "because-so-04",
+          "type": "choose_form",
+          "prompt": "___ it was raining, we stayed inside.",
+          "options": [
+            "As",
+            "Therefore",
+            "So",
+            "Because of"
+          ],
+          "answers": [
+            "As"
+          ],
+          "explanation": "В начале — as (так как).",
+          "rule_anchor": "as-since"
+        },
+        {
+          "key": "because-so-05",
+          "type": "word_order",
+          "prompt": "Я опоздал из-за пробки.",
+          "options": [
+            "because",
+            "late",
+            "was",
+            "traffic",
+            "of",
+            "I",
+            "the"
+          ],
+          "answers": [
+            "I was late because of the traffic"
+          ],
+          "explanation": "Because of + существительное.",
+          "rule_anchor": "because-of"
+        },
+        {
+          "key": "because-so-06",
+          "type": "word_order",
+          "prompt": "Он устал, поэтому лёг спать.",
+          "options": [
+            "tired",
+            "bed",
+            "to",
+            "he",
+            "was",
+            "he",
+            "so",
+            "went"
+          ],
+          "answers": [
+            "he was tired so he went to bed"
+          ],
+          "explanation": "Результат — so.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "because-so-07",
+          "type": "word_order",
+          "prompt": "Я не пошёл, потому что был занят.",
+          "options": [
+            "go",
+            "was",
+            "I",
+            "I",
+            "because",
+            "busy",
+            "didn't"
+          ],
+          "answers": [
+            "I didn't go because I was busy"
+          ],
+          "explanation": "Причина — because.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "because-so-08",
+          "type": "find_error",
+          "prompt": "We stayed at home because the rain.",
+          "options": [
+            "We",
+            "stayed",
+            "at",
+            "home",
+            "because",
+            "the",
+            "rain"
+          ],
+          "answers": [
+            "because"
+          ],
+          "explanation": "Перед существительным — because of the rain.",
+          "rule_anchor": "because-of"
+        },
+        {
+          "key": "because-so-09",
+          "type": "find_error",
+          "prompt": "She was ill, because she went to the doctor.",
+          "options": [
+            "She",
+            "was",
+            "ill",
+            "because",
+            "she",
+            "went",
+            "to",
+            "the",
+            "doctor"
+          ],
+          "answers": [
+            "because"
+          ],
+          "explanation": "Результат — so she went to the doctor.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "because-so-10",
+          "type": "find_error",
+          "prompt": "So it was cold, we lit a fire.",
+          "options": [
+            "So",
+            "it",
+            "was",
+            "cold",
+            "we",
+            "lit",
+            "a",
+            "fire"
+          ],
+          "answers": [
+            "So"
+          ],
+          "explanation": "Причина в начале — As (Since) it was cold.",
+          "rule_anchor": "as-since"
+        },
+        {
+          "key": "because-so-11",
+          "type": "translate_choice",
+          "prompt": "Матч отменили из-за снега.",
+          "options": [
+            "The match was cancelled as of the snow.",
+            "The match was cancelled because the snow.",
+            "The match was cancelled because of the snow.",
+            "The match was cancelled so the snow."
+          ],
+          "answers": [
+            "The match was cancelled because of the snow."
+          ],
+          "explanation": "Because of + существительное.",
+          "rule_anchor": "because-of"
+        },
+        {
+          "key": "because-so-12",
+          "type": "translate_choice",
+          "prompt": "Я люблю этот город, потому что здесь живут мои друзья.",
+          "options": [
+            "I love this city so my friends live here.",
+            "I love this city because of my friends live here.",
+            "I love this city, therefore my friends live here.",
+            "I love this city because my friends live here."
+          ],
+          "answers": [
+            "I love this city because my friends live here."
+          ],
+          "explanation": "Причина + предложение — because.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "time-clauses",
+      "title": "Придаточные времени",
+      "level": "A2",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Союзы {#conjunctions}\n*when* (когда), *while* (пока, в то время как), *before* (до того как), *after* (после того как), *until / till* (пока не, до тех пор пока), *as soon as* (как только), *since* (с тех пор как).\n\n## Порядок и запятая {#comma}\nПридаточное может стоять в начале (с запятой) или в конце (без запятой):\n*When I got home, I had dinner.* = *I had dinner when I got home.*\n\n## until = «пока не» {#until}\nВ английском после *until* глагол **утвердительный**: *Wait until I come.* (Подожди, пока я **не** приду.) — ~~until I don't come~~.",
+      "exercises": [
+        {
+          "key": "time-clauses-01",
+          "type": "choose_form",
+          "prompt": "Call me ___ you get home.",
+          "options": [
+            "when",
+            "while",
+            "since",
+            "until"
+          ],
+          "answers": [
+            "when"
+          ],
+          "explanation": "Когда — when.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-02",
+          "type": "choose_form",
+          "prompt": "Don't open your eyes ___ I tell you.",
+          "options": [
+            "while",
+            "since",
+            "after",
+            "until"
+          ],
+          "answers": [
+            "until"
+          ],
+          "explanation": "Пока не — until.",
+          "rule_anchor": "until"
+        },
+        {
+          "key": "time-clauses-03",
+          "type": "choose_form",
+          "prompt": "I've known her ___ we were children.",
+          "options": [
+            "while",
+            "since",
+            "when",
+            "until"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "С тех пор как — since.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-04",
+          "type": "choose_form",
+          "prompt": "She always reads ___ she goes to sleep.",
+          "options": [
+            "during",
+            "before",
+            "since",
+            "until"
+          ],
+          "answers": [
+            "before"
+          ],
+          "explanation": "До того как — before.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-05",
+          "type": "word_order",
+          "prompt": "Как только я его увижу, я ему скажу.",
+          "options": [
+            "I",
+            "as",
+            "I",
+            "tell",
+            "him",
+            "him",
+            "will",
+            "soon",
+            "see",
+            "as"
+          ],
+          "answers": [
+            "as soon as I see him I will tell him"
+          ],
+          "explanation": "As soon as — как только.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-06",
+          "type": "word_order",
+          "prompt": "Подожди, пока я не вернусь.",
+          "options": [
+            "back",
+            "come",
+            "wait",
+            "I",
+            "until"
+          ],
+          "answers": [
+            "wait until I come back"
+          ],
+          "explanation": "Until + утвердительный глагол.",
+          "rule_anchor": "until"
+        },
+        {
+          "key": "time-clauses-07",
+          "type": "word_order",
+          "prompt": "После того как мы поели, мы пошли гулять.",
+          "options": [
+            "for",
+            "after",
+            "a",
+            "went",
+            "we",
+            "walk",
+            "ate",
+            "we"
+          ],
+          "answers": [
+            "after we ate we went for a walk"
+          ],
+          "explanation": "After + предложение, запятая в начале.",
+          "rule_anchor": "comma"
+        },
+        {
+          "key": "time-clauses-08",
+          "type": "find_error",
+          "prompt": "Wait here until I don't come back.",
+          "options": [
+            "Wait",
+            "here",
+            "until",
+            "I",
+            "don't",
+            "come",
+            "back"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "После until — утвердительный: until I come back.",
+          "rule_anchor": "until"
+        },
+        {
+          "key": "time-clauses-09",
+          "type": "find_error",
+          "prompt": "I'll call you while I arrive.",
+          "options": [
+            "I'll",
+            "call",
+            "you",
+            "while",
+            "I",
+            "arrive"
+          ],
+          "answers": [
+            "while"
+          ],
+          "explanation": "Момент — when I arrive.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-10",
+          "type": "find_error",
+          "prompt": "I have lived here when I was born.",
+          "options": [
+            "I",
+            "have",
+            "lived",
+            "here",
+            "when",
+            "I",
+            "was",
+            "born"
+          ],
+          "answers": [
+            "when"
+          ],
+          "explanation": "С тех пор как — since I was born.",
+          "rule_anchor": "conjunctions"
+        },
+        {
+          "key": "time-clauses-11",
+          "type": "translate_choice",
+          "prompt": "Я не уйду, пока ты не ответишь.",
+          "options": [
+            "I won't leave while you answer.",
+            "I won't leave until you answer.",
+            "I won't leave until you don't answer.",
+            "I won't leave until you will answer."
+          ],
+          "answers": [
+            "I won't leave until you answer."
+          ],
+          "explanation": "Until + Present, утвердительный.",
+          "rule_anchor": "until"
+        },
+        {
+          "key": "time-clauses-12",
+          "type": "translate_choice",
+          "prompt": "Пока я готовил, он смотрел телевизор.",
+          "options": [
+            "Until I was cooking, he was watching TV.",
+            "When I cooking, he was watching TV.",
+            "While I was cooking, he was watching TV.",
+            "While I cooked, he watched TV was."
+          ],
+          "answers": [
+            "While I was cooking, he was watching TV."
+          ],
+          "explanation": "Два параллельных процесса — while.",
+          "rule_anchor": "conjunctions"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "future-time-clauses",
+      "title": "Будущее в придаточных времени",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Правило {#rule}\nПосле *when, as soon as, before, after, until, once, by the time* о будущем — **Present Simple**, а не will:\n*I'll call you **when I arrive**.* (не ~~when I will arrive~~)\n\n## Present Perfect {#perfect}\nЧтобы подчеркнуть, что действие **завершится раньше**: *I'll give you the book **when I've read** it.*\n\n## Не путайте с when-вопросом {#questions}\nВ вопросе *When* и в придаточном-дополнении (*I don't know when…*) will возможен:\n*When will you come? I don't know when he **will** come.*",
+      "exercises": [
+        {
+          "key": "future-time-clauses-01",
+          "type": "choose_form",
+          "prompt": "I'll call you as soon as I ___ home.",
+          "options": [
+            "got",
+            "will get",
+            "would get",
+            "get"
+          ],
+          "answers": [
+            "get"
+          ],
+          "explanation": "После as soon as о будущем — Present.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-02",
+          "type": "choose_form",
+          "prompt": "We'll start the meeting when everyone ___.",
+          "options": [
+            "is arrive",
+            "will arrive",
+            "arrived",
+            "arrives"
+          ],
+          "answers": [
+            "arrives"
+          ],
+          "explanation": "После when — Present.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-03",
+          "type": "choose_form",
+          "prompt": "You can borrow the book after I ___ it.",
+          "options": [
+            "have finished",
+            "will finish",
+            "finished have",
+            "will have finished"
+          ],
+          "answers": [
+            "have finished"
+          ],
+          "explanation": "Завершится раньше — Present Perfect.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "future-time-clauses-04",
+          "type": "choose_form",
+          "prompt": "I don't know when he ___ back.",
+          "options": [
+            "will be",
+            "be",
+            "will being",
+            "is"
+          ],
+          "answers": [
+            "will be"
+          ],
+          "explanation": "Придаточное-дополнение — will возможен.",
+          "rule_anchor": "questions"
+        },
+        {
+          "key": "future-time-clauses-05",
+          "type": "word_order",
+          "prompt": "Я тебе скажу, когда узнаю.",
+          "options": [
+            "will",
+            "find",
+            "I",
+            "you",
+            "I",
+            "tell",
+            "out",
+            "when"
+          ],
+          "answers": [
+            "I will tell you when I find out"
+          ],
+          "explanation": "When + Present о будущем.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-06",
+          "type": "word_order",
+          "prompt": "Подожди, пока дождь не закончится.",
+          "options": [
+            "stops",
+            "wait",
+            "the",
+            "rain",
+            "until"
+          ],
+          "answers": [
+            "wait until the rain stops"
+          ],
+          "explanation": "Until + Present.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-07",
+          "type": "word_order",
+          "prompt": "Я позвоню, когда закончу работу.",
+          "options": [
+            "work",
+            "when",
+            "have",
+            "call",
+            "finished",
+            "will",
+            "I",
+            "I"
+          ],
+          "answers": [
+            "I will call when I have finished work"
+          ],
+          "explanation": "Present Perfect — завершится раньше.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "future-time-clauses-08",
+          "type": "find_error",
+          "prompt": "I'll text you when I will be at the station.",
+          "options": [
+            "I'll",
+            "text",
+            "you",
+            "when",
+            "I",
+            "will",
+            "be",
+            "at",
+            "the",
+            "station"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После when — Present: when I am at the station.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-09",
+          "type": "find_error",
+          "prompt": "Before you will leave, turn off the lights.",
+          "options": [
+            "Before",
+            "you",
+            "will",
+            "leave",
+            "turn",
+            "off",
+            "the",
+            "lights"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После before — Present: Before you leave.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-10",
+          "type": "find_error",
+          "prompt": "Let's wait until she will arrive.",
+          "options": [
+            "Let's",
+            "wait",
+            "until",
+            "she",
+            "will",
+            "arrive"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Until + Present: until she arrives.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-11",
+          "type": "translate_choice",
+          "prompt": "Как только он приедет, мы начнём.",
+          "options": [
+            "As soon as he arrives, we start will.",
+            "As soon he arrives, we'll start.",
+            "As soon as he will arrive, we'll start.",
+            "As soon as he arrives, we'll start."
+          ],
+          "answers": [
+            "As soon as he arrives, we'll start."
+          ],
+          "explanation": "As soon as + Present.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "future-time-clauses-12",
+          "type": "translate_choice",
+          "prompt": "Не знаю, когда он вернётся.",
+          "options": [
+            "I don't know when he comes back will.",
+            "I don't know when does he come back.",
+            "I don't know when he will come back.",
+            "I don't know when will he come back."
+          ],
+          "answers": [
+            "I don't know when he will come back."
+          ],
+          "explanation": "Придаточное-дополнение: will + прямой порядок.",
+          "rule_anchor": "questions"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "relative-who-which-that",
+      "title": "Определительные: who / which / that",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Выбор местоимения {#choice}\n| Для чего | Местоимение | Пример |\n| --- | --- | --- |\n| люди | who, that | the woman who lives next door |\n| предметы, животные | which, that | the book which / that I bought |\n\n## Не повторяем местоимение {#no-repeat}\nWho / which / that уже заменяет существительное: ~~the man who he called~~ → the man who called; ~~the book which I read it~~ → the book which I read.\n\n## what ≠ which {#what}\n*what* = «то, что» (без существительного перед ним): *I don't understand what you said.*\nПосле существительного — *which / that*: ~~the film what I saw~~ → the film that I saw.",
+      "exercises": [
+        {
+          "key": "relative-who-which-that-01",
+          "type": "choose_form",
+          "prompt": "The man ___ lives next door is a doctor.",
+          "options": [
+            "whose",
+            "which",
+            "who",
+            "what"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "Люди — who.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-02",
+          "type": "choose_form",
+          "prompt": "This is the phone ___ I bought last week.",
+          "options": [
+            "where",
+            "what",
+            "that",
+            "who"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Предмет — that / which.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-03",
+          "type": "choose_form",
+          "prompt": "Do you know the girl ___ is talking to Tom?",
+          "options": [
+            "which",
+            "whom is",
+            "who",
+            "what"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "Люди — who.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-04",
+          "type": "choose_form",
+          "prompt": "I didn't hear ___ he said.",
+          "options": [
+            "what",
+            "that",
+            "which",
+            "who"
+          ],
+          "answers": [
+            "what"
+          ],
+          "explanation": "«То, что» — what.",
+          "rule_anchor": "what"
+        },
+        {
+          "key": "relative-who-which-that-05",
+          "type": "word_order",
+          "prompt": "Это книга, которую я читаю.",
+          "options": [
+            "is",
+            "book",
+            "the",
+            "reading",
+            "this",
+            "am",
+            "that",
+            "I"
+          ],
+          "answers": [
+            "this is the book that I am reading"
+          ],
+          "explanation": "Предмет — that.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-06",
+          "type": "word_order",
+          "prompt": "Мне нравятся люди, которые много смеются.",
+          "options": [
+            "lot",
+            "like",
+            "a",
+            "who",
+            "people",
+            "laugh",
+            "I"
+          ],
+          "answers": [
+            "I like people who laugh a lot"
+          ],
+          "explanation": "Люди — who.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-07",
+          "type": "word_order",
+          "prompt": "Это то, что мне нужно.",
+          "options": [
+            "is",
+            "this",
+            "what",
+            "I",
+            "need"
+          ],
+          "answers": [
+            "this is what I need"
+          ],
+          "explanation": "«То, что» — what.",
+          "rule_anchor": "what"
+        },
+        {
+          "key": "relative-who-which-that-08",
+          "type": "find_error",
+          "prompt": "The film what we watched was boring.",
+          "options": [
+            "The",
+            "film",
+            "what",
+            "we",
+            "watched",
+            "was",
+            "boring"
+          ],
+          "answers": [
+            "what"
+          ],
+          "explanation": "После существительного — that/which: The film that we watched.",
+          "rule_anchor": "what"
+        },
+        {
+          "key": "relative-who-which-that-09",
+          "type": "find_error",
+          "prompt": "That's the woman which helped me.",
+          "options": [
+            "That's",
+            "the",
+            "woman",
+            "which",
+            "helped",
+            "me"
+          ],
+          "answers": [
+            "which"
+          ],
+          "explanation": "Люди — who: the woman who helped me.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-10",
+          "type": "find_error",
+          "prompt": "The car which I bought it is red.",
+          "options": [
+            "The",
+            "car",
+            "which",
+            "I",
+            "bought",
+            "it",
+            "is",
+            "red"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "Местоимение не повторяем: the car which I bought.",
+          "rule_anchor": "no-repeat"
+        },
+        {
+          "key": "relative-who-which-that-11",
+          "type": "translate_choice",
+          "prompt": "Как зовут мальчика, который выиграл?",
+          "options": [
+            "What's the name of the boy who he won?",
+            "What's the name of the boy which won?",
+            "What's the name of the boy what won?",
+            "What's the name of the boy who won?"
+          ],
+          "answers": [
+            "What's the name of the boy who won?"
+          ],
+          "explanation": "Люди — who; местоимение не повторяем.",
+          "rule_anchor": "choice"
+        },
+        {
+          "key": "relative-who-which-that-12",
+          "type": "translate_choice",
+          "prompt": "Я потерял ключи, которые ты мне дал.",
+          "options": [
+            "I lost the keys what you gave me.",
+            "I lost the keys that you gave me them.",
+            "I lost the keys who you gave me.",
+            "I lost the keys that you gave me."
+          ],
+          "answers": [
+            "I lost the keys that you gave me."
+          ],
+          "explanation": "Предмет — that; без повтора.",
+          "rule_anchor": "no-repeat"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "relative-whose-where",
+      "title": "whose / where / when",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## whose {#whose}\n**чей** — принадлежность (о людях и предметах): *the girl **whose** father is a pilot, the house **whose** roof is red.*\n\n## where и when {#where-when}\n- **where** = in / at which — место: *the town **where** I grew up.*\n- **when** = on / in which — время: *the day **when** we met.*\n\n## where или which {#which}\n*where* + полное предложение (подлежащее + глагол без предлога): *the hotel **where** we stayed.*\n*which* + предлог: *the hotel **which** we stayed **in**.*\nЕсли после места нет подлежащего — *which / that*: *the town **which** has a castle.*",
+      "exercises": [
+        {
+          "key": "relative-whose-where-01",
+          "type": "choose_form",
+          "prompt": "That's the man ___ car was stolen.",
+          "options": [
+            "who's",
+            "which",
+            "whose",
+            "who"
+          ],
+          "answers": [
+            "whose"
+          ],
+          "explanation": "Чей — whose.",
+          "rule_anchor": "whose"
+        },
+        {
+          "key": "relative-whose-where-02",
+          "type": "choose_form",
+          "prompt": "This is the café ___ we first met.",
+          "options": [
+            "when",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answers": [
+            "where"
+          ],
+          "explanation": "Место + предложение — where.",
+          "rule_anchor": "where-when"
+        },
+        {
+          "key": "relative-whose-where-03",
+          "type": "choose_form",
+          "prompt": "I'll never forget the day ___ I graduated.",
+          "options": [
+            "which",
+            "when",
+            "where",
+            "whose"
+          ],
+          "answers": [
+            "when"
+          ],
+          "explanation": "Время — when.",
+          "rule_anchor": "where-when"
+        },
+        {
+          "key": "relative-whose-where-04",
+          "type": "choose_form",
+          "prompt": "Moscow is a city ___ has many parks.",
+          "options": [
+            "where",
+            "whose",
+            "when",
+            "which"
+          ],
+          "answers": [
+            "which"
+          ],
+          "explanation": "Нет подлежащего после — which.",
+          "rule_anchor": "which"
+        },
+        {
+          "key": "relative-whose-where-05",
+          "type": "word_order",
+          "prompt": "Это девушка, чей брат играет в футбол.",
+          "options": [
+            "is",
+            "this",
+            "football",
+            "plays",
+            "the",
+            "whose",
+            "brother",
+            "girl"
+          ],
+          "answers": [
+            "this is the girl whose brother plays football"
+          ],
+          "explanation": "Whose + существительное.",
+          "rule_anchor": "whose"
+        },
+        {
+          "key": "relative-whose-where-06",
+          "type": "word_order",
+          "prompt": "Это дом, где я родился.",
+          "options": [
+            "the",
+            "house",
+            "this",
+            "is",
+            "was",
+            "I",
+            "born",
+            "where"
+          ],
+          "answers": [
+            "this is the house where I was born"
+          ],
+          "explanation": "Место — where.",
+          "rule_anchor": "where-when"
+        },
+        {
+          "key": "relative-whose-where-07",
+          "type": "word_order",
+          "prompt": "Помнишь год, когда мы познакомились?",
+          "options": [
+            "do",
+            "the",
+            "met",
+            "we",
+            "remember",
+            "year",
+            "you",
+            "when"
+          ],
+          "answers": [
+            "do you remember the year when we met"
+          ],
+          "explanation": "Время — when.",
+          "rule_anchor": "where-when"
+        },
+        {
+          "key": "relative-whose-where-08",
+          "type": "find_error",
+          "prompt": "I know a man who's daughter is an actress.",
+          "options": [
+            "I",
+            "know",
+            "a",
+            "man",
+            "who's",
+            "daughter",
+            "is",
+            "an",
+            "actress"
+          ],
+          "answers": [
+            "who's"
+          ],
+          "explanation": "Чей — whose (who's = who is).",
+          "rule_anchor": "whose"
+        },
+        {
+          "key": "relative-whose-where-09",
+          "type": "find_error",
+          "prompt": "This is the shop where sells cheap clothes.",
+          "options": [
+            "This",
+            "is",
+            "the",
+            "shop",
+            "where",
+            "sells",
+            "cheap",
+            "clothes"
+          ],
+          "answers": [
+            "where"
+          ],
+          "explanation": "Нет подлежащего: the shop which (that) sells…",
+          "rule_anchor": "which"
+        },
+        {
+          "key": "relative-whose-where-10",
+          "type": "find_error",
+          "prompt": "The hotel which we stayed was nice.",
+          "options": [
+            "The",
+            "hotel",
+            "which",
+            "we",
+            "stayed",
+            "was",
+            "nice"
+          ],
+          "answers": [
+            "which"
+          ],
+          "explanation": "Где жили — where we stayed (или which we stayed at).",
+          "rule_anchor": "which"
+        },
+        {
+          "key": "relative-whose-where-11",
+          "type": "translate_choice",
+          "prompt": "Это компания, где работает мой отец.",
+          "options": [
+            "This is the company whose my father works.",
+            "This is the company where my father works.",
+            "This is the company which my father works.",
+            "This is the company where works my father."
+          ],
+          "answers": [
+            "This is the company where my father works."
+          ],
+          "explanation": "Место + полное предложение — where.",
+          "rule_anchor": "where-when"
+        },
+        {
+          "key": "relative-whose-where-12",
+          "type": "translate_choice",
+          "prompt": "Я встретил писателя, чьи книги мне нравятся.",
+          "options": [
+            "I met a writer who's books I like.",
+            "I met a writer whose books I like them.",
+            "I met a writer which books I like.",
+            "I met a writer whose books I like."
+          ],
+          "answers": [
+            "I met a writer whose books I like."
+          ],
+          "explanation": "Whose + существительное.",
+          "rule_anchor": "whose"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "although-despite",
+      "title": "although / despite / in spite of",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| although / even though / though | despite / in spite of |\n| --- | --- |\n| + **предложение** (подлежащее + глагол) | + **существительное** или **V-ing** |\n| *Although it was raining, we went out.* | *Despite the rain, we went out.* *In spite of being tired, she kept working.* |\n\n## despite the fact that {#fact}\nЧтобы после despite поставить предложение: *Despite **the fact that** it was raining…*\nНе путайте: ~~despite of~~ (ошибка), *in spite of* (правильно).\n\n## though в конце {#though}\nВ разговоре: *It was expensive. I bought it, though.* — Хотя всё равно купил.",
+      "exercises": [
+        {
+          "key": "although-despite-01",
+          "type": "choose_form",
+          "prompt": "___ it was cold, she didn't wear a coat.",
+          "options": [
+            "Despite of",
+            "Despite",
+            "Although",
+            "In spite of"
+          ],
+          "answers": [
+            "Although"
+          ],
+          "explanation": "Перед предложением — although.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-02",
+          "type": "choose_form",
+          "prompt": "We enjoyed the trip ___ the bad weather.",
+          "options": [
+            "despite of",
+            "despite",
+            "although",
+            "even though"
+          ],
+          "answers": [
+            "despite"
+          ],
+          "explanation": "Перед существительным — despite.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-03",
+          "type": "choose_form",
+          "prompt": "In spite ___ tired, he finished the race.",
+          "options": [
+            "to be",
+            "of being",
+            "of be",
+            "being"
+          ],
+          "answers": [
+            "of being"
+          ],
+          "explanation": "In spite of + V-ing.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-04",
+          "type": "choose_form",
+          "prompt": "Despite ___ it was late, they kept talking.",
+          "options": [
+            "although",
+            "that",
+            "the fact that",
+            "of the fact"
+          ],
+          "answers": [
+            "the fact that"
+          ],
+          "explanation": "Despite the fact that + предложение.",
+          "rule_anchor": "fact"
+        },
+        {
+          "key": "although-despite-05",
+          "type": "word_order",
+          "prompt": "Хотя он богат, он несчастлив.",
+          "options": [
+            "he",
+            "is",
+            "although",
+            "he",
+            "is",
+            "unhappy",
+            "rich"
+          ],
+          "answers": [
+            "although he is rich he is unhappy"
+          ],
+          "explanation": "Although + предложение.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-06",
+          "type": "word_order",
+          "prompt": "Несмотря на дождь, мы пошли гулять.",
+          "options": [
+            "walk",
+            "went",
+            "we",
+            "for",
+            "despite",
+            "a",
+            "the",
+            "rain"
+          ],
+          "answers": [
+            "despite the rain we went for a walk"
+          ],
+          "explanation": "Despite + существительное.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-07",
+          "type": "word_order",
+          "prompt": "Было дорого. Но я всё-таки купил.",
+          "options": [
+            "was",
+            "though",
+            "it",
+            "bought",
+            "expensive",
+            "I",
+            "it"
+          ],
+          "answers": [
+            "it was expensive I bought it though"
+          ],
+          "explanation": "Though в конце фразы.",
+          "rule_anchor": "though"
+        },
+        {
+          "key": "although-despite-08",
+          "type": "find_error",
+          "prompt": "Despite of the traffic, we arrived on time.",
+          "options": [
+            "Despite",
+            "of",
+            "the",
+            "traffic",
+            "we",
+            "arrived",
+            "on",
+            "time"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Despite без of (или in spite of).",
+          "rule_anchor": "fact"
+        },
+        {
+          "key": "although-despite-09",
+          "type": "find_error",
+          "prompt": "Although the noise, I fell asleep.",
+          "options": [
+            "Although",
+            "the",
+            "noise",
+            "I",
+            "fell",
+            "asleep"
+          ],
+          "answers": [
+            "Although"
+          ],
+          "explanation": "Перед существительным — Despite the noise.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-10",
+          "type": "find_error",
+          "prompt": "In spite of he was ill, Tom went to work.",
+          "options": [
+            "In",
+            "spite",
+            "of",
+            "he",
+            "was",
+            "ill",
+            "Tom",
+            "went",
+            "to",
+            "work"
+          ],
+          "answers": [
+            "he"
+          ],
+          "explanation": "После in spite of — V-ing или существительное: In spite of being ill.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-11",
+          "type": "translate_choice",
+          "prompt": "Хотя я устал, я помог ему.",
+          "options": [
+            "Although I was tired, I helped him.",
+            "Although of being tired, I helped him.",
+            "In spite I was tired, I helped him.",
+            "Despite I was tired, I helped him."
+          ],
+          "answers": [
+            "Although I was tired, I helped him."
+          ],
+          "explanation": "Although + предложение.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "although-despite-12",
+          "type": "translate_choice",
+          "prompt": "Несмотря на то что у неё мало опыта, она получила работу.",
+          "options": [
+            "Although having little experience she got, the job.",
+            "Despite having little experience, she got the job.",
+            "Despite of having little experience, she got the job.",
+            "In spite she had little experience, she got the job."
+          ],
+          "answers": [
+            "Despite having little experience, she got the job."
+          ],
+          "explanation": "Despite + V-ing.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "addition-linkers",
+      "title": "Связки добавления: also, too, as well",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Место в предложении {#position}\n| Связка | Место | Пример |\n| --- | --- | --- |\n| also | перед смысловым глаголом, после be | She also speaks French. She is also a doctor. |\n| too, as well | в конце предложения | She speaks French too / as well. |\n| either | в конце отрицательного | She doesn't speak French either. |\n\n## Формальные {#formal}\n*In addition (to), moreover, furthermore, besides* — в начале предложения, с запятой:\n*The hotel is cheap. **Moreover**, it's near the beach.*\n*In addition to + сущ. / V-ing*: *In addition to teaching, she writes books.*\n\n## Типичные ошибки {#mistakes}\n~~I don't like it too.~~ → I don't like it either. ~~Also I like jazz.~~ (разговорно встречается, но лучше) → I also like jazz.",
+      "exercises": [
+        {
+          "key": "addition-linkers-01",
+          "type": "choose_form",
+          "prompt": "I like tennis. I ___ like golf.",
+          "options": [
+            "also",
+            "as well",
+            "either",
+            "too"
+          ],
+          "answers": [
+            "also"
+          ],
+          "explanation": "Also — перед глаголом.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-02",
+          "type": "choose_form",
+          "prompt": "Tom can't swim, and I can't ___.",
+          "options": [
+            "either",
+            "as well",
+            "also",
+            "too"
+          ],
+          "answers": [
+            "either"
+          ],
+          "explanation": "В отрицании — either.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-03",
+          "type": "choose_form",
+          "prompt": "She plays the piano and the guitar ___.",
+          "options": [
+            "moreover",
+            "either",
+            "as well",
+            "also"
+          ],
+          "answers": [
+            "as well"
+          ],
+          "explanation": "As well — в конце.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-04",
+          "type": "choose_form",
+          "prompt": "The flat is spacious. ___, the rent is low.",
+          "options": [
+            "Too",
+            "Moreover",
+            "As well",
+            "Either"
+          ],
+          "answers": [
+            "Moreover"
+          ],
+          "explanation": "Формальная связка в начале — Moreover.",
+          "rule_anchor": "formal"
+        },
+        {
+          "key": "addition-linkers-05",
+          "type": "word_order",
+          "prompt": "Я тоже его знаю.",
+          "options": [
+            "I",
+            "too",
+            "know",
+            "him"
+          ],
+          "answers": [
+            "I know him too"
+          ],
+          "explanation": "Too — в конце.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-06",
+          "type": "word_order",
+          "prompt": "Она также преподаёт музыку.",
+          "options": [
+            "music",
+            "also",
+            "teaches",
+            "she"
+          ],
+          "answers": [
+            "she also teaches music"
+          ],
+          "explanation": "Also — перед глаголом.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-07",
+          "type": "word_order",
+          "prompt": "Я тоже не люблю кофе.",
+          "options": [
+            "don't",
+            "either",
+            "I",
+            "like",
+            "coffee"
+          ],
+          "answers": [
+            "I don't like coffee either"
+          ],
+          "explanation": "В отрицании — either.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "addition-linkers-08",
+          "type": "find_error",
+          "prompt": "I don't eat meat too.",
+          "options": [
+            "I",
+            "don't",
+            "eat",
+            "meat",
+            "too"
+          ],
+          "answers": [
+            "too"
+          ],
+          "explanation": "В отрицании — either: I don't eat meat either.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "addition-linkers-09",
+          "type": "find_error",
+          "prompt": "She also is a teacher.",
+          "options": [
+            "She",
+            "also",
+            "is",
+            "a",
+            "teacher"
+          ],
+          "answers": [
+            "also"
+          ],
+          "explanation": "Also — после to be: She is also a teacher.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-10",
+          "type": "find_error",
+          "prompt": "In addition to speak English, she speaks German.",
+          "options": [
+            "In",
+            "addition",
+            "to",
+            "speak",
+            "English",
+            "she",
+            "speaks",
+            "German"
+          ],
+          "answers": [
+            "speak"
+          ],
+          "explanation": "In addition to + V-ing: speaking.",
+          "rule_anchor": "formal"
+        },
+        {
+          "key": "addition-linkers-11",
+          "type": "translate_choice",
+          "prompt": "Он тоже врач.",
+          "options": [
+            "He is a doctor either.",
+            "Also he is doctor.",
+            "He also is a doctor.",
+            "He is also a doctor."
+          ],
+          "answers": [
+            "He is also a doctor."
+          ],
+          "explanation": "Also — после to be.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "addition-linkers-12",
+          "type": "translate_choice",
+          "prompt": "Кроме работы, он учится.",
+          "options": [
+            "Moreover working, he studies.",
+            "In addition to working, he studies.",
+            "In addition to work he studies, also.",
+            "In addition of working, he studies."
+          ],
+          "answers": [
+            "In addition to working, he studies."
+          ],
+          "explanation": "In addition to + V-ing.",
+          "rule_anchor": "formal"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "defining-non-defining",
+      "title": "Определительные с запятыми и без",
+      "level": "B2",
+      "sort_order": 9,
+      "is_comparison": true,
+      "theory_md": "## Определяющие (без запятых) {#defining}\nНужны, чтобы понять, **о ком/чём речь**: *The students **who passed** got a prize.* (только те, кто сдал)\nМожно использовать **that**.\n\n## Неопределяющие (с запятыми) {#non-defining}\nДают **дополнительную** информацию об уже понятном: *My brother, **who lives in Rome**, is a chef.* (брат один)\n**that нельзя**, только who / which / whose.\n\n## which о целом предложении {#which-clause}\n*He passed the exam, **which** surprised everyone.* — which относится ко всей ситуации (запятая обязательна).",
+      "exercises": [
+        {
+          "key": "defining-non-defining-01",
+          "type": "choose_form",
+          "prompt": "My mother, ___ is 60, still works.",
+          "options": [
+            "that",
+            "what",
+            "which",
+            "who"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "Неопределяющее о человеке — who (that нельзя).",
+          "rule_anchor": "non-defining"
+        },
+        {
+          "key": "defining-non-defining-02",
+          "type": "choose_form",
+          "prompt": "The book ___ you gave me is great.",
+          "options": [
+            ", which",
+            "what",
+            ", that",
+            "that"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Определяющее — без запятых, можно that.",
+          "rule_anchor": "defining"
+        },
+        {
+          "key": "defining-non-defining-03",
+          "type": "choose_form",
+          "prompt": "He didn't call me, ___ made me angry.",
+          "options": [
+            "which",
+            "that",
+            "who",
+            "what"
+          ],
+          "answers": [
+            "which"
+          ],
+          "explanation": "Which о целой ситуации.",
+          "rule_anchor": "which-clause"
+        },
+        {
+          "key": "defining-non-defining-04",
+          "type": "choose_form",
+          "prompt": "Paris, ___ I visited last year, is beautiful.",
+          "options": [
+            "what",
+            "where",
+            "that",
+            "which"
+          ],
+          "answers": [
+            "which"
+          ],
+          "explanation": "Неопределяющее о месте-объекте — which (I visited Paris).",
+          "rule_anchor": "non-defining"
+        },
+        {
+          "key": "defining-non-defining-05",
+          "type": "word_order",
+          "prompt": "Мне нужен человек, который говорит по-китайски.",
+          "options": [
+            "someone",
+            "need",
+            "Chinese",
+            "I",
+            "speaks",
+            "who"
+          ],
+          "answers": [
+            "I need someone who speaks Chinese"
+          ],
+          "explanation": "Определяющее придаточное — без запятых.",
+          "rule_anchor": "defining"
+        },
+        {
+          "key": "defining-non-defining-06",
+          "type": "word_order",
+          "prompt": "Люди, которые курят, часто болеют.",
+          "options": [
+            "who",
+            "often",
+            "people",
+            "ill",
+            "smoke",
+            "get"
+          ],
+          "answers": [
+            "people who smoke often get ill"
+          ],
+          "explanation": "Определяющее — без запятых.",
+          "rule_anchor": "defining"
+        },
+        {
+          "key": "defining-non-defining-07",
+          "type": "word_order",
+          "prompt": "Ты помнишь учителя, который нас учил?",
+          "options": [
+            "who",
+            "teacher",
+            "do",
+            "taught",
+            "us",
+            "the",
+            "you",
+            "remember"
+          ],
+          "answers": [
+            "do you remember the teacher who taught us"
+          ],
+          "explanation": "Определяющее придаточное — без запятых.",
+          "rule_anchor": "defining"
+        },
+        {
+          "key": "defining-non-defining-08",
+          "type": "find_error",
+          "prompt": "My sister, that lives in London, is a nurse.",
+          "options": [
+            "My",
+            "sister",
+            "that",
+            "lives",
+            "in",
+            "London",
+            "is",
+            "a",
+            "nurse"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "В неопределяющем that нельзя: who lives in London.",
+          "rule_anchor": "non-defining"
+        },
+        {
+          "key": "defining-non-defining-09",
+          "type": "find_error",
+          "prompt": "She passed all her exams, that was great news.",
+          "options": [
+            "She",
+            "passed",
+            "all",
+            "her",
+            "exams",
+            "that",
+            "was",
+            "great",
+            "news"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "О целой ситуации — which.",
+          "rule_anchor": "which-clause"
+        },
+        {
+          "key": "defining-non-defining-10",
+          "type": "find_error",
+          "prompt": "Moscow, that is the capital of Russia, is huge.",
+          "options": [
+            "Moscow",
+            "that",
+            "is",
+            "the",
+            "capital",
+            "of",
+            "Russia",
+            "is",
+            "huge"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "В неопределяющем — which.",
+          "rule_anchor": "non-defining"
+        },
+        {
+          "key": "defining-non-defining-11",
+          "type": "translate_choice",
+          "prompt": "Эрмитаж, который находится в Петербурге, очень популярен.",
+          "options": [
+            "The Hermitage which is in St Petersburg is very popular.",
+            "The Hermitage, which is in St Petersburg, is very popular.",
+            "The Hermitage, that is in St Petersburg, is very popular.",
+            "The Hermitage, what is in St Petersburg, is very popular."
+          ],
+          "answers": [
+            "The Hermitage, which is in St Petersburg, is very popular."
+          ],
+          "explanation": "Неопределяющее — запятые и which.",
+          "rule_anchor": "non-defining"
+        },
+        {
+          "key": "defining-non-defining-12",
+          "type": "translate_choice",
+          "prompt": "Он выиграл, чего никто не ожидал.",
+          "options": [
+            "He won, that nobody expected.",
+            "He won, which nobody expected.",
+            "He won, what nobody expected.",
+            "He won which nobody expected it."
+          ],
+          "answers": [
+            "He won, which nobody expected."
+          ],
+          "explanation": "О ситуации — which.",
+          "rule_anchor": "which-clause"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "omitting-relative",
+      "title": "Когда можно опустить who / which / that",
+      "level": "B2",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Местоимение — дополнение {#object}\nЕсли после who / which / that идёт **новое подлежащее**, местоимение можно опустить:\n*The film (that) **we** saw was great.* *The man (who) **I** met was kind.*\n\n## Местоимение — подлежащее {#subject}\nЕсли сразу идёт **глагол**, опускать нельзя: *The man **who called** you…* (не ~~The man called you~~ — смысл меняется)\n\n## Сокращённые формы {#reduced}\n*The woman (who is) sitting there…* → *The woman sitting there…*\n*The car (which was) stolen yesterday…* → *The car stolen yesterday…*\nВ неопределяющих (с запятыми) местоимение не опускается никогда.",
+      "exercises": [
+        {
+          "key": "omitting-relative-01",
+          "type": "choose_form",
+          "prompt": "The cake ___ was delicious.",
+          "options": [
+            "you made",
+            "what you made",
+            "who you made",
+            "you made it"
+          ],
+          "answers": [
+            "you made"
+          ],
+          "explanation": "Местоимение-дополнение можно опустить.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "omitting-relative-02",
+          "type": "choose_form",
+          "prompt": "The girl ___ next to me is my sister.",
+          "options": [
+            "is sitting",
+            "sitting",
+            "sits",
+            "who sitting"
+          ],
+          "answers": [
+            "sitting"
+          ],
+          "explanation": "Сокращение: (who is) sitting.",
+          "rule_anchor": "reduced"
+        },
+        {
+          "key": "omitting-relative-03",
+          "type": "choose_form",
+          "prompt": "The man ___ the phone is my boss.",
+          "options": [
+            "he answered",
+            "what answered",
+            "who answered",
+            "answered"
+          ],
+          "answers": [
+            "who answered"
+          ],
+          "explanation": "После идёт глагол — who обязателен.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "omitting-relative-04",
+          "type": "choose_form",
+          "prompt": "My grandfather, ___ is 90, still drives.",
+          "options": [
+            "who",
+            "what",
+            "—",
+            "that"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "В неопределяющем местоимение не опускаем.",
+          "rule_anchor": "reduced"
+        },
+        {
+          "key": "omitting-relative-05",
+          "type": "word_order",
+          "prompt": "Песня, которую ты пел, красивая.",
+          "options": [
+            "is",
+            "song",
+            "beautiful",
+            "you",
+            "sang",
+            "the"
+          ],
+          "answers": [
+            "the song you sang is beautiful"
+          ],
+          "explanation": "Местоимение-дополнение опущено.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "omitting-relative-06",
+          "type": "word_order",
+          "prompt": "Человек, который стоит у двери, мой учитель.",
+          "options": [
+            "teacher",
+            "my",
+            "is",
+            "door",
+            "the",
+            "at",
+            "man",
+            "standing",
+            "the"
+          ],
+          "answers": [
+            "the man standing at the door is my teacher"
+          ],
+          "explanation": "Сокращение: standing.",
+          "rule_anchor": "reduced"
+        },
+        {
+          "key": "omitting-relative-07",
+          "type": "word_order",
+          "prompt": "Девушка, которой я позвонил, не ответила.",
+          "options": [
+            "girl",
+            "I",
+            "called",
+            "answer",
+            "didn't",
+            "the"
+          ],
+          "answers": [
+            "the girl I called didn't answer"
+          ],
+          "explanation": "Who опущен: дальше новое подлежащее I.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "omitting-relative-08",
+          "type": "find_error",
+          "prompt": "The woman lives next door is a teacher.",
+          "options": [
+            "The",
+            "woman",
+            "lives",
+            "next",
+            "door",
+            "is",
+            "a",
+            "teacher"
+          ],
+          "answers": [
+            "lives"
+          ],
+          "explanation": "Нужен who (подлежащее): The woman who lives next door.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "omitting-relative-09",
+          "type": "find_error",
+          "prompt": "The book I bought it yesterday is good.",
+          "options": [
+            "The",
+            "book",
+            "I",
+            "bought",
+            "it",
+            "yesterday",
+            "is",
+            "good"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "Местоимение лишнее: The book I bought yesterday.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "omitting-relative-10",
+          "type": "find_error",
+          "prompt": "Students wanting to take the exam they must register.",
+          "options": [
+            "Students",
+            "wanting",
+            "to",
+            "take",
+            "the",
+            "exam",
+            "they",
+            "must",
+            "register"
+          ],
+          "answers": [
+            "they"
+          ],
+          "explanation": "Лишнее подлежащее: Students wanting… must register.",
+          "rule_anchor": "reduced"
+        },
+        {
+          "key": "omitting-relative-11",
+          "type": "translate_choice",
+          "prompt": "Фильм, который мы смотрели, был длинный.",
+          "options": [
+            "The film we watched it was long.",
+            "The film watched we was long.",
+            "The film we watched was long.",
+            "The film what we watched was long."
+          ],
+          "answers": [
+            "The film we watched was long."
+          ],
+          "explanation": "Местоимение-дополнение можно опустить.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "omitting-relative-12",
+          "type": "translate_choice",
+          "prompt": "Машина, украденная вчера, найдена.",
+          "options": [
+            "The car stealing yesterday has been found.",
+            "The car was stolen yesterday has been found.",
+            "The car stole yesterday has been found.",
+            "The car stolen yesterday has been found."
+          ],
+          "answers": [
+            "The car stolen yesterday has been found."
+          ],
+          "explanation": "Сокращение: (which was) stolen.",
+          "rule_anchor": "reduced"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "contrast-linkers",
+      "title": "however, nevertheless, whereas",
+      "level": "B2",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Между предложениями {#between}\n**However, Nevertheless, On the other hand** — начинают новое предложение, после них запятая:\n*The plan was good. **However**, it was too expensive.*\n*however* можно поставить и в середину: *The plan, however, was too expensive.*\n\n## Внутри одного предложения {#within}\n**whereas / while** — сравнивают два факта: *I like summer, **whereas** my sister prefers winter.*\n**but** — внутри предложения; however так не используется: ~~It was cheap, however good.~~\n\n## Пунктуация {#punctuation}\n~~It was late, however we continued.~~ (запятая не может соединять два предложения) → It was late; however, we continued. / It was late. However, we continued.",
+      "exercises": [
+        {
+          "key": "contrast-linkers-01",
+          "type": "choose_form",
+          "prompt": "The hotel was nice. ___, the food was terrible.",
+          "options": [
+            "Although",
+            "However",
+            "But",
+            "Whereas"
+          ],
+          "answers": [
+            "However"
+          ],
+          "explanation": "Новое предложение — However, с запятой.",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-02",
+          "type": "choose_form",
+          "prompt": "My brother loves sport, ___ I prefer reading.",
+          "options": [
+            "nevertheless",
+            "whereas",
+            "however",
+            "despite"
+          ],
+          "answers": [
+            "whereas"
+          ],
+          "explanation": "Сравнение двух фактов внутри предложения — whereas.",
+          "rule_anchor": "within"
+        },
+        {
+          "key": "contrast-linkers-03",
+          "type": "choose_form",
+          "prompt": "It was raining. ___, we went for a walk.",
+          "options": [
+            "Whereas",
+            "Despite",
+            "Nevertheless",
+            "Although"
+          ],
+          "answers": [
+            "Nevertheless"
+          ],
+          "explanation": "«Тем не менее» — Nevertheless.",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-04",
+          "type": "choose_form",
+          "prompt": "The task was difficult; ___, we finished it.",
+          "options": [
+            "although",
+            "despite",
+            "whereas",
+            "however"
+          ],
+          "answers": [
+            "however"
+          ],
+          "explanation": "После точки с запятой — however с запятой.",
+          "rule_anchor": "punctuation"
+        },
+        {
+          "key": "contrast-linkers-05",
+          "type": "word_order",
+          "prompt": "Он устал, но тем не менее продолжил.",
+          "options": [
+            "continued",
+            "tired",
+            "nevertheless",
+            "he",
+            "but",
+            "was"
+          ],
+          "answers": [
+            "he was tired but nevertheless continued"
+          ],
+          "explanation": "Nevertheless — «тем не менее».",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-06",
+          "type": "word_order",
+          "prompt": "Он любит мясо, тогда как она вегетарианка.",
+          "options": [
+            "likes",
+            "meat",
+            "a",
+            "whereas",
+            "vegetarian",
+            "he",
+            "is",
+            "she"
+          ],
+          "answers": [
+            "he likes meat whereas she is a vegetarian"
+          ],
+          "explanation": "Whereas — сравнение.",
+          "rule_anchor": "within"
+        },
+        {
+          "key": "contrast-linkers-07",
+          "type": "word_order",
+          "prompt": "Тем не менее мы решили остаться.",
+          "options": [
+            "we",
+            "stay",
+            "decided",
+            "nevertheless",
+            "to"
+          ],
+          "answers": [
+            "nevertheless we decided to stay"
+          ],
+          "explanation": "Nevertheless — тем не менее.",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-08",
+          "type": "find_error",
+          "prompt": "It was expensive, however I bought it.",
+          "options": [
+            "It",
+            "was",
+            "expensive",
+            "however",
+            "I",
+            "bought",
+            "it"
+          ],
+          "answers": [
+            "however"
+          ],
+          "explanation": "Запятая не соединяет предложения: It was expensive, but I bought it / However, …",
+          "rule_anchor": "punctuation"
+        },
+        {
+          "key": "contrast-linkers-09",
+          "type": "find_error",
+          "prompt": "Whereas the weather was bad, we had a picnic.",
+          "options": [
+            "Whereas",
+            "the",
+            "weather",
+            "was",
+            "bad",
+            "we",
+            "had",
+            "a",
+            "picnic"
+          ],
+          "answers": [
+            "Whereas"
+          ],
+          "explanation": "Уступка — Although the weather was bad.",
+          "rule_anchor": "within"
+        },
+        {
+          "key": "contrast-linkers-10",
+          "type": "find_error",
+          "prompt": "I studied hard. Despite, I failed.",
+          "options": [
+            "I",
+            "studied",
+            "hard",
+            "Despite",
+            "I",
+            "failed"
+          ],
+          "answers": [
+            "Despite"
+          ],
+          "explanation": "Между предложениями — However / Nevertheless.",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-11",
+          "type": "translate_choice",
+          "prompt": "Сначала я его не любил. Однако теперь мы друзья.",
+          "options": [
+            "At first I didn't like him. Despite now we are friends.",
+            "At first I didn't like him, however now we are friends.",
+            "At first I didn't like him. However, now we are friends.",
+            "At first I didn't like him. Whereas, now we are friends."
+          ],
+          "answers": [
+            "At first I didn't like him. However, now we are friends."
+          ],
+          "explanation": "However начинает новое предложение.",
+          "rule_anchor": "between"
+        },
+        {
+          "key": "contrast-linkers-12",
+          "type": "translate_choice",
+          "prompt": "Я жаворонок, а мой муж — сова.",
+          "options": [
+            "I'm an early bird, whereas my husband is a night owl.",
+            "I'm an early bird, despite my husband is a night owl.",
+            "I'm an early bird. Whereas my husband a night owl.",
+            "I'm an early bird, however my husband is a night owl."
+          ],
+          "answers": [
+            "I'm an early bird, whereas my husband is a night owl."
+          ],
+          "explanation": "Сравнение внутри предложения — whereas.",
+          "rule_anchor": "within"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "purpose-clauses",
+      "title": "Цель: so that / in order to",
+      "level": "B2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## so that {#so-that}\n**so that + подлежащее + can / could / will / would**: *I'm saving money **so that** I **can** buy a car.*\nВ прошлом — *could / would*: *She spoke slowly so that we **could** understand.*\nНужно, когда у цели **другое подлежащее**: *I left the door open so that the cat could come in.*\n\n## Отрицательная цель {#negative}\n*so that … won't / wouldn't*: *I wrote it down so that I **wouldn't** forget.*\n*in case* — другое значение (на случай если).\n\n## Сравнение {#compare}\n| То же подлежащее | Разные подлежащие |\n| --- | --- |\n| I went early **to** get a seat. | I went early **so that** we could get seats. |\n| in order (not) to | so that |",
+      "exercises": [
+        {
+          "key": "purpose-clauses-01",
+          "type": "choose_form",
+          "prompt": "I'll give you my number so that you ___ call me.",
+          "options": [
+            "will can",
+            "to",
+            "can",
+            "could to"
+          ],
+          "answers": [
+            "can"
+          ],
+          "explanation": "So that + can.",
+          "rule_anchor": "so-that"
+        },
+        {
+          "key": "purpose-clauses-02",
+          "type": "choose_form",
+          "prompt": "She whispered so that the baby ___ wake up.",
+          "options": [
+            "doesn't",
+            "not to",
+            "won't",
+            "wouldn't"
+          ],
+          "answers": [
+            "wouldn't"
+          ],
+          "explanation": "В прошлом, отрицательная цель: wouldn't.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "purpose-clauses-03",
+          "type": "choose_form",
+          "prompt": "He went to bed early ___ be fresh in the morning.",
+          "options": [
+            "so as",
+            "so that",
+            "for",
+            "in order to"
+          ],
+          "answers": [
+            "in order to"
+          ],
+          "explanation": "То же подлежащее — in order to.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "purpose-clauses-04",
+          "type": "choose_form",
+          "prompt": "I turned on the light so that we ___ see better.",
+          "options": [
+            "would can",
+            "could",
+            "can to",
+            "to"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "В прошлом — could.",
+          "rule_anchor": "so-that"
+        },
+        {
+          "key": "purpose-clauses-05",
+          "type": "word_order",
+          "prompt": "Я записал адрес, чтобы не забыть его.",
+          "options": [
+            "the",
+            "address",
+            "down",
+            "so",
+            "I",
+            "that",
+            "it",
+            "forget",
+            "I",
+            "wrote",
+            "wouldn't"
+          ],
+          "answers": [
+            "I wrote down the address so that I wouldn't forget it"
+          ],
+          "explanation": "So that + wouldn't.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "purpose-clauses-06",
+          "type": "word_order",
+          "prompt": "Говори громче, чтобы все тебя слышали.",
+          "options": [
+            "you",
+            "speak",
+            "so",
+            "hear",
+            "can",
+            "everyone",
+            "that",
+            "louder"
+          ],
+          "answers": [
+            "speak louder so that everyone can hear you"
+          ],
+          "explanation": "Другое подлежащее — so that.",
+          "rule_anchor": "so-that"
+        },
+        {
+          "key": "purpose-clauses-07",
+          "type": "word_order",
+          "prompt": "Она учится, чтобы стать врачом.",
+          "options": [
+            "a",
+            "become",
+            "she",
+            "studies",
+            "doctor",
+            "to"
+          ],
+          "answers": [
+            "she studies to become a doctor"
+          ],
+          "explanation": "То же подлежащее — to.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "purpose-clauses-08",
+          "type": "find_error",
+          "prompt": "I'll explain it again so that you understand can.",
+          "options": [
+            "I'll",
+            "explain",
+            "it",
+            "again",
+            "so",
+            "that",
+            "you",
+            "understand",
+            "can"
+          ],
+          "answers": [
+            "can"
+          ],
+          "explanation": "Порядок: so that you can understand.",
+          "rule_anchor": "so-that"
+        },
+        {
+          "key": "purpose-clauses-09",
+          "type": "find_error",
+          "prompt": "We left early so that we don't miss the train yesterday.",
+          "options": [
+            "We",
+            "left",
+            "early",
+            "so",
+            "that",
+            "we",
+            "don't",
+            "miss",
+            "the",
+            "train",
+            "yesterday"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "В прошлом: so that we wouldn't miss.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "purpose-clauses-10",
+          "type": "find_error",
+          "prompt": "She opened the window for the air could come in.",
+          "options": [
+            "She",
+            "opened",
+            "the",
+            "window",
+            "for",
+            "the",
+            "air",
+            "could",
+            "come",
+            "in"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Другое подлежащее — so that the air could come in.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "purpose-clauses-11",
+          "type": "translate_choice",
+          "prompt": "Я позвонил, чтобы ты не волновалась.",
+          "options": [
+            "I called so that you wouldn't worry.",
+            "I called for you not worry.",
+            "I called so that you not to worry.",
+            "I called to you wouldn't worry."
+          ],
+          "answers": [
+            "I called so that you wouldn't worry."
+          ],
+          "explanation": "So that + wouldn't.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "purpose-clauses-12",
+          "type": "translate_choice",
+          "prompt": "Мы приехали рано, чтобы занять хорошие места.",
+          "options": [
+            "We arrived early in order to get good seats.",
+            "We arrived early for get good seats.",
+            "We arrived early in order getting good seats.",
+            "We arrived early so that get good seats."
+          ],
+          "answers": [
+            "We arrived early in order to get good seats."
+          ],
+          "explanation": "То же подлежащее — in order to.",
+          "rule_anchor": "compare"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "result-linkers",
+      "title": "therefore, as a result, consequently",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## Связки результата {#linkers}\n| Связка | Стиль | Пример |\n| --- | --- | --- |\n| so | разговорный, внутри предложения | It rained, so we stayed in. |\n| therefore | нейтральный/формальный | He was ill. Therefore, he missed the exam. |\n| as a result, consequently | формальный | Prices rose. As a result, sales fell. |\n| that's why | разговорный | I was tired. That's why I left. |\n\n## Место {#position}\n*therefore* может стоять в начале (с запятой) или после подлежащего: *He was, therefore, unable to attend.* / *He was therefore unable…*\n\n## as a result of {#result-of}\n*as a result of + существительное* — причина: *As a result of the storm, the roads were closed.*",
+      "exercises": [
+        {
+          "key": "result-linkers-01",
+          "type": "choose_form",
+          "prompt": "Prices went up. ___, people bought less.",
+          "options": [
+            "Because",
+            "So that",
+            "As a result",
+            "Although"
+          ],
+          "answers": [
+            "As a result"
+          ],
+          "explanation": "Результат, формально — As a result.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-02",
+          "type": "choose_form",
+          "prompt": "The roads were closed as a result ___ the storm.",
+          "options": [
+            "from",
+            "of",
+            "to",
+            "by"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "As a result of + существительное.",
+          "rule_anchor": "result-of"
+        },
+        {
+          "key": "result-linkers-03",
+          "type": "choose_form",
+          "prompt": "I missed the bus. ___ I was late.",
+          "options": [
+            "Because",
+            "Whereas",
+            "That's why",
+            "Despite"
+          ],
+          "answers": [
+            "That's why"
+          ],
+          "explanation": "Разговорное «поэтому» — That's why.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-04",
+          "type": "choose_form",
+          "prompt": "The project was too expensive. It was, ___, cancelled.",
+          "options": [
+            "therefore",
+            "because",
+            "so",
+            "as a result of"
+          ],
+          "answers": [
+            "therefore"
+          ],
+          "explanation": "Therefore после подлежащего.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "result-linkers-05",
+          "type": "word_order",
+          "prompt": "Он не учился, поэтому провалил экзамен.",
+          "options": [
+            "so",
+            "he",
+            "exam",
+            "failed",
+            "he",
+            "didn't",
+            "study",
+            "the"
+          ],
+          "answers": [
+            "he didn't study so he failed the exam"
+          ],
+          "explanation": "Разговорно — so.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-06",
+          "type": "word_order",
+          "prompt": "В результате аварии движение остановилось.",
+          "options": [
+            "traffic",
+            "as",
+            "result",
+            "the",
+            "the",
+            "accident",
+            "of",
+            "stopped",
+            "a"
+          ],
+          "answers": [
+            "as a result of the accident the traffic stopped"
+          ],
+          "explanation": "As a result of + сущ.",
+          "rule_anchor": "result-of"
+        },
+        {
+          "key": "result-linkers-07",
+          "type": "word_order",
+          "prompt": "Следовательно, нам нужен новый план.",
+          "options": [
+            "need",
+            "therefore",
+            "plan",
+            "new",
+            "a",
+            "we"
+          ],
+          "answers": [
+            "therefore we need a new plan"
+          ],
+          "explanation": "Therefore — следовательно.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-08",
+          "type": "find_error",
+          "prompt": "It snowed heavily, as a result of the school was closed.",
+          "options": [
+            "It",
+            "snowed",
+            "heavily",
+            "as",
+            "a",
+            "result",
+            "of",
+            "the",
+            "school",
+            "was",
+            "closed"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Перед предложением — as a result: As a result, the school was closed.",
+          "rule_anchor": "result-of"
+        },
+        {
+          "key": "result-linkers-09",
+          "type": "find_error",
+          "prompt": "She was tired. Because, she went to bed early.",
+          "options": [
+            "She",
+            "was",
+            "tired",
+            "Because",
+            "she",
+            "went",
+            "to",
+            "bed",
+            "early"
+          ],
+          "answers": [
+            "Because"
+          ],
+          "explanation": "Результат — So / Therefore.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-10",
+          "type": "find_error",
+          "prompt": "The company lost money. Consequently of, it closed.",
+          "options": [
+            "The",
+            "company",
+            "lost",
+            "money",
+            "Consequently",
+            "of",
+            "it",
+            "closed"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Consequently без of: Consequently, it closed.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-11",
+          "type": "translate_choice",
+          "prompt": "Он нарушил правила, следовательно, его уволили.",
+          "options": [
+            "He broke the rules; because, he was fired.",
+            "He broke the rules; therefore, he was fired.",
+            "He broke the rules; as a result of he was fired.",
+            "He broke the rules; therefore of, he was fired."
+          ],
+          "answers": [
+            "He broke the rules; therefore, he was fired."
+          ],
+          "explanation": "Therefore — результат.",
+          "rule_anchor": "linkers"
+        },
+        {
+          "key": "result-linkers-12",
+          "type": "translate_choice",
+          "prompt": "Из-за забастовки рейсы отменили.",
+          "options": [
+            "Therefore the strike, flights were cancelled.",
+            "As result of the strike, flights were cancelled.",
+            "As a result the strike, flights were cancelled.",
+            "As a result of the strike, flights were cancelled."
+          ],
+          "answers": [
+            "As a result of the strike, flights were cancelled."
+          ],
+          "explanation": "As a result of + существительное.",
+          "rule_anchor": "result-of"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "participle-clauses",
+      "title": "Причастные обороты",
+      "level": "C1",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Оборот | Значение | Пример |\n| --- | --- | --- |\n| V-ing | одновременно или причина (актив) | Feeling tired, I went to bed. |\n| Having + V3 | раньше основного действия | Having finished work, she went home. |\n| V3 | пассивное значение | Built in 1900, the house needs repairs. |\n\n## Одно подлежащее {#subject}\nПодлежащее оборота = подлежащее главного предложения!\n~~Walking down the street, a car hit me.~~ (машина не шла по улице) → Walking down the street, I was hit by a car.\n\n## Стиль {#style}\nТипично для письменной речи: экономит слова. В разговоре чаще *When I… / Because I…*",
+      "exercises": [
+        {
+          "key": "participle-clauses-01",
+          "type": "choose_form",
+          "prompt": "___ the email, she closed her laptop.",
+          "options": [
+            "Having send",
+            "Sent",
+            "Having sent",
+            "Sending had"
+          ],
+          "answers": [
+            "Having sent"
+          ],
+          "explanation": "Раньше основного действия: Having + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-02",
+          "type": "choose_form",
+          "prompt": "___ in 1889, the tower is a symbol of Paris.",
+          "options": [
+            "Having built",
+            "Building",
+            "Build",
+            "Built"
+          ],
+          "answers": [
+            "Built"
+          ],
+          "explanation": "Пассивное значение: V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-03",
+          "type": "choose_form",
+          "prompt": "___ that it was late, we took a taxi.",
+          "options": [
+            "Realised",
+            "Having realise",
+            "Realising",
+            "Being realised"
+          ],
+          "answers": [
+            "Realising"
+          ],
+          "explanation": "Причина, актив: V-ing.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-04",
+          "type": "choose_form",
+          "prompt": "Walking along the beach, ___.",
+          "options": [
+            "a dolphin was seen by us",
+            "the sun was shining on us",
+            "we saw a dolphin",
+            "a dolphin appeared"
+          ],
+          "answers": [
+            "we saw a dolphin"
+          ],
+          "explanation": "Подлежащее оборота = подлежащее главного (we).",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "participle-clauses-05",
+          "type": "word_order",
+          "prompt": "Закончив работу, он пошёл домой.",
+          "options": [
+            "having",
+            "he",
+            "finished",
+            "work",
+            "home",
+            "went"
+          ],
+          "answers": [
+            "having finished work he went home"
+          ],
+          "explanation": "Having + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-06",
+          "type": "word_order",
+          "prompt": "Чувствуя усталость, я лёг спать.",
+          "options": [
+            "feeling",
+            "to",
+            "went",
+            "bed",
+            "tired",
+            "I"
+          ],
+          "answers": [
+            "feeling tired I went to bed"
+          ],
+          "explanation": "V-ing — причина.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-07",
+          "type": "word_order",
+          "prompt": "Написанная просто, эта книга подходит детям.",
+          "options": [
+            "children",
+            "for",
+            "book",
+            "written",
+            "suitable",
+            "simply",
+            "is",
+            "this"
+          ],
+          "answers": [
+            "written simply this book is suitable for children"
+          ],
+          "explanation": "V3 — пассивное значение.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-08",
+          "type": "find_error",
+          "prompt": "Having read the book, the film was disappointing.",
+          "options": [
+            "Having",
+            "read",
+            "the",
+            "book",
+            "the",
+            "film",
+            "was",
+            "disappointing"
+          ],
+          "answers": [
+            "film"
+          ],
+          "explanation": "Подлежащее должно читать книгу: Having read the book, I found the film disappointing.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "participle-clauses-09",
+          "type": "find_error",
+          "prompt": "Being built in 1900, the bridge needs repairs now.",
+          "options": [
+            "Being",
+            "built",
+            "in",
+            "1900",
+            "the",
+            "bridge",
+            "needs",
+            "repairs",
+            "now"
+          ],
+          "answers": [
+            "Being"
+          ],
+          "explanation": "Завершённое пассивное: Built in 1900, …",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-10",
+          "type": "find_error",
+          "prompt": "Having finish the test, she left the room.",
+          "options": [
+            "Having",
+            "finish",
+            "the",
+            "test",
+            "she",
+            "left",
+            "the",
+            "room"
+          ],
+          "answers": [
+            "finish"
+          ],
+          "explanation": "Having + V3: Having finished.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "participle-clauses-11",
+          "type": "translate_choice",
+          "prompt": "Не зная дороги, мы спросили прохожего.",
+          "options": [
+            "Not known the way, we asked a passer-by.",
+            "Not knowing the way, a passer-by was asked.",
+            "Not knowing the way, we asked a passer-by.",
+            "Knowing not the way, we asked a passer-by."
+          ],
+          "answers": [
+            "Not knowing the way, we asked a passer-by."
+          ],
+          "explanation": "Отрицание: Not + V-ing; подлежащее we.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "participle-clauses-12",
+          "type": "translate_choice",
+          "prompt": "Получив письмо, она сразу позвонила.",
+          "options": [
+            "Having received the letter, a call was made immediately.",
+            "Having receive the letter, she called immediately.",
+            "Having received the letter, she called immediately.",
+            "Received the letter, she called immediately."
+          ],
+          "answers": [
+            "Having received the letter, she called immediately."
+          ],
+          "explanation": "Having + V3; подлежащее she.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "clauses",
+      "slug": "whatever-whoever",
+      "title": "whatever, whoever, wherever",
+      "level": "C1",
+      "sort_order": 15,
+      "is_comparison": false,
+      "theory_md": "## Значение {#meaning}\n| Слово | Значение | Пример |\n| --- | --- | --- |\n| whatever | что угодно, всё что; что бы ни | Take whatever you want. |\n| whoever | кто угодно; кто бы ни | Whoever wins, we'll celebrate. |\n| wherever | где/куда угодно | Sit wherever you like. |\n| whenever | когда угодно; всякий раз когда | Call me whenever you need. |\n| however | как бы ни (+ прил./нареч.) | However hard I try, I can't do it. |\n| whichever | какой угодно (из выбора) | Choose whichever you prefer. |\n\n## Время {#tense}\nО будущем после *-ever* — Present Simple: *Whatever happens, I'll support you.*\n\n## no matter {#no-matter}\n*no matter what / who / where / how* = whatever, whoever…: *No matter what you say, I won't change my mind.*",
+      "exercises": [
+        {
+          "key": "whatever-whoever-01",
+          "type": "choose_form",
+          "prompt": "You can invite ___ you like.",
+          "options": [
+            "whoever",
+            "however",
+            "whichever of",
+            "whatever"
+          ],
+          "answers": [
+            "whoever"
+          ],
+          "explanation": "Кто угодно — whoever.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-02",
+          "type": "choose_form",
+          "prompt": "___ hard I try, I can't remember his name.",
+          "options": [
+            "However",
+            "Whatever",
+            "Wherever",
+            "Whenever"
+          ],
+          "answers": [
+            "However"
+          ],
+          "explanation": "Как бы ни + наречие — however.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-03",
+          "type": "choose_form",
+          "prompt": "Whatever ___, don't panic.",
+          "options": [
+            "is happen",
+            "happened will",
+            "happens",
+            "will happen"
+          ],
+          "answers": [
+            "happens"
+          ],
+          "explanation": "О будущем — Present Simple.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "whatever-whoever-04",
+          "type": "choose_form",
+          "prompt": "___ where you go, you'll find friendly people.",
+          "options": [
+            "However",
+            "Whatever",
+            "Whoever",
+            "No matter"
+          ],
+          "answers": [
+            "No matter"
+          ],
+          "explanation": "No matter where.",
+          "rule_anchor": "no-matter"
+        },
+        {
+          "key": "whatever-whoever-05",
+          "type": "word_order",
+          "prompt": "Делай что хочешь.",
+          "options": [
+            "whatever",
+            "want",
+            "do",
+            "you"
+          ],
+          "answers": [
+            "do whatever you want"
+          ],
+          "explanation": "Whatever — что угодно.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-06",
+          "type": "word_order",
+          "prompt": "Звони мне когда угодно.",
+          "options": [
+            "like",
+            "me",
+            "call",
+            "whenever",
+            "you"
+          ],
+          "answers": [
+            "call me whenever you like"
+          ],
+          "explanation": "Whenever — когда угодно.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-07",
+          "type": "word_order",
+          "prompt": "Что бы ни случилось, я буду рядом.",
+          "options": [
+            "there",
+            "be",
+            "whatever",
+            "will",
+            "happens",
+            "I"
+          ],
+          "answers": [
+            "whatever happens I will be there"
+          ],
+          "explanation": "Whatever + Present о будущем.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "whatever-whoever-08",
+          "type": "find_error",
+          "prompt": "Whatever will happen, I'll love you.",
+          "options": [
+            "Whatever",
+            "will",
+            "happen",
+            "I'll",
+            "love",
+            "you"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "О будущем после whatever — Present: Whatever happens.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "whatever-whoever-09",
+          "type": "find_error",
+          "prompt": "You can sit whatever you like.",
+          "options": [
+            "You",
+            "can",
+            "sit",
+            "whatever",
+            "you",
+            "like"
+          ],
+          "answers": [
+            "whatever"
+          ],
+          "explanation": "Место — wherever you like.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-10",
+          "type": "find_error",
+          "prompt": "Whoever hard he works, he never gets promoted.",
+          "options": [
+            "Whoever",
+            "hard",
+            "he",
+            "works",
+            "he",
+            "never",
+            "gets",
+            "promoted"
+          ],
+          "answers": [
+            "Whoever"
+          ],
+          "explanation": "Как бы ни + наречие — However hard he works.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "whatever-whoever-11",
+          "type": "translate_choice",
+          "prompt": "Кто бы ни позвонил, скажи, что меня нет.",
+          "options": [
+            "Whatever calls, tell them I'm out.",
+            "Whoever calls, tell them I'm out.",
+            "Whoever will call, tell them I'm out.",
+            "Whoever calls, tell they I'm out."
+          ],
+          "answers": [
+            "Whoever calls, tell them I'm out."
+          ],
+          "explanation": "Whoever + Present.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "whatever-whoever-12",
+          "type": "translate_choice",
+          "prompt": "Неважно, сколько это стоит, я куплю это.",
+          "options": [
+            "No matter how much does it cost, I'll buy it.",
+            "No matter how much it will cost, I'll buy it.",
+            "No matter how much it costs, I'll buy it.",
+            "Whatever how much it costs, I'll buy it."
+          ],
+          "answers": [
+            "No matter how much it costs, I'll buy it."
+          ],
+          "explanation": "No matter how much + прямой порядок, Present.",
+          "rule_anchor": "no-matter"
+        }
+      ]
+    }
+  ]
+}

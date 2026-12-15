@@ -1,0 +1,2519 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "conditionals",
+      "slug": "zero-conditional",
+      "title": "Zero Conditional: общие истины",
+      "level": "A2",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nВсегда верно: законы природы, факты, правила, привычки. **If = when (всегда, когда)**.\n*If you heat ice, it melts. If I'm tired, I go to bed early.*\n\n## Формула {#formula}\n**If + Present Simple, Present Simple**\nЧасти можно поменять местами; запятая — только если if стоит в начале: *Ice melts if you heat it.*\n\n## Типичные ошибки {#mistakes}\n~~If you will heat ice, it melts.~~ → If you heat ice… (после if will не ставим).",
+      "section_cheatsheet_md": "| Тип | Условие | Результат | Значение |\n| --- | --- | --- | --- |\n| 0 | If + Present Simple | Present Simple | всегда верно |\n| 1 | If + Present Simple | will + V | реально в будущем |\n| 2 | If + Past Simple | would + V | нереально сейчас |\n| 3 | If + Past Perfect | would have + V3 | нереально в прошлом |\n| Смешанный | If + Past Perfect | would + V | прошлое → настоящее |\n| unless | = if … not | | Unless you hurry, you'll be late. |\n| wish (сейчас) | wish + Past Simple | | I wish I knew. |\n| wish (прошлое) | wish + Past Perfect | | I wish I had gone. |\n| wish + would | раздражение, просьба | | I wish you would stop. |\n| in case | на случай, если | | Take an umbrella in case it rains. |",
+      "exercises": [
+        {
+          "key": "zero-conditional-01",
+          "type": "choose_form",
+          "prompt": "If you ___ water to 100 °C, it boils.",
+          "options": [
+            "will heat",
+            "would heat",
+            "heat",
+            "heated"
+          ],
+          "answers": [
+            "heat"
+          ],
+          "explanation": "Zero: If + Present Simple.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "zero-conditional-02",
+          "type": "choose_form",
+          "prompt": "If it rains, the match ___ indoors.",
+          "options": [
+            "would play",
+            "played",
+            "will be play",
+            "is played"
+          ],
+          "answers": [
+            "is played"
+          ],
+          "explanation": "Правило — Present Simple (пассив).",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "zero-conditional-03",
+          "type": "choose_form",
+          "prompt": "Plants die if they ___ get water.",
+          "options": [
+            "didn't",
+            "won't",
+            "don't",
+            "wouldn't"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Present Simple в части с if.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "zero-conditional-04",
+          "type": "choose_form",
+          "prompt": "If I drink coffee late, I ___ sleep.",
+          "options": [
+            "won't can",
+            "not can",
+            "couldn't",
+            "can't"
+          ],
+          "answers": [
+            "can't"
+          ],
+          "explanation": "Привычка, результат — Present Simple.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "zero-conditional-05",
+          "type": "word_order",
+          "prompt": "Если смешать синий и жёлтый, получится зелёный.",
+          "options": [
+            "yellow",
+            "mix",
+            "blue",
+            "and",
+            "you",
+            "if",
+            "get",
+            "green",
+            "you"
+          ],
+          "answers": [
+            "if you mix blue and yellow you get green"
+          ],
+          "explanation": "If + Present, Present.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "zero-conditional-06",
+          "type": "word_order",
+          "prompt": "Я иду пешком, если погода хорошая.",
+          "options": [
+            "the",
+            "walk",
+            "good",
+            "I",
+            "weather",
+            "if",
+            "is"
+          ],
+          "answers": [
+            "I walk if the weather is good"
+          ],
+          "explanation": "If в середине — без запятой.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "zero-conditional-07",
+          "type": "word_order",
+          "prompt": "Если ты нажмёшь эту кнопку, загорится свет.",
+          "options": [
+            "this",
+            "the",
+            "on",
+            "press",
+            "you",
+            "if",
+            "light",
+            "comes",
+            "button"
+          ],
+          "answers": [
+            "if you press this button the light comes on"
+          ],
+          "explanation": "Правило работы устройства — Zero.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "zero-conditional-08",
+          "type": "find_error",
+          "prompt": "If you will freeze water, it turns into ice.",
+          "options": [
+            "If",
+            "you",
+            "will",
+            "freeze",
+            "water",
+            "it",
+            "turns",
+            "into",
+            "ice"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После if will не ставим: If you freeze water.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "zero-conditional-09",
+          "type": "find_error",
+          "prompt": "If it rains, the streets gets wet.",
+          "options": [
+            "If",
+            "it",
+            "rains",
+            "the",
+            "streets",
+            "gets",
+            "wet"
+          ],
+          "answers": [
+            "gets"
+          ],
+          "explanation": "Streets — мн. ч.: get wet.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "zero-conditional-10",
+          "type": "find_error",
+          "prompt": "Metal expanded if you heat it.",
+          "options": [
+            "Metal",
+            "expanded",
+            "if",
+            "you",
+            "heat",
+            "it"
+          ],
+          "answers": [
+            "expanded"
+          ],
+          "explanation": "Общая истина: Metal expands.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "zero-conditional-11",
+          "type": "translate_choice",
+          "prompt": "Если я устаю, я рано ложусь спать.",
+          "options": [
+            "If I'm tired, I go to bed early.",
+            "If I will be tired, I go to bed early.",
+            "If I'm tired, I would go to bed early.",
+            "If I tired, I go to bed early."
+          ],
+          "answers": [
+            "If I'm tired, I go to bed early."
+          ],
+          "explanation": "Привычка: If + Present, Present.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "zero-conditional-12",
+          "type": "translate_choice",
+          "prompt": "Лёд тает, если его нагреть.",
+          "options": [
+            "Ice melts, if you will heat it.",
+            "Ice melted if you heat it.",
+            "Ice melts if you heat it.",
+            "Ice will melt if you heated it."
+          ],
+          "answers": [
+            "Ice melts if you heat it."
+          ],
+          "explanation": "Факт: Present + if + Present.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "first-conditional",
+      "title": "First Conditional: реальное будущее",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nРеальная ситуация в будущем и её результат: *If it rains tomorrow, we'll stay at home.*\n\n## Формула {#formula}\n**If + Present Simple, will + глагол**\nВместо will возможны *can, may, might, should*, императив: *If you see Tom, tell him to call me.*\n\n## Главное правило {#mistakes}\nПосле **if** (и when, as soon as, before, until) о будущем — **Present Simple**, а не will:\n~~If you will come, I'll be happy.~~ → If you come, I'll be happy.",
+      "exercises": [
+        {
+          "key": "first-conditional-01",
+          "type": "choose_form",
+          "prompt": "If you ___ hard, you'll pass the exam.",
+          "options": [
+            "studied",
+            "would study",
+            "will study",
+            "study"
+          ],
+          "answers": [
+            "study"
+          ],
+          "explanation": "После if — Present Simple.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "first-conditional-02",
+          "type": "choose_form",
+          "prompt": "If it's sunny tomorrow, we ___ to the beach.",
+          "options": [
+            "went",
+            "would go",
+            "go",
+            "will go"
+          ],
+          "answers": [
+            "will go"
+          ],
+          "explanation": "Результат — will + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "first-conditional-03",
+          "type": "choose_form",
+          "prompt": "If you ___ Anna, say hello from me.",
+          "options": [
+            "will see",
+            "saw",
+            "see",
+            "would see"
+          ],
+          "answers": [
+            "see"
+          ],
+          "explanation": "If + Present, императив.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "first-conditional-04",
+          "type": "choose_form",
+          "prompt": "I won't go out unless it ___ raining.",
+          "options": [
+            "would stop",
+            "stops",
+            "stopped",
+            "will stop"
+          ],
+          "answers": [
+            "stops"
+          ],
+          "explanation": "После unless — Present.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-conditional-05",
+          "type": "word_order",
+          "prompt": "Если ты опоздаешь, мы уйдём без тебя.",
+          "options": [
+            "will",
+            "without",
+            "you",
+            "are",
+            "late",
+            "we",
+            "you",
+            "if",
+            "leave"
+          ],
+          "answers": [
+            "if you are late we will leave without you"
+          ],
+          "explanation": "If + Present, will.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "first-conditional-06",
+          "type": "word_order",
+          "prompt": "Я позвоню тебе, если что-то узнаю.",
+          "options": [
+            "find",
+            "out",
+            "something",
+            "call",
+            "if",
+            "I",
+            "you",
+            "I",
+            "will"
+          ],
+          "answers": [
+            "I will call you if I find out something"
+          ],
+          "explanation": "Will + глагол, if + Present.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "first-conditional-07",
+          "type": "word_order",
+          "prompt": "Если пойдёт дождь, возьми такси.",
+          "options": [
+            "take",
+            "rains",
+            "if",
+            "a",
+            "taxi",
+            "it"
+          ],
+          "answers": [
+            "if it rains take a taxi"
+          ],
+          "explanation": "If + Present, императив.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "first-conditional-08",
+          "type": "find_error",
+          "prompt": "If I will have time, I'll help you.",
+          "options": [
+            "If",
+            "I",
+            "will",
+            "have",
+            "time",
+            "I'll",
+            "help",
+            "you"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После if — Present: If I have time.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-conditional-09",
+          "type": "find_error",
+          "prompt": "If you don't hurry, you miss the bus.",
+          "options": [
+            "If",
+            "you",
+            "don't",
+            "hurry",
+            "you",
+            "miss",
+            "the",
+            "bus"
+          ],
+          "answers": [
+            "miss"
+          ],
+          "explanation": "Результат в будущем: you'll miss.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "first-conditional-10",
+          "type": "find_error",
+          "prompt": "She'll be angry if you will tell her.",
+          "options": [
+            "She'll",
+            "be",
+            "angry",
+            "if",
+            "you",
+            "will",
+            "tell",
+            "her"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После if — Present: if you tell her.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-conditional-11",
+          "type": "translate_choice",
+          "prompt": "Если завтра будет холодно, я останусь дома.",
+          "options": [
+            "If it's cold tomorrow, I'll stay at home.",
+            "If it was cold tomorrow, I'll stay at home.",
+            "If it will be cold tomorrow, I'll stay at home.",
+            "If it's cold tomorrow, I stay at home will."
+          ],
+          "answers": [
+            "If it's cold tomorrow, I'll stay at home."
+          ],
+          "explanation": "If + Present, will.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-conditional-12",
+          "type": "translate_choice",
+          "prompt": "Если ты поможешь мне, я помогу тебе.",
+          "options": [
+            "If you help me, I help you will.",
+            "If you will help me, I'll help you.",
+            "If you helped me, I'll help you.",
+            "If you help me, I'll help you."
+          ],
+          "answers": [
+            "If you help me, I'll help you."
+          ],
+          "explanation": "If + Present, will.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "second-conditional",
+      "title": "Second Conditional: нереальное настоящее",
+      "level": "B1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nВоображаемая, маловероятная или нереальная ситуация **сейчас или в будущем**:\n*If I had a million dollars, I would travel the world.* (но у меня их нет)\n*If I were you, I would apologise.* — совет.\n\n## Формула {#formula}\n**If + Past Simple, would + глагол**\nВместо would — *could, might*: *If I had more time, I could learn Chinese.*\n\n## were для всех лиц {#were}\nВ условии предпочтительно **were** для всех лиц: *If I were rich… If she were here…* (was — разговорно допустимо, но *If I were you* — только were).",
+      "exercises": [
+        {
+          "key": "second-conditional-01",
+          "type": "choose_form",
+          "prompt": "If I ___ more money, I would buy a house.",
+          "options": [
+            "had",
+            "will have",
+            "have",
+            "would have"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Нереальное настоящее: If + Past Simple.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-02",
+          "type": "choose_form",
+          "prompt": "If she knew the answer, she ___ us.",
+          "options": [
+            "told",
+            "would tell",
+            "tells",
+            "will tell"
+          ],
+          "answers": [
+            "would tell"
+          ],
+          "explanation": "Результат — would + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-03",
+          "type": "choose_form",
+          "prompt": "If I ___ you, I'd take the job.",
+          "options": [
+            "will be",
+            "would be",
+            "am",
+            "were"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Совет: If I were you.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "second-conditional-04",
+          "type": "choose_form",
+          "prompt": "What would you do if you ___ a ghost?",
+          "options": [
+            "saw",
+            "had seen",
+            "see",
+            "would see"
+          ],
+          "answers": [
+            "saw"
+          ],
+          "explanation": "If + Past Simple.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-05",
+          "type": "word_order",
+          "prompt": "Если бы я был богат, я бы путешествовал.",
+          "options": [
+            "were",
+            "would",
+            "rich",
+            "I",
+            "if",
+            "travel",
+            "I"
+          ],
+          "answers": [
+            "if I were rich I would travel"
+          ],
+          "explanation": "If + were, would + глагол.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "second-conditional-06",
+          "type": "word_order",
+          "prompt": "Что бы ты сделал, если бы был президентом?",
+          "options": [
+            "do",
+            "if",
+            "what",
+            "president",
+            "you",
+            "would",
+            "you",
+            "were"
+          ],
+          "answers": [
+            "what would you do if you were president"
+          ],
+          "explanation": "Would + глагол, if + were.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "second-conditional-07",
+          "type": "word_order",
+          "prompt": "Если бы у меня было время, я бы помог.",
+          "options": [
+            "I",
+            "had",
+            "I",
+            "help",
+            "time",
+            "if",
+            "would"
+          ],
+          "answers": [
+            "if I had time I would help"
+          ],
+          "explanation": "If + Past, would.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-08",
+          "type": "find_error",
+          "prompt": "If I would have a car, I'd drive to work.",
+          "options": [
+            "If",
+            "I",
+            "would",
+            "have",
+            "a",
+            "car",
+            "I'd",
+            "drive",
+            "to",
+            "work"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "В части с if would не ставим: If I had a car.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-09",
+          "type": "find_error",
+          "prompt": "If I was you, I would see a doctor.",
+          "options": [
+            "If",
+            "I",
+            "was",
+            "you",
+            "I",
+            "would",
+            "see",
+            "a",
+            "doctor"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "В совете — If I were you.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "second-conditional-10",
+          "type": "find_error",
+          "prompt": "If he studied more, he will pass.",
+          "options": [
+            "If",
+            "he",
+            "studied",
+            "more",
+            "he",
+            "will",
+            "pass"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Нереальное: he would pass.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-11",
+          "type": "translate_choice",
+          "prompt": "Если бы я знал её номер, я бы ей позвонил.",
+          "options": [
+            "If I know her number, I would call her.",
+            "If I knew her number, I would call her.",
+            "If I would know her number, I would call her.",
+            "If I knew her number, I will call her."
+          ],
+          "answers": [
+            "If I knew her number, I would call her."
+          ],
+          "explanation": "If + Past, would.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "second-conditional-12",
+          "type": "translate_choice",
+          "prompt": "На твоём месте я бы не волновался.",
+          "options": [
+            "If I were you, I don't worry.",
+            "If I would be you, I wouldn't worry.",
+            "If I am you, I won't worry.",
+            "If I were you, I wouldn't worry."
+          ],
+          "answers": [
+            "If I were you, I wouldn't worry."
+          ],
+          "explanation": "Совет: If I were you, I wouldn't…",
+          "rule_anchor": "were"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "first-vs-second",
+      "title": "First vs Second Conditional",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": true,
+      "theory_md": "## Решает вероятность {#difference}\n| First | Second |\n| --- | --- |\n| реально, вполне возможно | маловероятно, воображаемо |\n| *If I get the job, I'll move to Moscow.* (собеседование завтра) | *If I got the job, I'd move to Moscow.* (вряд ли возьмут) |\n| *If it rains, we'll stay in.* | *If it snowed in July, I'd be surprised.* |\n\n## Одна ситуация — разный взгляд {#view}\nГоворящий выбирает форму по тому, **насколько реальным считает условие**:\n*If you lend me £10, I'll pay you back tomorrow.* (прошу всерьёз)\n*If you lent me £10, I'd pay you back.* (вежливее, мягче)\n\n## Не смешивайте формы {#mistakes}\n~~If I have money, I would buy it.~~ → If I have…, I'll buy / If I had…, I'd buy.",
+      "exercises": [
+        {
+          "key": "first-vs-second-01",
+          "type": "choose_form",
+          "prompt": "If I win the lottery, I ___ a yacht. (Я купил билет и надеюсь.)",
+          "options": [
+            "will buy",
+            "buy",
+            "would buy",
+            "bought"
+          ],
+          "answers": [
+            "will buy"
+          ],
+          "explanation": "Реальная надежда — First.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-02",
+          "type": "choose_form",
+          "prompt": "If I ___ a bird, I would fly to Africa.",
+          "options": [
+            "were",
+            "will be",
+            "am",
+            "have been"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Нереально — Second.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-03",
+          "type": "choose_form",
+          "prompt": "If you ___ me tomorrow, I'll tell you everything.",
+          "options": [
+            "would call",
+            "called",
+            "call",
+            "will call"
+          ],
+          "answers": [
+            "call"
+          ],
+          "explanation": "First: If + Present.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-vs-second-04",
+          "type": "choose_form",
+          "prompt": "If dinosaurs ___ today, the world would be very different.",
+          "options": [
+            "lived",
+            "live",
+            "will live",
+            "would live"
+          ],
+          "answers": [
+            "lived"
+          ],
+          "explanation": "Нереально — Second.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-05",
+          "type": "word_order",
+          "prompt": "Если я сдам экзамен, я поступлю в университет.",
+          "options": [
+            "university",
+            "go",
+            "if",
+            "to",
+            "will",
+            "I",
+            "exam",
+            "I",
+            "pass",
+            "the"
+          ],
+          "answers": [
+            "if I pass the exam I will go to university"
+          ],
+          "explanation": "Реально — First.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-06",
+          "type": "word_order",
+          "prompt": "Если бы у меня были крылья, я бы летал.",
+          "options": [
+            "I",
+            "wings",
+            "had",
+            "if",
+            "fly",
+            "I",
+            "would"
+          ],
+          "answers": [
+            "if I had wings I would fly"
+          ],
+          "explanation": "Нереально — Second.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-07",
+          "type": "word_order",
+          "prompt": "Если ты одолжишь мне ручку, я верну её.",
+          "options": [
+            "I",
+            "give",
+            "pen",
+            "me",
+            "it",
+            "you",
+            "if",
+            "will",
+            "back",
+            "a",
+            "lend"
+          ],
+          "answers": [
+            "if you lend me a pen I will give it back"
+          ],
+          "explanation": "Реальная просьба — First.",
+          "rule_anchor": "view"
+        },
+        {
+          "key": "first-vs-second-08",
+          "type": "find_error",
+          "prompt": "If I have a lot of money, I would buy an island.",
+          "options": [
+            "If",
+            "I",
+            "have",
+            "a",
+            "lot",
+            "of",
+            "money",
+            "I",
+            "would",
+            "buy",
+            "an",
+            "island"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Нереально: If I had a lot of money.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-vs-second-09",
+          "type": "find_error",
+          "prompt": "If she calls, I would answer.",
+          "options": [
+            "If",
+            "she",
+            "calls",
+            "I",
+            "would",
+            "answer"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "First: I'll answer.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-vs-second-10",
+          "type": "find_error",
+          "prompt": "If people lived on Mars, they will need oxygen.",
+          "options": [
+            "If",
+            "people",
+            "lived",
+            "on",
+            "Mars",
+            "they",
+            "will",
+            "need",
+            "oxygen"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Second: they would need.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "first-vs-second-11",
+          "type": "translate_choice",
+          "prompt": "Если бы я жил у моря, я бы плавал каждый день.",
+          "options": [
+            "If I lived by the sea, I'd swim every day.",
+            "If I would live by the sea, I'd swim every day.",
+            "If I live by the sea, I'd swim every day.",
+            "If I lived by the sea, I'll swim every day."
+          ],
+          "answers": [
+            "If I lived by the sea, I'd swim every day."
+          ],
+          "explanation": "Second: If + Past, would.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "first-vs-second-12",
+          "type": "translate_choice",
+          "prompt": "Если завтра будет солнечно, мы пойдём в парк.",
+          "options": [
+            "If it's sunny tomorrow, we'll go to the park.",
+            "If it will be sunny tomorrow, we'll go to the park.",
+            "If it's sunny tomorrow, we'd go to the park.",
+            "If it was sunny tomorrow, we'll go to the park."
+          ],
+          "answers": [
+            "If it's sunny tomorrow, we'll go to the park."
+          ],
+          "explanation": "Реально — First.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "wish-present",
+      "title": "I wish / If only: настоящее",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Значение и форма {#formula}\nСожаление о настоящем: **wish + Past Simple** (или Past Continuous, could):\n*I wish I **knew** the answer.* (жаль, что не знаю)\n*I wish I **could** swim.* (жаль, что не умею)\n*I wish it **wasn't / weren't** raining.*\n\n## were {#were}\nКак и во втором условном, *were* для всех лиц: *I wish I **were** taller.*\n\n## If only {#if-only}\nСильнее, эмоциональнее: *If only I had more time!*",
+      "exercises": [
+        {
+          "key": "wish-present-01",
+          "type": "choose_form",
+          "prompt": "I wish I ___ a car. Taking the bus is so slow.",
+          "options": [
+            "had",
+            "have",
+            "would have",
+            "will have"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Сожаление о настоящем: wish + Past.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-02",
+          "type": "choose_form",
+          "prompt": "I wish I ___ speak French.",
+          "options": [
+            "can",
+            "could",
+            "will",
+            "would"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "Жаль, что не умею: wish + could.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-03",
+          "type": "choose_form",
+          "prompt": "She wishes she ___ taller.",
+          "options": [
+            "will be",
+            "were",
+            "be",
+            "is"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Wish + were.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "wish-present-04",
+          "type": "choose_form",
+          "prompt": "If only it ___ so cold today!",
+          "options": [
+            "not",
+            "won't be",
+            "isn't",
+            "weren't"
+          ],
+          "answers": [
+            "weren't"
+          ],
+          "explanation": "If only + Past (were).",
+          "rule_anchor": "if-only"
+        },
+        {
+          "key": "wish-present-05",
+          "type": "word_order",
+          "prompt": "Жаль, что я не знаю его адрес.",
+          "options": [
+            "address",
+            "I",
+            "wish",
+            "knew",
+            "I",
+            "his"
+          ],
+          "answers": [
+            "I wish I knew his address"
+          ],
+          "explanation": "Wish + Past Simple.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-06",
+          "type": "word_order",
+          "prompt": "Жаль, что ты не здесь.",
+          "options": [
+            "were",
+            "I",
+            "you",
+            "wish",
+            "here"
+          ],
+          "answers": [
+            "I wish you were here"
+          ],
+          "explanation": "Wish + were.",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "wish-present-07",
+          "type": "word_order",
+          "prompt": "Если бы только у меня было больше времени!",
+          "options": [
+            "only",
+            "had",
+            "time",
+            "I",
+            "more",
+            "if"
+          ],
+          "answers": [
+            "if only I had more time"
+          ],
+          "explanation": "If only + Past.",
+          "rule_anchor": "if-only"
+        },
+        {
+          "key": "wish-present-08",
+          "type": "find_error",
+          "prompt": "I wish I have more free time.",
+          "options": [
+            "I",
+            "wish",
+            "I",
+            "have",
+            "more",
+            "free",
+            "time"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Wish + Past: had.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-09",
+          "type": "find_error",
+          "prompt": "I wish I can play the guitar.",
+          "options": [
+            "I",
+            "wish",
+            "I",
+            "can",
+            "play",
+            "the",
+            "guitar"
+          ],
+          "answers": [
+            "can"
+          ],
+          "explanation": "Wish + could.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-10",
+          "type": "find_error",
+          "prompt": "My brother wishes he is older.",
+          "options": [
+            "My",
+            "brother",
+            "wishes",
+            "he",
+            "is",
+            "older"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Wish + were (was).",
+          "rule_anchor": "were"
+        },
+        {
+          "key": "wish-present-11",
+          "type": "translate_choice",
+          "prompt": "Жаль, что я не умею водить.",
+          "options": [
+            "I wish I drive.",
+            "I wish I could drive.",
+            "I wish I would can drive.",
+            "I wish I can drive."
+          ],
+          "answers": [
+            "I wish I could drive."
+          ],
+          "explanation": "Wish + could.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-present-12",
+          "type": "translate_choice",
+          "prompt": "Хотел бы я жить в Лондоне.",
+          "options": [
+            "I wish I lived in London.",
+            "I wish I had live in London.",
+            "I wish I live in London.",
+            "I wish I would live in London."
+          ],
+          "answers": [
+            "I wish I lived in London."
+          ],
+          "explanation": "Wish + Past Simple.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "third-conditional",
+      "title": "Third Conditional: нереальное прошлое",
+      "level": "B2",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nВоображаемое прошлое — то, что **не произошло**, и его воображаемый результат. Сожаление, критика:\n*If I had studied harder, I would have passed.* (но я не учил и не сдал)\n\n## Формула {#formula}\n**If + Past Perfect, would have + V3**\nТакже *could have, might have*: *If we had left earlier, we might have caught the train.*\n\n## Сокращения {#contractions}\n*'d* = had (в части с if) и would (в результате): *If I'd known, I'd have come.* = If I had known, I would have come.",
+      "exercises": [
+        {
+          "key": "third-conditional-01",
+          "type": "choose_form",
+          "prompt": "If I had known about the party, I ___.",
+          "options": [
+            "would come",
+            "would have come",
+            "had come",
+            "will have come"
+          ],
+          "answers": [
+            "would have come"
+          ],
+          "explanation": "Результат — would have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-02",
+          "type": "choose_form",
+          "prompt": "If she ___ the bus, she wouldn't have been late.",
+          "options": [
+            "hadn't missed",
+            "wouldn't have missed",
+            "didn't miss",
+            "hasn't missed"
+          ],
+          "answers": [
+            "hadn't missed"
+          ],
+          "explanation": "Условие — Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-03",
+          "type": "choose_form",
+          "prompt": "We ___ the match if we had played better.",
+          "options": [
+            "could have won",
+            "can have won",
+            "could have win",
+            "could win"
+          ],
+          "answers": [
+            "could have won"
+          ],
+          "explanation": "Could have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-04",
+          "type": "choose_form",
+          "prompt": "If I'd ___ you were ill, I'd have visited you.",
+          "options": [
+            "knew",
+            "known",
+            "been know",
+            "know"
+          ],
+          "answers": [
+            "known"
+          ],
+          "explanation": "'d = had → had known.",
+          "rule_anchor": "contractions"
+        },
+        {
+          "key": "third-conditional-05",
+          "type": "word_order",
+          "prompt": "Если бы ты мне сказал, я бы помог.",
+          "options": [
+            "had",
+            "you",
+            "helped",
+            "would",
+            "have",
+            "I",
+            "if",
+            "me",
+            "told"
+          ],
+          "answers": [
+            "if you had told me I would have helped"
+          ],
+          "explanation": "Past Perfect, would have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-06",
+          "type": "word_order",
+          "prompt": "Если бы мы вышли раньше, мы бы успели.",
+          "options": [
+            "if",
+            "earlier",
+            "time",
+            "we",
+            "have",
+            "been",
+            "had",
+            "on",
+            "left",
+            "would",
+            "we"
+          ],
+          "answers": [
+            "if we had left earlier we would have been on time"
+          ],
+          "explanation": "Past Perfect, would have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-07",
+          "type": "word_order",
+          "prompt": "Я бы не опоздал, если бы не проспал.",
+          "options": [
+            "I",
+            "if",
+            "been",
+            "wouldn't",
+            "late",
+            "I",
+            "overslept",
+            "hadn't",
+            "have"
+          ],
+          "answers": [
+            "I wouldn't have been late if I hadn't overslept"
+          ],
+          "explanation": "Would have + V3, if + Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-08",
+          "type": "find_error",
+          "prompt": "If I would have known, I'd have told you.",
+          "options": [
+            "If",
+            "I",
+            "would",
+            "have",
+            "known",
+            "I'd",
+            "have",
+            "told",
+            "you"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "В части с if — Past Perfect: If I had known.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-09",
+          "type": "find_error",
+          "prompt": "If he had driven carefully, he wouldn't crash.",
+          "options": [
+            "If",
+            "he",
+            "had",
+            "driven",
+            "carefully",
+            "he",
+            "wouldn't",
+            "crash"
+          ],
+          "answers": [
+            "crash"
+          ],
+          "explanation": "Результат в прошлом: wouldn't have crashed.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-10",
+          "type": "find_error",
+          "prompt": "If you had asked me, I would have went with you.",
+          "options": [
+            "If",
+            "you",
+            "had",
+            "asked",
+            "me",
+            "I",
+            "would",
+            "have",
+            "went",
+            "with",
+            "you"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "V3: would have gone.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-11",
+          "type": "translate_choice",
+          "prompt": "Если бы я взял зонт, я бы не промок.",
+          "options": [
+            "If I would have taken an umbrella, I wouldn't have got wet.",
+            "If I had taken an umbrella, I wouldn't get wet have.",
+            "If I took an umbrella, I wouldn't get wet.",
+            "If I had taken an umbrella, I wouldn't have got wet."
+          ],
+          "answers": [
+            "If I had taken an umbrella, I wouldn't have got wet."
+          ],
+          "explanation": "Third: Past Perfect, would have + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "third-conditional-12",
+          "type": "translate_choice",
+          "prompt": "Если бы ты не помог, мы бы не закончили вовремя.",
+          "options": [
+            "If you wouldn't have helped, we hadn't finished on time.",
+            "If you hadn't helped, we wouldn't finished on time.",
+            "If you hadn't helped, we wouldn't have finished on time.",
+            "If you didn't help, we wouldn't finish on time."
+          ],
+          "answers": [
+            "If you hadn't helped, we wouldn't have finished on time."
+          ],
+          "explanation": "Third: hadn't + V3, wouldn't have + V3.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "unless-provided",
+      "title": "unless, as long as, provided",
+      "level": "B2",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## unless {#unless}\n**unless = if … not**: *I won't go **unless** you come with me.* = I won't go if you don't come.\nПосле unless глагол **утвердительный**: ~~unless you don't~~.\n\n## Условия «только если» {#provided}\n*as long as / so long as, provided (that), providing, on condition that* — «при условии, что»:\n*You can borrow my car **as long as** you drive carefully.*\nКак и после if, о будущем — Present Simple.\n\n## Другие замены if {#other}\n*suppose / supposing* — «предположим»: *Suppose you lost your job, what would you do?*\n*otherwise* — «иначе»: *Hurry up, otherwise we'll be late.*",
+      "exercises": [
+        {
+          "key": "unless-provided-01",
+          "type": "choose_form",
+          "prompt": "You'll miss the train ___ you leave now.",
+          "options": [
+            "unless",
+            "if",
+            "as long as",
+            "provided"
+          ],
+          "answers": [
+            "unless"
+          ],
+          "explanation": "Unless = if … not.",
+          "rule_anchor": "unless"
+        },
+        {
+          "key": "unless-provided-02",
+          "type": "choose_form",
+          "prompt": "I'll lend you the money ___ you pay it back next week.",
+          "options": [
+            "unless",
+            "as long as",
+            "in case",
+            "otherwise"
+          ],
+          "answers": [
+            "as long as"
+          ],
+          "explanation": "При условии — as long as.",
+          "rule_anchor": "provided"
+        },
+        {
+          "key": "unless-provided-03",
+          "type": "choose_form",
+          "prompt": "We'll go to the beach provided it ___ rain.",
+          "options": [
+            "wouldn't",
+            "doesn't",
+            "won't",
+            "didn't"
+          ],
+          "answers": [
+            "doesn't"
+          ],
+          "explanation": "О будущем — Present Simple.",
+          "rule_anchor": "provided"
+        },
+        {
+          "key": "unless-provided-04",
+          "type": "choose_form",
+          "prompt": "Take a map, ___ you'll get lost.",
+          "options": [
+            "as long as",
+            "provided",
+            "unless",
+            "otherwise"
+          ],
+          "answers": [
+            "otherwise"
+          ],
+          "explanation": "Иначе — otherwise.",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "unless-provided-05",
+          "type": "word_order",
+          "prompt": "Я не пойду, если ты не пойдёшь со мной.",
+          "options": [
+            "won't",
+            "me",
+            "I",
+            "you",
+            "with",
+            "come",
+            "go",
+            "unless"
+          ],
+          "answers": [
+            "I won't go unless you come with me"
+          ],
+          "explanation": "Unless + утвердительный глагол.",
+          "rule_anchor": "unless"
+        },
+        {
+          "key": "unless-provided-06",
+          "type": "word_order",
+          "prompt": "Можешь остаться, при условии что будешь тихим.",
+          "options": [
+            "stay",
+            "can",
+            "you",
+            "as",
+            "are",
+            "long",
+            "you",
+            "as",
+            "quiet"
+          ],
+          "answers": [
+            "you can stay as long as you are quiet"
+          ],
+          "explanation": "As long as + Present.",
+          "rule_anchor": "provided"
+        },
+        {
+          "key": "unless-provided-07",
+          "type": "word_order",
+          "prompt": "Предположим, ты выиграл. Что бы ты сделал?",
+          "options": [
+            "do",
+            "won",
+            "you",
+            "would",
+            "what",
+            "you",
+            "suppose"
+          ],
+          "answers": [
+            "suppose you won what would you do"
+          ],
+          "explanation": "Suppose + Past, would.",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "unless-provided-08",
+          "type": "find_error",
+          "prompt": "Unless you don't hurry, you'll be late.",
+          "options": [
+            "Unless",
+            "you",
+            "don't",
+            "hurry",
+            "you'll",
+            "be",
+            "late"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "После unless — утвердительный глагол: Unless you hurry.",
+          "rule_anchor": "unless"
+        },
+        {
+          "key": "unless-provided-09",
+          "type": "find_error",
+          "prompt": "You can go out as long as you will be home by ten.",
+          "options": [
+            "You",
+            "can",
+            "go",
+            "out",
+            "as",
+            "long",
+            "as",
+            "you",
+            "will",
+            "be",
+            "home",
+            "by",
+            "ten"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После as long as — Present: you are home.",
+          "rule_anchor": "provided"
+        },
+        {
+          "key": "unless-provided-10",
+          "type": "find_error",
+          "prompt": "Unless it will rain, we'll have a picnic.",
+          "options": [
+            "Unless",
+            "it",
+            "will",
+            "rain",
+            "we'll",
+            "have",
+            "a",
+            "picnic"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Unless + Present: Unless it rains.",
+          "rule_anchor": "unless"
+        },
+        {
+          "key": "unless-provided-11",
+          "type": "translate_choice",
+          "prompt": "Я не скажу ему, если ты не попросишь.",
+          "options": [
+            "I won't tell him unless you ask me.",
+            "I won't tell him unless you will ask me.",
+            "I won't tell him unless you don't ask me.",
+            "I don't tell him unless you ask me."
+          ],
+          "answers": [
+            "I won't tell him unless you ask me."
+          ],
+          "explanation": "Unless + Present (утвердительный).",
+          "rule_anchor": "unless"
+        },
+        {
+          "key": "unless-provided-12",
+          "type": "translate_choice",
+          "prompt": "Поторопись, иначе опоздаем.",
+          "options": [
+            "Hurry up, unless we'll be late.",
+            "Hurry up, otherwise we are late will.",
+            "Hurry up, provided we'll be late.",
+            "Hurry up, otherwise we'll be late."
+          ],
+          "answers": [
+            "Hurry up, otherwise we'll be late."
+          ],
+          "explanation": "Иначе — otherwise.",
+          "rule_anchor": "other"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "wish-past",
+      "title": "I wish + Past Perfect",
+      "level": "B2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Значение и форма {#formula}\nСожаление о **прошлом**: **wish / if only + Past Perfect**\n*I wish I **had studied** harder.* (жаль, что не учился)\n*I wish I **hadn't said** that.* (жаль, что сказал)\n\n## Сравните {#compare}\n| Настоящее | Прошлое |\n| --- | --- |\n| I wish I knew. — Жаль, что не знаю. | I wish I had known. — Жаль, что не знал. |\n| I wish I were there. | I wish I had been there. |\n\n## could have {#could}\n*I wish I could have helped.* — Жаль, что не смог помочь.",
+      "exercises": [
+        {
+          "key": "wish-past-01",
+          "type": "choose_form",
+          "prompt": "I wish I ___ to the party last night. It was great, they say.",
+          "options": [
+            "went",
+            "had gone",
+            "would go",
+            "have gone"
+          ],
+          "answers": [
+            "had gone"
+          ],
+          "explanation": "Сожаление о прошлом: Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-02",
+          "type": "choose_form",
+          "prompt": "She wishes she ___ that dress. It was a waste of money.",
+          "options": [
+            "didn't buy",
+            "hadn't bought",
+            "hasn't bought",
+            "wouldn't buy"
+          ],
+          "answers": [
+            "hadn't bought"
+          ],
+          "explanation": "Past Perfect в отрицании.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-03",
+          "type": "choose_form",
+          "prompt": "If only I ___ your advice!",
+          "options": [
+            "would follow",
+            "follow",
+            "had followed",
+            "followed"
+          ],
+          "answers": [
+            "had followed"
+          ],
+          "explanation": "If only + Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-04",
+          "type": "choose_form",
+          "prompt": "I wish I ___ there to see it.",
+          "options": [
+            "had been",
+            "would be",
+            "were",
+            "was been"
+          ],
+          "answers": [
+            "had been"
+          ],
+          "explanation": "Сожаление о прошлом: had been.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "wish-past-05",
+          "type": "word_order",
+          "prompt": "Жаль, что я не знал об этом раньше.",
+          "options": [
+            "it",
+            "about",
+            "I",
+            "known",
+            "had",
+            "I",
+            "wish",
+            "earlier"
+          ],
+          "answers": [
+            "I wish I had known about it earlier"
+          ],
+          "explanation": "Wish + Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-06",
+          "type": "word_order",
+          "prompt": "Жаль, что я это сказал.",
+          "options": [
+            "hadn't",
+            "wish",
+            "said",
+            "that",
+            "I",
+            "I"
+          ],
+          "answers": [
+            "I wish I hadn't said that"
+          ],
+          "explanation": "Wish + hadn't + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-07",
+          "type": "word_order",
+          "prompt": "Если бы только мы ушли раньше!",
+          "options": [
+            "we",
+            "had",
+            "left",
+            "if",
+            "earlier",
+            "only"
+          ],
+          "answers": [
+            "if only we had left earlier"
+          ],
+          "explanation": "If only + Past Perfect.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-08",
+          "type": "find_error",
+          "prompt": "I wish I didn't eat so much yesterday.",
+          "options": [
+            "I",
+            "wish",
+            "I",
+            "didn't",
+            "eat",
+            "so",
+            "much",
+            "yesterday"
+          ],
+          "answers": [
+            "didn't"
+          ],
+          "explanation": "О прошлом: hadn't eaten.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "wish-past-09",
+          "type": "find_error",
+          "prompt": "I wish you had came with us.",
+          "options": [
+            "I",
+            "wish",
+            "you",
+            "had",
+            "came",
+            "with",
+            "us"
+          ],
+          "answers": [
+            "came"
+          ],
+          "explanation": "V3: had come.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-10",
+          "type": "find_error",
+          "prompt": "He wishes he would have studied medicine.",
+          "options": [
+            "He",
+            "wishes",
+            "he",
+            "would",
+            "have",
+            "studied",
+            "medicine"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "Wish + Past Perfect: had studied.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-11",
+          "type": "translate_choice",
+          "prompt": "Жаль, что я не сфотографировал это.",
+          "options": [
+            "I wish I had took a photo of it.",
+            "I wish I would take a photo of it.",
+            "I wish I took a photo of it.",
+            "I wish I had taken a photo of it."
+          ],
+          "answers": [
+            "I wish I had taken a photo of it."
+          ],
+          "explanation": "Wish + had + V3 (taken).",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wish-past-12",
+          "type": "translate_choice",
+          "prompt": "Жаль, что я не смог тебе помочь.",
+          "options": [
+            "I wish I can have helped you.",
+            "I wish I could have helped you.",
+            "I wish I could helped you.",
+            "I wish I could help you have."
+          ],
+          "answers": [
+            "I wish I could have helped you."
+          ],
+          "explanation": "Wish + could have + V3.",
+          "rule_anchor": "could"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "wish-would",
+      "title": "wish + would",
+      "level": "B2",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**wish + кто-то + would + глагол** — раздражение или желание, чтобы **другой** изменил поведение / чтобы что-то изменилось:\n*I wish you would stop talking.* *I wish it would stop raining.*\n\n## Ограничения {#limits}\n- Не о себе: ~~I wish I would~~ → I wish I could / I wish I were…\n- Не о состояниях: ~~I wish he would be taller~~ → I wish he were taller.\n\n## Сравните {#compare}\n*I wish you didn't smoke.* — жаль, что ты куришь (факт).\n*I wish you wouldn't smoke.* — перестань, пожалуйста, курить (раздражает).",
+      "exercises": [
+        {
+          "key": "wish-would-01",
+          "type": "choose_form",
+          "prompt": "I wish my neighbours ___ so much noise.",
+          "options": [
+            "don't make",
+            "won't make",
+            "hadn't make",
+            "wouldn't make"
+          ],
+          "answers": [
+            "wouldn't make"
+          ],
+          "explanation": "Раздражение поведением других: wouldn't + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-02",
+          "type": "choose_form",
+          "prompt": "I wish it ___ snowing. I want to go out.",
+          "options": [
+            "will stop",
+            "would stop",
+            "stops",
+            "stopped would"
+          ],
+          "answers": [
+            "would stop"
+          ],
+          "explanation": "Хочу, чтобы изменилось: would stop.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-03",
+          "type": "choose_form",
+          "prompt": "I wish I ___ more patient.",
+          "options": [
+            "would be",
+            "will be",
+            "were",
+            "am"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "О себе — не would: I wish I were.",
+          "rule_anchor": "limits"
+        },
+        {
+          "key": "wish-would-04",
+          "type": "choose_form",
+          "prompt": "I wish you ___ me when you're going to be late.",
+          "options": [
+            "will tell",
+            "told would",
+            "tell",
+            "would tell"
+          ],
+          "answers": [
+            "would tell"
+          ],
+          "explanation": "Желание, чтобы человек изменил поведение.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-05",
+          "type": "word_order",
+          "prompt": "Хоть бы ты меня послушал!",
+          "options": [
+            "wish",
+            "would",
+            "me",
+            "you",
+            "listen",
+            "to",
+            "I"
+          ],
+          "answers": [
+            "I wish you would listen to me"
+          ],
+          "explanation": "Wish + would.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-06",
+          "type": "word_order",
+          "prompt": "Хоть бы автобус уже пришёл.",
+          "options": [
+            "I",
+            "would",
+            "come",
+            "wish",
+            "the",
+            "bus"
+          ],
+          "answers": [
+            "I wish the bus would come"
+          ],
+          "explanation": "Wish + would.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-07",
+          "type": "word_order",
+          "prompt": "Перестань, пожалуйста, перебивать.",
+          "options": [
+            "I",
+            "wouldn't",
+            "wish",
+            "interrupt",
+            "you"
+          ],
+          "answers": [
+            "I wish you wouldn't interrupt"
+          ],
+          "explanation": "Wish + wouldn't — раздражение.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "wish-would-08",
+          "type": "find_error",
+          "prompt": "I wish I would have a bigger flat.",
+          "options": [
+            "I",
+            "wish",
+            "I",
+            "would",
+            "have",
+            "a",
+            "bigger",
+            "flat"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "О себе: I wish I had a bigger flat.",
+          "rule_anchor": "limits"
+        },
+        {
+          "key": "wish-would-09",
+          "type": "find_error",
+          "prompt": "I wish he would be taller.",
+          "options": [
+            "I",
+            "wish",
+            "he",
+            "would",
+            "be",
+            "taller"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "Состояние: I wish he were taller.",
+          "rule_anchor": "limits"
+        },
+        {
+          "key": "wish-would-10",
+          "type": "find_error",
+          "prompt": "I wish you will stop complaining.",
+          "options": [
+            "I",
+            "wish",
+            "you",
+            "will",
+            "stop",
+            "complaining"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Wish + would: would stop.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-11",
+          "type": "translate_choice",
+          "prompt": "Хоть бы ты перестал жаловаться.",
+          "options": [
+            "I wish you will stop complaining.",
+            "I wish you stop complaining.",
+            "I wish you would stop complaining.",
+            "I wish you had stop complaining."
+          ],
+          "answers": [
+            "I wish you would stop complaining."
+          ],
+          "explanation": "Wish + would.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "wish-would-12",
+          "type": "translate_choice",
+          "prompt": "Жаль, что я не высокий.",
+          "options": [
+            "I wish I am taller.",
+            "I wish I were taller.",
+            "I wish I will be taller.",
+            "I wish I would be taller."
+          ],
+          "answers": [
+            "I wish I were taller."
+          ],
+          "explanation": "Состояние о себе: wish + were.",
+          "rule_anchor": "limits"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "in-case-vs-if",
+      "title": "in case vs if",
+      "level": "B2",
+      "sort_order": 10,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| if | in case |\n| --- | --- |\n| делаю **только если** условие выполнится | делаю **заранее**, на всякий случай |\n| *I'll take an umbrella if it rains.* (возьму, только когда пойдёт дождь) | *I'll take an umbrella in case it rains.* (беру сейчас, вдруг пойдёт) |\n\n## Время после in case {#tense}\nКак после if: о будущем — Present Simple: ~~in case it will rain~~.\nО прошлом — Past Simple: *I took a map in case I got lost.*\n\n## just in case {#just}\n*just in case* — «на всякий случай», можно в конце фразы: *Take some money, just in case.*\n*in case of + существительное* (официально): *In case of fire, use the stairs.*",
+      "exercises": [
+        {
+          "key": "in-case-vs-if-01",
+          "type": "choose_form",
+          "prompt": "Take your phone ___ you need to call me.",
+          "options": [
+            "unless",
+            "provided",
+            "in case",
+            "if"
+          ],
+          "answers": [
+            "in case"
+          ],
+          "explanation": "Заранее, на всякий случай — in case.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "in-case-vs-if-02",
+          "type": "choose_form",
+          "prompt": "Call me ___ you need help. I'll come straight away.",
+          "options": [
+            "if",
+            "in case",
+            "otherwise",
+            "unless"
+          ],
+          "answers": [
+            "if"
+          ],
+          "explanation": "Действие только при условии — if.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "in-case-vs-if-03",
+          "type": "choose_form",
+          "prompt": "I'll write down your number in case I ___ it.",
+          "options": [
+            "will forget",
+            "would forget",
+            "forgot",
+            "forget"
+          ],
+          "answers": [
+            "forget"
+          ],
+          "explanation": "После in case — Present.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "in-case-vs-if-04",
+          "type": "choose_form",
+          "prompt": "___ fire, do not use the lift.",
+          "options": [
+            "If",
+            "Unless",
+            "In case of",
+            "In case"
+          ],
+          "answers": [
+            "In case of"
+          ],
+          "explanation": "В случае + сущ.: in case of.",
+          "rule_anchor": "just"
+        },
+        {
+          "key": "in-case-vs-if-05",
+          "type": "word_order",
+          "prompt": "Возьми свитер на случай, если станет холодно.",
+          "options": [
+            "it",
+            "cold",
+            "sweater",
+            "in",
+            "gets",
+            "take",
+            "a",
+            "case"
+          ],
+          "answers": [
+            "take a sweater in case it gets cold"
+          ],
+          "explanation": "In case + Present.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "in-case-vs-if-06",
+          "type": "word_order",
+          "prompt": "Я записал адрес на случай, если забуду.",
+          "options": [
+            "I",
+            "case",
+            "address",
+            "I",
+            "down",
+            "wrote",
+            "forgot",
+            "the",
+            "in"
+          ],
+          "answers": [
+            "I wrote down the address in case I forgot"
+          ],
+          "explanation": "О прошлом — Past Simple.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "in-case-vs-if-07",
+          "type": "word_order",
+          "prompt": "Возьми деньги, на всякий случай.",
+          "options": [
+            "some",
+            "money",
+            "case",
+            "in",
+            "take",
+            "just"
+          ],
+          "answers": [
+            "take some money just in case"
+          ],
+          "explanation": "Just in case в конце.",
+          "rule_anchor": "just"
+        },
+        {
+          "key": "in-case-vs-if-08",
+          "type": "find_error",
+          "prompt": "Take an umbrella in case it will rain.",
+          "options": [
+            "Take",
+            "an",
+            "umbrella",
+            "in",
+            "case",
+            "it",
+            "will",
+            "rain"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После in case — Present: in case it rains.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "in-case-vs-if-09",
+          "type": "find_error",
+          "prompt": "I'll buy some extra food in case of guests come.",
+          "options": [
+            "I'll",
+            "buy",
+            "some",
+            "extra",
+            "food",
+            "in",
+            "case",
+            "of",
+            "guests",
+            "come"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Перед предложением — in case: in case guests come.",
+          "rule_anchor": "just"
+        },
+        {
+          "key": "in-case-vs-if-10",
+          "type": "find_error",
+          "prompt": "I'll take an umbrella in case it rained.",
+          "options": [
+            "I'll",
+            "take",
+            "an",
+            "umbrella",
+            "in",
+            "case",
+            "it",
+            "rained"
+          ],
+          "answers": [
+            "rained"
+          ],
+          "explanation": "О будущем после in case — Present: in case it rains.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "in-case-vs-if-11",
+          "type": "translate_choice",
+          "prompt": "Я возьму карту, на случай если мы заблудимся.",
+          "options": [
+            "I'll take a map in case we get lost.",
+            "I'll take a map if in case we get lost.",
+            "I'll take a map in case of we get lost.",
+            "I'll take a map in case we will get lost."
+          ],
+          "answers": [
+            "I'll take a map in case we get lost."
+          ],
+          "explanation": "In case + Present.",
+          "rule_anchor": "tense"
+        },
+        {
+          "key": "in-case-vs-if-12",
+          "type": "translate_choice",
+          "prompt": "В случае опасности нажмите кнопку.",
+          "options": [
+            "In case danger, press the button.",
+            "If case of danger, press the button.",
+            "In case of danger, press the button.",
+            "In case of the danger press, the button."
+          ],
+          "answers": [
+            "In case of danger, press the button."
+          ],
+          "explanation": "In case of + сущ.",
+          "rule_anchor": "just"
+        }
+      ]
+    },
+    {
+      "section": "conditionals",
+      "slug": "mixed-conditionals",
+      "title": "Смешанные условные",
+      "level": "C1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Прошлое → настоящее {#past-present}\nНереальное условие в прошлом, результат **сейчас**:\n**If + Past Perfect, would + глагол**\n*If I had taken the job, I would be rich now.* (не взял — и сейчас не богат)\n\n## Настоящее → прошлое {#present-past}\nПостоянное нереальное состояние, результат **в прошлом**:\n**If + Past Simple, would have + V3**\n*If I were braver, I would have told her.* (я не храбрый — и не сказал)\n\n## Подсказки {#markers}\n*now, today, still* в результате → would + глагол. *yesterday, last year* в результате → would have + V3.",
+      "exercises": [
+        {
+          "key": "mixed-conditionals-01",
+          "type": "choose_form",
+          "prompt": "If I had gone to bed earlier, I ___ so tired now.",
+          "options": [
+            "wouldn't have been",
+            "won't be",
+            "wouldn't be",
+            "hadn't been"
+          ],
+          "answers": [
+            "wouldn't be"
+          ],
+          "explanation": "Прошлое → сейчас: would + глагол.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-02",
+          "type": "choose_form",
+          "prompt": "If she spoke English, she ___ the job last year.",
+          "options": [
+            "had got",
+            "would get",
+            "will get",
+            "would have got"
+          ],
+          "answers": [
+            "would have got"
+          ],
+          "explanation": "Постоянное качество → прошлый результат: would have + V3.",
+          "rule_anchor": "present-past"
+        },
+        {
+          "key": "mixed-conditionals-03",
+          "type": "choose_form",
+          "prompt": "If we ___ the map, we wouldn't be lost now.",
+          "options": [
+            "would take",
+            "have taken",
+            "took",
+            "had taken"
+          ],
+          "answers": [
+            "had taken"
+          ],
+          "explanation": "Условие в прошлом — Past Perfect.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-04",
+          "type": "choose_form",
+          "prompt": "If I ___ afraid of flying, I would have gone with you.",
+          "options": [
+            "am not",
+            "hadn't been",
+            "wouldn't be",
+            "weren't"
+          ],
+          "answers": [
+            "weren't"
+          ],
+          "explanation": "Постоянное состояние — Past Simple.",
+          "rule_anchor": "present-past"
+        },
+        {
+          "key": "mixed-conditionals-05",
+          "type": "word_order",
+          "prompt": "Если бы я выучил английский в школе, мне было бы легче сейчас.",
+          "options": [
+            "if",
+            "had",
+            "easier",
+            "I",
+            "be",
+            "now",
+            "at",
+            "school",
+            "would",
+            "learned",
+            "it",
+            "English"
+          ],
+          "answers": [
+            "if I had learned English at school it would be easier now"
+          ],
+          "explanation": "Past Perfect → would + глагол.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-06",
+          "type": "word_order",
+          "prompt": "Если бы он не был таким ленивым, он бы сдал экзамен.",
+          "options": [
+            "he",
+            "if",
+            "have",
+            "would",
+            "so",
+            "he",
+            "weren't",
+            "the",
+            "exam",
+            "passed",
+            "lazy"
+          ],
+          "answers": [
+            "if he weren't so lazy he would have passed the exam"
+          ],
+          "explanation": "Past Simple → would have + V3.",
+          "rule_anchor": "present-past"
+        },
+        {
+          "key": "mixed-conditionals-07",
+          "type": "word_order",
+          "prompt": "Если бы мы купили тот дом, мы бы жили у моря.",
+          "options": [
+            "would",
+            "sea",
+            "we",
+            "if",
+            "we",
+            "the",
+            "bought",
+            "house",
+            "live",
+            "that",
+            "had",
+            "by"
+          ],
+          "answers": [
+            "if we had bought that house we would live by the sea"
+          ],
+          "explanation": "Прошлое → сейчас.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-08",
+          "type": "find_error",
+          "prompt": "If I saved money last year, I would have a car now.",
+          "options": [
+            "If",
+            "I",
+            "saved",
+            "money",
+            "last",
+            "year",
+            "I",
+            "would",
+            "have",
+            "a",
+            "car",
+            "now"
+          ],
+          "answers": [
+            "saved"
+          ],
+          "explanation": "Условие в прошлом — Past Perfect: If I had saved money.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-09",
+          "type": "find_error",
+          "prompt": "If she wasn't so shy, she would speak to him at the party yesterday.",
+          "options": [
+            "If",
+            "she",
+            "wasn't",
+            "so",
+            "shy",
+            "she",
+            "would",
+            "speak",
+            "to",
+            "him",
+            "at",
+            "the",
+            "party",
+            "yesterday"
+          ],
+          "answers": [
+            "speak"
+          ],
+          "explanation": "Результат в прошлом: would have spoken.",
+          "rule_anchor": "present-past"
+        },
+        {
+          "key": "mixed-conditionals-10",
+          "type": "find_error",
+          "prompt": "If you'd have listened, you would know the answer now.",
+          "options": [
+            "If",
+            "you'd",
+            "have",
+            "listened",
+            "you",
+            "would",
+            "know",
+            "the",
+            "answer",
+            "now"
+          ],
+          "answers": [
+            "you'd"
+          ],
+          "explanation": "В условии — Past Perfect: If you had listened.",
+          "rule_anchor": "past-present"
+        },
+        {
+          "key": "mixed-conditionals-11",
+          "type": "translate_choice",
+          "prompt": "Если бы я не потерял ключи, я был бы сейчас дома.",
+          "options": [
+            "If I didn't lose my keys, I would be at home now.",
+            "If I hadn't lost my keys, I would have been at home now.",
+            "If I hadn't lost my keys, I would be at home now.",
+            "If I wouldn't lose my keys, I am at home now."
+          ],
+          "answers": [
+            "If I hadn't lost my keys, I would be at home now."
+          ],
+          "explanation": "Прошлое → сейчас: would + глагол.",
+          "rule_anchor": "markers"
+        },
+        {
+          "key": "mixed-conditionals-12",
+          "type": "translate_choice",
+          "prompt": "Если бы я знал французский, я бы понял, что он сказал.",
+          "options": [
+            "If I knew French, I understood what he said.",
+            "If I would know French, I would understand what he said.",
+            "If I knew French, I would have understood what he said.",
+            "If I had known French, I would understand what he said."
+          ],
+          "answers": [
+            "If I knew French, I would have understood what he said."
+          ],
+          "explanation": "Знание сейчас → понимание в прошлом.",
+          "rule_anchor": "present-past"
+        }
+      ]
+    }
+  ]
+}

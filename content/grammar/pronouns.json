@@ -1,0 +1,2989 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "pronouns",
+      "slug": "subject-object-pronouns",
+      "title": "Личные местоимения: I и me",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Две формы {#forms}\n| Подлежащее (кто?) | Дополнение (кого? кому?) |\n| --- | --- |\n| I | me |\n| you | you |\n| he / she / it | him / her / it |\n| we | us |\n| they | them |\n\n## Употребление {#usage}\nПеред глаголом — форма подлежащего: ***She** loves **him**.*\nПосле глагола и предлога — объектная форма: *Look at **me**. Give it to **them**.*\nВ кратких ответах: *Who's there? — **Me**.* (разговорное) *Me too.*\n\n## Типичные ошибки {#mistakes}\n- ~~Me and my friend went…~~ → My friend and I went…\n- ~~between you and I~~ → between you and me.\n- Подлежащее нельзя опускать: ~~Is my brother. Is a doctor.~~ → This is my brother. He is a doctor.",
+      "section_cheatsheet_md": "| Тема | Формы / правило | Пример |\n| --- | --- | --- |\n| Личные | I, you, he, she, it, we, they | She is here. |\n| Объектные | me, you, him, her, it, us, them | Call me. |\n| Притяжательные прилагательные | my, your, his, her, its, our, their + сущ. | my book |\n| Притяжательные местоимения | mine, yours, his, hers, ours, theirs (без сущ.) | It's mine. |\n| Возвратные | myself, yourself, himself… | I hurt myself. |\n| this / these | близко | this book, these books |\n| that / those | далеко | that car, those cars |\n| some / any | some в утверждении, any в отрицании и вопросе | some milk, any milk? |\n| much / many | неисчисляемые / исчисляемые | much time, many people |\n| a little / a few | немного (достаточно) | a little money, a few friends |\n| every / each / all | каждый / каждый по отдельности / все | every day, each student, all students |\n| both / either / neither | оба / любой из двух / ни один из двух | both of them |\n| other / another | другой | another cup, the other hand |",
+      "exercises": [
+        {
+          "key": "subject-object-pronouns-01",
+          "type": "choose_form",
+          "prompt": "Can you help ___?",
+          "options": [
+            "I",
+            "me",
+            "mine",
+            "my"
+          ],
+          "answers": [
+            "me"
+          ],
+          "explanation": "После глагола — объектная форма: me.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "subject-object-pronouns-02",
+          "type": "choose_form",
+          "prompt": "___ live in a small flat.",
+          "options": [
+            "Our",
+            "Ours",
+            "We",
+            "Us"
+          ],
+          "answers": [
+            "We"
+          ],
+          "explanation": "Подлежащее — we.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "subject-object-pronouns-03",
+          "type": "choose_form",
+          "prompt": "I sent ___ a message, but she didn't answer.",
+          "options": [
+            "she",
+            "herself",
+            "hers",
+            "her"
+          ],
+          "answers": [
+            "her"
+          ],
+          "explanation": "Дополнение — her.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "subject-object-pronouns-04",
+          "type": "choose_form",
+          "prompt": "This is between you and ___.",
+          "options": [
+            "me",
+            "myself",
+            "I",
+            "my"
+          ],
+          "answers": [
+            "me"
+          ],
+          "explanation": "После предлога — me.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-object-pronouns-05",
+          "type": "word_order",
+          "prompt": "Он позвонил нам вчера.",
+          "options": [
+            "he",
+            "us",
+            "yesterday",
+            "called"
+          ],
+          "answers": [
+            "he called us yesterday"
+          ],
+          "explanation": "Подлежащее he, дополнение us.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "subject-object-pronouns-06",
+          "type": "word_order",
+          "prompt": "Скажи им правду.",
+          "options": [
+            "them",
+            "truth",
+            "tell",
+            "the"
+          ],
+          "answers": [
+            "tell them the truth"
+          ],
+          "explanation": "После глагола — them.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "subject-object-pronouns-07",
+          "type": "word_order",
+          "prompt": "Мы с сестрой пошли в кино.",
+          "options": [
+            "to",
+            "the",
+            "sister",
+            "cinema",
+            "went",
+            "I",
+            "and",
+            "my"
+          ],
+          "answers": [
+            "my sister and I went to the cinema"
+          ],
+          "explanation": "Вежливо: другой человек первым, I — последним.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-object-pronouns-08",
+          "type": "find_error",
+          "prompt": "Me and Tom are best friends.",
+          "options": [
+            "Me",
+            "and",
+            "Tom",
+            "are",
+            "best",
+            "friends"
+          ],
+          "answers": [
+            "Me"
+          ],
+          "explanation": "Подлежащее: Tom and I are best friends.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-object-pronouns-09",
+          "type": "find_error",
+          "prompt": "Please give the book to she.",
+          "options": [
+            "Please",
+            "give",
+            "the",
+            "book",
+            "to",
+            "she"
+          ],
+          "answers": [
+            "she"
+          ],
+          "explanation": "После предлога — her: to her.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "subject-object-pronouns-10",
+          "type": "find_error",
+          "prompt": "This is my uncle. Is a pilot.",
+          "options": [
+            "This",
+            "is",
+            "my",
+            "uncle",
+            "Is",
+            "a",
+            "pilot"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "explanation": "Нужно подлежащее: He is a pilot.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-object-pronouns-11",
+          "type": "translate_choice",
+          "prompt": "Я её знаю.",
+          "options": [
+            "I know her.",
+            "I know hers.",
+            "I know she.",
+            "Me know her."
+          ],
+          "answers": [
+            "I know her."
+          ],
+          "explanation": "Подлежащее I, дополнение her.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "subject-object-pronouns-12",
+          "type": "translate_choice",
+          "prompt": "Посмотри на них!",
+          "options": [
+            "Look at their!",
+            "Look at them!",
+            "Look at they!",
+            "Look them at!"
+          ],
+          "answers": [
+            "Look at them!"
+          ],
+          "explanation": "После at — them.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "possessive-adjectives",
+      "title": "Притяжательные: my, your, his",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Местоимение | Притяжательное |\n| --- | --- |\n| I / you | my / your |\n| he / she / it | his / her / its |\n| we / they | our / their |\n\nВсегда стоят **перед существительным** и не меняются: *my brother, my brothers.*\n\n## his или her {#his-her}\nВыбор зависит от **владельца**, а не от предмета (в отличие от русского «его/её/свой»):\n*Anna loves **her** father. Tom loves **his** mother.*\n«Свой» переводится по владельцу: *Я взял свою сумку → I took **my** bag.*\n\n## Типичные ошибки {#mistakes}\n- its (его, её — о предмете/животном) ≠ it's (= it is): *The dog wagged **its** tail.*\n- their (их) ≠ there (там) ≠ they're (= they are).\n- Части тела — с притяжательным: *I washed **my** hands.* (не ~~the hands~~)",
+      "exercises": [
+        {
+          "key": "possessive-adjectives-01",
+          "type": "choose_form",
+          "prompt": "Maria is talking to ___ brother.",
+          "options": [
+            "their",
+            "his",
+            "her",
+            "its"
+          ],
+          "answers": [
+            "her"
+          ],
+          "explanation": "Владелец — Maria: her.",
+          "rule_anchor": "his-her"
+        },
+        {
+          "key": "possessive-adjectives-02",
+          "type": "choose_form",
+          "prompt": "The cat is playing with ___ toy.",
+          "options": [
+            "its",
+            "his",
+            "their",
+            "it's"
+          ],
+          "answers": [
+            "its"
+          ],
+          "explanation": "О животном — its (без апострофа).",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-adjectives-03",
+          "type": "choose_form",
+          "prompt": "We love ___ new house.",
+          "options": [
+            "ours",
+            "our",
+            "we",
+            "us"
+          ],
+          "answers": [
+            "our"
+          ],
+          "explanation": "Перед существительным — our.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-adjectives-04",
+          "type": "choose_form",
+          "prompt": "The children did ___ homework.",
+          "options": [
+            "there",
+            "their",
+            "they're",
+            "them"
+          ],
+          "answers": [
+            "their"
+          ],
+          "explanation": "Их — their.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-adjectives-05",
+          "type": "word_order",
+          "prompt": "Он потерял свой телефон.",
+          "options": [
+            "lost",
+            "his",
+            "phone",
+            "he"
+          ],
+          "answers": [
+            "he lost his phone"
+          ],
+          "explanation": "«Свой» для he — his.",
+          "rule_anchor": "his-her"
+        },
+        {
+          "key": "possessive-adjectives-06",
+          "type": "word_order",
+          "prompt": "Я мою руки.",
+          "options": [
+            "hands",
+            "washing",
+            "I",
+            "my",
+            "am"
+          ],
+          "answers": [
+            "I am washing my hands"
+          ],
+          "explanation": "Части тела — с притяжательным: my hands.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-adjectives-07",
+          "type": "word_order",
+          "prompt": "Как их зовут?",
+          "options": [
+            "are",
+            "their",
+            "what",
+            "names"
+          ],
+          "answers": [
+            "what are their names"
+          ],
+          "explanation": "Their + существительное.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-adjectives-08",
+          "type": "find_error",
+          "prompt": "Tom showed me her new car.",
+          "options": [
+            "Tom",
+            "showed",
+            "me",
+            "her",
+            "new",
+            "car"
+          ],
+          "answers": [
+            "her"
+          ],
+          "explanation": "Владелец — Tom: his new car.",
+          "rule_anchor": "his-her"
+        },
+        {
+          "key": "possessive-adjectives-09",
+          "type": "find_error",
+          "prompt": "The company changed it's name.",
+          "options": [
+            "The",
+            "company",
+            "changed",
+            "it's",
+            "name"
+          ],
+          "answers": [
+            "it's"
+          ],
+          "explanation": "Притяжательное — its: changed its name.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-adjectives-10",
+          "type": "find_error",
+          "prompt": "She broke the leg skiing.",
+          "options": [
+            "She",
+            "broke",
+            "the",
+            "leg",
+            "skiing"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Части тела — с притяжательным: broke her leg.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-adjectives-11",
+          "type": "translate_choice",
+          "prompt": "Анна взяла свою сумку.",
+          "options": [
+            "Anna took its bag.",
+            "Anna took her bag.",
+            "Anna took hers bag.",
+            "Anna took his bag."
+          ],
+          "answers": [
+            "Anna took her bag."
+          ],
+          "explanation": "«Свою» для Anna — her.",
+          "rule_anchor": "his-her"
+        },
+        {
+          "key": "possessive-adjectives-12",
+          "type": "translate_choice",
+          "prompt": "Мы видели их дом.",
+          "options": [
+            "We saw there house.",
+            "We saw their house.",
+            "We saw theirs house.",
+            "We saw they're house."
+          ],
+          "answers": [
+            "We saw their house."
+          ],
+          "explanation": "Их — their + существительное.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "this-that",
+      "title": "this / that / these / those",
+      "level": "A1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| | Близко | Далеко |\n| --- | --- | --- |\n| ед. ч. | this | that |\n| мн. ч. | these | those |\n\n*This book is mine. Those people are tourists.*\n\n## Время и речь {#usage}\n- *this* — настоящее или ближайшее: *this week, this morning*; *that* — прошлое: *at that time, that day.*\n- По телефону: *Hello, **this is** Anna.* *Is **that** Tom?*\n- Ответ на сказанное: *That's a good idea. That's right.*\n\n## Произношение {#pronunciation}\n*this* [ðɪs] — короткий звук; *these* [ðiːz] — долгий. Не путайте!",
+      "exercises": [
+        {
+          "key": "this-that-01",
+          "type": "choose_form",
+          "prompt": "___ shoes are too small for me.",
+          "options": [
+            "These",
+            "That",
+            "Them",
+            "This"
+          ],
+          "answers": [
+            "These"
+          ],
+          "explanation": "Мн. ч., близко: these.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-02",
+          "type": "choose_form",
+          "prompt": "Look at ___ mountains over there!",
+          "options": [
+            "that",
+            "this",
+            "those",
+            "these"
+          ],
+          "answers": [
+            "those"
+          ],
+          "explanation": "Мн. ч., далеко: those.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-03",
+          "type": "choose_form",
+          "prompt": "Hello, ___ is Peter. Can I speak to Mary?",
+          "options": [
+            "these",
+            "that",
+            "this",
+            "it's"
+          ],
+          "answers": [
+            "this"
+          ],
+          "explanation": "По телефону представляемся: this is.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "this-that-04",
+          "type": "choose_form",
+          "prompt": "\"Let's go to the park.\" — \"___ a great idea!\"",
+          "options": [
+            "Those are",
+            "This's",
+            "It's being",
+            "That's"
+          ],
+          "answers": [
+            "That's"
+          ],
+          "explanation": "Ответ на сказанное: That's a great idea.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "this-that-05",
+          "type": "word_order",
+          "prompt": "Эти яблоки очень вкусные.",
+          "options": [
+            "very",
+            "tasty",
+            "apples",
+            "these",
+            "are"
+          ],
+          "answers": [
+            "these apples are very tasty"
+          ],
+          "explanation": "Мн. ч., близко: these.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-06",
+          "type": "word_order",
+          "prompt": "Кто эти люди?",
+          "options": [
+            "are",
+            "those",
+            "who",
+            "people"
+          ],
+          "answers": [
+            "who are those people"
+          ],
+          "explanation": "Мн. ч., далеко: those.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-07",
+          "type": "word_order",
+          "prompt": "Что ты делаешь на этой неделе?",
+          "options": [
+            "doing",
+            "are",
+            "this",
+            "you",
+            "week",
+            "what"
+          ],
+          "answers": [
+            "what are you doing this week"
+          ],
+          "explanation": "Настоящий период: this week.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "this-that-08",
+          "type": "find_error",
+          "prompt": "This glasses are new.",
+          "options": [
+            "This",
+            "glasses",
+            "are",
+            "new"
+          ],
+          "answers": [
+            "This"
+          ],
+          "explanation": "Glasses — мн. ч.: These glasses.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-09",
+          "type": "find_error",
+          "prompt": "Those house is very old.",
+          "options": [
+            "Those",
+            "house",
+            "is",
+            "very",
+            "old"
+          ],
+          "answers": [
+            "Those"
+          ],
+          "explanation": "Ед. ч.: That house.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-10",
+          "type": "find_error",
+          "prompt": "I lived in Rome in this time.",
+          "options": [
+            "I",
+            "lived",
+            "in",
+            "Rome",
+            "in",
+            "this",
+            "time"
+          ],
+          "answers": [
+            "this"
+          ],
+          "explanation": "О прошлом: at that time.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "this-that-11",
+          "type": "translate_choice",
+          "prompt": "Эта книга интереснее той.",
+          "options": [
+            "This book is more interesting than that one.",
+            "That book is more interesting than this one.",
+            "This book is more interesting than this one.",
+            "These book is more interesting than that."
+          ],
+          "answers": [
+            "This book is more interesting than that one."
+          ],
+          "explanation": "Близко — this, далеко — that one.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "this-that-12",
+          "type": "translate_choice",
+          "prompt": "Это правда.",
+          "options": [
+            "That's true.",
+            "These true.",
+            "Those are true.",
+            "This true."
+          ],
+          "answers": [
+            "That's true."
+          ],
+          "explanation": "Ответ на сказанное: That's true.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "some-any",
+      "title": "some / any",
+      "level": "A1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Основное правило {#rule}\n| | Пример |\n| --- | --- |\n| утверждение — some | I've got some money. |\n| отрицание — any | I haven't got any money. |\n| вопрос — any | Have you got any money? |\n\nИспользуем с неисчисляемыми и мн. ч.: *some water, some apples.*\n\n## some в вопросах {#offers}\nВ предложениях и просьбах, когда ждём «да»: *Would you like **some** tea? Can I have **some** water?*\n\n## any в утверждениях {#any-meaning}\n*any* = «любой»: *Take any book you like. Call me any time.*",
+      "exercises": [
+        {
+          "key": "some-any-01",
+          "type": "choose_form",
+          "prompt": "There's ___ cheese in the fridge.",
+          "options": [
+            "many",
+            "any",
+            "a",
+            "some"
+          ],
+          "answers": [
+            "some"
+          ],
+          "explanation": "Утверждение — some.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-02",
+          "type": "choose_form",
+          "prompt": "We haven't got ___ eggs.",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "no"
+          ],
+          "answers": [
+            "any"
+          ],
+          "explanation": "Отрицание — any.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-03",
+          "type": "choose_form",
+          "prompt": "Would you like ___ cake?",
+          "options": [
+            "many",
+            "a few",
+            "any",
+            "some"
+          ],
+          "answers": [
+            "some"
+          ],
+          "explanation": "Предложение — some.",
+          "rule_anchor": "offers"
+        },
+        {
+          "key": "some-any-04",
+          "type": "choose_form",
+          "prompt": "You can sit at ___ table. They're all free.",
+          "options": [
+            "some",
+            "many",
+            "any",
+            "a few"
+          ],
+          "answers": [
+            "any"
+          ],
+          "explanation": "Any = любой.",
+          "rule_anchor": "any-meaning"
+        },
+        {
+          "key": "some-any-05",
+          "type": "word_order",
+          "prompt": "У тебя есть вопросы?",
+          "options": [
+            "you",
+            "any",
+            "got",
+            "questions",
+            "have"
+          ],
+          "answers": [
+            "have you got any questions"
+          ],
+          "explanation": "Вопрос — any.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-06",
+          "type": "word_order",
+          "prompt": "Можно мне воды?",
+          "options": [
+            "I",
+            "have",
+            "can",
+            "water",
+            "some"
+          ],
+          "answers": [
+            "can I have some water"
+          ],
+          "explanation": "Просьба — some.",
+          "rule_anchor": "offers"
+        },
+        {
+          "key": "some-any-07",
+          "type": "word_order",
+          "prompt": "В комнате нет стульев.",
+          "options": [
+            "the",
+            "any",
+            "there",
+            "aren't",
+            "chairs",
+            "in",
+            "room"
+          ],
+          "answers": [
+            "there aren't any chairs in the room"
+          ],
+          "explanation": "Отрицание — any.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-08",
+          "type": "find_error",
+          "prompt": "I don't have some time today.",
+          "options": [
+            "I",
+            "don't",
+            "have",
+            "some",
+            "time",
+            "today"
+          ],
+          "answers": [
+            "some"
+          ],
+          "explanation": "Отрицание — any: any time.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-09",
+          "type": "find_error",
+          "prompt": "Are there some letters for me?",
+          "options": [
+            "Are",
+            "there",
+            "some",
+            "letters",
+            "for",
+            "me"
+          ],
+          "answers": [
+            "some"
+          ],
+          "explanation": "Обычный вопрос — any.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-10",
+          "type": "find_error",
+          "prompt": "I bought any bread this morning.",
+          "options": [
+            "I",
+            "bought",
+            "any",
+            "bread",
+            "this",
+            "morning"
+          ],
+          "answers": [
+            "any"
+          ],
+          "explanation": "Утверждение — some.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "some-any-11",
+          "type": "translate_choice",
+          "prompt": "Хочешь кофе?",
+          "options": [
+            "Would you like many coffee?",
+            "Would you like any coffee?",
+            "Would you like some coffee?",
+            "Would you like a coffee any?"
+          ],
+          "answers": [
+            "Would you like some coffee?"
+          ],
+          "explanation": "Предложение — some.",
+          "rule_anchor": "offers"
+        },
+        {
+          "key": "some-any-12",
+          "type": "translate_choice",
+          "prompt": "Позвони мне в любое время.",
+          "options": [
+            "Call me any time.",
+            "Call me some time any.",
+            "Call me no time.",
+            "Call me some time."
+          ],
+          "answers": [
+            "Call me any time."
+          ],
+          "explanation": "Any = любой.",
+          "rule_anchor": "any-meaning"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "much-many",
+      "title": "much / many / a lot of",
+      "level": "A1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Правило {#rule}\n| Исчисляемые (мн. ч.) | Неисчисляемые |\n| --- | --- |\n| many | much |\n| How many books? | How much money? |\n| a lot of / lots of — с обоими | |\n\n## Где что звучит естественно {#style}\n- В утверждении — обычно **a lot of**: *She has a lot of friends.* (much в утверждениях звучит книжно)\n- В отрицании и вопросе — **much / many**: *I haven't got much time. Do you have many friends?*\n- После *too, so, as* — much/many и в утверждении: *too much sugar, so many people.*\n\n## Без существительного {#alone}\n*a lot* (без of): *I like it a lot. Thanks a lot.*",
+      "exercises": [
+        {
+          "key": "much-many-01",
+          "type": "choose_form",
+          "prompt": "How ___ people came to the party?",
+          "options": [
+            "many",
+            "lot",
+            "a lot",
+            "much"
+          ],
+          "answers": [
+            "many"
+          ],
+          "explanation": "People — исчисляемое: how many.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-02",
+          "type": "choose_form",
+          "prompt": "I don't drink ___ coffee.",
+          "options": [
+            "lot of",
+            "much",
+            "many",
+            "a lot"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Coffee — неисчисляемое, отрицание: much.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-03",
+          "type": "choose_form",
+          "prompt": "She has ___ friends in this city.",
+          "options": [
+            "much",
+            "a lot of",
+            "a lot",
+            "lots"
+          ],
+          "answers": [
+            "a lot of"
+          ],
+          "explanation": "В утверждении естественно a lot of.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "much-many-04",
+          "type": "choose_form",
+          "prompt": "There are too ___ cars in the city centre.",
+          "options": [
+            "lot",
+            "many",
+            "a lot of",
+            "much"
+          ],
+          "answers": [
+            "many"
+          ],
+          "explanation": "После too — many с исчисляемыми.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "much-many-05",
+          "type": "word_order",
+          "prompt": "Сколько стоит этот билет?",
+          "options": [
+            "ticket",
+            "how",
+            "much",
+            "is",
+            "this"
+          ],
+          "answers": [
+            "how much is this ticket"
+          ],
+          "explanation": "Цена — how much.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-06",
+          "type": "word_order",
+          "prompt": "Мне очень нравится этот город.",
+          "options": [
+            "city",
+            "this",
+            "a",
+            "lot",
+            "I",
+            "like"
+          ],
+          "answers": [
+            "I like this city a lot"
+          ],
+          "explanation": "Без существительного — a lot.",
+          "rule_anchor": "alone"
+        },
+        {
+          "key": "much-many-07",
+          "type": "word_order",
+          "prompt": "У нас не так много времени.",
+          "options": [
+            "we",
+            "time",
+            "got",
+            "much",
+            "haven't"
+          ],
+          "answers": [
+            "we haven't got much time"
+          ],
+          "explanation": "Время — неисчисляемое: much.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-08",
+          "type": "find_error",
+          "prompt": "How much apples do you need?",
+          "options": [
+            "How",
+            "much",
+            "apples",
+            "do",
+            "you",
+            "need"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Apples — исчисляемое: how many.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-09",
+          "type": "find_error",
+          "prompt": "I have a lot of works to do.",
+          "options": [
+            "I",
+            "have",
+            "a",
+            "lot",
+            "of",
+            "works",
+            "to",
+            "do"
+          ],
+          "answers": [
+            "works"
+          ],
+          "explanation": "Work (работа) — неисчисляемое: a lot of work.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "much-many-10",
+          "type": "find_error",
+          "prompt": "Thank you a lot of!",
+          "options": [
+            "Thank",
+            "you",
+            "a",
+            "lot",
+            "of"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Без существительного — a lot: Thanks a lot!",
+          "rule_anchor": "alone"
+        },
+        {
+          "key": "much-many-11",
+          "type": "translate_choice",
+          "prompt": "В городе много туристов.",
+          "options": [
+            "There are much tourists in the town.",
+            "There are lot of tourists in the town.",
+            "There are a lot of tourists in the town.",
+            "There is a lot tourists in the town."
+          ],
+          "answers": [
+            "There are a lot of tourists in the town."
+          ],
+          "explanation": "Утверждение: a lot of + мн. ч.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "much-many-12",
+          "type": "translate_choice",
+          "prompt": "Сколько тебе нужно денег?",
+          "options": [
+            "How many money do you need?",
+            "How much money do you need?",
+            "How many moneys do you need?",
+            "How much money you need?"
+          ],
+          "answers": [
+            "How much money do you need?"
+          ],
+          "explanation": "Money — неисчисляемое: how much.",
+          "rule_anchor": "rule"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "possessive-pronouns",
+      "title": "mine, yours, hers",
+      "level": "A2",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Перед существительным | Без существительного |\n| --- | --- |\n| my | mine |\n| your | yours |\n| his | his |\n| her | hers |\n| our | ours |\n| their | theirs |\n\n*This is **my** bag. This bag is **mine**.*\n\n## Употребление {#usage}\nИспользуем, чтобы не повторять существительное: *Is this your pen or **mine**?*\n*a friend of **mine*** — один из моих друзей.\n\n## Типичные ошибки {#mistakes}\n- ~~This is mine book.~~ → This is my book.\n- Апострофа нет: ~~your's, her's, their's~~ → yours, hers, theirs.",
+      "exercises": [
+        {
+          "key": "possessive-pronouns-01",
+          "type": "choose_form",
+          "prompt": "This isn't my umbrella. ___ is black.",
+          "options": [
+            "Me",
+            "My",
+            "Mine's",
+            "Mine"
+          ],
+          "answers": [
+            "Mine"
+          ],
+          "explanation": "Без существительного — mine.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-02",
+          "type": "choose_form",
+          "prompt": "Is this coat ___?",
+          "options": [
+            "your's",
+            "your",
+            "you",
+            "yours"
+          ],
+          "answers": [
+            "yours"
+          ],
+          "explanation": "Без существительного — yours (без апострофа).",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-pronouns-03",
+          "type": "choose_form",
+          "prompt": "Their house is bigger than ___.",
+          "options": [
+            "our",
+            "us",
+            "ours",
+            "our's"
+          ],
+          "answers": [
+            "ours"
+          ],
+          "explanation": "Без существительного — ours.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-04",
+          "type": "choose_form",
+          "prompt": "I met an old friend of ___ yesterday.",
+          "options": [
+            "me",
+            "my",
+            "myself",
+            "mine"
+          ],
+          "answers": [
+            "mine"
+          ],
+          "explanation": "A friend of mine.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "possessive-pronouns-05",
+          "type": "word_order",
+          "prompt": "Эта книга её.",
+          "options": [
+            "this",
+            "book",
+            "hers",
+            "is"
+          ],
+          "answers": [
+            "this book is hers"
+          ],
+          "explanation": "Без существительного — hers.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-06",
+          "type": "word_order",
+          "prompt": "Это их машина или наша?",
+          "options": [
+            "or",
+            "ours",
+            "their",
+            "it",
+            "car",
+            "is"
+          ],
+          "answers": [
+            "is it their car or ours"
+          ],
+          "explanation": "Their перед сущ., ours — без.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-07",
+          "type": "word_order",
+          "prompt": "Это не твоё дело.",
+          "options": [
+            "of",
+            "your",
+            "it's",
+            "business",
+            "none"
+          ],
+          "answers": [
+            "it's none of your business"
+          ],
+          "explanation": "Устойчивое выражение: none of your business.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "possessive-pronouns-08",
+          "type": "find_error",
+          "prompt": "That is mine car.",
+          "options": [
+            "That",
+            "is",
+            "mine",
+            "car"
+          ],
+          "answers": [
+            "mine"
+          ],
+          "explanation": "Перед существительным — my: my car.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-pronouns-09",
+          "type": "find_error",
+          "prompt": "The blue bag is her's.",
+          "options": [
+            "The",
+            "blue",
+            "bag",
+            "is",
+            "her's"
+          ],
+          "answers": [
+            "her's"
+          ],
+          "explanation": "Без апострофа: hers.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-pronouns-10",
+          "type": "find_error",
+          "prompt": "Is this phone your?",
+          "options": [
+            "Is",
+            "this",
+            "phone",
+            "your"
+          ],
+          "answers": [
+            "your"
+          ],
+          "explanation": "Без существительного — yours.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-11",
+          "type": "translate_choice",
+          "prompt": "Эти ключи твои?",
+          "options": [
+            "Are these yours keys?",
+            "Are these keys your?",
+            "Are these keys yours?",
+            "Are these keys your's?"
+          ],
+          "answers": [
+            "Are these keys yours?"
+          ],
+          "explanation": "Без существительного — yours.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-pronouns-12",
+          "type": "translate_choice",
+          "prompt": "Он мой коллега (один из).",
+          "options": [
+            "He's a colleague of me.",
+            "He's colleague of my.",
+            "He's a colleague of mine.",
+            "He's a mine colleague."
+          ],
+          "answers": [
+            "He's a colleague of mine."
+          ],
+          "explanation": "Один из моих — a colleague of mine.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "reflexive-pronouns",
+      "title": "Возвратные местоимения: myself",
+      "level": "A2",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\nmyself, yourself, himself, herself, itself, ourselves, yourselves, themselves\n\n## Когда нужны {#usage}\n- Подлежащее и дополнение — один человек: *I cut **myself**. Enjoy **yourselves**!*\n- Усиление «сам»: *I made it **myself**. The director **himself** called me.*\n- **by myself** — в одиночку: *She lives by herself.*\n\n## Когда не нужны {#not-needed}\nВ отличие от русского «-ся», после многих глаголов возвратное не используется:\n*wash, shave, dress, relax, feel, meet, concentrate*: *I got up, washed and dressed.* *I feel tired.* (не ~~feel myself~~)\n**each other** — друг друга: *They love each other.* (не ~~themselves~~)",
+      "exercises": [
+        {
+          "key": "reflexive-pronouns-01",
+          "type": "choose_form",
+          "prompt": "Be careful! You'll hurt ___.",
+          "options": [
+            "yours",
+            "you",
+            "your",
+            "yourself"
+          ],
+          "answers": [
+            "yourself"
+          ],
+          "explanation": "Подлежащее и дополнение совпадают: yourself.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "reflexive-pronouns-02",
+          "type": "choose_form",
+          "prompt": "We painted the room ___.",
+          "options": [
+            "ourself",
+            "ourselves",
+            "our",
+            "us"
+          ],
+          "answers": [
+            "ourselves"
+          ],
+          "explanation": "Сами (мы): ourselves.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "reflexive-pronouns-03",
+          "type": "choose_form",
+          "prompt": "I ___ tired after the trip.",
+          "options": [
+            "feel me",
+            "feel myself",
+            "am feeling myself",
+            "feel"
+          ],
+          "answers": [
+            "feel"
+          ],
+          "explanation": "Feel не требует возвратного местоимения.",
+          "rule_anchor": "not-needed"
+        },
+        {
+          "key": "reflexive-pronouns-04",
+          "type": "choose_form",
+          "prompt": "Anna and Tom met in 2010 and fell in love with ___.",
+          "options": [
+            "themselves",
+            "them",
+            "theirselves",
+            "each other"
+          ],
+          "answers": [
+            "each other"
+          ],
+          "explanation": "Друг друга — each other.",
+          "rule_anchor": "not-needed"
+        },
+        {
+          "key": "reflexive-pronouns-05",
+          "type": "word_order",
+          "prompt": "Он живёт один.",
+          "options": [
+            "himself",
+            "lives",
+            "by",
+            "he"
+          ],
+          "answers": [
+            "he lives by himself"
+          ],
+          "explanation": "В одиночку — by + возвратное.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "reflexive-pronouns-06",
+          "type": "word_order",
+          "prompt": "Угощайтесь!",
+          "options": [
+            "yourself",
+            "help"
+          ],
+          "answers": [
+            "help yourself"
+          ],
+          "explanation": "Устойчивое выражение: help yourself.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "reflexive-pronouns-07",
+          "type": "word_order",
+          "prompt": "Они смотрят друг на друга.",
+          "options": [
+            "looking",
+            "are",
+            "at",
+            "they",
+            "each",
+            "other"
+          ],
+          "answers": [
+            "they are looking at each other"
+          ],
+          "explanation": "Друг друга — each other.",
+          "rule_anchor": "not-needed"
+        },
+        {
+          "key": "reflexive-pronouns-08",
+          "type": "find_error",
+          "prompt": "I washed myself and got dressed quickly.",
+          "options": [
+            "I",
+            "washed",
+            "myself",
+            "and",
+            "got",
+            "dressed",
+            "quickly"
+          ],
+          "answers": [
+            "myself"
+          ],
+          "explanation": "Wash без возвратного: I washed and got dressed.",
+          "rule_anchor": "not-needed"
+        },
+        {
+          "key": "reflexive-pronouns-09",
+          "type": "find_error",
+          "prompt": "She made the cake herself's.",
+          "options": [
+            "She",
+            "made",
+            "the",
+            "cake",
+            "herself's"
+          ],
+          "answers": [
+            "herself's"
+          ],
+          "explanation": "Форма: herself.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "reflexive-pronouns-10",
+          "type": "find_error",
+          "prompt": "They taught theirselves to cook.",
+          "options": [
+            "They",
+            "taught",
+            "theirselves",
+            "to",
+            "cook"
+          ],
+          "answers": [
+            "theirselves"
+          ],
+          "explanation": "Форма: themselves.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "reflexive-pronouns-11",
+          "type": "translate_choice",
+          "prompt": "Я сам это сделал.",
+          "options": [
+            "I myself did it me.",
+            "I did it me.",
+            "I did it mine.",
+            "I did it myself."
+          ],
+          "answers": [
+            "I did it myself."
+          ],
+          "explanation": "Усиление «сам»: myself.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "reflexive-pronouns-12",
+          "type": "translate_choice",
+          "prompt": "Расслабься!",
+          "options": [
+            "Relax self!",
+            "Relax yourself!",
+            "Relax you!",
+            "Relax!"
+          ],
+          "answers": [
+            "Relax!"
+          ],
+          "explanation": "Relax без возвратного.",
+          "rule_anchor": "not-needed"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "little-few",
+      "title": "a little / a few / little / few",
+      "level": "A2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## С каким существительным {#countable}\n| Исчисляемые (мн. ч.) | Неисчисляемые |\n| --- | --- |\n| a few / few | a little / little |\n| a few friends | a little money |\n\n## С артиклем и без {#meaning}\n- **a few / a little** — «немного, несколько» (достаточно, позитивно): *I have a few friends here.* (у меня есть друзья)\n- **few / little** — «мало» (недостаточно, негатив): *Few people came.* (почти никто) *There's little hope.*\nВ разговорной речи вместо few/little часто говорят *not many / not much*.\n\n## quite a few {#quite}\n*quite a few* — «довольно много»: *Quite a few students failed.*",
+      "exercises": [
+        {
+          "key": "little-few-01",
+          "type": "choose_form",
+          "prompt": "I need ___ eggs for the cake.",
+          "options": [
+            "a little",
+            "little",
+            "much",
+            "a few"
+          ],
+          "answers": [
+            "a few"
+          ],
+          "explanation": "Eggs — исчисляемое, «несколько»: a few.",
+          "rule_anchor": "countable"
+        },
+        {
+          "key": "little-few-02",
+          "type": "choose_form",
+          "prompt": "Can I have ___ milk in my tea?",
+          "options": [
+            "many",
+            "a little",
+            "a few",
+            "few"
+          ],
+          "answers": [
+            "a little"
+          ],
+          "explanation": "Milk — неисчисляемое, «немного»: a little.",
+          "rule_anchor": "countable"
+        },
+        {
+          "key": "little-few-03",
+          "type": "choose_form",
+          "prompt": "___ people understand this theory — it's very difficult.",
+          "options": [
+            "Few",
+            "A few",
+            "A little",
+            "Little"
+          ],
+          "answers": [
+            "Few"
+          ],
+          "explanation": "«Мало кто» (негатив): few.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "little-few-04",
+          "type": "choose_form",
+          "prompt": "Hurry up! We have very ___ time.",
+          "options": [
+            "few",
+            "little",
+            "a few",
+            "many"
+          ],
+          "answers": [
+            "little"
+          ],
+          "explanation": "«Мало» с неисчисляемым: very little.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "little-few-05",
+          "type": "word_order",
+          "prompt": "У меня есть немного денег.",
+          "options": [
+            "I",
+            "money",
+            "a",
+            "little",
+            "have"
+          ],
+          "answers": [
+            "I have a little money"
+          ],
+          "explanation": "Немного (достаточно) + неисчисляемое: a little.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "little-few-06",
+          "type": "word_order",
+          "prompt": "Я пробуду там несколько дней.",
+          "options": [
+            "stay",
+            "a",
+            "will",
+            "there",
+            "days",
+            "for",
+            "few",
+            "I"
+          ],
+          "answers": [
+            "I will stay there for a few days"
+          ],
+          "explanation": "Несколько дней: a few.",
+          "rule_anchor": "countable"
+        },
+        {
+          "key": "little-few-07",
+          "type": "word_order",
+          "prompt": "Довольно много людей пришло.",
+          "options": [
+            "people",
+            "a",
+            "quite",
+            "came",
+            "few"
+          ],
+          "answers": [
+            "quite a few people came"
+          ],
+          "explanation": "Довольно много: quite a few.",
+          "rule_anchor": "quite"
+        },
+        {
+          "key": "little-few-08",
+          "type": "find_error",
+          "prompt": "There are a little apples in the basket.",
+          "options": [
+            "There",
+            "are",
+            "a",
+            "little",
+            "apples",
+            "in",
+            "the",
+            "basket"
+          ],
+          "answers": [
+            "little"
+          ],
+          "explanation": "Apples — исчисляемое: a few.",
+          "rule_anchor": "countable"
+        },
+        {
+          "key": "little-few-09",
+          "type": "find_error",
+          "prompt": "He has a few patience with children.",
+          "options": [
+            "He",
+            "has",
+            "a",
+            "few",
+            "patience",
+            "with",
+            "children"
+          ],
+          "answers": [
+            "few"
+          ],
+          "explanation": "Patience — неисчисляемое: little.",
+          "rule_anchor": "countable"
+        },
+        {
+          "key": "little-few-10",
+          "type": "find_error",
+          "prompt": "I'm happy, I have few good friends here.",
+          "options": [
+            "I'm",
+            "happy",
+            "I",
+            "have",
+            "few",
+            "good",
+            "friends",
+            "here"
+          ],
+          "answers": [
+            "few"
+          ],
+          "explanation": "Позитивный смысл: a few good friends.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "little-few-11",
+          "type": "translate_choice",
+          "prompt": "У нас мало времени.",
+          "options": [
+            "We have little time.",
+            "We have a few time.",
+            "We have few time.",
+            "We have a little time."
+          ],
+          "answers": [
+            "We have little time."
+          ],
+          "explanation": "Мало (негатив) + неисчисляемое: little.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "little-few-12",
+          "type": "translate_choice",
+          "prompt": "Я знаю несколько слов по-французски.",
+          "options": [
+            "I know a little words in French.",
+            "I know a few words in French.",
+            "I know a few word in French.",
+            "I know few word in French."
+          ],
+          "answers": [
+            "I know a few words in French."
+          ],
+          "explanation": "Несколько + мн. ч.: a few words.",
+          "rule_anchor": "countable"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "indefinite-pronouns",
+      "title": "somebody, anything, nowhere",
+      "level": "A2",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Система {#system}\n| | люди | вещи | места |\n| --- | --- | --- | --- |\n| some- | somebody / someone | something | somewhere |\n| any- | anybody / anyone | anything | anywhere |\n| no- | nobody / no one | nothing | nowhere |\n| every- | everybody / everyone | everything | everywhere |\n\nSome- — в утверждении, any- — в вопросе и отрицании (как some/any).\n\n## Глагол в единственном числе {#singular}\n*Everybody **is** here. Nobody **knows**. Something **has** happened.*\n\n## Прилагательное и else {#else}\nПрилагательное и *else* ставим **после**: *something interesting, somebody else, nothing new.*",
+      "exercises": [
+        {
+          "key": "indefinite-pronouns-01",
+          "type": "choose_form",
+          "prompt": "There's ___ at the door. Can you open it?",
+          "options": [
+            "nobody",
+            "somebody",
+            "anybody",
+            "everybody"
+          ],
+          "answers": [
+            "somebody"
+          ],
+          "explanation": "Утверждение — somebody.",
+          "rule_anchor": "system"
+        },
+        {
+          "key": "indefinite-pronouns-02",
+          "type": "choose_form",
+          "prompt": "I can't find my keys ___.",
+          "options": [
+            "somewhere",
+            "nowhere",
+            "everywhere",
+            "anywhere"
+          ],
+          "answers": [
+            "anywhere"
+          ],
+          "explanation": "После can't — anywhere.",
+          "rule_anchor": "system"
+        },
+        {
+          "key": "indefinite-pronouns-03",
+          "type": "choose_form",
+          "prompt": "Everybody ___ the answer.",
+          "options": [
+            "are knowing",
+            "knowing",
+            "knows",
+            "know"
+          ],
+          "answers": [
+            "knows"
+          ],
+          "explanation": "Everybody — глагол в ед. ч.",
+          "rule_anchor": "singular"
+        },
+        {
+          "key": "indefinite-pronouns-04",
+          "type": "choose_form",
+          "prompt": "Let's go ___ — I'm bored here.",
+          "options": [
+            "somewhere else",
+            "anywhere else not",
+            "else somewhere",
+            "somewhere other"
+          ],
+          "answers": [
+            "somewhere else"
+          ],
+          "explanation": "Else ставим после: somewhere else.",
+          "rule_anchor": "else"
+        },
+        {
+          "key": "indefinite-pronouns-05",
+          "type": "word_order",
+          "prompt": "Я ничего не слышал.",
+          "options": [
+            "hear",
+            "anything",
+            "didn't",
+            "I"
+          ],
+          "answers": [
+            "I didn't hear anything"
+          ],
+          "explanation": "Отрицание + anything.",
+          "rule_anchor": "system"
+        },
+        {
+          "key": "indefinite-pronouns-06",
+          "type": "word_order",
+          "prompt": "Расскажи мне что-нибудь интересное.",
+          "options": [
+            "tell",
+            "interesting",
+            "me",
+            "something"
+          ],
+          "answers": [
+            "tell me something interesting"
+          ],
+          "explanation": "Прилагательное после something.",
+          "rule_anchor": "else"
+        },
+        {
+          "key": "indefinite-pronouns-07",
+          "type": "word_order",
+          "prompt": "Все готовы?",
+          "options": [
+            "everybody",
+            "ready",
+            "is"
+          ],
+          "answers": [
+            "is everybody ready"
+          ],
+          "explanation": "Everybody — глагол в ед. ч.: is.",
+          "rule_anchor": "singular"
+        },
+        {
+          "key": "indefinite-pronouns-08",
+          "type": "find_error",
+          "prompt": "Nobody have called today.",
+          "options": [
+            "Nobody",
+            "have",
+            "called",
+            "today"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Nobody — ед. ч.: has called.",
+          "rule_anchor": "singular"
+        },
+        {
+          "key": "indefinite-pronouns-09",
+          "type": "find_error",
+          "prompt": "I want to tell you important something.",
+          "options": [
+            "I",
+            "want",
+            "to",
+            "tell",
+            "you",
+            "important",
+            "something"
+          ],
+          "answers": [
+            "important"
+          ],
+          "explanation": "Прилагательное после: something important.",
+          "rule_anchor": "else"
+        },
+        {
+          "key": "indefinite-pronouns-10",
+          "type": "find_error",
+          "prompt": "Did you see somebody at the station?",
+          "options": [
+            "Did",
+            "you",
+            "see",
+            "somebody",
+            "at",
+            "the",
+            "station"
+          ],
+          "answers": [
+            "somebody"
+          ],
+          "explanation": "В обычном вопросе — anybody.",
+          "rule_anchor": "system"
+        },
+        {
+          "key": "indefinite-pronouns-11",
+          "type": "translate_choice",
+          "prompt": "Здесь никого нет.",
+          "options": [
+            "There's somebody here not.",
+            "There's anybody here.",
+            "There isn't nobody here.",
+            "There's nobody here."
+          ],
+          "answers": [
+            "There's nobody here."
+          ],
+          "explanation": "Одно отрицание: nobody.",
+          "rule_anchor": "system"
+        },
+        {
+          "key": "indefinite-pronouns-12",
+          "type": "translate_choice",
+          "prompt": "Кто-то ещё хочет чаю?",
+          "options": [
+            "Does else anyone want some tea?",
+            "Does anyone else want some tea?",
+            "Does someone other want some tea?",
+            "Do anyone else want some tea?"
+          ],
+          "answers": [
+            "Does anyone else want some tea?"
+          ],
+          "explanation": "Else после местоимения; anyone — глагол в ед. ч.",
+          "rule_anchor": "else"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "all-every-each",
+      "title": "all / every / each",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## every и each {#every-each}\nОба — с **единственным числом**:\n- **every** — все без исключения, группа в целом: *Every student passed.*\n- **each** — каждый по отдельности, часто о небольшом числе: *Each student got a certificate.* *She had a ring on each hand.* (руки две — только each)\n\n## all {#all}\n**all + мн. ч. / неисчисляемое**: *All students passed. All the money is gone.*\n*all day* = весь день; *every day* = каждый день.\n*all of us / each of us* — с местоимением нужен **of**.\n\n## Типичные ошибки {#mistakes}\n- ~~Every students~~ → Every student / All students.\n- ~~Everybody are~~ → Everybody is.\n- ~~all of time~~ → all the time.",
+      "exercises": [
+        {
+          "key": "all-every-each-01",
+          "type": "choose_form",
+          "prompt": "___ child in the class got a present.",
+          "options": [
+            "All",
+            "Both",
+            "Every",
+            "Whole"
+          ],
+          "answers": [
+            "Every"
+          ],
+          "explanation": "Every + ед. ч.",
+          "rule_anchor": "every-each"
+        },
+        {
+          "key": "all-every-each-02",
+          "type": "choose_form",
+          "prompt": "She had a bag in ___ hand.",
+          "options": [
+            "every",
+            "all",
+            "each",
+            "both of"
+          ],
+          "answers": [
+            "each"
+          ],
+          "explanation": "Руки две — каждая по отдельности: each.",
+          "rule_anchor": "every-each"
+        },
+        {
+          "key": "all-every-each-03",
+          "type": "choose_form",
+          "prompt": "___ the shops were closed on Sunday.",
+          "options": [
+            "Every",
+            "All",
+            "Each",
+            "Whole"
+          ],
+          "answers": [
+            "All"
+          ],
+          "explanation": "All + мн. ч.",
+          "rule_anchor": "all"
+        },
+        {
+          "key": "all-every-each-04",
+          "type": "choose_form",
+          "prompt": "I was tired because I worked ___ day.",
+          "options": [
+            "every",
+            "each",
+            "all",
+            "whole"
+          ],
+          "answers": [
+            "all"
+          ],
+          "explanation": "Весь день — all day.",
+          "rule_anchor": "all"
+        },
+        {
+          "key": "all-every-each-05",
+          "type": "word_order",
+          "prompt": "Я хожу в спортзал каждый день.",
+          "options": [
+            "go",
+            "the",
+            "gym",
+            "to",
+            "I",
+            "every",
+            "day"
+          ],
+          "answers": [
+            "I go to the gym every day"
+          ],
+          "explanation": "Каждый день — every day.",
+          "rule_anchor": "all"
+        },
+        {
+          "key": "all-every-each-06",
+          "type": "word_order",
+          "prompt": "Каждый из нас получил подарок.",
+          "options": [
+            "each",
+            "of",
+            "present",
+            "us",
+            "a",
+            "got"
+          ],
+          "answers": [
+            "each of us got a present"
+          ],
+          "explanation": "С местоимением: each of us.",
+          "rule_anchor": "all"
+        },
+        {
+          "key": "all-every-each-07",
+          "type": "word_order",
+          "prompt": "Все студенты сдали экзамен.",
+          "options": [
+            "the",
+            "exam",
+            "students",
+            "the",
+            "passed",
+            "all"
+          ],
+          "answers": [
+            "all the students passed the exam"
+          ],
+          "explanation": "All + мн. ч.",
+          "rule_anchor": "all"
+        },
+        {
+          "key": "all-every-each-08",
+          "type": "find_error",
+          "prompt": "Every students must bring a dictionary.",
+          "options": [
+            "Every",
+            "students",
+            "must",
+            "bring",
+            "a",
+            "dictionary"
+          ],
+          "answers": [
+            "students"
+          ],
+          "explanation": "После every — ед. ч.: every student.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "all-every-each-09",
+          "type": "find_error",
+          "prompt": "He talks about football all of time.",
+          "options": [
+            "He",
+            "talks",
+            "about",
+            "football",
+            "all",
+            "of",
+            "time"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Сочетание: all the time.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "all-every-each-10",
+          "type": "find_error",
+          "prompt": "All of student got a certificate.",
+          "options": [
+            "All",
+            "of",
+            "student",
+            "got",
+            "a",
+            "certificate"
+          ],
+          "answers": [
+            "student"
+          ],
+          "explanation": "All of the students.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "all-every-each-11",
+          "type": "translate_choice",
+          "prompt": "Каждый игрок получил медаль.",
+          "options": [
+            "Every players got a medal.",
+            "Each players got a medal.",
+            "All player got a medal.",
+            "Each player got a medal."
+          ],
+          "answers": [
+            "Each player got a medal."
+          ],
+          "explanation": "Each + ед. ч.",
+          "rule_anchor": "every-each"
+        },
+        {
+          "key": "all-every-each-12",
+          "type": "translate_choice",
+          "prompt": "Он проспал весь день.",
+          "options": [
+            "He slept each day.",
+            "He slept all days.",
+            "He slept every day.",
+            "He slept all day."
+          ],
+          "answers": [
+            "He slept all day."
+          ],
+          "explanation": "Весь день — all day.",
+          "rule_anchor": "all"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "both-either-neither",
+      "title": "both / either / neither",
+      "level": "B1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meaning}\n| Слово | Значение | Пример |\n| --- | --- | --- |\n| both | оба | Both films are good. |\n| either | любой из двух / ни один (после not) | You can take either bus. I don't like either of them. |\n| neither | ни один из двух | Neither answer is correct. |\n\n## Конструкции {#structures}\n- *both … and*: *Both Tom and Anna came.*\n- *either … or*: *You can pay either by cash or by card.*\n- *neither … nor*: *Neither Tom nor Anna came.*\n- *neither of + мн. ч.*: *Neither of them knows.*\n\n## Одно отрицание {#mistakes}\n*neither* уже отрицательное: ~~Neither of them didn't come.~~ → Neither of them came.",
+      "exercises": [
+        {
+          "key": "both-either-neither-01",
+          "type": "choose_form",
+          "prompt": "___ my parents are teachers.",
+          "options": [
+            "Each",
+            "Neither",
+            "Either",
+            "Both"
+          ],
+          "answers": [
+            "Both"
+          ],
+          "explanation": "Оба — both.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-02",
+          "type": "choose_form",
+          "prompt": "I don't like ___ of these dresses.",
+          "options": [
+            "neither",
+            "both",
+            "either",
+            "none"
+          ],
+          "answers": [
+            "either"
+          ],
+          "explanation": "После not — either.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-03",
+          "type": "choose_form",
+          "prompt": "___ of the answers is correct. Try again.",
+          "options": [
+            "Either",
+            "Neither",
+            "Both",
+            "All"
+          ],
+          "answers": [
+            "Neither"
+          ],
+          "explanation": "Ни один из двух — neither.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-04",
+          "type": "choose_form",
+          "prompt": "You can have ___ tea or coffee.",
+          "options": [
+            "neither",
+            "whether",
+            "either",
+            "both"
+          ],
+          "answers": [
+            "either"
+          ],
+          "explanation": "Либо… либо: either… or.",
+          "rule_anchor": "structures"
+        },
+        {
+          "key": "both-either-neither-05",
+          "type": "word_order",
+          "prompt": "Ни Том, ни Анна не пришли.",
+          "options": [
+            "came",
+            "neither",
+            "Tom",
+            "nor",
+            "Anna"
+          ],
+          "answers": [
+            "neither Tom nor Anna came"
+          ],
+          "explanation": "Neither… nor + утвердительный глагол.",
+          "rule_anchor": "structures"
+        },
+        {
+          "key": "both-either-neither-06",
+          "type": "word_order",
+          "prompt": "Мы оба любим джаз.",
+          "options": [
+            "both",
+            "love",
+            "we",
+            "jazz"
+          ],
+          "answers": [
+            "we both love jazz"
+          ],
+          "explanation": "Both перед смысловым глаголом.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-07",
+          "type": "word_order",
+          "prompt": "Можешь взять любую из двух книг.",
+          "options": [
+            "can",
+            "you",
+            "take",
+            "either",
+            "book"
+          ],
+          "answers": [
+            "you can take either book"
+          ],
+          "explanation": "Любой из двух — either.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-08",
+          "type": "find_error",
+          "prompt": "Neither of my brothers didn't go to university.",
+          "options": [
+            "Neither",
+            "of",
+            "my",
+            "brothers",
+            "didn't",
+            "go",
+            "to",
+            "university"
+          ],
+          "answers": [
+            "didn't"
+          ],
+          "explanation": "Одно отрицание: Neither of my brothers went…",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "both-either-neither-09",
+          "type": "find_error",
+          "prompt": "Both of the restaurant were full.",
+          "options": [
+            "Both",
+            "of",
+            "the",
+            "restaurant",
+            "were",
+            "full"
+          ],
+          "answers": [
+            "restaurant"
+          ],
+          "explanation": "Both + мн. ч.: both of the restaurants.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "both-either-neither-10",
+          "type": "find_error",
+          "prompt": "You can either call me nor send an email.",
+          "options": [
+            "You",
+            "can",
+            "either",
+            "call",
+            "me",
+            "nor",
+            "send",
+            "an",
+            "email"
+          ],
+          "answers": [
+            "nor"
+          ],
+          "explanation": "Пара: either… or.",
+          "rule_anchor": "structures"
+        },
+        {
+          "key": "both-either-neither-11",
+          "type": "translate_choice",
+          "prompt": "Ни один из них не говорит по-русски.",
+          "options": [
+            "Both of them don't speaks Russian.",
+            "Neither of them speaks Russian.",
+            "Either of them speaks Russian.",
+            "Neither of them doesn't speak Russian."
+          ],
+          "answers": [
+            "Neither of them speaks Russian."
+          ],
+          "explanation": "Neither + утвердительный глагол.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "both-either-neither-12",
+          "type": "translate_choice",
+          "prompt": "Оба варианта хорошие.",
+          "options": [
+            "Either options are good.",
+            "Both options are good.",
+            "Both option is good.",
+            "Neither options are good."
+          ],
+          "answers": [
+            "Both options are good."
+          ],
+          "explanation": "Both + мн. ч.",
+          "rule_anchor": "meaning"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "no-none",
+      "title": "no / none / not any",
+      "level": "B1",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Перед существительным | Без существительного |\n| --- | --- |\n| no + сущ.: *There's no milk.* | none: *There's none left.* |\n| not any + сущ.: *There isn't any milk.* | |\n\n## none of {#none-of}\n*none of + the / my / them*: *None of my friends came. None of the food was good.*\nГлагол после *none of + мн. ч.* может быть в ед. ч. (более формально) или во мн. ч.: *None of them is / are ready.*\n\n## Типичные ошибки {#mistakes}\n- Двойное отрицание: ~~There isn't no time.~~ → There is no time.\n- ~~No of them~~ → None of them.\n- *no* в начале фразы, *not any* — после глагола: ~~Not any students came.~~ → No students came.",
+      "exercises": [
+        {
+          "key": "no-none-01",
+          "type": "choose_form",
+          "prompt": "I wanted some cake, but there was ___ left.",
+          "options": [
+            "none",
+            "no",
+            "any",
+            "not any"
+          ],
+          "answers": [
+            "none"
+          ],
+          "explanation": "Без существительного — none.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "no-none-02",
+          "type": "choose_form",
+          "prompt": "___ of my friends live near me.",
+          "options": [
+            "Not",
+            "Neither of all",
+            "None",
+            "No"
+          ],
+          "answers": [
+            "None"
+          ],
+          "explanation": "None of + мн. ч.",
+          "rule_anchor": "none-of"
+        },
+        {
+          "key": "no-none-03",
+          "type": "choose_form",
+          "prompt": "There are ___ buses after midnight.",
+          "options": [
+            "no",
+            "any",
+            "not",
+            "none"
+          ],
+          "answers": [
+            "no"
+          ],
+          "explanation": "Перед существительным — no.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "no-none-04",
+          "type": "choose_form",
+          "prompt": "___ students passed the test.",
+          "options": [
+            "No",
+            "Not any",
+            "None",
+            "Any"
+          ],
+          "answers": [
+            "No"
+          ],
+          "explanation": "В начале предложения — no + сущ.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "no-none-05",
+          "type": "word_order",
+          "prompt": "У меня нет денег.",
+          "options": [
+            "money",
+            "no",
+            "I",
+            "have"
+          ],
+          "answers": [
+            "I have no money"
+          ],
+          "explanation": "No + существительное.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "no-none-06",
+          "type": "word_order",
+          "prompt": "Никто из них не знал ответа.",
+          "options": [
+            "answer",
+            "none",
+            "knew",
+            "of",
+            "the",
+            "them"
+          ],
+          "answers": [
+            "none of them knew the answer"
+          ],
+          "explanation": "None of them + утвердительный глагол.",
+          "rule_anchor": "none-of"
+        },
+        {
+          "key": "no-none-07",
+          "type": "word_order",
+          "prompt": "Сахара не осталось.",
+          "options": [
+            "sugar",
+            "left",
+            "no",
+            "there's"
+          ],
+          "answers": [
+            "there's no sugar left"
+          ],
+          "explanation": "No + существительное.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "no-none-08",
+          "type": "find_error",
+          "prompt": "There isn't no milk in the fridge.",
+          "options": [
+            "There",
+            "isn't",
+            "no",
+            "milk",
+            "in",
+            "the",
+            "fridge"
+          ],
+          "answers": [
+            "no"
+          ],
+          "explanation": "Двойное отрицание: There isn't any milk / There is no milk.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "no-none-09",
+          "type": "find_error",
+          "prompt": "No of the passengers was hurt.",
+          "options": [
+            "No",
+            "of",
+            "the",
+            "passengers",
+            "was",
+            "hurt"
+          ],
+          "answers": [
+            "No"
+          ],
+          "explanation": "Без существительного рядом — none: None of the passengers.",
+          "rule_anchor": "none-of"
+        },
+        {
+          "key": "no-none-10",
+          "type": "find_error",
+          "prompt": "Not any people came to the meeting.",
+          "options": [
+            "Not",
+            "any",
+            "people",
+            "came",
+            "to",
+            "the",
+            "meeting"
+          ],
+          "answers": [
+            "Not"
+          ],
+          "explanation": "В начале — no: No people came.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "no-none-11",
+          "type": "translate_choice",
+          "prompt": "Ни одна из этих книг не моя.",
+          "options": [
+            "Not of these books are mine.",
+            "No of these books are mine.",
+            "None of these books aren't mine.",
+            "None of these books are mine."
+          ],
+          "answers": [
+            "None of these books are mine."
+          ],
+          "explanation": "None of + мн. ч.",
+          "rule_anchor": "none-of"
+        },
+        {
+          "key": "no-none-12",
+          "type": "translate_choice",
+          "prompt": "Проблем нет.",
+          "options": [
+            "There are no problems.",
+            "There are not problems any.",
+            "There are none problems.",
+            "There aren't no problems."
+          ],
+          "answers": [
+            "There are no problems."
+          ],
+          "explanation": "No + существительное.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "one-ones",
+      "title": "one / ones",
+      "level": "B1",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## Зачем {#usage}\n*one / ones* заменяют исчисляемое существительное, чтобы не повторять его:\n*I don't like this shirt. Can I see **that one**? These shoes are too small. I need bigger **ones**.*\n\n## Где нужно {#where}\n- после прилагательного: *a red one, the new ones*;\n- после this/that/which/the: *Which one? The one on the left.*\n\n## Где не нужно {#not}\n- С неисчисляемыми: *I like white wine more than red.* (не ~~red one~~)\n- После притяжательных и числительных: *my car and Tom's* (не ~~Tom's one~~); *I've got two.*",
+      "exercises": [
+        {
+          "key": "one-ones-01",
+          "type": "choose_form",
+          "prompt": "This T-shirt is too big. Have you got a smaller ___?",
+          "options": [
+            "one",
+            "it",
+            "ones",
+            "some"
+          ],
+          "answers": [
+            "one"
+          ],
+          "explanation": "Заменяем ед. ч.: a smaller one.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "one-ones-02",
+          "type": "choose_form",
+          "prompt": "My old shoes were comfortable, but these new ___ hurt.",
+          "options": [
+            "it",
+            "them",
+            "one",
+            "ones"
+          ],
+          "answers": [
+            "ones"
+          ],
+          "explanation": "Заменяем мн. ч.: ones.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "one-ones-03",
+          "type": "choose_form",
+          "prompt": "\"Which bag is yours?\" — \"The ___ on the chair.\"",
+          "options": [
+            "it",
+            "this",
+            "one",
+            "ones"
+          ],
+          "answers": [
+            "one"
+          ],
+          "explanation": "The one + уточнение.",
+          "rule_anchor": "where"
+        },
+        {
+          "key": "one-ones-04",
+          "type": "choose_form",
+          "prompt": "I prefer white bread to ___.",
+          "options": [
+            "brown ones",
+            "brown",
+            "brown one",
+            "a brown one"
+          ],
+          "answers": [
+            "brown"
+          ],
+          "explanation": "Bread — неисчисляемое, one не используем.",
+          "rule_anchor": "not"
+        },
+        {
+          "key": "one-ones-05",
+          "type": "word_order",
+          "prompt": "Какой тебе нравится?",
+          "options": [
+            "one",
+            "do",
+            "like",
+            "which",
+            "you"
+          ],
+          "answers": [
+            "which one do you like"
+          ],
+          "explanation": "Which one — какой из них.",
+          "rule_anchor": "where"
+        },
+        {
+          "key": "one-ones-06",
+          "type": "word_order",
+          "prompt": "Мне нужен новый.",
+          "options": [
+            "one",
+            "a",
+            "I",
+            "need",
+            "new"
+          ],
+          "answers": [
+            "I need a new one"
+          ],
+          "explanation": "Прилагательное + one.",
+          "rule_anchor": "where"
+        },
+        {
+          "key": "one-ones-07",
+          "type": "word_order",
+          "prompt": "Красные лучше.",
+          "options": [
+            "ones",
+            "red",
+            "better",
+            "are",
+            "the"
+          ],
+          "answers": [
+            "the red ones are better"
+          ],
+          "explanation": "Мн. ч.: the red ones.",
+          "rule_anchor": "where"
+        },
+        {
+          "key": "one-ones-08",
+          "type": "find_error",
+          "prompt": "I lost my umbrella, so I bought a new ones.",
+          "options": [
+            "I",
+            "lost",
+            "my",
+            "umbrella",
+            "so",
+            "I",
+            "bought",
+            "a",
+            "new",
+            "ones"
+          ],
+          "answers": [
+            "ones"
+          ],
+          "explanation": "Ед. ч.: a new one.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "one-ones-09",
+          "type": "find_error",
+          "prompt": "This is my coffee and that is Anna's one.",
+          "options": [
+            "This",
+            "is",
+            "my",
+            "coffee",
+            "and",
+            "that",
+            "is",
+            "Anna's",
+            "one"
+          ],
+          "answers": [
+            "one"
+          ],
+          "explanation": "После 's one не нужен: that is Anna's.",
+          "rule_anchor": "not"
+        },
+        {
+          "key": "one-ones-10",
+          "type": "find_error",
+          "prompt": "I prefer green tea to black one.",
+          "options": [
+            "I",
+            "prefer",
+            "green",
+            "tea",
+            "to",
+            "black",
+            "one"
+          ],
+          "answers": [
+            "one"
+          ],
+          "explanation": "Tea — неисчисляемое, one не нужен: to black.",
+          "rule_anchor": "not"
+        },
+        {
+          "key": "one-ones-11",
+          "type": "translate_choice",
+          "prompt": "Эта машина дороже той.",
+          "options": [
+            "This car is more expensive than that one.",
+            "This car is more expensive than it.",
+            "This car is more expensive than that ones.",
+            "This car is more expensive than that car one."
+          ],
+          "answers": [
+            "This car is more expensive than that one."
+          ],
+          "explanation": "Ед. ч.: that one.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "one-ones-12",
+          "type": "translate_choice",
+          "prompt": "Мне нравятся синие.",
+          "options": [
+            "I like the blue one.",
+            "I like the blue onces.",
+            "I like the blues.",
+            "I like the blue ones."
+          ],
+          "answers": [
+            "I like the blue ones."
+          ],
+          "explanation": "Мн. ч.: the blue ones.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "pronouns",
+      "slug": "other-another",
+      "title": "other / another / the other",
+      "level": "B1",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Форма | Значение | Пример |\n| --- | --- | --- |\n| another + ед. ч. | ещё один / какой-то другой | Can I have another cup? |\n| other + мн. ч. | другие | Other people think differently. |\n| the other + ед. ч. | второй, оставшийся из двух | Open the other eye. |\n| the other(s) | остальные | Two are here; the others are late. |\n| others (без сущ.) | другие (люди) | Be kind to others. |\n\n## Типичные ошибки {#mistakes}\n- another пишется слитно (= an + other) и только с ед. ч.: ~~another books~~ → other books.\n- ~~others people~~ → other people (перед существительным без -s).\n\n## Устойчивые сочетания {#phrases}\n*each other* (друг друга), *on the other hand* (с другой стороны), *every other day* (через день), *the other day* (на днях).",
+      "exercises": [
+        {
+          "key": "other-another-01",
+          "type": "choose_form",
+          "prompt": "This cake is delicious. Can I have ___ piece?",
+          "options": [
+            "the others",
+            "another",
+            "others",
+            "other"
+          ],
+          "answers": [
+            "another"
+          ],
+          "explanation": "Ещё один + ед. ч.: another.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "other-another-02",
+          "type": "choose_form",
+          "prompt": "Some people like summer; ___ prefer winter.",
+          "options": [
+            "other",
+            "another",
+            "others",
+            "the another"
+          ],
+          "answers": [
+            "others"
+          ],
+          "explanation": "Без существительного — others.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "other-another-03",
+          "type": "choose_form",
+          "prompt": "I've got two brothers. One is a doctor; ___ is a pilot.",
+          "options": [
+            "another",
+            "the others",
+            "other",
+            "the other"
+          ],
+          "answers": [
+            "the other"
+          ],
+          "explanation": "Второй из двух — the other.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "other-another-04",
+          "type": "choose_form",
+          "prompt": "I saw your sister ___ day in town.",
+          "options": [
+            "another",
+            "others",
+            "the other",
+            "other"
+          ],
+          "answers": [
+            "the other"
+          ],
+          "explanation": "The other day — на днях.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "other-another-05",
+          "type": "word_order",
+          "prompt": "Можно мне ещё одну чашку?",
+          "options": [
+            "I",
+            "have",
+            "another",
+            "can",
+            "cup"
+          ],
+          "answers": [
+            "can I have another cup"
+          ],
+          "explanation": "Ещё одна + ед. ч.: another.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "other-another-06",
+          "type": "word_order",
+          "prompt": "Он ходит в бассейн через день.",
+          "options": [
+            "swimming",
+            "day",
+            "other",
+            "goes",
+            "he",
+            "every"
+          ],
+          "answers": [
+            "he goes swimming every other day"
+          ],
+          "explanation": "Every other day — через день.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "other-another-07",
+          "type": "word_order",
+          "prompt": "Другие люди думают иначе.",
+          "options": [
+            "people",
+            "think",
+            "differently",
+            "other"
+          ],
+          "answers": [
+            "other people think differently"
+          ],
+          "explanation": "Other + мн. ч. без -s.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "other-another-08",
+          "type": "find_error",
+          "prompt": "I need another books for my essay.",
+          "options": [
+            "I",
+            "need",
+            "another",
+            "books",
+            "for",
+            "my",
+            "essay"
+          ],
+          "answers": [
+            "another"
+          ],
+          "explanation": "Мн. ч.: other books.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "other-another-09",
+          "type": "find_error",
+          "prompt": "Others people might not agree.",
+          "options": [
+            "Others",
+            "people",
+            "might",
+            "not",
+            "agree"
+          ],
+          "answers": [
+            "Others"
+          ],
+          "explanation": "Перед существительным — other: Other people.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "other-another-10",
+          "type": "find_error",
+          "prompt": "Can I have an other glass of water?",
+          "options": [
+            "Can",
+            "I",
+            "have",
+            "an",
+            "other",
+            "glass",
+            "of",
+            "water"
+          ],
+          "answers": [
+            "an"
+          ],
+          "explanation": "Пишется слитно: another glass.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "other-another-11",
+          "type": "translate_choice",
+          "prompt": "С другой стороны, это дорого.",
+          "options": [
+            "On other hand, it's expensive.",
+            "On another hand, it's expensive.",
+            "On the other hand, it's expensive.",
+            "On the others hand, it's expensive."
+          ],
+          "answers": [
+            "On the other hand, it's expensive."
+          ],
+          "explanation": "Устойчивое: on the other hand.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "other-another-12",
+          "type": "translate_choice",
+          "prompt": "Где остальные?",
+          "options": [
+            "Where is another?",
+            "Where are the other?",
+            "Where are others ones?",
+            "Where are the others?"
+          ],
+          "answers": [
+            "Where are the others?"
+          ],
+          "explanation": "Остальные — the others.",
+          "rule_anchor": "forms"
+        }
+      ]
+    }
+  ]
+}

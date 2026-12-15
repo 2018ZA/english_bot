@@ -1,0 +1,1763 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "reported-speech",
+      "slug": "say-vs-tell",
+      "title": "say vs tell",
+      "level": "A2",
+      "sort_order": 1,
+      "is_comparison": true,
+      "theory_md": "## Главное правило {#rule}\n| say | tell |\n| --- | --- |\n| **что** сказал (без «кому») | **кому** сказал — дополнение обязательно |\n| *She said (that) she was tired.* | *She told **me** (that) she was tired.* |\n| *say something to somebody* | *tell somebody something* |\n\n## Устойчивые сочетания {#phrases}\n- **tell**: tell the truth, tell a lie, tell a story, tell a joke, tell the time, tell the difference\n- **say**: say hello / goodbye, say sorry, say yes / no, say a word, say something / nothing\n\n## Прямая речь {#direct}\nС прямой речью обычно *say*: *\"Hello,\" she said.*",
+      "section_cheatsheet_md": "| Прямая речь | Косвенная речь |\n| --- | --- |\n| Present Simple: \"I work.\" | Past Simple: he worked |\n| Present Continuous: \"I'm working.\" | Past Continuous: he was working |\n| Present Perfect: \"I have worked.\" | Past Perfect: he had worked |\n| Past Simple: \"I worked.\" | Past Perfect: he had worked (или без изменения) |\n| will / can / may | would / could / might |\n| must | had to (или must) |\n| now, today, tomorrow | then, that day, the next day |\n| yesterday, last week | the day before, the week before |\n| here, this | there, that |\n| Вопрос: \"Where do you live?\" | asked where I lived |\n| Общий вопрос: \"Are you OK?\" | asked if I was OK |\n| Просьба: \"Please help me.\" | asked me to help her |\n| Приказ: \"Don't move!\" | told us not to move |",
+      "exercises": [
+        {
+          "key": "say-vs-tell-01",
+          "type": "choose_form",
+          "prompt": "She ___ me a funny story.",
+          "options": [
+            "said to",
+            "told",
+            "spoke",
+            "said"
+          ],
+          "answers": [
+            "told"
+          ],
+          "explanation": "Tell a story.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-02",
+          "type": "choose_form",
+          "prompt": "He ___ goodbye and left.",
+          "options": [
+            "spoke",
+            "said",
+            "told",
+            "told to"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "Say goodbye.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-03",
+          "type": "choose_form",
+          "prompt": "Can you ___ me the way to the station?",
+          "options": [
+            "say to",
+            "speak",
+            "say",
+            "tell"
+          ],
+          "answers": [
+            "tell"
+          ],
+          "explanation": "Tell + кто-то.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "say-vs-tell-04",
+          "type": "choose_form",
+          "prompt": "What did she ___ to you?",
+          "options": [
+            "told",
+            "say",
+            "speak",
+            "tell"
+          ],
+          "answers": [
+            "say"
+          ],
+          "explanation": "Say something to somebody.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "say-vs-tell-05",
+          "type": "word_order",
+          "prompt": "Не лги мне.",
+          "options": [
+            "me",
+            "don't",
+            "tell",
+            "lies"
+          ],
+          "answers": [
+            "don't tell me lies"
+          ],
+          "explanation": "Tell lies.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-06",
+          "type": "word_order",
+          "prompt": "Он ничего не сказал.",
+          "options": [
+            "nothing",
+            "said",
+            "he"
+          ],
+          "answers": [
+            "he said nothing"
+          ],
+          "explanation": "Say nothing.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-07",
+          "type": "word_order",
+          "prompt": "Скажи мне правду.",
+          "options": [
+            "truth",
+            "me",
+            "the",
+            "tell"
+          ],
+          "answers": [
+            "tell me the truth"
+          ],
+          "explanation": "Tell the truth.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-08",
+          "type": "find_error",
+          "prompt": "She said me that she was leaving.",
+          "options": [
+            "She",
+            "said",
+            "me",
+            "that",
+            "she",
+            "was",
+            "leaving"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "С «кому» — told me.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "say-vs-tell-09",
+          "type": "find_error",
+          "prompt": "Please tell hello to your parents.",
+          "options": [
+            "Please",
+            "tell",
+            "hello",
+            "to",
+            "your",
+            "parents"
+          ],
+          "answers": [
+            "tell"
+          ],
+          "explanation": "Say hello.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-10",
+          "type": "find_error",
+          "prompt": "He told that he was ready.",
+          "options": [
+            "He",
+            "told",
+            "that",
+            "he",
+            "was",
+            "ready"
+          ],
+          "answers": [
+            "told"
+          ],
+          "explanation": "Без дополнения — said.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "say-vs-tell-11",
+          "type": "translate_choice",
+          "prompt": "Я не могу отличить близнецов.",
+          "options": [
+            "I can't say the twins apart.",
+            "I can't tell apart to the twins.",
+            "I can't say apart the twins.",
+            "I can't tell the twins apart."
+          ],
+          "answers": [
+            "I can't tell the twins apart."
+          ],
+          "explanation": "Tell apart — различать.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-vs-tell-12",
+          "type": "translate_choice",
+          "prompt": "Что ты ему сказал?",
+          "options": [
+            "What did you tell him?",
+            "What you said him?",
+            "What did you told him?",
+            "What did you say him?"
+          ],
+          "answers": [
+            "What did you tell him?"
+          ],
+          "explanation": "Tell + кто-то (или say to him).",
+          "rule_anchor": "rule"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "reported-statements",
+      "title": "Косвенная речь: утверждения",
+      "level": "B1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**say (that) + предложение**, **tell + кто-то + (that) + предложение**\nПрямая: *\"I'm tired,\" she said.* → Косвенная: *She said (that) she was tired.*\n*that* в разговоре часто опускают.\n\n## Меняем местоимения {#pronouns}\nМестоимения меняются по смыслу — с точки зрения того, кто передаёт:\n*\"I love **my** job,\" Tom said.* → *Tom said **he** loved **his** job.*\n\n## Пунктуация {#punctuation}\nВ косвенной речи нет кавычек и запятой перед that, а вопрос и восклицание становятся утверждением с точкой.",
+      "exercises": [
+        {
+          "key": "reported-statements-01",
+          "type": "choose_form",
+          "prompt": "Anna said that she ___ hungry.",
+          "options": [
+            "has been",
+            "was",
+            "is",
+            "were"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Present → Past: was.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-02",
+          "type": "choose_form",
+          "prompt": "Tom ___ me that he was leaving.",
+          "options": [
+            "said",
+            "spoke",
+            "told",
+            "said to"
+          ],
+          "answers": [
+            "told"
+          ],
+          "explanation": "Tell + кто-то.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-03",
+          "type": "choose_form",
+          "prompt": "\"I like my new flat,\" Kate said. → Kate said she liked ___ new flat.",
+          "options": [
+            "my",
+            "its",
+            "your",
+            "her"
+          ],
+          "answers": [
+            "her"
+          ],
+          "explanation": "Местоимение по смыслу: her.",
+          "rule_anchor": "pronouns"
+        },
+        {
+          "key": "reported-statements-04",
+          "type": "choose_form",
+          "prompt": "He ___ that he would call later.",
+          "options": [
+            "told",
+            "said",
+            "said me",
+            "told to"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "Said без дополнения.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-05",
+          "type": "word_order",
+          "prompt": "Он сказал, что устал.",
+          "options": [
+            "he",
+            "that",
+            "said",
+            "tired",
+            "he",
+            "was"
+          ],
+          "answers": [
+            "he said that he was tired"
+          ],
+          "explanation": "Say + that + Past.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-06",
+          "type": "word_order",
+          "prompt": "Она сказала мне, что живёт в Риме.",
+          "options": [
+            "in",
+            "me",
+            "she",
+            "Rome",
+            "told",
+            "she",
+            "lived"
+          ],
+          "answers": [
+            "she told me she lived in Rome"
+          ],
+          "explanation": "Tell + кто-то; Present → Past.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-07",
+          "type": "word_order",
+          "prompt": "Они сказали, что их машина сломалась.",
+          "options": [
+            "they",
+            "said",
+            "broken",
+            "their",
+            "car",
+            "had",
+            "down"
+          ],
+          "answers": [
+            "they said their car had broken down"
+          ],
+          "explanation": "Местоимение their; Present Perfect → Past Perfect.",
+          "rule_anchor": "pronouns"
+        },
+        {
+          "key": "reported-statements-08",
+          "type": "find_error",
+          "prompt": "She said me that she was busy.",
+          "options": [
+            "She",
+            "said",
+            "me",
+            "that",
+            "she",
+            "was",
+            "busy"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "С дополнением — told: She told me.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-09",
+          "type": "find_error",
+          "prompt": "He told that he didn't know the answer.",
+          "options": [
+            "He",
+            "told",
+            "that",
+            "he",
+            "didn't",
+            "know",
+            "the",
+            "answer"
+          ],
+          "answers": [
+            "told"
+          ],
+          "explanation": "Без дополнения — said: He said that…",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-10",
+          "type": "find_error",
+          "prompt": "Mark said that I was hungry, so we went to a café.",
+          "options": [
+            "Mark",
+            "said",
+            "that",
+            "I",
+            "was",
+            "hungry",
+            "so",
+            "we",
+            "went",
+            "to",
+            "a",
+            "café"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "Mark говорил о себе: he was hungry.",
+          "rule_anchor": "pronouns"
+        },
+        {
+          "key": "reported-statements-11",
+          "type": "translate_choice",
+          "prompt": "Он сказал, что любит джаз.",
+          "options": [
+            "He said me that he loved jazz.",
+            "He said that I love jazz.",
+            "He said that he loved jazz.",
+            "He told that he loved jazz."
+          ],
+          "answers": [
+            "He said that he loved jazz."
+          ],
+          "explanation": "Say + that + Past; местоимение he.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-statements-12",
+          "type": "translate_choice",
+          "prompt": "Она сказала нам, что опоздает.",
+          "options": [
+            "She told us she would be late.",
+            "She told us she will be late is.",
+            "She told to us she would be late.",
+            "She said us she would be late."
+          ],
+          "answers": [
+            "She told us she would be late."
+          ],
+          "explanation": "Tell + кто-то; will → would.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "tense-backshift",
+      "title": "Согласование времён",
+      "level": "B1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Сдвиг времён {#backshift}\nЕсли глагол речи в прошлом (*said, told*), время в придаточном «сдвигается назад»:\n| Прямая речь | Косвенная речь |\n| --- | --- |\n| Present Simple | Past Simple |\n| Present Continuous | Past Continuous |\n| Present Perfect / Past Simple | Past Perfect |\n| will | would |\n\n## Модальные глаголы {#modals}\n*can → could, may → might, must → had to* (или must без изменения).\n*could, would, should, might* — не меняются.\n\n## Пример {#examples}\n*\"I'm working,\" he said.* → *He said he **was working**.*\n*\"We've finished,\" they said.* → *They said they **had finished**.*\n*\"I can swim,\" she said.* → *She said she **could** swim.*",
+      "exercises": [
+        {
+          "key": "tense-backshift-01",
+          "type": "choose_form",
+          "prompt": "\"I am watching TV.\" → He said he ___ TV.",
+          "options": [
+            "was watching",
+            "had watching",
+            "is watching",
+            "watched"
+          ],
+          "answers": [
+            "was watching"
+          ],
+          "explanation": "Present Continuous → Past Continuous.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-02",
+          "type": "choose_form",
+          "prompt": "\"We have bought a house.\" → They said they ___ a house.",
+          "options": [
+            "were buying",
+            "bought had",
+            "have bought",
+            "had bought"
+          ],
+          "answers": [
+            "had bought"
+          ],
+          "explanation": "Present Perfect → Past Perfect.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-03",
+          "type": "choose_form",
+          "prompt": "\"I will help you.\" → She said she ___ me.",
+          "options": [
+            "had helped",
+            "would help",
+            "will help",
+            "helps"
+          ],
+          "answers": [
+            "would help"
+          ],
+          "explanation": "Will → would.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-04",
+          "type": "choose_form",
+          "prompt": "\"I can drive.\" → He said he ___ drive.",
+          "options": [
+            "can",
+            "could",
+            "could to",
+            "can't"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "Can → could.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "tense-backshift-05",
+          "type": "word_order",
+          "prompt": "Она сказала, что работает в банке.",
+          "options": [
+            "bank",
+            "in",
+            "she",
+            "a",
+            "she",
+            "said",
+            "worked"
+          ],
+          "answers": [
+            "she said she worked in a bank"
+          ],
+          "explanation": "Present → Past.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-06",
+          "type": "word_order",
+          "prompt": "Он сказал, что видел этот фильм.",
+          "options": [
+            "had",
+            "he",
+            "film",
+            "seen",
+            "the",
+            "said",
+            "he"
+          ],
+          "answers": [
+            "he said he had seen the film"
+          ],
+          "explanation": "Present Perfect → Past Perfect.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-07",
+          "type": "word_order",
+          "prompt": "Они сказали, что должны уйти.",
+          "options": [
+            "said",
+            "to",
+            "they",
+            "had",
+            "leave",
+            "they"
+          ],
+          "answers": [
+            "they said they had to leave"
+          ],
+          "explanation": "Must → had to.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "tense-backshift-08",
+          "type": "find_error",
+          "prompt": "She said she will call me tomorrow.",
+          "options": [
+            "She",
+            "said",
+            "she",
+            "will",
+            "call",
+            "me",
+            "tomorrow"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Will → would.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-09",
+          "type": "find_error",
+          "prompt": "He said that he has lost his keys.",
+          "options": [
+            "He",
+            "said",
+            "that",
+            "he",
+            "has",
+            "lost",
+            "his",
+            "keys"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "Present Perfect → Past Perfect: had lost.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-10",
+          "type": "find_error",
+          "prompt": "Tom said he can speak four languages.",
+          "options": [
+            "Tom",
+            "said",
+            "he",
+            "can",
+            "speak",
+            "four",
+            "languages"
+          ],
+          "answers": [
+            "can"
+          ],
+          "explanation": "Can → could.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "tense-backshift-11",
+          "type": "translate_choice",
+          "prompt": "Он сказал, что идёт дождь.",
+          "options": [
+            "He said it rained was.",
+            "He said it was raining.",
+            "He said it is rain.",
+            "He said it had raining."
+          ],
+          "answers": [
+            "He said it was raining."
+          ],
+          "explanation": "Present Continuous → Past Continuous.",
+          "rule_anchor": "backshift"
+        },
+        {
+          "key": "tense-backshift-12",
+          "type": "translate_choice",
+          "prompt": "Она сказала, что может прийти.",
+          "options": [
+            "She said she may to come.",
+            "She said she might come.",
+            "She said she mights come.",
+            "She said she can came."
+          ],
+          "answers": [
+            "She said she might come."
+          ],
+          "explanation": "May → might.",
+          "rule_anchor": "modals"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "time-place-changes",
+      "title": "Слова времени и места",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Таблица замен {#changes}\n| Прямая речь | Косвенная речь |\n| --- | --- |\n| now | then, at that time |\n| today / tonight | that day / that night |\n| tomorrow | the next day / the following day |\n| yesterday | the day before / the previous day |\n| next week | the following week |\n| last week | the week before / the previous week |\n| ago | before |\n| here | there |\n| this / these | that / those |\n\n## Когда не меняем {#no-change}\nЕсли пересказываем **в тот же день и в том же месте**, слова не меняются: *(сегодня) She said she'd call me today.*",
+      "exercises": [
+        {
+          "key": "time-place-changes-01",
+          "type": "choose_form",
+          "prompt": "\"I'm busy now,\" he said. → He said he was busy ___.",
+          "options": [
+            "then",
+            "that day",
+            "ago",
+            "now"
+          ],
+          "answers": [
+            "then"
+          ],
+          "explanation": "Now → then.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-02",
+          "type": "choose_form",
+          "prompt": "\"I'll see you tomorrow,\" she said. → She said she would see me ___.",
+          "options": [
+            "the next day",
+            "tomorrow day",
+            "yesterday",
+            "the day before"
+          ],
+          "answers": [
+            "the next day"
+          ],
+          "explanation": "Tomorrow → the next day.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-03",
+          "type": "choose_form",
+          "prompt": "\"I arrived yesterday,\" Tom said. → Tom said he had arrived ___.",
+          "options": [
+            "last day",
+            "the day before",
+            "the next day",
+            "yesterday before"
+          ],
+          "answers": [
+            "the day before"
+          ],
+          "explanation": "Yesterday → the day before.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-04",
+          "type": "choose_form",
+          "prompt": "\"Wait here,\" he said. → He told me to wait ___.",
+          "options": [
+            "where",
+            "here",
+            "there",
+            "that place here"
+          ],
+          "answers": [
+            "there"
+          ],
+          "explanation": "Here → there.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-05",
+          "type": "word_order",
+          "prompt": "Он сказал, что уезжает на следующей неделе.",
+          "options": [
+            "was",
+            "the",
+            "he",
+            "following",
+            "week",
+            "leaving",
+            "said",
+            "he"
+          ],
+          "answers": [
+            "he said he was leaving the following week"
+          ],
+          "explanation": "Next week → the following week.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-06",
+          "type": "word_order",
+          "prompt": "Она сказала, что этот дом старый.",
+          "options": [
+            "was",
+            "house",
+            "said",
+            "she",
+            "that",
+            "old"
+          ],
+          "answers": [
+            "she said that house was old"
+          ],
+          "explanation": "This → that.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-07",
+          "type": "word_order",
+          "prompt": "Он сказал, что был там два года назад.",
+          "options": [
+            "two",
+            "he",
+            "there",
+            "years",
+            "he",
+            "been",
+            "had",
+            "said",
+            "before"
+          ],
+          "answers": [
+            "he said he had been there two years before"
+          ],
+          "explanation": "Ago → before.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-08",
+          "type": "find_error",
+          "prompt": "Last month she promised she would call me tomorrow, but she never did.",
+          "options": [
+            "Last",
+            "month",
+            "she",
+            "promised",
+            "she",
+            "would",
+            "call",
+            "me",
+            "tomorrow",
+            "but",
+            "she",
+            "never",
+            "did"
+          ],
+          "answers": [
+            "tomorrow"
+          ],
+          "explanation": "Пересказ спустя время: she would call me the next day.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-09",
+          "type": "find_error",
+          "prompt": "He said he had met her two years ago.",
+          "options": [
+            "He",
+            "said",
+            "he",
+            "had",
+            "met",
+            "her",
+            "two",
+            "years",
+            "ago"
+          ],
+          "answers": [
+            "ago"
+          ],
+          "explanation": "В косвенной речи: two years before.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-10",
+          "type": "find_error",
+          "prompt": "Yesterday Tom told me he would call me tomorrow.",
+          "options": [
+            "Yesterday",
+            "Tom",
+            "told",
+            "me",
+            "he",
+            "would",
+            "call",
+            "me",
+            "tomorrow"
+          ],
+          "answers": [
+            "tomorrow"
+          ],
+          "explanation": "Пересказ на следующий день — сегодня: he would call me today.",
+          "rule_anchor": "no-change"
+        },
+        {
+          "key": "time-place-changes-11",
+          "type": "translate_choice",
+          "prompt": "Она сказала, что вернётся на следующий день.",
+          "options": [
+            "She said she would come back tomorrow day.",
+            "She said she would come back the day before.",
+            "She said she would come back the next day.",
+            "She said she will come back the next day."
+          ],
+          "answers": [
+            "She said she would come back the next day."
+          ],
+          "explanation": "Tomorrow → the next day; will → would.",
+          "rule_anchor": "changes"
+        },
+        {
+          "key": "time-place-changes-12",
+          "type": "translate_choice",
+          "prompt": "Он сказал, что не спал прошлой ночью.",
+          "options": [
+            "He said he hasn't slept the night before.",
+            "He said he hadn't slept the next night.",
+            "He said he hadn't slept the night before.",
+            "He said he didn't sleep last night before."
+          ],
+          "answers": [
+            "He said he hadn't slept the night before."
+          ],
+          "explanation": "Last night → the night before.",
+          "rule_anchor": "changes"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "reported-questions",
+      "title": "Косвенные вопросы",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Специальные вопросы {#wh}\n**asked + вопросительное слово + подлежащее + глагол** (прямой порядок, без do/does/did):\n*\"Where do you live?\"* → *She asked me where I **lived**.*\n*\"What are you doing?\"* → *He asked what I **was doing**.*\n\n## Общие вопросы {#if}\n**asked + if / whether + прямой порядок**:\n*\"Are you hungry?\"* → *She asked if I **was** hungry.*\n*\"Did you see him?\"* → *He asked whether I **had seen** him.*\n\n## Типичные ошибки {#mistakes}\n- ~~She asked where did I live.~~ → She asked where I lived.\n- ~~He asked me that if…~~ → He asked me if…\n- В конце — точка, не знак вопроса.",
+      "exercises": [
+        {
+          "key": "reported-questions-01",
+          "type": "choose_form",
+          "prompt": "She asked me where I ___.",
+          "options": [
+            "worked",
+            "did work",
+            "do work",
+            "work did"
+          ],
+          "answers": [
+            "worked"
+          ],
+          "explanation": "Прямой порядок без did, сдвиг времени.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "reported-questions-02",
+          "type": "choose_form",
+          "prompt": "He asked ___ I liked jazz.",
+          "options": [
+            "do",
+            "what if",
+            "if",
+            "that"
+          ],
+          "answers": [
+            "if"
+          ],
+          "explanation": "Общий вопрос → if.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "reported-questions-03",
+          "type": "choose_form",
+          "prompt": "They asked us what time ___.",
+          "options": [
+            "did the train leave",
+            "left the train",
+            "the train did leave",
+            "the train left"
+          ],
+          "answers": [
+            "the train left"
+          ],
+          "explanation": "Прямой порядок: the train left.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "reported-questions-04",
+          "type": "choose_form",
+          "prompt": "\"Have you finished?\" → She asked whether I ___.",
+          "options": [
+            "finished had",
+            "had finished",
+            "did finish",
+            "have finished"
+          ],
+          "answers": [
+            "had finished"
+          ],
+          "explanation": "Present Perfect → Past Perfect.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "reported-questions-05",
+          "type": "word_order",
+          "prompt": "Он спросил, сколько мне лет.",
+          "options": [
+            "asked",
+            "how",
+            "me",
+            "he",
+            "was",
+            "I",
+            "old"
+          ],
+          "answers": [
+            "he asked me how old I was"
+          ],
+          "explanation": "Прямой порядок: how old I was.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "reported-questions-06",
+          "type": "word_order",
+          "prompt": "Она спросила, устал ли я.",
+          "options": [
+            "was",
+            "if",
+            "I",
+            "asked",
+            "tired",
+            "she"
+          ],
+          "answers": [
+            "she asked if I was tired"
+          ],
+          "explanation": "Общий вопрос → if.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "reported-questions-07",
+          "type": "word_order",
+          "prompt": "Они спросили, где находится вокзал.",
+          "options": [
+            "where",
+            "they",
+            "asked",
+            "was",
+            "station",
+            "the"
+          ],
+          "answers": [
+            "they asked where the station was"
+          ],
+          "explanation": "Прямой порядок: the station was.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "reported-questions-08",
+          "type": "find_error",
+          "prompt": "She asked me where did I buy my bag.",
+          "options": [
+            "She",
+            "asked",
+            "me",
+            "where",
+            "did",
+            "I",
+            "buy",
+            "my",
+            "bag"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Без did: where I had bought my bag.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "reported-questions-09",
+          "type": "find_error",
+          "prompt": "He asked me that if I wanted some coffee.",
+          "options": [
+            "He",
+            "asked",
+            "me",
+            "that",
+            "if",
+            "I",
+            "wanted",
+            "some",
+            "coffee"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Без that: He asked me if…",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "reported-questions-10",
+          "type": "find_error",
+          "prompt": "They asked what was my name.",
+          "options": [
+            "They",
+            "asked",
+            "what",
+            "was",
+            "my",
+            "name"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Прямой порядок: what my name was.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "reported-questions-11",
+          "type": "translate_choice",
+          "prompt": "Он спросил, говорю ли я по-английски.",
+          "options": [
+            "He asked if I spoke English.",
+            "He asked that I spoke English.",
+            "He asked if did I speak English.",
+            "He asked do I speak English."
+          ],
+          "answers": [
+            "He asked if I spoke English."
+          ],
+          "explanation": "Общий вопрос → if + прямой порядок.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "reported-questions-12",
+          "type": "translate_choice",
+          "prompt": "Она спросила, почему я плачу.",
+          "options": [
+            "She asked why I am cry.",
+            "She asked why I was crying.",
+            "She asked why did I cry.",
+            "She asked why was I crying."
+          ],
+          "answers": [
+            "She asked why I was crying."
+          ],
+          "explanation": "Прямой порядок: why I was crying.",
+          "rule_anchor": "wh"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "reported-commands",
+      "title": "Просьбы и приказы",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**tell / ask + кто-то + to-инфинитив**\n*\"Close the door,\" he said.* → *He told me **to close** the door.*\n*\"Please help me,\" she said.* → *She asked me **to help** her.*\n\n## Отрицание {#negative}\n**not to + глагол**: *\"Don't touch it!\"* → *He told us **not to** touch it.*\n\n## Глаголы {#verbs}\n- *tell* — приказ, указание; *ask* — просьба;\n- *order* — строгий приказ; *advise* — совет; *remind* — напоминание; *warn* — предупреждение; *beg* — мольба.",
+      "exercises": [
+        {
+          "key": "reported-commands-01",
+          "type": "choose_form",
+          "prompt": "The teacher told us ___ our books.",
+          "options": [
+            "opening",
+            "that we open",
+            "to open",
+            "open"
+          ],
+          "answers": [
+            "to open"
+          ],
+          "explanation": "Tell + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-commands-02",
+          "type": "choose_form",
+          "prompt": "\"Don't be late,\" Mum said. → Mum told me ___ late.",
+          "options": [
+            "don't be",
+            "to not being",
+            "not to be",
+            "not be"
+          ],
+          "answers": [
+            "not to be"
+          ],
+          "explanation": "Отрицание: not to.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "reported-commands-03",
+          "type": "choose_form",
+          "prompt": "\"Could you lend me a pen?\" → She ___ me to lend her a pen.",
+          "options": [
+            "told to",
+            "said",
+            "asked to",
+            "asked"
+          ],
+          "answers": [
+            "asked"
+          ],
+          "explanation": "Просьба — ask + кто-то + to.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "reported-commands-04",
+          "type": "choose_form",
+          "prompt": "The doctor ___ me to stay in bed.",
+          "options": [
+            "suggested",
+            "advised",
+            "said",
+            "spoke"
+          ],
+          "answers": [
+            "advised"
+          ],
+          "explanation": "Совет — advise + кто-то + to.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "reported-commands-05",
+          "type": "word_order",
+          "prompt": "Он велел мне сесть.",
+          "options": [
+            "me",
+            "down",
+            "sit",
+            "he",
+            "told",
+            "to"
+          ],
+          "answers": [
+            "he told me to sit down"
+          ],
+          "explanation": "Tell + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-commands-06",
+          "type": "word_order",
+          "prompt": "Она попросила нас не шуметь.",
+          "options": [
+            "not",
+            "she",
+            "us",
+            "asked",
+            "make",
+            "noise",
+            "to"
+          ],
+          "answers": [
+            "she asked us not to make noise"
+          ],
+          "explanation": "Ask + кто-то + not to.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "reported-commands-07",
+          "type": "word_order",
+          "prompt": "Он напомнил мне купить хлеб.",
+          "options": [
+            "bread",
+            "reminded",
+            "me",
+            "he",
+            "to",
+            "buy"
+          ],
+          "answers": [
+            "he reminded me to buy bread"
+          ],
+          "explanation": "Remind + кто-то + to.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "reported-commands-08",
+          "type": "find_error",
+          "prompt": "She told me don't worry.",
+          "options": [
+            "She",
+            "told",
+            "me",
+            "don't",
+            "worry"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Отрицание: told me not to worry.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "reported-commands-09",
+          "type": "find_error",
+          "prompt": "He said me to wait outside.",
+          "options": [
+            "He",
+            "said",
+            "me",
+            "to",
+            "wait",
+            "outside"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "Приказ — told me to wait.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-commands-10",
+          "type": "find_error",
+          "prompt": "They asked us that we leave our bags.",
+          "options": [
+            "They",
+            "asked",
+            "us",
+            "that",
+            "we",
+            "leave",
+            "our",
+            "bags"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Ask + кто-то + to: asked us to leave our bags.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "reported-commands-11",
+          "type": "translate_choice",
+          "prompt": "Полицейский приказал ему остановиться.",
+          "options": [
+            "The police officer ordered him to stop.",
+            "The police officer ordered that he stopping.",
+            "The police officer ordered him stop.",
+            "The police officer said him to stop."
+          ],
+          "answers": [
+            "The police officer ordered him to stop."
+          ],
+          "explanation": "Order + кто-то + to.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "reported-commands-12",
+          "type": "translate_choice",
+          "prompt": "Она попросила меня не говорить никому.",
+          "options": [
+            "She asked me not to tell anyone.",
+            "She asked me to not telling anyone.",
+            "She said me not to tell anyone.",
+            "She asked me don't tell anyone."
+          ],
+          "answers": [
+            "She asked me not to tell anyone."
+          ],
+          "explanation": "Ask + кто-то + not to.",
+          "rule_anchor": "negative"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "reporting-verbs",
+      "title": "Глаголы косвенной речи",
+      "level": "B2",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## Конструкции {#patterns}\n| Конструкция | Глаголы | Пример |\n| --- | --- | --- |\n| + to do | agree, refuse, offer, promise, threaten | She refused to help. |\n| + кто-то + to do | advise, ask, encourage, invite, persuade, remind, warn | He invited me to stay. |\n| + V-ing | admit, deny, suggest, recommend | He denied stealing the money. |\n| + предлог + V-ing | apologise for, insist on, accuse sb of, blame sb for, congratulate sb on | She apologised for being late. |\n| + that | explain, complain, claim, insist, admit | He explained that the shop was closed. |\n\n## suggest {#suggest}\n*suggest + V-ing* или *suggest that + кто-то + (should) + глагол*: *She suggested going out. She suggested that we (should) go out.*\nНе ~~suggested me to go~~.",
+      "exercises": [
+        {
+          "key": "reporting-verbs-01",
+          "type": "choose_form",
+          "prompt": "He apologised ___ late.",
+          "options": [
+            "being",
+            "for be",
+            "for being",
+            "to be"
+          ],
+          "answers": [
+            "for being"
+          ],
+          "explanation": "Apologise for + V-ing.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-02",
+          "type": "choose_form",
+          "prompt": "She denied ___ the window.",
+          "options": [
+            "breaking",
+            "break",
+            "to break",
+            "that broke"
+          ],
+          "answers": [
+            "breaking"
+          ],
+          "explanation": "Deny + V-ing.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-03",
+          "type": "choose_form",
+          "prompt": "They offered ___ us to the airport.",
+          "options": [
+            "to drive",
+            "driving",
+            "us to drive",
+            "for driving"
+          ],
+          "answers": [
+            "to drive"
+          ],
+          "explanation": "Offer + to.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-04",
+          "type": "choose_form",
+          "prompt": "My friend suggested ___ a taxi.",
+          "options": [
+            "get",
+            "me to get",
+            "to get",
+            "getting"
+          ],
+          "answers": [
+            "getting"
+          ],
+          "explanation": "Suggest + V-ing.",
+          "rule_anchor": "suggest"
+        },
+        {
+          "key": "reporting-verbs-05",
+          "type": "word_order",
+          "prompt": "Он обвинил меня во лжи.",
+          "options": [
+            "accused",
+            "of",
+            "me",
+            "lying",
+            "he"
+          ],
+          "answers": [
+            "he accused me of lying"
+          ],
+          "explanation": "Accuse + кто-то + of + V-ing.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-06",
+          "type": "word_order",
+          "prompt": "Она пообещала позвонить.",
+          "options": [
+            "she",
+            "to",
+            "call",
+            "promised"
+          ],
+          "answers": [
+            "she promised to call"
+          ],
+          "explanation": "Promise + to.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-07",
+          "type": "word_order",
+          "prompt": "Он настоял на том, чтобы заплатить.",
+          "options": [
+            "he",
+            "paying",
+            "insisted",
+            "on"
+          ],
+          "answers": [
+            "he insisted on paying"
+          ],
+          "explanation": "Insist on + V-ing.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-08",
+          "type": "find_error",
+          "prompt": "She suggested me to see a doctor.",
+          "options": [
+            "She",
+            "suggested",
+            "me",
+            "to",
+            "see",
+            "a",
+            "doctor"
+          ],
+          "answers": [
+            "me"
+          ],
+          "explanation": "Suggest без объекта + to: suggested that I (should) see / suggested seeing.",
+          "rule_anchor": "suggest"
+        },
+        {
+          "key": "reporting-verbs-09",
+          "type": "find_error",
+          "prompt": "He refused answering the question.",
+          "options": [
+            "He",
+            "refused",
+            "answering",
+            "the",
+            "question"
+          ],
+          "answers": [
+            "answering"
+          ],
+          "explanation": "Refuse + to: refused to answer.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-10",
+          "type": "find_error",
+          "prompt": "They congratulated us for winning.",
+          "options": [
+            "They",
+            "congratulated",
+            "us",
+            "for",
+            "winning"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Congratulate on: congratulated us on winning.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-11",
+          "type": "translate_choice",
+          "prompt": "Он признался, что разбил вазу.",
+          "options": [
+            "He admitted for breaking the vase.",
+            "He admitted breaking the vase.",
+            "He admitted me breaking the vase.",
+            "He admitted to break the vase."
+          ],
+          "answers": [
+            "He admitted breaking the vase."
+          ],
+          "explanation": "Admit + V-ing.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "reporting-verbs-12",
+          "type": "translate_choice",
+          "prompt": "Учитель посоветовал нам больше читать.",
+          "options": [
+            "The teacher suggested us to read more.",
+            "The teacher advised us to read more.",
+            "The teacher advised to us read more.",
+            "The teacher advised us reading more."
+          ],
+          "answers": [
+            "The teacher advised us to read more."
+          ],
+          "explanation": "Advise + кто-то + to.",
+          "rule_anchor": "patterns"
+        }
+      ]
+    },
+    {
+      "section": "reported-speech",
+      "slug": "no-backshift",
+      "title": "Когда время не меняется",
+      "level": "B2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Глагол речи в настоящем {#present}\n*says, has said, will say* — времена не сдвигаются: *He says he **is** tired.* *She has told me she **likes** it.*\n\n## Факты, которые всё ещё верны {#facts}\nМожно не сдвигать, если утверждение **верно до сих пор**:\n*He said the Earth **goes** round the Sun.* *She told me she **lives** in Paris.* (и сейчас там живёт)\nСдвиг тоже не ошибка, но без него подчёркиваем актуальность.\n\n## Не меняются {#modals}\n*would, could, should, might, ought to, had better* и Past Perfect: *\"You should rest.\"* → *He said I should rest.*\nВторое условное: *\"If I had time, I would go.\"* → *She said if she had time, she would go.*",
+      "exercises": [
+        {
+          "key": "no-backshift-01",
+          "type": "choose_form",
+          "prompt": "Tom says he ___ tired.",
+          "options": [
+            "were",
+            "is",
+            "had been",
+            "was"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Глагол речи в настоящем — без сдвига.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-02",
+          "type": "choose_form",
+          "prompt": "Our teacher said that water ___ at 100 °C.",
+          "options": [
+            "had boiled",
+            "boils",
+            "boiling",
+            "boiled had"
+          ],
+          "answers": [
+            "boils"
+          ],
+          "explanation": "Научный факт — можно без сдвига.",
+          "rule_anchor": "facts"
+        },
+        {
+          "key": "no-backshift-03",
+          "type": "choose_form",
+          "prompt": "\"You should see a doctor.\" → She said I ___ see a doctor.",
+          "options": [
+            "had should",
+            "should",
+            "shall",
+            "should have"
+          ],
+          "answers": [
+            "should"
+          ],
+          "explanation": "Should не меняется.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "no-backshift-04",
+          "type": "choose_form",
+          "prompt": "She has just told me she ___ coming to the party.",
+          "options": [
+            "hadn't",
+            "didn't",
+            "isn't",
+            "wasn't"
+          ],
+          "answers": [
+            "isn't"
+          ],
+          "explanation": "Has told — без сдвига.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-05",
+          "type": "word_order",
+          "prompt": "Он говорит, что не голоден.",
+          "options": [
+            "he",
+            "hungry",
+            "isn't",
+            "says",
+            "he"
+          ],
+          "answers": [
+            "he says he isn't hungry"
+          ],
+          "explanation": "Says — без сдвига.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-06",
+          "type": "word_order",
+          "prompt": "Она сказала, что Земля круглая.",
+          "options": [
+            "said",
+            "the",
+            "she",
+            "is",
+            "Earth",
+            "round"
+          ],
+          "answers": [
+            "she said the Earth is round"
+          ],
+          "explanation": "Факт — можно без сдвига.",
+          "rule_anchor": "facts"
+        },
+        {
+          "key": "no-backshift-07",
+          "type": "word_order",
+          "prompt": "Он сказал, что мне лучше уйти.",
+          "options": [
+            "better",
+            "said",
+            "he",
+            "leave",
+            "had",
+            "I"
+          ],
+          "answers": [
+            "he said I had better leave"
+          ],
+          "explanation": "Had better не меняется.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "no-backshift-08",
+          "type": "find_error",
+          "prompt": "Anna says she was busy now.",
+          "options": [
+            "Anna",
+            "says",
+            "she",
+            "was",
+            "busy",
+            "now"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Says + now — без сдвига: she is busy.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-09",
+          "type": "find_error",
+          "prompt": "He said I should have to rest more.",
+          "options": [
+            "He",
+            "said",
+            "I",
+            "should",
+            "have",
+            "to",
+            "rest",
+            "more"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Should не меняется: I should rest more.",
+          "rule_anchor": "modals"
+        },
+        {
+          "key": "no-backshift-10",
+          "type": "find_error",
+          "prompt": "The guide says the museum closed at five every day.",
+          "options": [
+            "The",
+            "guide",
+            "says",
+            "the",
+            "museum",
+            "closed",
+            "at",
+            "five",
+            "every",
+            "day"
+          ],
+          "answers": [
+            "closed"
+          ],
+          "explanation": "Says + every day: closes.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-11",
+          "type": "translate_choice",
+          "prompt": "Мама говорит, что ужин готов.",
+          "options": [
+            "Mum says dinner had been ready.",
+            "Mum said dinner is being ready.",
+            "Mum says dinner was ready.",
+            "Mum says dinner is ready."
+          ],
+          "answers": [
+            "Mum says dinner is ready."
+          ],
+          "explanation": "Says — без сдвига.",
+          "rule_anchor": "present"
+        },
+        {
+          "key": "no-backshift-12",
+          "type": "translate_choice",
+          "prompt": "Он сказал, что если бы у него были деньги, он бы купил машину.",
+          "options": [
+            "He said if he has money, he would buy a car.",
+            "He said if he had money, he would had bought a car.",
+            "He said if he had money, he would buy a car.",
+            "He said if he had had money, he will buy a car."
+          ],
+          "answers": [
+            "He said if he had money, he would buy a car."
+          ],
+          "explanation": "Второе условное в косвенной речи не меняется.",
+          "rule_anchor": "modals"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2392 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "verb-patterns",
+      "slug": "verb-to-infinitive",
+      "title": "Глагол + to-инфинитив",
+      "level": "A2",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Глаголы {#list}\nПосле этих глаголов — **to + глагол**:\n*want, would like, hope, decide, plan, agree, refuse, promise, offer, learn, manage, forget, need, try, expect, afford, seem, pretend, threaten, choose, arrange*\n*I want **to go** home. She decided **to leave**. We can't afford **to buy** a car.*\n\n## Отрицание {#negative}\n**not to + глагол**: *He promised **not to tell** anyone.* (не ~~to not tell~~ в нейтральном стиле)\n\n## Вопросительное слово + инфинитив {#wh}\n*I don't know what to say. Can you show me how to use it?*",
+      "section_cheatsheet_md": "| Конструкция | Глаголы | Пример |\n| --- | --- | --- |\n| V + to do | want, hope, decide, agree, refuse, promise, manage | I decided to stay. |\n| V + doing | enjoy, mind, finish, avoid, suggest, keep, practise | I enjoy reading. |\n| Смысл меняется | stop, remember, forget, try, regret | stop to smoke / stop smoking |\n| V + кого-то + to do | want, ask, tell, expect, allow, advise | I want you to help. |\n| make / let + V | без to | Let me go. It made me cry. |\n| Предлог + doing | after, before, without, interested in | before leaving |\n| to / in order to | цель | I came to help. |\n| be / get used to + doing | привычка | I'm used to getting up early. |\n| would like to do / like doing | желание / любовь к занятию | I'd like to dance. I like dancing. |\n| Прил. + to do | easy, hard, nice, happy to… | It's easy to learn. |",
+      "exercises": [
+        {
+          "key": "verb-to-infinitive-01",
+          "type": "choose_form",
+          "prompt": "I hope ___ you again soon.",
+          "options": [
+            "see",
+            "seeing",
+            "to see",
+            "to seeing"
+          ],
+          "answers": [
+            "to see"
+          ],
+          "explanation": "Hope + to-инфинитив.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-02",
+          "type": "choose_form",
+          "prompt": "They decided ___ a new car.",
+          "options": [
+            "buy",
+            "buying",
+            "to buy",
+            "to buying"
+          ],
+          "answers": [
+            "to buy"
+          ],
+          "explanation": "Decide + to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-03",
+          "type": "choose_form",
+          "prompt": "She promised ___ late again.",
+          "options": [
+            "don't be",
+            "to not being",
+            "not being",
+            "not to be"
+          ],
+          "answers": [
+            "not to be"
+          ],
+          "explanation": "Отрицание: not to + глагол.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "verb-to-infinitive-04",
+          "type": "choose_form",
+          "prompt": "I don't know what ___.",
+          "options": [
+            "doing",
+            "to do",
+            "to doing",
+            "do"
+          ],
+          "answers": [
+            "to do"
+          ],
+          "explanation": "Вопросительное слово + to-инфинитив.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "verb-to-infinitive-05",
+          "type": "word_order",
+          "prompt": "Я хочу выучить японский.",
+          "options": [
+            "Japanese",
+            "to",
+            "I",
+            "want",
+            "learn"
+          ],
+          "answers": [
+            "I want to learn Japanese"
+          ],
+          "explanation": "Want + to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-06",
+          "type": "word_order",
+          "prompt": "Мы не можем позволить себе отпуск.",
+          "options": [
+            "to",
+            "go",
+            "afford",
+            "can't",
+            "we",
+            "on",
+            "holiday"
+          ],
+          "answers": [
+            "we can't afford to go on holiday"
+          ],
+          "explanation": "Afford + to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-07",
+          "type": "word_order",
+          "prompt": "Покажи мне, как это сделать.",
+          "options": [
+            "it",
+            "how",
+            "to",
+            "me",
+            "do",
+            "show"
+          ],
+          "answers": [
+            "show me how to do it"
+          ],
+          "explanation": "How + to-инфинитив.",
+          "rule_anchor": "wh"
+        },
+        {
+          "key": "verb-to-infinitive-08",
+          "type": "find_error",
+          "prompt": "He refused helping us.",
+          "options": [
+            "He",
+            "refused",
+            "helping",
+            "us"
+          ],
+          "answers": [
+            "helping"
+          ],
+          "explanation": "Refuse + to: refused to help.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-09",
+          "type": "find_error",
+          "prompt": "I managed finish the work on time.",
+          "options": [
+            "I",
+            "managed",
+            "finish",
+            "the",
+            "work",
+            "on",
+            "time"
+          ],
+          "answers": [
+            "finish"
+          ],
+          "explanation": "Manage + to: managed to finish.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-10",
+          "type": "find_error",
+          "prompt": "She agreed to not tell anyone.",
+          "options": [
+            "She",
+            "agreed",
+            "to",
+            "not",
+            "tell",
+            "anyone"
+          ],
+          "answers": [
+            "not"
+          ],
+          "explanation": "Отрицание перед to: agreed not to tell.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "verb-to-infinitive-11",
+          "type": "translate_choice",
+          "prompt": "Я забыл закрыть окно.",
+          "options": [
+            "I forgot closing the window.",
+            "I forgot close the window.",
+            "I forgot to close the window.",
+            "I forgot to closing the window."
+          ],
+          "answers": [
+            "I forgot to close the window."
+          ],
+          "explanation": "Forget + to — забыл сделать.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-to-infinitive-12",
+          "type": "translate_choice",
+          "prompt": "Он сделал вид, что спит.",
+          "options": [
+            "He pretended being asleep.",
+            "He pretended to be asleep.",
+            "He pretended to sleeping.",
+            "He pretended that be asleep."
+          ],
+          "answers": [
+            "He pretended to be asleep."
+          ],
+          "explanation": "Pretend + to.",
+          "rule_anchor": "list"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "verb-ing",
+      "title": "Глагол + -ing",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Глаголы {#list}\nПосле этих глаголов — **V-ing** (герундий):\n*enjoy, like / love / hate (о привычках), mind, finish, stop, avoid, suggest, keep, practise, imagine, miss, consider, deny, admit, can't stand, give up, look forward to*\n*I enjoy **cooking**. Would you mind **opening** the window? She kept **talking**.*\n\n## Отрицание {#negative}\n**not + V-ing**: *I regret **not studying** harder.*\n\n## suggest {#suggest}\n*suggest + V-ing* или *suggest that…*: *He suggested **going** to the cinema.* (не ~~suggested to go~~)",
+      "exercises": [
+        {
+          "key": "verb-ing-01",
+          "type": "choose_form",
+          "prompt": "I enjoy ___ in the sea.",
+          "options": [
+            "to swim",
+            "swimming",
+            "swim",
+            "to swimming"
+          ],
+          "answers": [
+            "swimming"
+          ],
+          "explanation": "Enjoy + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-02",
+          "type": "choose_form",
+          "prompt": "Would you mind ___ the door?",
+          "options": [
+            "to close",
+            "closing",
+            "close",
+            "closed"
+          ],
+          "answers": [
+            "closing"
+          ],
+          "explanation": "Mind + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-03",
+          "type": "choose_form",
+          "prompt": "She suggested ___ a taxi.",
+          "options": [
+            "taking",
+            "take",
+            "to take",
+            "us to take"
+          ],
+          "answers": [
+            "taking"
+          ],
+          "explanation": "Suggest + V-ing.",
+          "rule_anchor": "suggest"
+        },
+        {
+          "key": "verb-ing-04",
+          "type": "choose_form",
+          "prompt": "He finished ___ his homework at ten.",
+          "options": [
+            "done",
+            "to do",
+            "do",
+            "doing"
+          ],
+          "answers": [
+            "doing"
+          ],
+          "explanation": "Finish + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-05",
+          "type": "word_order",
+          "prompt": "Я скучаю по прогулкам у моря.",
+          "options": [
+            "I",
+            "the",
+            "walking",
+            "sea",
+            "miss",
+            "by"
+          ],
+          "answers": [
+            "I miss walking by the sea"
+          ],
+          "explanation": "Miss + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-06",
+          "type": "word_order",
+          "prompt": "Перестань жаловаться!",
+          "options": [
+            "complaining",
+            "stop"
+          ],
+          "answers": [
+            "stop complaining"
+          ],
+          "explanation": "Stop + V-ing — прекратить.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-07",
+          "type": "word_order",
+          "prompt": "Он избегает говорить об этом.",
+          "options": [
+            "avoids",
+            "about",
+            "talking",
+            "he",
+            "it"
+          ],
+          "answers": [
+            "he avoids talking about it"
+          ],
+          "explanation": "Avoid + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-08",
+          "type": "find_error",
+          "prompt": "I can't imagine to live without music.",
+          "options": [
+            "I",
+            "can't",
+            "imagine",
+            "to",
+            "live",
+            "without",
+            "music"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Imagine + V-ing: imagine living.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-09",
+          "type": "find_error",
+          "prompt": "She keeps to call me at night.",
+          "options": [
+            "She",
+            "keeps",
+            "to",
+            "call",
+            "me",
+            "at",
+            "night"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Keep + V-ing: keeps calling.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-10",
+          "type": "find_error",
+          "prompt": "They suggested to meet at noon.",
+          "options": [
+            "They",
+            "suggested",
+            "to",
+            "meet",
+            "at",
+            "noon"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Suggest + V-ing: suggested meeting.",
+          "rule_anchor": "suggest"
+        },
+        {
+          "key": "verb-ing-11",
+          "type": "translate_choice",
+          "prompt": "Я терпеть не могу ждать.",
+          "options": [
+            "I can't stand to waiting.",
+            "I can't stand wait.",
+            "I can't stand for waiting.",
+            "I can't stand waiting."
+          ],
+          "answers": [
+            "I can't stand waiting."
+          ],
+          "explanation": "Can't stand + V-ing.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-ing-12",
+          "type": "translate_choice",
+          "prompt": "Он признался, что взял деньги.",
+          "options": [
+            "He admitted for taking the money.",
+            "He admitted take the money.",
+            "He admitted to take the money.",
+            "He admitted taking the money."
+          ],
+          "answers": [
+            "He admitted taking the money."
+          ],
+          "explanation": "Admit + V-ing.",
+          "rule_anchor": "list"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "like-vs-would-like",
+      "title": "like doing vs would like to do",
+      "level": "A2",
+      "sort_order": 3,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| like / love / hate + V-ing | would like / would love + to do |\n| --- | --- |\n| нравится вообще, привычка | хочу сейчас / в конкретной ситуации |\n| *I like dancing.* — Я люблю танцевать. | *I'd like to dance.* — Я хотел бы потанцевать. |\n\n*like to do* тоже возможно (о привычке-выборе: *I like to get up early.*), но *would like* — всегда с to.\n\n## Вежливая просьба и предложение {#polite}\n*Would you like some tea?* (предложение) — *Would you like to come?* (приглашение).\nОтвет: *Yes, please. / I'd love to.* (не ~~I'd like.~~)\n\n## would prefer {#prefer}\n*I'd prefer to stay home. I prefer walking to driving.*",
+      "exercises": [
+        {
+          "key": "like-vs-would-like-01",
+          "type": "choose_form",
+          "prompt": "I'd like ___ a taxi for eight o'clock, please.",
+          "options": [
+            "ordered",
+            "to order",
+            "order",
+            "ordering"
+          ],
+          "answers": [
+            "to order"
+          ],
+          "explanation": "Would like + to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-02",
+          "type": "choose_form",
+          "prompt": "She likes ___ detective stories.",
+          "options": [
+            "read",
+            "reading",
+            "to reading",
+            "reads"
+          ],
+          "answers": [
+            "reading"
+          ],
+          "explanation": "Like + V-ing — нравится вообще.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-03",
+          "type": "choose_form",
+          "prompt": "\"Would you like to come with us?\" — \"Yes, I'd ___.\"",
+          "options": [
+            "loving",
+            "love to",
+            "love",
+            "like"
+          ],
+          "answers": [
+            "love to"
+          ],
+          "explanation": "Краткий ответ: I'd love to.",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "like-vs-would-like-04",
+          "type": "choose_form",
+          "prompt": "I prefer tea ___ coffee.",
+          "options": [
+            "over than",
+            "from",
+            "to",
+            "than"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Prefer A to B.",
+          "rule_anchor": "prefer"
+        },
+        {
+          "key": "like-vs-would-like-05",
+          "type": "word_order",
+          "prompt": "Я хотел бы поехать в Японию.",
+          "options": [
+            "to",
+            "Japan",
+            "to",
+            "like",
+            "I",
+            "would",
+            "go"
+          ],
+          "answers": [
+            "I would like to go to Japan"
+          ],
+          "explanation": "Would like + to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-06",
+          "type": "word_order",
+          "prompt": "Хотите кофе?",
+          "options": [
+            "you",
+            "would",
+            "some",
+            "like",
+            "coffee"
+          ],
+          "answers": [
+            "would you like some coffee"
+          ],
+          "explanation": "Предложение: Would you like…?",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "like-vs-would-like-07",
+          "type": "word_order",
+          "prompt": "Я не люблю рано вставать.",
+          "options": [
+            "early",
+            "getting",
+            "I",
+            "up",
+            "like",
+            "don't"
+          ],
+          "answers": [
+            "I don't like getting up early"
+          ],
+          "explanation": "Like + V-ing.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-08",
+          "type": "find_error",
+          "prompt": "I would like going to the cinema tonight.",
+          "options": [
+            "I",
+            "would",
+            "like",
+            "going",
+            "to",
+            "the",
+            "cinema",
+            "tonight"
+          ],
+          "answers": [
+            "going"
+          ],
+          "explanation": "Would like + to: to go.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-09",
+          "type": "find_error",
+          "prompt": "Would you like to dance? Yes, I'd love.",
+          "options": [
+            "Would",
+            "you",
+            "like",
+            "to",
+            "dance",
+            "Yes",
+            "I'd",
+            "love"
+          ],
+          "answers": [
+            "love"
+          ],
+          "explanation": "Краткий ответ требует to: Yes, I'd love to.",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "like-vs-would-like-10",
+          "type": "find_error",
+          "prompt": "I prefer tea than coffee.",
+          "options": [
+            "I",
+            "prefer",
+            "tea",
+            "than",
+            "coffee"
+          ],
+          "answers": [
+            "than"
+          ],
+          "explanation": "Prefer A to B: I prefer tea to coffee.",
+          "rule_anchor": "prefer"
+        },
+        {
+          "key": "like-vs-would-like-11",
+          "type": "translate_choice",
+          "prompt": "Я бы хотел посмотреть этот фильм.",
+          "options": [
+            "I like to see this film would.",
+            "I'd like to see this film.",
+            "I'd like seeing this film.",
+            "I'd like see this film."
+          ],
+          "answers": [
+            "I'd like to see this film."
+          ],
+          "explanation": "Would like + to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-vs-would-like-12",
+          "type": "translate_choice",
+          "prompt": "Мне нравится плавать.",
+          "options": [
+            "I like swimming.",
+            "I like swim.",
+            "I would like to swimming.",
+            "I'd like swimming."
+          ],
+          "answers": [
+            "I like swimming."
+          ],
+          "explanation": "Нравится вообще — like + V-ing.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "infinitive-or-ing",
+      "title": "Инфинитив или -ing: смысл меняется",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": true,
+      "theory_md": "## stop {#stop}\n*stop doing* — перестать: *He stopped smoking.* (бросил)\n*stop to do* — остановиться, чтобы: *He stopped to smoke.* (остановился покурить)\n\n## remember / forget {#remember}\n*remember to do* — не забыть сделать (потом): *Remember to lock the door.*\n*remember doing* — помнить, что делал (раньше): *I remember locking the door.*\n*forget doing* — обычно в *I'll never forget seeing…*\n\n## try и regret {#try}\n*try to do* — стараться, пытаться (трудно): *I tried to open it, but couldn't.*\n*try doing* — попробовать как способ: *Try restarting the computer.*\n*regret to tell / inform* — с сожалением сообщаю; *regret doing* — жалеть о сделанном.",
+      "exercises": [
+        {
+          "key": "infinitive-or-ing-01",
+          "type": "choose_form",
+          "prompt": "I stopped ___ a newspaper at the station.",
+          "options": [
+            "to buy",
+            "buy",
+            "buying",
+            "to buying"
+          ],
+          "answers": [
+            "to buy"
+          ],
+          "explanation": "Остановился, чтобы купить — stop to do.",
+          "rule_anchor": "stop"
+        },
+        {
+          "key": "infinitive-or-ing-02",
+          "type": "choose_form",
+          "prompt": "Please remember ___ the lights before you leave.",
+          "options": [
+            "turn off",
+            "to turn off",
+            "to turning off",
+            "turning off"
+          ],
+          "answers": [
+            "to turn off"
+          ],
+          "explanation": "Не забыть сделать — remember to do.",
+          "rule_anchor": "remember"
+        },
+        {
+          "key": "infinitive-or-ing-03",
+          "type": "choose_form",
+          "prompt": "I remember ___ him at a party years ago.",
+          "options": [
+            "meet",
+            "to meeting",
+            "to meet",
+            "meeting"
+          ],
+          "answers": [
+            "meeting"
+          ],
+          "explanation": "Помню, что встречал — remember doing.",
+          "rule_anchor": "remember"
+        },
+        {
+          "key": "infinitive-or-ing-04",
+          "type": "choose_form",
+          "prompt": "If you can't sleep, try ___ a glass of warm milk.",
+          "options": [
+            "drinking",
+            "to drink",
+            "drink",
+            "drank"
+          ],
+          "answers": [
+            "drinking"
+          ],
+          "explanation": "Попробовать как способ — try doing.",
+          "rule_anchor": "try"
+        },
+        {
+          "key": "infinitive-or-ing-05",
+          "type": "word_order",
+          "prompt": "Он бросил курить.",
+          "options": [
+            "stopped",
+            "smoking",
+            "he"
+          ],
+          "answers": [
+            "he stopped smoking"
+          ],
+          "explanation": "Перестать — stop doing.",
+          "rule_anchor": "stop"
+        },
+        {
+          "key": "infinitive-or-ing-06",
+          "type": "word_order",
+          "prompt": "Я пытался ему позвонить.",
+          "options": [
+            "tried",
+            "him",
+            "I",
+            "call",
+            "to"
+          ],
+          "answers": [
+            "I tried to call him"
+          ],
+          "explanation": "Пытаться — try to do.",
+          "rule_anchor": "try"
+        },
+        {
+          "key": "infinitive-or-ing-07",
+          "type": "word_order",
+          "prompt": "Я жалею, что не пошёл.",
+          "options": [
+            "not",
+            "going",
+            "I",
+            "regret"
+          ],
+          "answers": [
+            "I regret not going"
+          ],
+          "explanation": "Жалеть о сделанном — regret doing.",
+          "rule_anchor": "try"
+        },
+        {
+          "key": "infinitive-or-ing-08",
+          "type": "find_error",
+          "prompt": "Don't forget buying milk on your way home.",
+          "options": [
+            "Don't",
+            "forget",
+            "buying",
+            "milk",
+            "on",
+            "your",
+            "way",
+            "home"
+          ],
+          "answers": [
+            "buying"
+          ],
+          "explanation": "Не забыть сделать — forget to buy.",
+          "rule_anchor": "remember"
+        },
+        {
+          "key": "infinitive-or-ing-09",
+          "type": "find_error",
+          "prompt": "He stopped to eat meat ten years ago.",
+          "options": [
+            "He",
+            "stopped",
+            "to",
+            "eat",
+            "meat",
+            "ten",
+            "years",
+            "ago"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Бросил — stopped eating.",
+          "rule_anchor": "stop"
+        },
+        {
+          "key": "infinitive-or-ing-10",
+          "type": "find_error",
+          "prompt": "I regret telling you that your application was rejected.",
+          "options": [
+            "I",
+            "regret",
+            "telling",
+            "you",
+            "that",
+            "your",
+            "application",
+            "was",
+            "rejected"
+          ],
+          "answers": [
+            "telling"
+          ],
+          "explanation": "С сожалением сообщаю — regret to tell.",
+          "rule_anchor": "try"
+        },
+        {
+          "key": "infinitive-or-ing-11",
+          "type": "translate_choice",
+          "prompt": "Я помню, как ездил туда ребёнком.",
+          "options": [
+            "I remember to going there as a child.",
+            "I remember go there as a child.",
+            "I remember to go there as a child.",
+            "I remember going there as a child."
+          ],
+          "answers": [
+            "I remember going there as a child."
+          ],
+          "explanation": "Воспоминание — remember doing.",
+          "rule_anchor": "remember"
+        },
+        {
+          "key": "infinitive-or-ing-12",
+          "type": "translate_choice",
+          "prompt": "Попробуй перезагрузить телефон.",
+          "options": [
+            "Try to restarting your phone.",
+            "Try restarting your phone.",
+            "Try restart your phone to.",
+            "Try restarted your phone."
+          ],
+          "answers": [
+            "Try restarting your phone."
+          ],
+          "explanation": "Как способ — try doing.",
+          "rule_anchor": "try"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "verb-object-infinitive",
+      "title": "want somebody to do",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Глагол + кто-то + to-инфинитив**\n*I want **you to help** me.* (не ~~I want that you help~~)\nГлаголы: *want, would like, ask, tell, expect, allow, advise, encourage, invite, remind, warn, teach, persuade, force, need.*\n\n## Отрицание {#negative}\n*He told me **not to** worry.* *I asked her **not to** call.*\n\n## Не так, как в русском {#mistakes}\n- «Я хочу, чтобы ты пришёл» — не через that: ~~I want that you come.~~ → I want you to come.\n- После объекта — объектная форма: *want **him** to*, не ~~want he to~~.\n- *suggest* и *explain* так не используются: ~~suggest him to go~~ → suggest that he goes / suggest going.",
+      "exercises": [
+        {
+          "key": "verb-object-infinitive-01",
+          "type": "choose_form",
+          "prompt": "My parents want ___ to university.",
+          "options": [
+            "I to go",
+            "that I go",
+            "me go",
+            "me to go"
+          ],
+          "answers": [
+            "me to go"
+          ],
+          "explanation": "Want + кто-то + to-инфинитив.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-02",
+          "type": "choose_form",
+          "prompt": "The doctor advised him ___ smoking.",
+          "options": [
+            "stopping",
+            "stop",
+            "that stop",
+            "to stop"
+          ],
+          "answers": [
+            "to stop"
+          ],
+          "explanation": "Advise + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-03",
+          "type": "choose_form",
+          "prompt": "She told the children ___ noise.",
+          "options": [
+            "don't make",
+            "not to make",
+            "not make",
+            "to not making"
+          ],
+          "answers": [
+            "not to make"
+          ],
+          "explanation": "Отрицание: not to.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "verb-object-infinitive-04",
+          "type": "choose_form",
+          "prompt": "I'd like ___ my new colleague.",
+          "options": [
+            "you to meet",
+            "you meet",
+            "that you meet",
+            "you meeting"
+          ],
+          "answers": [
+            "you to meet"
+          ],
+          "explanation": "Would like + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-05",
+          "type": "word_order",
+          "prompt": "Я попросил его помочь мне.",
+          "options": [
+            "to",
+            "asked",
+            "me",
+            "him",
+            "help",
+            "I"
+          ],
+          "answers": [
+            "I asked him to help me"
+          ],
+          "explanation": "Ask + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-06",
+          "type": "word_order",
+          "prompt": "Напомни мне позвонить маме.",
+          "options": [
+            "to",
+            "Mum",
+            "me",
+            "remind",
+            "call"
+          ],
+          "answers": [
+            "remind me to call Mum"
+          ],
+          "explanation": "Remind + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-07",
+          "type": "word_order",
+          "prompt": "Учитель разрешил нам уйти пораньше.",
+          "options": [
+            "teacher",
+            "early",
+            "the",
+            "us",
+            "leave",
+            "to",
+            "allowed"
+          ],
+          "answers": [
+            "the teacher allowed us to leave early"
+          ],
+          "explanation": "Allow + кто-то + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "verb-object-infinitive-08",
+          "type": "find_error",
+          "prompt": "I want that you tell me the truth.",
+          "options": [
+            "I",
+            "want",
+            "that",
+            "you",
+            "tell",
+            "me",
+            "the",
+            "truth"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Без that: I want you to tell me.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "verb-object-infinitive-09",
+          "type": "find_error",
+          "prompt": "She asked me don't be late.",
+          "options": [
+            "She",
+            "asked",
+            "me",
+            "don't",
+            "be",
+            "late"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Отрицание: asked me not to be late.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "verb-object-infinitive-10",
+          "type": "find_error",
+          "prompt": "They expect we to finish today.",
+          "options": [
+            "They",
+            "expect",
+            "we",
+            "to",
+            "finish",
+            "today"
+          ],
+          "answers": [
+            "we"
+          ],
+          "explanation": "Объектная форма: expect us to finish.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "verb-object-infinitive-11",
+          "type": "translate_choice",
+          "prompt": "Я хочу, чтобы ты остался.",
+          "options": [
+            "I want you stay.",
+            "I want you staying.",
+            "I want that you stay.",
+            "I want you to stay."
+          ],
+          "answers": [
+            "I want you to stay."
+          ],
+          "explanation": "Want + кто-то + to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "verb-object-infinitive-12",
+          "type": "translate_choice",
+          "prompt": "Он предупредил нас не опаздывать.",
+          "options": [
+            "He warned us don't be late.",
+            "He warned that we not late.",
+            "He warned us not to be late.",
+            "He warned us to not being late."
+          ],
+          "answers": [
+            "He warned us not to be late."
+          ],
+          "explanation": "Warn + кто-то + not to.",
+          "rule_anchor": "negative"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "make-let-help",
+      "title": "make / let / help + глагол без to",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## make и let {#make-let}\n**make + кто-то + глагол** — заставить: *My mum made me **clean** my room.*\n**let + кто-то + глагол** — разрешить: *Let me **help** you. They let us **leave** early.*\nБез *to*!\n\n## help {#help}\n*help + (кто-то) + глагол* с to или без: *Can you help me (to) carry this?*\n\n## Пассив и allow {#passive}\nВ пассиве make требует to: *I was made **to** wait.*\nУ *let* пассива нет — используем *allow*: *We were allowed to leave.*\n*allow / permit* — всегда с to: *They allowed us **to** leave.*",
+      "exercises": [
+        {
+          "key": "make-let-help-01",
+          "type": "choose_form",
+          "prompt": "The film made me ___.",
+          "options": [
+            "cried",
+            "to cry",
+            "crying",
+            "cry"
+          ],
+          "answers": [
+            "cry"
+          ],
+          "explanation": "Make + глагол без to.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-02",
+          "type": "choose_form",
+          "prompt": "My parents won't let me ___ to the party.",
+          "options": [
+            "went",
+            "go",
+            "going",
+            "to go"
+          ],
+          "answers": [
+            "go"
+          ],
+          "explanation": "Let + глагол без to.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-03",
+          "type": "choose_form",
+          "prompt": "Could you help me ___ this box?",
+          "options": [
+            "carrying",
+            "carried",
+            "carries",
+            "carry"
+          ],
+          "answers": [
+            "carry"
+          ],
+          "explanation": "Help + глагол (to можно опустить).",
+          "rule_anchor": "help"
+        },
+        {
+          "key": "make-let-help-04",
+          "type": "choose_form",
+          "prompt": "We were ___ to wait for two hours.",
+          "options": [
+            "allowed for",
+            "make",
+            "let",
+            "made"
+          ],
+          "answers": [
+            "made"
+          ],
+          "explanation": "Пассив make + to.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "make-let-help-05",
+          "type": "word_order",
+          "prompt": "Позвольте мне объяснить.",
+          "options": [
+            "explain",
+            "let",
+            "me"
+          ],
+          "answers": [
+            "let me explain"
+          ],
+          "explanation": "Let + глагол.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-06",
+          "type": "word_order",
+          "prompt": "Не заставляй меня смеяться.",
+          "options": [
+            "laugh",
+            "make",
+            "me",
+            "don't"
+          ],
+          "answers": [
+            "don't make me laugh"
+          ],
+          "explanation": "Make + глагол без to.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-07",
+          "type": "word_order",
+          "prompt": "Нам разрешили выйти пораньше.",
+          "options": [
+            "we",
+            "were",
+            "allowed",
+            "leave",
+            "early",
+            "to"
+          ],
+          "answers": [
+            "we were allowed to leave early"
+          ],
+          "explanation": "Пассив — allowed to.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "make-let-help-08",
+          "type": "find_error",
+          "prompt": "She made me to apologise.",
+          "options": [
+            "She",
+            "made",
+            "me",
+            "to",
+            "apologise"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Make + глагол без to: made me apologise.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-09",
+          "type": "find_error",
+          "prompt": "Let me to introduce myself.",
+          "options": [
+            "Let",
+            "me",
+            "to",
+            "introduce",
+            "myself"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Let без to: Let me introduce myself.",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-10",
+          "type": "find_error",
+          "prompt": "We were let to use the gym.",
+          "options": [
+            "We",
+            "were",
+            "let",
+            "to",
+            "use",
+            "the",
+            "gym"
+          ],
+          "answers": [
+            "let"
+          ],
+          "explanation": "Пассив let нет: We were allowed to use the gym.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "make-let-help-11",
+          "type": "translate_choice",
+          "prompt": "Отец разрешил мне взять машину.",
+          "options": [
+            "My father let me to take the car.",
+            "My father allowed me take the car.",
+            "My father let me taking the car.",
+            "My father let me take the car."
+          ],
+          "answers": [
+            "My father let me take the car."
+          ],
+          "explanation": "Let + глагол без to (или allowed me to take).",
+          "rule_anchor": "make-let"
+        },
+        {
+          "key": "make-let-help-12",
+          "type": "translate_choice",
+          "prompt": "Нас заставили заполнить анкету.",
+          "options": [
+            "We were made fill in a form.",
+            "We made to fill in a form.",
+            "We were let to fill in a form.",
+            "We were made to fill in a form."
+          ],
+          "answers": [
+            "We were made to fill in a form."
+          ],
+          "explanation": "Пассив make + to.",
+          "rule_anchor": "passive"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "preposition-ing",
+      "title": "Предлог + -ing",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## Правило {#rule}\nПосле **любого предлога** глагол стоит в форме **-ing**:\n*before leaving, after eating, without saying, instead of working, by pressing, good at swimming, interested in learning, thank you for coming.*\n\n## Ловушка с to {#to}\nВ некоторых выражениях **to** — предлог, поэтому дальше -ing:\n*look forward to **seeing**, be used to **working**, object to **paying**, in addition to **studying**.*\n\n## by + -ing {#by}\n*by + -ing* — способ, «тем, что…»: *You can turn it on by pressing this button.*",
+      "exercises": [
+        {
+          "key": "preposition-ing-01",
+          "type": "choose_form",
+          "prompt": "Wash your hands before ___.",
+          "options": [
+            "you eat it",
+            "eating",
+            "eat",
+            "to eat"
+          ],
+          "answers": [
+            "eating"
+          ],
+          "explanation": "После предлога — V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-02",
+          "type": "choose_form",
+          "prompt": "He left without ___ goodbye.",
+          "options": [
+            "say",
+            "said",
+            "saying",
+            "to say"
+          ],
+          "answers": [
+            "saying"
+          ],
+          "explanation": "Without + V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-03",
+          "type": "choose_form",
+          "prompt": "I'm looking forward to ___ you.",
+          "options": [
+            "seeing",
+            "see",
+            "be seeing",
+            "saw"
+          ],
+          "answers": [
+            "seeing"
+          ],
+          "explanation": "To здесь предлог — V-ing.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "preposition-ing-04",
+          "type": "choose_form",
+          "prompt": "You can save money by ___ at home.",
+          "options": [
+            "to cook",
+            "cooked",
+            "cooking",
+            "cook"
+          ],
+          "answers": [
+            "cooking"
+          ],
+          "explanation": "By + V-ing — способ.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "preposition-ing-05",
+          "type": "word_order",
+          "prompt": "Спасибо, что помогли.",
+          "options": [
+            "you",
+            "thank",
+            "helping",
+            "for"
+          ],
+          "answers": [
+            "thank you for helping"
+          ],
+          "explanation": "For + V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-06",
+          "type": "word_order",
+          "prompt": "Она интересуется изучением языков.",
+          "options": [
+            "interested",
+            "she",
+            "languages",
+            "learning",
+            "is",
+            "in"
+          ],
+          "answers": [
+            "she is interested in learning languages"
+          ],
+          "explanation": "In + V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-07",
+          "type": "word_order",
+          "prompt": "Вместо работы он играл.",
+          "options": [
+            "of",
+            "working",
+            "played",
+            "he",
+            "instead"
+          ],
+          "answers": [
+            "instead of working he played"
+          ],
+          "explanation": "Instead of + V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-08",
+          "type": "find_error",
+          "prompt": "After to finish school, I got a job.",
+          "options": [
+            "After",
+            "to",
+            "finish",
+            "school",
+            "I",
+            "got",
+            "a",
+            "job"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После предлога — V-ing: After finishing school.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-09",
+          "type": "find_error",
+          "prompt": "I look forward to hear from you.",
+          "options": [
+            "I",
+            "look",
+            "forward",
+            "to",
+            "hear",
+            "from",
+            "you"
+          ],
+          "answers": [
+            "hear"
+          ],
+          "explanation": "To — предлог: look forward to hearing.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "preposition-ing-10",
+          "type": "find_error",
+          "prompt": "She is good at draw.",
+          "options": [
+            "She",
+            "is",
+            "good",
+            "at",
+            "draw"
+          ],
+          "answers": [
+            "draw"
+          ],
+          "explanation": "После at — V-ing: good at drawing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-11",
+          "type": "translate_choice",
+          "prompt": "Он ушёл, не заплатив.",
+          "options": [
+            "He left without pay.",
+            "He left without paying.",
+            "He left without paid.",
+            "He left without to pay."
+          ],
+          "answers": [
+            "He left without paying."
+          ],
+          "explanation": "Without + V-ing.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "preposition-ing-12",
+          "type": "translate_choice",
+          "prompt": "Я с нетерпением жду отпуска.",
+          "options": [
+            "I'm looking forward go on holiday.",
+            "I'm looking forward to going on holiday.",
+            "I'm looking forward for going on holiday.",
+            "I'm looking forward to go on holiday."
+          ],
+          "answers": [
+            "I'm looking forward to going on holiday."
+          ],
+          "explanation": "Look forward to + V-ing.",
+          "rule_anchor": "to"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "infinitive-of-purpose",
+      "title": "Инфинитив цели",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## to = «чтобы» {#to}\nЦель передаётся инфинитивом: *I went to the shop **to buy** bread.* (не ~~for buy~~, ~~for to buy~~)\nБолее формально: *in order to, so as to*.\n\n## Отрицательная цель {#negative}\n*so as not to / in order not to*: *I left early **so as not to** miss the train.*\nПросто ~~not to~~ в начале цели звучит неестественно: лучше *so as not to* или *so that … won't*.\n\n## for + существительное {#for}\n*for* — с существительным: *I went out **for a walk**.* *This knife is for cutting bread.* (назначение предмета)",
+      "exercises": [
+        {
+          "key": "infinitive-of-purpose-01",
+          "type": "choose_form",
+          "prompt": "I came here ___ you.",
+          "options": [
+            "to help",
+            "helping",
+            "for to help",
+            "for help you"
+          ],
+          "answers": [
+            "to help"
+          ],
+          "explanation": "Цель — to + глагол.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-02",
+          "type": "choose_form",
+          "prompt": "She studies hard ___ pass the exam.",
+          "options": [
+            "in order",
+            "in order to",
+            "so as",
+            "for"
+          ],
+          "answers": [
+            "in order to"
+          ],
+          "explanation": "Формально — in order to.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-03",
+          "type": "choose_form",
+          "prompt": "We whispered ___ wake the baby.",
+          "options": [
+            "to don't",
+            "for not",
+            "so as not to",
+            "not for"
+          ],
+          "answers": [
+            "so as not to"
+          ],
+          "explanation": "Отрицательная цель — so as not to.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "infinitive-of-purpose-04",
+          "type": "choose_form",
+          "prompt": "Let's go out ___ a coffee.",
+          "options": [
+            "for to",
+            "so as",
+            "to",
+            "for"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "С существительным — for.",
+          "rule_anchor": "for"
+        },
+        {
+          "key": "infinitive-of-purpose-05",
+          "type": "word_order",
+          "prompt": "Я пошёл в банк, чтобы взять денег.",
+          "options": [
+            "to",
+            "went",
+            "I",
+            "some",
+            "bank",
+            "to",
+            "the",
+            "money",
+            "get"
+          ],
+          "answers": [
+            "I went to the bank to get some money"
+          ],
+          "explanation": "Цель — to + глагол.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-06",
+          "type": "word_order",
+          "prompt": "Он встал рано, чтобы не опоздать.",
+          "options": [
+            "up",
+            "got",
+            "to",
+            "be",
+            "early",
+            "as",
+            "he",
+            "so",
+            "not",
+            "late"
+          ],
+          "answers": [
+            "he got up early so as not to be late"
+          ],
+          "explanation": "So as not to.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "infinitive-of-purpose-07",
+          "type": "word_order",
+          "prompt": "Мы пошли погулять.",
+          "options": [
+            "for",
+            "walk",
+            "a",
+            "we",
+            "went"
+          ],
+          "answers": [
+            "we went for a walk"
+          ],
+          "explanation": "For + существительное.",
+          "rule_anchor": "for"
+        },
+        {
+          "key": "infinitive-of-purpose-08",
+          "type": "find_error",
+          "prompt": "I saved money for buy a car.",
+          "options": [
+            "I",
+            "saved",
+            "money",
+            "for",
+            "buy",
+            "a",
+            "car"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Цель — to buy.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-09",
+          "type": "find_error",
+          "prompt": "She called me for to ask about the exam.",
+          "options": [
+            "She",
+            "called",
+            "me",
+            "for",
+            "to",
+            "ask",
+            "about",
+            "the",
+            "exam"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Цель — просто to ask.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-10",
+          "type": "find_error",
+          "prompt": "I took a taxi for not being late.",
+          "options": [
+            "I",
+            "took",
+            "a",
+            "taxi",
+            "for",
+            "not",
+            "being",
+            "late"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Отрицательная цель: so as not to be late.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "infinitive-of-purpose-11",
+          "type": "translate_choice",
+          "prompt": "Я выучил английский, чтобы найти работу получше.",
+          "options": [
+            "I learned English finding a better job.",
+            "I learned English to find a better job.",
+            "I learned English for to find a better job.",
+            "I learned English for find a better job."
+          ],
+          "answers": [
+            "I learned English to find a better job."
+          ],
+          "explanation": "Цель — to + глагол.",
+          "rule_anchor": "to"
+        },
+        {
+          "key": "infinitive-of-purpose-12",
+          "type": "translate_choice",
+          "prompt": "Мы вышли рано, чтобы не попасть в пробку.",
+          "options": [
+            "We left early to don't get stuck in traffic.",
+            "We left early so as not to get stuck in traffic.",
+            "We left early not for getting stuck in traffic.",
+            "We left early for not get stuck in traffic."
+          ],
+          "answers": [
+            "We left early so as not to get stuck in traffic."
+          ],
+          "explanation": "Отрицательная цель — so as not to.",
+          "rule_anchor": "negative"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "adjective-infinitive",
+      "title": "Прилагательное + to-инфинитив",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**be + прилагательное + to + глагол**: *I'm happy to help. She was surprised to see me.*\n**It is + прилагательное + to + глагол**: *It's easy to learn. It's important to sleep well.*\n\n## for / of + кто-то {#for-of}\n*It's difficult **for me** to understand.* — для кого.\n*It's kind **of you** to help.* — оценка поведения человека (kind, nice, stupid, clever, polite of sb).\n\n## Предмет как подлежащее {#object}\n*This book is easy to read.* (не ~~easy to read it~~ — местоимение не повторяем)",
+      "exercises": [
+        {
+          "key": "adjective-infinitive-01",
+          "type": "choose_form",
+          "prompt": "I'm glad ___ you.",
+          "options": [
+            "to see",
+            "see",
+            "for seeing",
+            "seeing"
+          ],
+          "answers": [
+            "to see"
+          ],
+          "explanation": "Glad + to-инфинитив.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "adjective-infinitive-02",
+          "type": "choose_form",
+          "prompt": "It's important ___ water every day.",
+          "options": [
+            "drink",
+            "drinking",
+            "to drink",
+            "for drink"
+          ],
+          "answers": [
+            "to drink"
+          ],
+          "explanation": "It is + прил. + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "adjective-infinitive-03",
+          "type": "choose_form",
+          "prompt": "It was very kind ___ you to help me.",
+          "options": [
+            "to",
+            "from",
+            "of",
+            "for"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Оценка поведения: kind of you.",
+          "rule_anchor": "for-of"
+        },
+        {
+          "key": "adjective-infinitive-04",
+          "type": "choose_form",
+          "prompt": "This question is difficult ___.",
+          "options": [
+            "to answer it",
+            "answering it",
+            "answer",
+            "to answer"
+          ],
+          "answers": [
+            "to answer"
+          ],
+          "explanation": "Местоимение не повторяем.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "adjective-infinitive-05",
+          "type": "word_order",
+          "prompt": "Было приятно с вами познакомиться.",
+          "options": [
+            "to",
+            "it",
+            "was",
+            "you",
+            "nice",
+            "meet"
+          ],
+          "answers": [
+            "it was nice to meet you"
+          ],
+          "explanation": "It was nice + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "adjective-infinitive-06",
+          "type": "word_order",
+          "prompt": "Мне трудно это понять.",
+          "options": [
+            "understand",
+            "hard",
+            "it",
+            "is",
+            "to",
+            "me",
+            "for"
+          ],
+          "answers": [
+            "it is hard for me to understand"
+          ],
+          "explanation": "For me — для кого.",
+          "rule_anchor": "for-of"
+        },
+        {
+          "key": "adjective-infinitive-07",
+          "type": "word_order",
+          "prompt": "Этот текст легко читать.",
+          "options": [
+            "easy",
+            "text",
+            "read",
+            "is",
+            "this",
+            "to"
+          ],
+          "answers": [
+            "this text is easy to read"
+          ],
+          "explanation": "Предмет — подлежащее.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "adjective-infinitive-08",
+          "type": "find_error",
+          "prompt": "It's dangerous swim here.",
+          "options": [
+            "It's",
+            "dangerous",
+            "swim",
+            "here"
+          ],
+          "answers": [
+            "swim"
+          ],
+          "explanation": "Нужен to: dangerous to swim.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "adjective-infinitive-09",
+          "type": "find_error",
+          "prompt": "It's very nice for you to say that.",
+          "options": [
+            "It's",
+            "very",
+            "nice",
+            "for",
+            "you",
+            "to",
+            "say",
+            "that"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Оценка человека: nice of you.",
+          "rule_anchor": "for-of"
+        },
+        {
+          "key": "adjective-infinitive-10",
+          "type": "find_error",
+          "prompt": "This film is hard to understand it.",
+          "options": [
+            "This",
+            "film",
+            "is",
+            "hard",
+            "to",
+            "understand",
+            "it"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "Местоимение лишнее: hard to understand.",
+          "rule_anchor": "object"
+        },
+        {
+          "key": "adjective-infinitive-11",
+          "type": "translate_choice",
+          "prompt": "Я рад вам помочь.",
+          "options": [
+            "I'm happy helping you to.",
+            "I'm happy to help you.",
+            "I'm happy help you.",
+            "I'm happy for help you."
+          ],
+          "answers": [
+            "I'm happy to help you."
+          ],
+          "explanation": "Happy + to.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "adjective-infinitive-12",
+          "type": "translate_choice",
+          "prompt": "С твоей стороны было глупо так говорить.",
+          "options": [
+            "It was silly for you to say that.",
+            "It was silly of you to say that.",
+            "It was silly you to say that.",
+            "It was silly of you saying that."
+          ],
+          "answers": [
+            "It was silly of you to say that."
+          ],
+          "explanation": "Оценка поведения: silly of you.",
+          "rule_anchor": "for-of"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "be-used-to",
+      "title": "used to / be used to / get used to",
+      "level": "B2",
+      "sort_order": 10,
+      "is_comparison": true,
+      "theory_md": "## Три конструкции {#difference}\n| Конструкция | Значение | Пример |\n| --- | --- | --- |\n| used to + глагол | раньше (а теперь нет) | I used to live in Rome. |\n| be used to + V-ing / сущ. | привык, это нормально для меня | I'm used to living alone. |\n| get used to + V-ing / сущ. | привыкать (процесс) | I'm getting used to the cold. |\n\n## to — предлог {#preposition}\nВ *be/get used to* **to — предлог**, поэтому дальше -ing или существительное: ~~I'm used to get up early~~ → I'm used to getting up early.\n\n## Времена {#tenses}\n*be/get used to* меняются по временам: *I wasn't used to… You'll get used to it. Have you got used to…?*",
+      "exercises": [
+        {
+          "key": "be-used-to-01",
+          "type": "choose_form",
+          "prompt": "I've lived in London for years, so I'm used to ___ on the left.",
+          "options": [
+            "drive",
+            "have driven",
+            "drove",
+            "driving"
+          ],
+          "answers": [
+            "driving"
+          ],
+          "explanation": "Be used to + V-ing.",
+          "rule_anchor": "preposition"
+        },
+        {
+          "key": "be-used-to-02",
+          "type": "choose_form",
+          "prompt": "I ___ smoke, but I gave up.",
+          "options": [
+            "got used to",
+            "am used to",
+            "use to",
+            "used to"
+          ],
+          "answers": [
+            "used to"
+          ],
+          "explanation": "Раньше — used to + глагол.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-03",
+          "type": "choose_form",
+          "prompt": "Don't worry, you'll soon get used ___ the new job.",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "at"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Get used to + существительное.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-04",
+          "type": "choose_form",
+          "prompt": "At first she ___ used to the noise, but now she doesn't notice it.",
+          "options": [
+            "wasn't",
+            "doesn't",
+            "didn't",
+            "hasn't"
+          ],
+          "answers": [
+            "wasn't"
+          ],
+          "explanation": "В прошлом: wasn't used to.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "be-used-to-05",
+          "type": "word_order",
+          "prompt": "Я привык работать по ночам.",
+          "options": [
+            "to",
+            "at",
+            "I",
+            "am",
+            "working",
+            "night",
+            "used"
+          ],
+          "answers": [
+            "I am used to working at night"
+          ],
+          "explanation": "Be used to + V-ing.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-06",
+          "type": "word_order",
+          "prompt": "Ты привыкнешь к этому.",
+          "options": [
+            "used",
+            "will",
+            "to",
+            "it",
+            "you",
+            "get"
+          ],
+          "answers": [
+            "you will get used to it"
+          ],
+          "explanation": "Get used to — привыкать.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "be-used-to-07",
+          "type": "word_order",
+          "prompt": "Раньше она играла на пианино.",
+          "options": [
+            "the",
+            "to",
+            "piano",
+            "used",
+            "play",
+            "she"
+          ],
+          "answers": [
+            "she used to play the piano"
+          ],
+          "explanation": "Раньше — used to + глагол.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-08",
+          "type": "find_error",
+          "prompt": "I'm used to get up at six.",
+          "options": [
+            "I'm",
+            "used",
+            "to",
+            "get",
+            "up",
+            "at",
+            "six"
+          ],
+          "answers": [
+            "get"
+          ],
+          "explanation": "Be used to + V-ing: getting up.",
+          "rule_anchor": "preposition"
+        },
+        {
+          "key": "be-used-to-09",
+          "type": "find_error",
+          "prompt": "He is getting used to live in a big city.",
+          "options": [
+            "He",
+            "is",
+            "getting",
+            "used",
+            "to",
+            "live",
+            "in",
+            "a",
+            "big",
+            "city"
+          ],
+          "answers": [
+            "live"
+          ],
+          "explanation": "Get used to + V-ing: living.",
+          "rule_anchor": "preposition"
+        },
+        {
+          "key": "be-used-to-10",
+          "type": "find_error",
+          "prompt": "We didn't used to have a car.",
+          "options": [
+            "We",
+            "didn't",
+            "used",
+            "to",
+            "have",
+            "a",
+            "car"
+          ],
+          "answers": [
+            "used"
+          ],
+          "explanation": "Отрицание: didn't use to have.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-11",
+          "type": "translate_choice",
+          "prompt": "Я никак не могу привыкнуть к этой погоде.",
+          "options": [
+            "I can't use to this weather.",
+            "I can't get used to this weather.",
+            "I can't be use to this weather.",
+            "I can't get used with this weather."
+          ],
+          "answers": [
+            "I can't get used to this weather."
+          ],
+          "explanation": "Get used to + существительное.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "be-used-to-12",
+          "type": "translate_choice",
+          "prompt": "Она привыкла к острой еде.",
+          "options": [
+            "She is used to spicy food.",
+            "She is using to spicy food.",
+            "She is used for spicy food.",
+            "She used to spicy food."
+          ],
+          "answers": [
+            "She is used to spicy food."
+          ],
+          "explanation": "Be used to + существительное.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "verb-patterns",
+      "slug": "perfect-passive-infinitive",
+      "title": "Перфектный и пассивный инфинитив",
+      "level": "C1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| | Активный | Пассивный |\n| --- | --- | --- |\n| простой | to do | to be done |\n| длительный | to be doing | — |\n| перфектный | to have done | to have been done |\n\n## Перфектный инфинитив {#perfect}\nДействие **раньше** основного: *I'm glad **to have met** you.* *He seems **to have left**.* (кажется, уже ушёл)\nС модальными — предположения о прошлом: *must have done*.\nНереализованное: *I would like **to have seen** it.* (хотел бы увидеть, но не увидел)\n\n## Пассивный инфинитив {#passive}\n*This needs **to be done** today. She wants **to be invited**. The work is expected **to have been finished** by May.*",
+      "exercises": [
+        {
+          "key": "perfect-passive-infinitive-01",
+          "type": "choose_form",
+          "prompt": "He seems ___ a lot of weight recently.",
+          "options": [
+            "to have lost",
+            "losing",
+            "to be lost",
+            "to lose"
+          ],
+          "answers": [
+            "to have lost"
+          ],
+          "explanation": "Раньше момента речи — to have + V3.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "perfect-passive-infinitive-02",
+          "type": "choose_form",
+          "prompt": "The windows need ___.",
+          "options": [
+            "to clean them",
+            "to be cleaned",
+            "to have clean",
+            "cleaned to be"
+          ],
+          "answers": [
+            "to be cleaned"
+          ],
+          "explanation": "Окна моют (пассив): to be cleaned.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "perfect-passive-infinitive-03",
+          "type": "choose_form",
+          "prompt": "I'd love ___ your face when you heard the news!",
+          "options": [
+            "to be seen",
+            "to have seen",
+            "to see",
+            "seeing"
+          ],
+          "answers": [
+            "to have seen"
+          ],
+          "explanation": "Нереализованное в прошлом: to have seen.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "perfect-passive-infinitive-04",
+          "type": "choose_form",
+          "prompt": "Nobody likes ___.",
+          "options": [
+            "laughing",
+            "to laugh at",
+            "to have laughed",
+            "to be laughed at"
+          ],
+          "answers": [
+            "to be laughed at"
+          ],
+          "explanation": "Над кем-то смеются — пассив.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "perfect-passive-infinitive-05",
+          "type": "word_order",
+          "prompt": "Кажется, он забыл о встрече.",
+          "options": [
+            "about",
+            "have",
+            "to",
+            "forgotten",
+            "the",
+            "seems",
+            "he",
+            "meeting"
+          ],
+          "answers": [
+            "he seems to have forgotten about the meeting"
+          ],
+          "explanation": "Seem + to have + V3.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "perfect-passive-infinitive-06",
+          "type": "word_order",
+          "prompt": "Этот вопрос нужно обсудить.",
+          "options": [
+            "question",
+            "discussed",
+            "this",
+            "to",
+            "needs",
+            "be"
+          ],
+          "answers": [
+            "this question needs to be discussed"
+          ],
+          "explanation": "Need + to be + V3.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "perfect-passive-infinitive-07",
+          "type": "word_order",
+          "prompt": "Я рад, что познакомился с вами.",
+          "options": [
+            "I'm",
+            "to",
+            "you",
+            "met",
+            "have",
+            "glad"
+          ],
+          "answers": [
+            "I'm glad to have met you"
+          ],
+          "explanation": "To have met — уже произошло.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "perfect-passive-infinitive-08",
+          "type": "find_error",
+          "prompt": "She claims to have saw a ghost.",
+          "options": [
+            "She",
+            "claims",
+            "to",
+            "have",
+            "saw",
+            "a",
+            "ghost"
+          ],
+          "answers": [
+            "saw"
+          ],
+          "explanation": "Перфектный инфинитив: to have seen.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "perfect-passive-infinitive-09",
+          "type": "find_error",
+          "prompt": "The report must to be finished by Friday.",
+          "options": [
+            "The",
+            "report",
+            "must",
+            "to",
+            "be",
+            "finished",
+            "by",
+            "Friday"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После must — be finished, без to.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "perfect-passive-infinitive-10",
+          "type": "find_error",
+          "prompt": "I expected to have be invited.",
+          "options": [
+            "I",
+            "expected",
+            "to",
+            "have",
+            "be",
+            "invited"
+          ],
+          "answers": [
+            "be"
+          ],
+          "explanation": "Перфектный пассив: to have been invited.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "perfect-passive-infinitive-11",
+          "type": "translate_choice",
+          "prompt": "Говорят, что он уехал за границу.",
+          "options": [
+            "He is said having gone abroad.",
+            "He is said to have gone abroad.",
+            "He is said to go abroad.",
+            "He is said to have went abroad."
+          ],
+          "answers": [
+            "He is said to have gone abroad."
+          ],
+          "explanation": "Раньше момента речи: to have gone.",
+          "rule_anchor": "perfect"
+        },
+        {
+          "key": "perfect-passive-infinitive-12",
+          "type": "translate_choice",
+          "prompt": "Она не хочет, чтобы её беспокоили.",
+          "options": [
+            "She doesn't want to disturb.",
+            "She doesn't want to be disturbed.",
+            "She doesn't want being disturbed.",
+            "She doesn't want to have disturb."
+          ],
+          "answers": [
+            "She doesn't want to be disturbed."
+          ],
+          "explanation": "Пассивный инфинитив: to be disturbed.",
+          "rule_anchor": "passive"
+        }
+      ]
+    }
+  ]
+}

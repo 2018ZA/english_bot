@@ -179,7 +179,9 @@
                             "A1",
                             "A2",
                             "B1",
-                            "B2"
+                            "B2",
+                            "C1",
+                            "C2"
                           ]
                         },
                         "goal": {
@@ -458,7 +460,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "goal": {
@@ -682,7 +686,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "goal": {
@@ -882,7 +888,9 @@
                       "A1",
                       "A2",
                       "B1",
-                      "B2"
+                      "B2",
+                      "C1",
+                      "C2"
                     ]
                   },
                   "goal": {
@@ -1083,7 +1091,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "xp_total": {
@@ -1244,8 +1254,21 @@
                               "section": {
                                 "type": "string",
                                 "enum": [
+                                  "basics",
                                   "tenses",
-                                  "modals"
+                                  "modals",
+                                  "nouns",
+                                  "pronouns",
+                                  "adjectives",
+                                  "prepositions",
+                                  "verb-patterns",
+                                  "passive",
+                                  "conditionals",
+                                  "reported-speech",
+                                  "clauses",
+                                  "word-formation",
+                                  "advanced",
+                                  "phrasal-verbs"
                                 ]
                               },
                               "lessons_passed": {
@@ -1532,7 +1555,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "placement_result": {
@@ -1601,7 +1626,9 @@
                             "A1",
                             "A2",
                             "B1",
-                            "B2"
+                            "B2",
+                            "C1",
+                            "C2"
                           ]
                         },
                         "progress_pct": {
@@ -1646,7 +1673,9 @@
                             "A1",
                             "A2",
                             "B1",
-                            "B2"
+                            "B2",
+                            "C1",
+                            "C2"
                           ]
                         },
                         "goal": {
@@ -1906,7 +1935,9 @@
                           "A1",
                           "A2",
                           "B1",
-                          "B2"
+                          "B2",
+                          "C1",
+                          "C2"
                         ]
                       },
                       "placement": {
@@ -2097,7 +2128,9 @@
                             "A1",
                             "A2",
                             "B1",
-                            "B2"
+                            "B2",
+                            "C1",
+                            "C2"
                           ]
                         },
                         "progress_pct": {
@@ -2124,7 +2157,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "next_grammar_lesson": {
@@ -2142,8 +2177,21 @@
                         "section": {
                           "type": "string",
                           "enum": [
+                            "basics",
                             "tenses",
-                            "modals"
+                            "modals",
+                            "nouns",
+                            "pronouns",
+                            "adjectives",
+                            "prepositions",
+                            "verb-patterns",
+                            "passive",
+                            "conditionals",
+                            "reported-speech",
+                            "clauses",
+                            "word-formation",
+                            "advanced",
+                            "phrasal-verbs"
                           ]
                         }
                       },
@@ -2501,7 +2549,9 @@
                 "A1",
                 "A2",
                 "B1",
-                "B2"
+                "B2",
+                "C1",
+                "C2"
               ]
             }
           },
@@ -2552,7 +2602,9 @@
                               "A1",
                               "A2",
                               "B1",
-                              "B2"
+                              "B2",
+                              "C1",
+                              "C2"
                             ]
                           },
                           "words_total": {
@@ -2717,7 +2769,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "words_total": {
@@ -2765,6 +2819,17 @@
                           "part_of_speech": {
                             "type": "string"
                           },
+                          "level": {
+                            "type": "string",
+                            "enum": [
+                              "A1",
+                              "A2",
+                              "B1",
+                              "B2",
+                              "C1",
+                              "C2"
+                            ]
+                          },
                           "audio_url": {
                             "nullable": true,
                             "type": "string"
@@ -2784,6 +2849,7 @@
                           "ipa",
                           "translations_ru",
                           "part_of_speech",
+                          "level",
                           "audio_url",
                           "status"
                         ],
@@ -3044,8 +3110,21 @@
                           "type": {
                             "type": "string",
                             "enum": [
+                              "basics",
                               "tenses",
-                              "modals"
+                              "modals",
+                              "nouns",
+                              "pronouns",
+                              "adjectives",
+                              "prepositions",
+                              "verb-patterns",
+                              "passive",
+                              "conditionals",
+                              "reported-speech",
+                              "clauses",
+                              "word-formation",
+                              "advanced",
+                              "phrasal-verbs"
                             ]
                           },
                           "title": {
@@ -3086,7 +3165,9 @@
                                     "A1",
                                     "A2",
                                     "B1",
-                                    "B2"
+                                    "B2",
+                                    "C1",
+                                    "C2"
                                   ]
                                 },
                                 "is_comparison": {
@@ -3253,8 +3334,21 @@
                     "section": {
                       "type": "string",
                       "enum": [
+                        "basics",
                         "tenses",
-                        "modals"
+                        "modals",
+                        "nouns",
+                        "pronouns",
+                        "adjectives",
+                        "prepositions",
+                        "verb-patterns",
+                        "passive",
+                        "conditionals",
+                        "reported-speech",
+                        "clauses",
+                        "word-formation",
+                        "advanced",
+                        "phrasal-verbs"
                       ]
                     },
                     "level": {
@@ -3263,7 +3357,9 @@
                         "A1",
                         "A2",
                         "B1",
-                        "B2"
+                        "B2",
+                        "C1",
+                        "C2"
                       ]
                     },
                     "is_comparison": {
@@ -3396,8 +3492,21 @@
             "schema": {
               "type": "string",
               "enum": [
+                "basics",
                 "tenses",
-                "modals"
+                "modals",
+                "nouns",
+                "pronouns",
+                "adjectives",
+                "prepositions",
+                "verb-patterns",
+                "passive",
+                "conditionals",
+                "reported-speech",
+                "clauses",
+                "word-formation",
+                "advanced",
+                "phrasal-verbs"
               ]
             }
           }
@@ -3413,8 +3522,21 @@
                     "section": {
                       "type": "string",
                       "enum": [
+                        "basics",
                         "tenses",
-                        "modals"
+                        "modals",
+                        "nouns",
+                        "pronouns",
+                        "adjectives",
+                        "prepositions",
+                        "verb-patterns",
+                        "passive",
+                        "conditionals",
+                        "reported-speech",
+                        "clauses",
+                        "word-formation",
+                        "advanced",
+                        "phrasal-verbs"
                       ]
                     },
                     "title": {

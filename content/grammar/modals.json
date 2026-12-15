@@ -8,8 +8,8 @@
       "level": "A1",
       "sort_order": 1,
       "is_comparison": false,
-      "section_cheatsheet_md": "| Глагол | Значение | Пример | Прошлое / замена |\n| --- | --- | --- | --- |\n| can | умение, возможность, просьба/разрешение (разг.) | I can swim. Can I sit here? | could; will be able to |\n| could | умение в прошлом, вежливая просьба, возможность | Could you help me? | could have + V3 |\n| must | обязанность по мнению говорящего, правило; уверенное предположение | You must wear a helmet. He must be tired. | had to; must have + V3 |\n| mustn't | запрет | You mustn't smoke here. | wasn't allowed to |\n| have to | необходимость из-за обстоятельств | I have to get up at six. | had to; will have to |\n| don't have to | не обязательно | You don't have to come. | didn't have to |\n| should / ought to | совет, рекомендация | You should rest. | should have + V3 (надо было) |\n| may | вероятность; вежливое разрешение | It may rain. May I come in? | may have + V3 |\n| might | меньшая вероятность | She might be late. | might have + V3 |\n| will | будущее, решение, обещание, отказ (won't) | I'll help you. | would |\n| would | вежливая просьба, нереальное условие, привычка в прошлом | Would you like tea? | would have + V3 |\n| need | необходимость; needn't = не нужно | You needn't hurry. | didn't need to; needn't have + V3 |\n| shall | предложение/совет в вопросах с I и we | Shall I open the window? | — |\n\nОбщие правила: после модального глагола — глагол без to (кроме have to, ought to); у модальных нет -s; вопрос — перестановкой: *Can you…? Should I…?*",
       "theory_md": "## Значения {#meaning}\n- can — умею, могу: *I can swim.* Просьба, разрешение: *Can I sit here?*\n- could — умел в прошлом: *I could read at four.* Вежливая просьба: *Could you help me?* Возможность: *It could be true.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | can/could + V | She can drive. |\n| − | can't (cannot) / couldn't + V | She can't drive. |\n| ? | Can/Could + подлежащее + V? | Can she drive? |\n\nПосле can глагол без to и без -s.\n\n## be able to {#be-able-to}\nВ будущем и в Perfect вместо can: *I'll be able to come tomorrow. I haven't been able to sleep.*\n\n## Примеры {#examples}\n- My son can count to 100. — Мой сын умеет считать до ста.\n- I couldn't find my glasses. — Я не мог найти очки.\n- Could you open the door, please? — Не могли бы вы открыть дверь?\n\n## Типичные ошибки {#mistakes}\n- to после can: ~~I can to swim~~ → I can swim.\n- -s после can: ~~He can speaks~~ → He can speak.\n- ~~I will can~~ → I will be able to.\n- Вопрос с do: ~~Do you can…?~~ → Can you…?",
+      "section_cheatsheet_md": "| Глагол | Значение | Пример | Прошлое / замена |\n| --- | --- | --- | --- |\n| can | умение, возможность, просьба/разрешение (разг.) | I can swim. Can I sit here? | could; will be able to |\n| could | умение в прошлом, вежливая просьба, возможность | Could you help me? | could have + V3 |\n| must | обязанность по мнению говорящего, правило; уверенное предположение | You must wear a helmet. He must be tired. | had to; must have + V3 |\n| mustn't | запрет | You mustn't smoke here. | wasn't allowed to |\n| have to | необходимость из-за обстоятельств | I have to get up at six. | had to; will have to |\n| don't have to | не обязательно | You don't have to come. | didn't have to |\n| should / ought to | совет, рекомендация | You should rest. | should have + V3 (надо было) |\n| may | вероятность; вежливое разрешение | It may rain. May I come in? | may have + V3 |\n| might | меньшая вероятность | She might be late. | might have + V3 |\n| will | будущее, решение, обещание, отказ (won't) | I'll help you. | would |\n| would | вежливая просьба, нереальное условие, привычка в прошлом | Would you like tea? | would have + V3 |\n| need | необходимость; needn't = не нужно | You needn't hurry. | didn't need to; needn't have + V3 |\n| shall | предложение/совет в вопросах с I и we | Shall I open the window? | — |\n\nОбщие правила: после модального глагола — глагол без to (кроме have to, ought to); у модальных нет -s; вопрос — перестановкой: *Can you…? Should I…?*",
       "exercises": [
         {
           "key": "can-could-01",
@@ -283,10 +283,231 @@
     },
     {
       "section": "modals",
+      "slug": "be-able-to",
+      "title": "be able to",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**be able to** = «мочь, быть в состоянии». Нужен там, где у *can* нет формы:\n| Время | Пример |\n| --- | --- |\n| будущее | I'll be able to help you tomorrow. |\n| Present Perfect | I haven't been able to sleep. |\n| после модального | You might be able to win. |\n| инфинитив | I'd like to be able to swim. |\n\n## could или was able to {#past}\n- Общая способность в прошлом: *I **could** swim when I was five.*\n- **Одна конкретная** удачная попытка: *The fire was big, but everyone **was able to** escape.* (не ~~could escape~~)\n- В отрицании подходят оба: *I couldn't / wasn't able to open it.*\n\n## Типичные ошибки {#mistakes}\n~~I will can come.~~ → I will be able to come. ~~I have could.~~ → I have been able to.",
+      "exercises": [
+        {
+          "key": "be-able-to-01",
+          "type": "choose_form",
+          "prompt": "I'm sorry, I ___ come to your party next week.",
+          "options": [
+            "won't can",
+            "won't be able to",
+            "can't to",
+            "am not able"
+          ],
+          "answers": [
+            "won't be able to"
+          ],
+          "explanation": "Будущее: won't be able to.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "be-able-to-02",
+          "type": "choose_form",
+          "prompt": "She ___ find a job since she moved here.",
+          "options": [
+            "couldn't",
+            "hasn't been able to",
+            "wasn't able",
+            "can't"
+          ],
+          "answers": [
+            "hasn't been able to"
+          ],
+          "explanation": "Present Perfect: hasn't been able to.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "be-able-to-03",
+          "type": "choose_form",
+          "prompt": "The door was stuck, but in the end we ___ open it.",
+          "options": [
+            "are able",
+            "could",
+            "can",
+            "were able to"
+          ],
+          "answers": [
+            "were able to"
+          ],
+          "explanation": "Одна удачная попытка — was/were able to.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "be-able-to-04",
+          "type": "choose_form",
+          "prompt": "When I was young, I ___ run very fast.",
+          "options": [
+            "could",
+            "am able to",
+            "can",
+            "was able"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "Общая способность в прошлом — could.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "be-able-to-05",
+          "type": "word_order",
+          "prompt": "Ты сможешь прийти завтра?",
+          "options": [
+            "you",
+            "be",
+            "come",
+            "able",
+            "tomorrow",
+            "to",
+            "will"
+          ],
+          "answers": [
+            "will you be able to come tomorrow"
+          ],
+          "explanation": "Будущее: will you be able to.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "be-able-to-06",
+          "type": "word_order",
+          "prompt": "Я не мог уснуть всю ночь.",
+          "options": [
+            "sleep",
+            "night",
+            "all",
+            "I",
+            "couldn't"
+          ],
+          "answers": [
+            "I couldn't sleep all night"
+          ],
+          "explanation": "Отрицание в прошлом: couldn't.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "be-able-to-07",
+          "type": "word_order",
+          "prompt": "Я хочу уметь говорить по-английски.",
+          "options": [
+            "English",
+            "I",
+            "to",
+            "be",
+            "want",
+            "able",
+            "to",
+            "speak"
+          ],
+          "answers": [
+            "I want to be able to speak English"
+          ],
+          "explanation": "После want to — be able to.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "be-able-to-08",
+          "type": "find_error",
+          "prompt": "I will can help you on Monday.",
+          "options": [
+            "I",
+            "will",
+            "can",
+            "help",
+            "you",
+            "on",
+            "Monday"
+          ],
+          "answers": [
+            "can"
+          ],
+          "explanation": "Два модальных подряд нельзя: will be able to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "be-able-to-09",
+          "type": "find_error",
+          "prompt": "We have could finish the project.",
+          "options": [
+            "We",
+            "have",
+            "could",
+            "finish",
+            "the",
+            "project"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "Present Perfect: have been able to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "be-able-to-10",
+          "type": "find_error",
+          "prompt": "Luckily, the passengers could escape before the fire spread.",
+          "options": [
+            "Luckily",
+            "the",
+            "passengers",
+            "could",
+            "escape",
+            "before",
+            "the",
+            "fire",
+            "spread"
+          ],
+          "answers": [
+            "could"
+          ],
+          "explanation": "Одна удачная попытка: were able to escape.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "be-able-to-11",
+          "type": "translate_choice",
+          "prompt": "Надеюсь, ты сможешь меня понять.",
+          "options": [
+            "I hope you be able to understand me.",
+            "I hope you will can understand me.",
+            "I hope you can to understand me.",
+            "I hope you will be able to understand me."
+          ],
+          "answers": [
+            "I hope you will be able to understand me."
+          ],
+          "explanation": "Будущее: will be able to.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "be-able-to-12",
+          "type": "translate_choice",
+          "prompt": "Ему удалось починить машину.",
+          "options": [
+            "He could repair the car.",
+            "He was able to repair the car.",
+            "He can repaired the car.",
+            "He was able repair the car."
+          ],
+          "answers": [
+            "He was able to repair the car."
+          ],
+          "explanation": "Конкретный результат — was able to.",
+          "rule_anchor": "past"
+        }
+      ]
+    },
+    {
+      "section": "modals",
       "slug": "must",
       "title": "must",
       "level": "A2",
-      "sort_order": 2,
+      "sort_order": 3,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\n- Сильная обязанность: правило или решение говорящего. *I must call my mum. Passengers must wear seat belts.*\n- Уверенное предположение: *He must be tired* (наверняка устал).\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | must + V | You must stop. |\n| − | mustn't + V | You mustn't stop. |\n| ? | Must + подлежащее + V? | Must I stop? |\n\nmust не меняется по лицам и не имеет прошедшего времени: в прошлом — had to.\n\n## mustn't ≠ don't have to {#mustnt}\nmustn't — нельзя, запрещено. don't have to — не обязательно: *You don't have to come* (можешь не приходить).\n\n## Примеры {#examples}\n- I must finish this today. — Я должен закончить это сегодня.\n- You mustn't park here. — Здесь нельзя парковаться.\n- She must be at home: the lights are on. — Она, должно быть, дома: свет горит.\n\n## Типичные ошибки {#mistakes}\n- ~~must to go~~ → must go; ~~he musts~~ → he must.\n- Прошедшее: ~~I musted~~ → I had to.\n- «Не обязан» — не mustn't: ~~You mustn't pay, it's free~~ → You don't have to pay.",
       "exercises": [
@@ -569,7 +790,7 @@
       "slug": "have-to",
       "title": "have to",
       "level": "A2",
-      "sort_order": 3,
+      "sort_order": 4,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\nhave to — необходимость из-за внешних обстоятельств: правила, работа, расписание. *I have to wear a uniform at work.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | have/has to + V | She has to work. |\n| − | don't/doesn't have to + V | She doesn't have to work. |\n| ? | Do/Does + подлежащее + have to + V? | Does she have to work? |\n\nhave to — обычный глагол: нужны do/does/did, есть все времена.\n\n## Времена {#tenses}\nhad to (прошлое), will have to (будущее): *We'll have to wait.*\n\n## don't have to {#dont-have-to}\ndon't have to = «не обязательно, можно не делать»: *You don't have to bring anything.*\n\n## Примеры {#examples}\n- He has to get up at six. — Ему приходится вставать в шесть.\n- Did you have to pay for parking? — Тебе пришлось платить за парковку?\n- We don't have to hurry. — Нам не нужно торопиться.\n\n## Типичные ошибки {#mistakes}\n- has для he/she/it: ~~She have to~~ → She has to.\n- Вопрос без do: ~~Has he to work?~~ → Does he have to work?\n- ~~I had to went~~ → I had to go.",
       "exercises": [
@@ -860,7 +1081,7 @@
       "slug": "must-vs-have-to",
       "title": "must vs have to",
       "level": "A2",
-      "sort_order": 4,
+      "sort_order": 5,
       "is_comparison": true,
       "theory_md": "## В чём разница {#difference}\n| must | have to |\n| --- | --- |\n| Обязанность «изнутри»: так считает говорящий | Обязанность «снаружи»: правила, обстоятельства |\n| I must call Mum — I promised. | I have to work late — my boss asked. |\n| Письменные правила: Visitors must sign in. | Чужие обязанности: She has to wear a uniform. |\n\n## Формулы {#formula}\n| Форма | must | have to |\n| --- | --- | --- |\n| + | I must go. | I have to go. |\n| − | I mustn't go. | I don't have to go. |\n| ? | Must I go? | Do I have to go? |\n\n## Отрицание {#negative}\nmustn't — нельзя (запрет). don't have to — не обязательно (можно, но не нужно).\n\n## Прошедшее и будущее {#tenses}\nУ must нет прошедшего и будущего: had to, will have to.\n\n## Примеры {#examples}\n- You mustn't tell anyone. — Никому нельзя рассказывать.\n- You don't have to tell anyone. — Можешь никому не рассказывать.\n- I had to stay at home yesterday. — Вчера мне пришлось остаться дома.\n\n## Типичные ошибки {#mistakes}\nРусское «не должен» переводим по смыслу: «нельзя» → mustn't, «не обязан» → don't have to. ~~I musted~~ → I had to.",
       "exercises": [
@@ -1148,7 +1369,7 @@
       "slug": "should-ought-to",
       "title": "should / ought to",
       "level": "A2",
-      "sort_order": 5,
+      "sort_order": 6,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\n- Совет, рекомендация: *You should see a doctor.*\n- Ожидание: *The bus should be here soon.*\n- ought to — то же, чуть более формально: *You ought to apologise.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | should + V / ought to + V | You should rest. |\n| − | shouldn't + V / ought not to + V | You shouldn't worry. |\n| ? | Should + подлежащее + V? | Should I call him? |\n\nВ вопросах почти всегда should, а не ought to.\n\n## should have + V3 {#should-have}\nСожаление или упрёк о прошлом: *You should have told me* (надо было сказать).\n\n## Примеры {#examples}\n- You should drink more water. — Тебе стоит пить больше воды.\n- We shouldn't eat so late. — Нам не стоит есть так поздно.\n- What should I wear? — Что мне надеть?\n\n## Типичные ошибки {#mistakes}\n- to после should: ~~should to go~~ → should go; но ought **to** go.\n- -s: ~~She shoulds~~ → She should.\n- «Надо было»: ~~I should went~~ → I should have gone.",
       "exercises": [
@@ -1422,7 +1643,7 @@
       "slug": "should-vs-must",
       "title": "should vs must",
       "level": "B1",
-      "sort_order": 6,
+      "sort_order": 7,
       "is_comparison": true,
       "theory_md": "## В чём разница {#difference}\n| should | must |\n| --- | --- |\n| Совет, мнение: так лучше | Сильная обязанность, правило |\n| You should see a doctor (советую). | You must see a doctor now (это срочно). |\n| shouldn't — не стоит | mustn't — запрещено |\n\n## Формулы {#formula}\n| Форма | should | must |\n| --- | --- | --- |\n| + | You should go. | You must go. |\n| − | You shouldn't go. | You mustn't go. |\n| ? | Should I go? | Must I go? |\n\n## Сила совета {#strength}\ncould (можно) → should (стоит) → must (обязательно). Закон, инструкция, серьёзный риск — must; мягкая рекомендация — should.\n\n## Прошлое {#past}\nshould have + V3 — «надо было» (упрёк). Обязанность в прошлом — had to.\n\n## Примеры {#examples}\n- You should try this cake. — Тебе стоит попробовать этот торт.\n- Drivers must stop at a red light. — Водители обязаны остановиться на красный.\n- You shouldn't eat fast food every day. — Не стоит есть фастфуд каждый день.\n\n## Типичные ошибки {#mistakes}\n- «Должен» не всегда must: «Тебе надо больше отдыхать» (совет) → You should rest more.\n- «Надо было» — should have + V3, а не must have: *must have gone* = «наверное, ушёл».\n- to после should/must не ставим.",
       "exercises": [
@@ -1706,7 +1927,7 @@
       "slug": "may-might",
       "title": "may / might",
       "level": "A2",
-      "sort_order": 7,
+      "sort_order": 8,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\n- Вероятность, «может быть»: *It may rain later. She might be at work.* might звучит чуть менее уверенно.\n- Разрешение (вежливо, официально) — may: *May I come in? You may leave now.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | may/might + V | He may come. |\n| − | may not / might not + V | He might not come. |\n| ? | May I + V? (просьба) | May I ask a question? |\n\nФорму mayn't не используем. О вероятности спрашиваем иначе: *Do you think it will rain?*\n\n## may/might have + V3 {#past}\nПредположение о прошлом: *She might have missed the bus* (возможно, опоздала на автобус).\n\n## Примеры {#examples}\n- I may be late tonight. — Возможно, я сегодня задержусь.\n- Take an umbrella. It might rain. — Возьми зонт: может пойти дождь.\n- May I use your phone? — Можно воспользоваться вашим телефоном?\n\n## Типичные ошибки {#mistakes}\n- to после may: ~~may to go~~ → may go.\n- «Может быть» в начале предложения: ~~May be he is ill~~ → Maybe he is ill / He may be ill.\n- ~~He mays~~ → He may.",
       "exercises": [
@@ -1982,7 +2203,7 @@
       "slug": "can-vs-may",
       "title": "can vs may",
       "level": "A2",
-      "sort_order": 8,
+      "sort_order": 9,
       "is_comparison": true,
       "theory_md": "## В чём разница {#difference}\n| can | may |\n| --- | --- |\n| Умение, возможность: I can ski. | Вероятность: It may snow. |\n| Разрешение в разговоре: Can I go out? | Разрешение вежливо, официально: May I go out? |\n| can't — не может быть (уверены) | may not — возможно, нет |\n\n## Формулы {#formula}\n| Форма | can | may |\n| --- | --- | --- |\n| + | She can swim. | She may come. |\n| − | She can't swim. | She may not come. |\n| ? | Can she swim? | May I come in? |\n\n## Разрешение {#permission}\nС друзьями — Can I…? С незнакомыми, в офисе, магазине — May I…? или Could I…?\n\n## Вероятность {#possibility}\n«Возможно, будет» — may/might, а не can: ~~It can rain tomorrow~~ → It may rain tomorrow. can о вероятности — только «в целом бывает»: *It can be cold here in May.*\n\n## Примеры {#examples}\n- Can you play chess? — Ты умеешь играть в шахматы?\n- May I see your passport? — Можно ваш паспорт?\n- He may be right. — Возможно, он прав.\n\n## Типичные ошибки {#mistakes}\n- may для умения: ~~I may swim~~ → I can swim.\n- *That can't be true* (не может быть) ≠ *That may not be true* (возможно, неправда).",
       "exercises": [
@@ -2260,7 +2481,7 @@
       "slug": "will-would",
       "title": "will / would",
       "level": "B1",
-      "sort_order": 9,
+      "sort_order": 10,
       "is_comparison": false,
       "theory_md": "## will {#will}\n- Будущее, решение, обещание: *I'll help you.*\n- Отказ: *The car won't start* (не заводится).\n\n## would {#would}\n- Вежливая просьба: *Would you open the window?*\n- Нереальное условие: *I would buy a house if I had money.*\n- Привычка в прошлом: *As a child, I would spend summers in the village.*\n- Будущее в прошлом: *He said he would call.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will/would + V | I would help. |\n| − | won't / wouldn't + V | I wouldn't help. |\n| ? | Will/Would + подлежащее + V? | Would you help? |\n\n## would like {#would-like}\nwould like = хотел бы (вежливее, чем want): *I'd like a coffee. Would you like to come?*\n\n## Примеры {#examples}\n- I'll call you tonight. — Я позвоню тебе вечером.\n- Would you mind waiting? — Вы не против подождать?\n- She said she would be late. — Она сказала, что опоздает.\n\n## Типичные ошибки {#mistakes}\n- would в части с if: ~~If I would have money~~ → If I had money.\n- ~~I would like go~~ → I would like to go.\n- to после will/would: ~~I will to call~~ → I will call.",
       "exercises": [
@@ -2544,7 +2765,7 @@
       "slug": "need",
       "title": "need",
       "level": "B1",
-      "sort_order": 10,
+      "sort_order": 11,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\nneed — «нужно, необходимо». Чаще всего это обычный глагол с to: *I need to go.* Как модальный глагол встречается в основном в отрицании: *You needn't worry.*\n\n## Формулы {#formula}\n| Форма | Обычный глагол | Модальный |\n| --- | --- | --- |\n| + | She needs to rest. | — |\n| − | She doesn't need to rest. | She needn't rest. |\n| ? | Does she need to rest? | Need she rest? (редко) |\n\n## needn't / don't need to {#neednt}\nОба значат «не нужно, можно не делать»: *You needn't come / You don't need to come.* Сравните: mustn't — нельзя.\n\n## need + существительное {#need-noun}\n*I need help. We need a new car.* Без to!\n\n## Прошлое {#past}\ndidn't need to — не нужно было. needn't have + V3 — сделали, но зря: *You needn't have cooked.*\n\n## Примеры {#examples}\n- I need to buy some milk. — Мне нужно купить молока.\n- You needn't wait for me. — Можешь меня не ждать.\n- Do we need to book a table? — Нам нужно бронировать столик?\n\n## Типичные ошибки {#mistakes}\n- ~~She need to~~ → She needs to (обычный глагол — с -s).\n- ~~needn't to~~ → needn't + V.\n- ~~I need to a doctor~~ → I need a doctor.",
       "exercises": [
@@ -2819,7 +3040,7 @@
       "slug": "shall",
       "title": "shall",
       "level": "A2",
-      "sort_order": 11,
+      "sort_order": 12,
       "is_comparison": false,
       "theory_md": "## Значения {#meaning}\nСейчас shall используют в основном в вопросах с I и we:\n- Предложить помощь: *Shall I carry your bag?* (Давай я понесу?)\n- Предложить сделать что-то вместе: *Shall we go for a walk?* (Пойдём погуляем?)\n- Спросить совета: *What shall I do?* (Что мне делать?)\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | I/we shall + V (формально = will) | We shall see. |\n| − | shan't + V (редко) | I shan't be long. |\n| ? | Shall I/we + V? | Shall we start? |\n\n## shall и will {#shall-vs-will}\nВ вопросах-предложениях shall нельзя заменить на will: *Shall I open the window?* = «Открыть окно?», а *Will I open the window?* — вопрос о будущем. Можно сказать Should I…? или Do you want me to…?\n\n## Let's…, shall we? {#lets}\n*Let's go, shall we?* — Пойдём, ладно?\n\n## Примеры {#examples}\n- Shall I call a taxi? — Вызвать такси?\n- Where shall we meet? — Где встретимся?\n- Let's have a break, shall we? — Давай сделаем перерыв?\n\n## Типичные ошибки {#mistakes}\n- to после shall: ~~Shall I to help?~~ → Shall I help?\n- Вопрос через do: ~~Do I shall…?~~ → Shall I…?\n- В вопросах-предложениях shall — только с I и we.",
       "exercises": [
@@ -3089,6 +3310,862 @@
           ],
           "explanation": "После Let's… — shall we?",
           "rule_anchor": "lets"
+        }
+      ]
+    },
+    {
+      "section": "modals",
+      "slug": "had-better-supposed-to",
+      "title": "had better и be supposed to",
+      "level": "B1",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## had better {#had-better}\n**had better ('d better) + глагол** — сильный совет: «лучше бы…, а то будут проблемы».\n*You'd better take an umbrella.* Отрицание: *You'd better **not** be late.*\nФорма прошедшая, но значение — настоящее/будущее.\n\n## be supposed to {#supposed}\n**am/is/are supposed to + глагол** — «должен (по правилам, плану, договорённости)»:\n*You're supposed to wear a helmet here.* *The bus is supposed to arrive at 8* (но может опоздать).\n*was/were supposed to* — должно было случиться, но не случилось: *I was supposed to call her yesterday.*\n\n## Типичные ошибки {#mistakes}\n- ~~You had better to go.~~ → You'd better go.\n- ~~You'd better don't~~ → You'd better not.\n- ~~I am suppose to~~ → I am supposed to.",
+      "exercises": [
+        {
+          "key": "had-better-supposed-to-01",
+          "type": "choose_form",
+          "prompt": "It's going to rain. You ___ an umbrella.",
+          "options": [
+            "'d better to take",
+            "had better took",
+            "better taking",
+            "'d better take"
+          ],
+          "answers": [
+            "'d better take"
+          ],
+          "explanation": "Had better + глагол без to.",
+          "rule_anchor": "had-better"
+        },
+        {
+          "key": "had-better-supposed-to-02",
+          "type": "choose_form",
+          "prompt": "We'd better ___ late, or the boss will be angry.",
+          "options": [
+            "don't be",
+            "not to be",
+            "be not",
+            "not be"
+          ],
+          "answers": [
+            "not be"
+          ],
+          "explanation": "Отрицание: 'd better not + глагол.",
+          "rule_anchor": "had-better"
+        },
+        {
+          "key": "had-better-supposed-to-03",
+          "type": "choose_form",
+          "prompt": "You ___ to smoke in this building.",
+          "options": [
+            "haven't supposed",
+            "aren't supposed",
+            "aren't suppose",
+            "don't suppose"
+          ],
+          "answers": [
+            "aren't supposed"
+          ],
+          "explanation": "По правилам нельзя: aren't supposed to.",
+          "rule_anchor": "supposed"
+        },
+        {
+          "key": "had-better-supposed-to-04",
+          "type": "choose_form",
+          "prompt": "The train ___ to arrive at five, but it's late.",
+          "options": [
+            "was suppose",
+            "was supposed",
+            "supposed",
+            "had supposed"
+          ],
+          "answers": [
+            "was supposed"
+          ],
+          "explanation": "Должно было, но не случилось: was supposed to.",
+          "rule_anchor": "supposed"
+        },
+        {
+          "key": "had-better-supposed-to-05",
+          "type": "word_order",
+          "prompt": "Тебе лучше пойти к врачу.",
+          "options": [
+            "had",
+            "a",
+            "better",
+            "doctor",
+            "see",
+            "you"
+          ],
+          "answers": [
+            "you had better see a doctor"
+          ],
+          "explanation": "Совет: had better + глагол.",
+          "rule_anchor": "had-better"
+        },
+        {
+          "key": "had-better-supposed-to-06",
+          "type": "word_order",
+          "prompt": "Мы должны были встретиться вчера.",
+          "options": [
+            "were",
+            "to",
+            "meet",
+            "supposed",
+            "yesterday",
+            "we"
+          ],
+          "answers": [
+            "we were supposed to meet yesterday"
+          ],
+          "explanation": "Должно было, но не случилось: were supposed to.",
+          "rule_anchor": "supposed"
+        },
+        {
+          "key": "had-better-supposed-to-07",
+          "type": "word_order",
+          "prompt": "Тебе лучше ему не говорить.",
+          "options": [
+            "him",
+            "better",
+            "you'd",
+            "tell",
+            "not"
+          ],
+          "answers": [
+            "you'd better not tell him"
+          ],
+          "explanation": "Отрицание: 'd better not.",
+          "rule_anchor": "had-better"
+        },
+        {
+          "key": "had-better-supposed-to-08",
+          "type": "find_error",
+          "prompt": "You had better to leave now.",
+          "options": [
+            "You",
+            "had",
+            "better",
+            "to",
+            "leave",
+            "now"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После had better — без to: You had better leave.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "had-better-supposed-to-09",
+          "type": "find_error",
+          "prompt": "You'd better don't touch that.",
+          "options": [
+            "You'd",
+            "better",
+            "don't",
+            "touch",
+            "that"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Отрицание: You'd better not touch that.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "had-better-supposed-to-10",
+          "type": "find_error",
+          "prompt": "We are suppose to finish by Friday.",
+          "options": [
+            "We",
+            "are",
+            "suppose",
+            "to",
+            "finish",
+            "by",
+            "Friday"
+          ],
+          "answers": [
+            "suppose"
+          ],
+          "explanation": "Форма: are supposed to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "had-better-supposed-to-11",
+          "type": "translate_choice",
+          "prompt": "Здесь нельзя парковаться (по правилам).",
+          "options": [
+            "You're not suppose to park here.",
+            "You'd not better park here.",
+            "You don't suppose to park here.",
+            "You're not supposed to park here."
+          ],
+          "answers": [
+            "You're not supposed to park here."
+          ],
+          "explanation": "Правило — be supposed to.",
+          "rule_anchor": "supposed"
+        },
+        {
+          "key": "had-better-supposed-to-12",
+          "type": "translate_choice",
+          "prompt": "Тебе лучше поторопиться.",
+          "options": [
+            "You had better hurrying.",
+            "You'd better to hurry.",
+            "You'd better hurry.",
+            "You better hurried."
+          ],
+          "answers": [
+            "You'd better hurry."
+          ],
+          "explanation": "Had better + глагол.",
+          "rule_anchor": "had-better"
+        }
+      ]
+    },
+    {
+      "section": "modals",
+      "slug": "deduction-present",
+      "title": "Предположения о настоящем: must / can't / might",
+      "level": "B1",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Степень уверенности {#certainty}\n| Модальный | Уверенность | Пример |\n| --- | --- | --- |\n| must | почти уверен, что да | He must be tired — he worked all night. |\n| may / might / could | возможно | She might be at home. |\n| can't | почти уверен, что нет | That can't be true! |\n\n## Форма {#forms}\nМодальный + глагол: *must be, might know*. О процессе сейчас: модальный + **be + V-ing**: *They must be sleeping.*\n\n## Типичные ошибки {#mistakes}\n- В значении «точно нет» — **can't**, а не mustn't: ~~He mustn't be at home.~~ → He can't be at home.\n- После модального нет to: ~~She must to be rich.~~ → She must be rich.",
+      "exercises": [
+        {
+          "key": "deduction-present-01",
+          "type": "choose_form",
+          "prompt": "He's been driving for ten hours. He ___ be exhausted.",
+          "options": [
+            "must",
+            "mustn't",
+            "can't",
+            "should to"
+          ],
+          "answers": [
+            "must"
+          ],
+          "explanation": "Почти уверены, что да: must.",
+          "rule_anchor": "certainty"
+        },
+        {
+          "key": "deduction-present-02",
+          "type": "choose_form",
+          "prompt": "That ___ be Anna — she's in Paris this week.",
+          "options": [
+            "must",
+            "can't",
+            "might",
+            "mustn't"
+          ],
+          "answers": [
+            "can't"
+          ],
+          "explanation": "Уверены, что нет: can't.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-present-03",
+          "type": "choose_form",
+          "prompt": "I'm not sure where Tom is. He ___ be in the library.",
+          "options": [
+            "must",
+            "might",
+            "has to",
+            "can't"
+          ],
+          "answers": [
+            "might"
+          ],
+          "explanation": "Возможно — might.",
+          "rule_anchor": "certainty"
+        },
+        {
+          "key": "deduction-present-04",
+          "type": "choose_form",
+          "prompt": "The lights are off. They must ___.",
+          "options": [
+            "to sleep",
+            "sleeping",
+            "be sleeping",
+            "be sleep"
+          ],
+          "answers": [
+            "be sleeping"
+          ],
+          "explanation": "Процесс сейчас: must be + V-ing.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-present-05",
+          "type": "word_order",
+          "prompt": "Ты, должно быть, шутишь.",
+          "options": [
+            "joking",
+            "must",
+            "you",
+            "be"
+          ],
+          "answers": [
+            "you must be joking"
+          ],
+          "explanation": "Почти уверен: must + be + V-ing.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-present-06",
+          "type": "word_order",
+          "prompt": "Это не может быть он.",
+          "options": [
+            "be",
+            "can't",
+            "it",
+            "him"
+          ],
+          "answers": [
+            "it can't be him"
+          ],
+          "explanation": "Уверенность в обратном: can't.",
+          "rule_anchor": "certainty"
+        },
+        {
+          "key": "deduction-present-07",
+          "type": "word_order",
+          "prompt": "Она, возможно, на работе.",
+          "options": [
+            "she",
+            "be",
+            "at",
+            "work",
+            "might"
+          ],
+          "answers": [
+            "she might be at work"
+          ],
+          "explanation": "Предположение: might.",
+          "rule_anchor": "certainty"
+        },
+        {
+          "key": "deduction-present-08",
+          "type": "find_error",
+          "prompt": "She has three cars. She must to be rich.",
+          "options": [
+            "She",
+            "has",
+            "three",
+            "cars",
+            "She",
+            "must",
+            "to",
+            "be",
+            "rich"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После must — без to: She must be rich.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-present-09",
+          "type": "find_error",
+          "prompt": "He mustn't be hungry — he has just eaten.",
+          "options": [
+            "He",
+            "mustn't",
+            "be",
+            "hungry",
+            "he",
+            "has",
+            "just",
+            "eaten"
+          ],
+          "answers": [
+            "mustn't"
+          ],
+          "explanation": "«Не может быть» — can't: He can't be hungry.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-present-10",
+          "type": "find_error",
+          "prompt": "They might are at the cinema.",
+          "options": [
+            "They",
+            "might",
+            "are",
+            "at",
+            "the",
+            "cinema"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "После might — be: They might be.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-present-11",
+          "type": "translate_choice",
+          "prompt": "Наверное, это его сестра — они очень похожи.",
+          "options": [
+            "She can't be his sister — they look very alike.",
+            "She must be his sister — they look very alike.",
+            "She must is his sister — they look very alike.",
+            "She mustn't be his sister — they look very alike."
+          ],
+          "answers": [
+            "She must be his sister — they look very alike."
+          ],
+          "explanation": "Логический вывод «да»: must be.",
+          "rule_anchor": "certainty"
+        },
+        {
+          "key": "deduction-present-12",
+          "type": "translate_choice",
+          "prompt": "Он не может быть дома — его машины нет.",
+          "options": [
+            "He must not to be at home — his car isn't there.",
+            "He can't is at home — his car isn't there.",
+            "He can't be at home — his car isn't there.",
+            "He mustn't be at home — his car isn't there."
+          ],
+          "answers": [
+            "He can't be at home — his car isn't there."
+          ],
+          "explanation": "Вывод «точно нет» — can't.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "modals",
+      "slug": "deduction-past",
+      "title": "Предположения о прошлом: must have / can't have / might have",
+      "level": "B2",
+      "sort_order": 15,
+      "is_comparison": false,
+      "theory_md": "## Схема {#forms}\n**Модальный + have + V3** — предположение о том, что уже произошло:\n| Форма | Значение | Пример |\n| --- | --- | --- |\n| must have + V3 | наверняка было | She must have missed the bus. |\n| may / might / could have + V3 | возможно, было | He might have forgotten. |\n| can't / couldn't have + V3 | точно не было | They can't have seen us. |\n\n## Процесс в прошлом {#continuous}\n**Модальный + have been + V-ing**: *He must have been sleeping when we called.*\n\n## Типичные ошибки {#mistakes}\n- ~~must had~~, ~~must has~~ → must have.\n- ~~must have went~~ → must have gone (V3).\n- Не путайте с *should have* (упрёк): *You should have told me.* — Тебе следовало сказать.",
+      "exercises": [
+        {
+          "key": "deduction-past-01",
+          "type": "choose_form",
+          "prompt": "The ground is wet. It ___ in the night.",
+          "options": [
+            "must rain",
+            "must have rained",
+            "must had rained",
+            "can't have rained"
+          ],
+          "answers": [
+            "must have rained"
+          ],
+          "explanation": "Вывод о прошлом: must have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-02",
+          "type": "choose_form",
+          "prompt": "She ___ the message — she would have replied.",
+          "options": [
+            "can't have get",
+            "must have got",
+            "mustn't have got",
+            "can't have got"
+          ],
+          "answers": [
+            "can't have got"
+          ],
+          "explanation": "Точно не было: can't have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-03",
+          "type": "choose_form",
+          "prompt": "I'm not sure why he left early. He ___ ill.",
+          "options": [
+            "must feel",
+            "might have felt",
+            "might have feel",
+            "might felt"
+          ],
+          "answers": [
+            "might have felt"
+          ],
+          "explanation": "Возможно было: might have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-04",
+          "type": "choose_form",
+          "prompt": "Nobody answered the phone. They must ___.",
+          "options": [
+            "had been sleeping",
+            "have slept being",
+            "have been sleeping",
+            "be slept"
+          ],
+          "answers": [
+            "have been sleeping"
+          ],
+          "explanation": "Процесс в прошлом: must have been + V-ing.",
+          "rule_anchor": "continuous"
+        },
+        {
+          "key": "deduction-past-05",
+          "type": "word_order",
+          "prompt": "Должно быть, я оставил ключи дома.",
+          "options": [
+            "I",
+            "have",
+            "must",
+            "at",
+            "left",
+            "home",
+            "my",
+            "keys"
+          ],
+          "answers": [
+            "I must have left my keys at home"
+          ],
+          "explanation": "Must + have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-06",
+          "type": "word_order",
+          "prompt": "Он не мог этого сказать.",
+          "options": [
+            "that",
+            "have",
+            "said",
+            "can't",
+            "he"
+          ],
+          "answers": [
+            "he can't have said that"
+          ],
+          "explanation": "Уверенность «нет»: can't have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-07",
+          "type": "word_order",
+          "prompt": "Возможно, они заблудились.",
+          "options": [
+            "got",
+            "they",
+            "have",
+            "might",
+            "lost"
+          ],
+          "answers": [
+            "they might have got lost"
+          ],
+          "explanation": "Might + have + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-08",
+          "type": "find_error",
+          "prompt": "She must have went home early.",
+          "options": [
+            "She",
+            "must",
+            "have",
+            "went",
+            "home",
+            "early"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "Нужна третья форма: must have gone.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-past-09",
+          "type": "find_error",
+          "prompt": "He can't has known about it.",
+          "options": [
+            "He",
+            "can't",
+            "has",
+            "known",
+            "about",
+            "it"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "После модального — have: can't have known.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-past-10",
+          "type": "find_error",
+          "prompt": "They might had missed the train.",
+          "options": [
+            "They",
+            "might",
+            "had",
+            "missed",
+            "the",
+            "train"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Форма: might have missed.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "deduction-past-11",
+          "type": "translate_choice",
+          "prompt": "Наверное, она забыла о встрече.",
+          "options": [
+            "She must had forgotten about the meeting.",
+            "She must have forgotten about the meeting.",
+            "She must forget about the meeting.",
+            "She must have forgot about the meeting."
+          ],
+          "answers": [
+            "She must have forgotten about the meeting."
+          ],
+          "explanation": "Must have + V3 (forgotten).",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "deduction-past-12",
+          "type": "translate_choice",
+          "prompt": "Не может быть, что он это сделал один.",
+          "options": [
+            "He mustn't have done it alone.",
+            "He can't have done it alone.",
+            "He can't do it alone.",
+            "He can't have did it alone."
+          ],
+          "answers": [
+            "He can't have done it alone."
+          ],
+          "explanation": "Can't have + V3.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "modals",
+      "slug": "should-have-could-have",
+      "title": "should have / could have: упрёк и упущенные возможности",
+      "level": "B2",
+      "sort_order": 16,
+      "is_comparison": false,
+      "theory_md": "## should have + V3 {#should}\nСледовало сделать, но не сделали (сожаление, упрёк): *You should have told me.* — Тебе надо было мне сказать.\n*shouldn't have + V3* — сделали, а не следовало: *I shouldn't have eaten so much.*\n\n## could have + V3 {#could}\nБыла возможность, но ею не воспользовались: *You could have called me!* — Мог бы и позвонить!\n*We could have won.* — Мы могли выиграть.\n\n## would have + V3 {#would}\nСделал бы при других обстоятельствах: *I would have helped, but I didn't know.*\n\n## Типичные ошибки {#mistakes}\n~~You should told me.~~ → You should have told me. ~~should of~~ — ошибка на письме вместо should've.",
+      "exercises": [
+        {
+          "key": "should-have-could-have-01",
+          "type": "choose_form",
+          "prompt": "I missed the bus. I ___ earlier.",
+          "options": [
+            "should have left",
+            "must have left",
+            "should left",
+            "should leave"
+          ],
+          "answers": [
+            "should have left"
+          ],
+          "explanation": "Сожаление о прошлом: should have + V3.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "should-have-could-have-02",
+          "type": "choose_form",
+          "prompt": "You ___ me you were in town! I would have met you.",
+          "options": [
+            "could have tell",
+            "could tell",
+            "could have told",
+            "can have told"
+          ],
+          "answers": [
+            "could have told"
+          ],
+          "explanation": "Упущенная возможность: could have + V3.",
+          "rule_anchor": "could"
+        },
+        {
+          "key": "should-have-could-have-03",
+          "type": "choose_form",
+          "prompt": "I feel sick. I ___ so many sweets.",
+          "options": [
+            "mustn't have eaten",
+            "shouldn't have eaten",
+            "shouldn't eat",
+            "should have eaten"
+          ],
+          "answers": [
+            "shouldn't have eaten"
+          ],
+          "explanation": "Сделал, а не следовало: shouldn't have + V3.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "should-have-could-have-04",
+          "type": "choose_form",
+          "prompt": "I ___ you, but I didn't have your number.",
+          "options": [
+            "will have called",
+            "would call",
+            "would have called",
+            "would had called"
+          ],
+          "answers": [
+            "would have called"
+          ],
+          "explanation": "При других обстоятельствах — would have + V3.",
+          "rule_anchor": "would"
+        },
+        {
+          "key": "should-have-could-have-05",
+          "type": "word_order",
+          "prompt": "Тебе следовало меня предупредить.",
+          "options": [
+            "me",
+            "should",
+            "you",
+            "warned",
+            "have"
+          ],
+          "answers": [
+            "you should have warned me"
+          ],
+          "explanation": "Упрёк: should have + V3.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "should-have-could-have-06",
+          "type": "word_order",
+          "prompt": "Мы могли опоздать.",
+          "options": [
+            "could",
+            "late",
+            "we",
+            "been",
+            "have"
+          ],
+          "answers": [
+            "we could have been late"
+          ],
+          "explanation": "Могло случиться, но не случилось: could have been.",
+          "rule_anchor": "could"
+        },
+        {
+          "key": "should-have-could-have-07",
+          "type": "word_order",
+          "prompt": "Мне не надо было это говорить.",
+          "options": [
+            "that",
+            "shouldn't",
+            "have",
+            "said",
+            "I"
+          ],
+          "answers": [
+            "I shouldn't have said that"
+          ],
+          "explanation": "Shouldn't have + V3.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "should-have-could-have-08",
+          "type": "find_error",
+          "prompt": "You should of asked me first.",
+          "options": [
+            "You",
+            "should",
+            "of",
+            "asked",
+            "me",
+            "first"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Пишется should have (should've): You should have asked me.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "should-have-could-have-09",
+          "type": "find_error",
+          "prompt": "We should have went by train.",
+          "options": [
+            "We",
+            "should",
+            "have",
+            "went",
+            "by",
+            "train"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "После have — V3: should have gone.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "should-have-could-have-10",
+          "type": "find_error",
+          "prompt": "He could has won the race.",
+          "options": [
+            "He",
+            "could",
+            "has",
+            "won",
+            "the",
+            "race"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "После модального — have: could have won.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "should-have-could-have-11",
+          "type": "translate_choice",
+          "prompt": "Надо было взять зонт.",
+          "options": [
+            "I must have taken an umbrella.",
+            "I should take an umbrella.",
+            "I should have taken an umbrella.",
+            "I should have took an umbrella."
+          ],
+          "answers": [
+            "I should have taken an umbrella."
+          ],
+          "explanation": "Сожаление: should have + V3 (taken).",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "should-have-could-have-12",
+          "type": "translate_choice",
+          "prompt": "Ты мог бы и помочь!",
+          "options": [
+            "You could have help!",
+            "You can have helped!",
+            "You could have helped!",
+            "You could helped!"
+          ],
+          "answers": [
+            "You could have helped!"
+          ],
+          "explanation": "Упрёк: could have + V3.",
+          "rule_anchor": "could"
         }
       ]
     }

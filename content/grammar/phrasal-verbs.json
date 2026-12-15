@@ -1,0 +1,2608 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "phrasal-verbs",
+      "slug": "phrasal-verbs-basics",
+      "title": "Что такое фразовый глагол",
+      "level": "A2",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Устройство {#what}\n**Глагол + частица (up, out, on, off, down, away, back…)** — новое значение, часто непредсказуемое:\n*look* (смотреть) → *look after* (заботиться); *give* (давать) → *give up* (бросать, сдаваться).\n\n## Буквальные и идиоматичные {#meaning}\n- Буквальные: смысл понятен из частей — *sit down, go out, come back, stand up.*\n- Идиоматичные: надо запоминать — *turn down* (отказать), *put off* (отложить), *run out of* (закончиться).\n\n## Частицы {#particles}\n*up* — завершённость, вверх (eat up, clean up); *out* — наружу, до конца (find out, sort out); *off* — прочь, прекращение (turn off, take off); *on* — продолжение, включение (go on, turn on); *back* — назад (come back, call back).",
+      "section_cheatsheet_md": "| Глагол | Значение | Пример |\n| --- | --- | --- |\n| get up / get on / get over | вставать / ладить / оправиться | I get up at 7. |\n| take off / take up / take after | взлетать, снимать / начать заниматься / быть похожим | The plane took off. |\n| look for / look after / look up | искать / заботиться / найти в словаре | Look it up. |\n| put on / put off / put up with | надеть / отложить / терпеть | Put on your coat. |\n| turn on / off / up / down | включить / выключить / громче / отказать | Turn it down. |\n| give up / give back / give in | бросить / вернуть / сдаться | Don't give up! |\n| come back / go on / go out | вернуться / продолжать / выйти | Go on! |\n| break down / break up / break in | сломаться / расстаться / вломиться | The car broke down. |\n| Разделяемые | местоимение в середине | turn it off |\n| Трёхчастные | look forward to, run out of | I ran out of money. |",
+      "exercises": [
+        {
+          "key": "phrasal-verbs-basics-01",
+          "type": "choose_form",
+          "prompt": "Please sit ___.",
+          "options": [
+            "up",
+            "down",
+            "off",
+            "out"
+          ],
+          "answers": [
+            "down"
+          ],
+          "explanation": "Сесть — sit down.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-02",
+          "type": "choose_form",
+          "prompt": "I'll be back soon. Don't go ___ without me.",
+          "options": [
+            "up",
+            "through",
+            "away",
+            "over"
+          ],
+          "answers": [
+            "away"
+          ],
+          "explanation": "Уйти — go away.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-03",
+          "type": "choose_form",
+          "prompt": "Can you look ___ my cat while I'm away?",
+          "options": [
+            "for",
+            "at",
+            "up",
+            "after"
+          ],
+          "answers": [
+            "after"
+          ],
+          "explanation": "Заботиться — look after.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-04",
+          "type": "choose_form",
+          "prompt": "Finish your soup. Eat it ___!",
+          "options": [
+            "off",
+            "on",
+            "down",
+            "up"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Up — до конца: eat up.",
+          "rule_anchor": "particles"
+        },
+        {
+          "key": "phrasal-verbs-basics-05",
+          "type": "word_order",
+          "prompt": "Пожалуйста, встаньте.",
+          "options": [
+            "up",
+            "please",
+            "stand"
+          ],
+          "answers": [
+            "please stand up"
+          ],
+          "explanation": "Встать — stand up.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-06",
+          "type": "word_order",
+          "prompt": "Я вернусь в пять.",
+          "options": [
+            "will",
+            "come",
+            "at",
+            "back",
+            "I",
+            "five"
+          ],
+          "answers": [
+            "I will come back at five"
+          ],
+          "explanation": "Вернуться — come back.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-07",
+          "type": "word_order",
+          "prompt": "Не сдавайся!",
+          "options": [
+            "up",
+            "give",
+            "don't"
+          ],
+          "answers": [
+            "don't give up"
+          ],
+          "explanation": "Сдаваться — give up.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-08",
+          "type": "find_error",
+          "prompt": "Come in and sit off, please.",
+          "options": [
+            "Come",
+            "in",
+            "and",
+            "sit",
+            "off",
+            "please"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Сесть — sit down.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-09",
+          "type": "find_error",
+          "prompt": "Stand on when the teacher comes in.",
+          "options": [
+            "Stand",
+            "on",
+            "when",
+            "the",
+            "teacher",
+            "comes",
+            "in"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Встать — stand up.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-10",
+          "type": "find_error",
+          "prompt": "Turn on the TV, I'm trying to sleep.",
+          "options": [
+            "Turn",
+            "on",
+            "the",
+            "TV",
+            "I'm",
+            "trying",
+            "to",
+            "sleep"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Выключить — turn off.",
+          "rule_anchor": "particles"
+        },
+        {
+          "key": "phrasal-verbs-basics-11",
+          "type": "translate_choice",
+          "prompt": "Я ищу свои очки.",
+          "options": [
+            "I'm looking after my glasses.",
+            "I'm looking for my glasses.",
+            "I'm looking up my glasses.",
+            "I'm looking at my glasses for."
+          ],
+          "answers": [
+            "I'm looking for my glasses."
+          ],
+          "explanation": "Искать — look for.",
+          "rule_anchor": "meaning"
+        },
+        {
+          "key": "phrasal-verbs-basics-12",
+          "type": "translate_choice",
+          "prompt": "Выясни, когда отправляется поезд.",
+          "options": [
+            "Find when out the train leaves.",
+            "Find off when the train leaves.",
+            "Find up when the train leaves.",
+            "Find out when the train leaves."
+          ],
+          "answers": [
+            "Find out when the train leaves."
+          ],
+          "explanation": "Выяснить — find out.",
+          "rule_anchor": "particles"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "look-phrasal",
+      "title": "Фразовые глаголы с look",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| look at | смотреть на | Look at me. |\n| look for | искать | I'm looking for my keys. |\n| look after | заботиться, присматривать | She looks after her grandma. |\n| look up | найти (в словаре, интернете) | Look the word up. |\n| look forward to | ждать с нетерпением | I look forward to the holidays. |\n| look out | осторожно! | Look out! A car! |\n| look up to | уважать, равняться | I look up to my teacher. |\n| look down on | смотреть свысока | Don't look down on people. |\n| look into | изучать, расследовать | The police are looking into it. |",
+      "exercises": [
+        {
+          "key": "look-phrasal-01",
+          "type": "choose_form",
+          "prompt": "I don't know this word. I'll look it ___.",
+          "options": [
+            "after",
+            "for",
+            "up",
+            "out"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Найти в словаре — look up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-02",
+          "type": "choose_form",
+          "prompt": "___ out! The floor is wet.",
+          "options": [
+            "Watch",
+            "See",
+            "Look",
+            "Take"
+          ],
+          "answers": [
+            "Look"
+          ],
+          "explanation": "Осторожно — Look out!",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-03",
+          "type": "choose_form",
+          "prompt": "I'm looking forward ___ you.",
+          "options": [
+            "to seeing",
+            "seeing to",
+            "to see",
+            "for seeing"
+          ],
+          "answers": [
+            "to seeing"
+          ],
+          "explanation": "Look forward to + V-ing.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-04",
+          "type": "choose_form",
+          "prompt": "The police are looking ___ the robbery.",
+          "options": [
+            "after",
+            "out",
+            "into",
+            "up"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Расследовать — look into.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-05",
+          "type": "word_order",
+          "prompt": "Кто присматривает за детьми?",
+          "options": [
+            "after",
+            "looks",
+            "who",
+            "the",
+            "children"
+          ],
+          "answers": [
+            "who looks after the children"
+          ],
+          "explanation": "Присматривать — look after.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-06",
+          "type": "word_order",
+          "prompt": "Я всегда равнялся на отца.",
+          "options": [
+            "up",
+            "my",
+            "father",
+            "always",
+            "have",
+            "I",
+            "to",
+            "looked"
+          ],
+          "answers": [
+            "I have always looked up to my father"
+          ],
+          "explanation": "Уважать — look up to.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-07",
+          "type": "word_order",
+          "prompt": "Что ты ищешь?",
+          "options": [
+            "looking",
+            "what",
+            "are",
+            "for",
+            "you"
+          ],
+          "answers": [
+            "what are you looking for"
+          ],
+          "explanation": "Искать — look for, предлог в конце.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-08",
+          "type": "find_error",
+          "prompt": "Can you look for my dog while I'm on holiday?",
+          "options": [
+            "Can",
+            "you",
+            "look",
+            "for",
+            "my",
+            "dog",
+            "while",
+            "I'm",
+            "on",
+            "holiday"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Присмотреть — look after.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-09",
+          "type": "find_error",
+          "prompt": "I look forward to see you soon.",
+          "options": [
+            "I",
+            "look",
+            "forward",
+            "to",
+            "see",
+            "you",
+            "soon"
+          ],
+          "answers": [
+            "see"
+          ],
+          "explanation": "Look forward to + V-ing: seeing.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-10",
+          "type": "find_error",
+          "prompt": "He looks up on people who don't have money.",
+          "options": [
+            "He",
+            "looks",
+            "up",
+            "on",
+            "people",
+            "who",
+            "don't",
+            "have",
+            "money"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Смотреть свысока — looks down on.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Посмотри на эту фотографию!",
+          "options": [
+            "Look this photo!",
+            "Look after this photo!",
+            "Look at this photo!",
+            "Look for this photo!"
+          ],
+          "answers": [
+            "Look at this photo!"
+          ],
+          "explanation": "Смотреть на — look at.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "look-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Найди его номер в интернете.",
+          "options": [
+            "Look up online his number at.",
+            "Look after his number online.",
+            "Look his number up online.",
+            "Look his number for online."
+          ],
+          "answers": [
+            "Look his number up online."
+          ],
+          "explanation": "Найти — look up.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "separable-phrasal-verbs",
+      "title": "Разделяемые фразовые глаголы",
+      "level": "B1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Два порядка с существительным {#noun}\n*Turn off the light.* = *Turn the light off.* — оба верны.\n\n## Местоимение — только в середине {#pronoun}\n*Turn **it** off.* (не ~~Turn off it~~) *Pick **them** up. Put **it** on.*\n\n## Неразделяемые {#inseparable}\nУ глаголов с предлогом дополнение всегда после: *look **after** her, look **for** it, get **over** it, deal **with** it, run **into** him.*\nТрёхчастные — тоже: *look forward to it, put up with him.*",
+      "exercises": [
+        {
+          "key": "separable-phrasal-verbs-01",
+          "type": "choose_form",
+          "prompt": "It's cold. Put your jacket on. → Put ___ on.",
+          "options": [
+            "it",
+            "them it",
+            "on it",
+            "it it"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "Местоимение — в середине.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-02",
+          "type": "choose_form",
+          "prompt": "Where are my keys? I can't find them. I'm looking ___.",
+          "options": [
+            "for it them",
+            "them for",
+            "for them",
+            "them"
+          ],
+          "answers": [
+            "for them"
+          ],
+          "explanation": "Look for — неразделяемый.",
+          "rule_anchor": "inseparable"
+        },
+        {
+          "key": "separable-phrasal-verbs-03",
+          "type": "choose_form",
+          "prompt": "Your toys are on the floor. Pick ___!",
+          "options": [
+            "them up",
+            "it up",
+            "up them",
+            "up it"
+          ],
+          "answers": [
+            "them up"
+          ],
+          "explanation": "Местоимение в середине: pick them up.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-04",
+          "type": "choose_form",
+          "prompt": "This is the address. Write ___.",
+          "options": [
+            "down",
+            "it down it",
+            "it down",
+            "down it"
+          ],
+          "answers": [
+            "it down"
+          ],
+          "explanation": "Местоимение в середине.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-05",
+          "type": "word_order",
+          "prompt": "Выключи его.",
+          "options": [
+            "turn",
+            "off",
+            "it"
+          ],
+          "answers": [
+            "turn it off"
+          ],
+          "explanation": "Turn + it + off.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-06",
+          "type": "word_order",
+          "prompt": "Я позабочусь о ней.",
+          "options": [
+            "will",
+            "her",
+            "I",
+            "after",
+            "look"
+          ],
+          "answers": [
+            "I will look after her"
+          ],
+          "explanation": "Look after — неразделяемый.",
+          "rule_anchor": "inseparable"
+        },
+        {
+          "key": "separable-phrasal-verbs-07",
+          "type": "word_order",
+          "prompt": "Сними их. (обувь)",
+          "options": [
+            "them",
+            "off",
+            "take"
+          ],
+          "answers": [
+            "take them off"
+          ],
+          "explanation": "Take + them + off.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-08",
+          "type": "find_error",
+          "prompt": "I found your phone and picked up it.",
+          "options": [
+            "I",
+            "found",
+            "your",
+            "phone",
+            "and",
+            "picked",
+            "up",
+            "it"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Местоимение в середине: picked it up.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-09",
+          "type": "find_error",
+          "prompt": "The music is too loud. Please turn down it.",
+          "options": [
+            "The",
+            "music",
+            "is",
+            "too",
+            "loud",
+            "Please",
+            "turn",
+            "down",
+            "it"
+          ],
+          "answers": [
+            "down"
+          ],
+          "explanation": "Turn it down.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-10",
+          "type": "find_error",
+          "prompt": "Who will look her after?",
+          "options": [
+            "Who",
+            "will",
+            "look",
+            "her",
+            "after"
+          ],
+          "answers": [
+            "her"
+          ],
+          "explanation": "Look after — неразделяемый: look after her.",
+          "rule_anchor": "inseparable"
+        },
+        {
+          "key": "separable-phrasal-verbs-11",
+          "type": "translate_choice",
+          "prompt": "Включи его, пожалуйста.",
+          "options": [
+            "Turn it on, please.",
+            "On turn it, please.",
+            "Turn it, please, on.",
+            "Turn on it, please."
+          ],
+          "answers": [
+            "Turn it on, please."
+          ],
+          "explanation": "Местоимение в середине.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "separable-phrasal-verbs-12",
+          "type": "translate_choice",
+          "prompt": "Я справлюсь с этим.",
+          "options": [
+            "I'll deal with it.",
+            "I'll deal with.",
+            "I'll deal it with.",
+            "I'll with it deal."
+          ],
+          "answers": [
+            "I'll deal with it."
+          ],
+          "explanation": "Deal with — неразделяемый.",
+          "rule_anchor": "inseparable"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "get-phrasal",
+      "title": "Фразовые глаголы с get",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| get up | вставать | I get up at seven. |\n| get on / off | сесть / выйти (автобус, поезд) | Get off at the next stop. |\n| get in / out (of) | сесть / выйти (машина) | Get in the car! |\n| get on (well) with | ладить | I get on well with my boss. |\n| get over | оправиться, пережить | She got over the flu. |\n| get back | вернуться | When did you get back? |\n| get along | ладить; справляться | How are you getting along? |\n| get away (with) | убежать; остаться безнаказанным | He got away with it. |\n| get by | сводить концы с концами | We get by on one salary. |\n| get rid of | избавиться | Get rid of that old sofa. |",
+      "exercises": [
+        {
+          "key": "get-phrasal-01",
+          "type": "choose_form",
+          "prompt": "What time do you usually get ___?",
+          "options": [
+            "over",
+            "up",
+            "by",
+            "on"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Вставать — get up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-02",
+          "type": "choose_form",
+          "prompt": "It took him a month to get ___ the illness.",
+          "options": [
+            "off",
+            "over",
+            "by",
+            "on"
+          ],
+          "answers": [
+            "over"
+          ],
+          "explanation": "Оправиться — get over.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-03",
+          "type": "choose_form",
+          "prompt": "Do you get ___ with your sister?",
+          "options": [
+            "by",
+            "in",
+            "on",
+            "over"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Ладить — get on with.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-04",
+          "type": "choose_form",
+          "prompt": "It's hard to get ___ on such a small salary.",
+          "options": [
+            "off",
+            "by",
+            "up",
+            "over"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Сводить концы с концами — get by.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-05",
+          "type": "word_order",
+          "prompt": "Выходи на следующей остановке.",
+          "options": [
+            "next",
+            "get",
+            "at",
+            "off",
+            "the",
+            "stop"
+          ],
+          "answers": [
+            "get off at the next stop"
+          ],
+          "explanation": "Выйти из автобуса — get off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-06",
+          "type": "word_order",
+          "prompt": "Когда ты вернулся?",
+          "options": [
+            "did",
+            "get",
+            "when",
+            "you",
+            "back"
+          ],
+          "answers": [
+            "when did you get back"
+          ],
+          "explanation": "Вернуться — get back.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-07",
+          "type": "word_order",
+          "prompt": "Нам надо избавиться от старой мебели.",
+          "options": [
+            "to",
+            "of",
+            "furniture",
+            "get",
+            "we",
+            "rid",
+            "need",
+            "the",
+            "old"
+          ],
+          "answers": [
+            "we need to get rid of the old furniture"
+          ],
+          "explanation": "Избавиться — get rid of.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-08",
+          "type": "find_error",
+          "prompt": "Get up the bus here.",
+          "options": [
+            "Get",
+            "up",
+            "the",
+            "bus",
+            "here"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Сесть в автобус — get on.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-09",
+          "type": "find_error",
+          "prompt": "He stole the money and got by with it.",
+          "options": [
+            "He",
+            "stole",
+            "the",
+            "money",
+            "and",
+            "got",
+            "by",
+            "with",
+            "it"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Остаться безнаказанным — got away with it.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-10",
+          "type": "find_error",
+          "prompt": "She still hasn't got off her divorce.",
+          "options": [
+            "She",
+            "still",
+            "hasn't",
+            "got",
+            "off",
+            "her",
+            "divorce"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Пережить — got over.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Садись в машину!",
+          "options": [
+            "Get up the car!",
+            "Get over the car!",
+            "Get in the car!",
+            "Get on the car!"
+          ],
+          "answers": [
+            "Get in the car!"
+          ],
+          "explanation": "Машина — get in.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Как вы ладите с соседями?",
+          "options": [
+            "How do you get over with your neighbours?",
+            "How do you get by your neighbours?",
+            "How do you get off with your neighbours?",
+            "How do you get on with your neighbours?"
+          ],
+          "answers": [
+            "How do you get on with your neighbours?"
+          ],
+          "explanation": "Ладить — get on with.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "take-phrasal",
+      "title": "Фразовые глаголы с take",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| take off | снимать (одежду); взлетать | Take off your shoes. The plane took off. |\n| take up | начать заниматься (хобби); занимать (место) | She took up yoga. |\n| take after | быть похожим на родственника | He takes after his father. |\n| take back | вернуть (в магазин); забрать слова назад | I took the shirt back. |\n| take over | взять на себя, перенять контроль | A new manager took over. |\n| take in | понять, усвоить; обмануть | It was too much to take in. |\n| take on | брать (работу, ответственность, сотрудников) | We're taking on new staff. |\n| take out | вынуть; пригласить (в ресторан) | He took me out to dinner. |",
+      "exercises": [
+        {
+          "key": "take-phrasal-01",
+          "type": "choose_form",
+          "prompt": "Please take ___ your coat and sit down.",
+          "options": [
+            "off",
+            "after",
+            "up",
+            "over"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Снять — take off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-02",
+          "type": "choose_form",
+          "prompt": "She looks just like her mother. She takes ___ her.",
+          "options": [
+            "off",
+            "over",
+            "up",
+            "after"
+          ],
+          "answers": [
+            "after"
+          ],
+          "explanation": "Быть похожим — take after.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-03",
+          "type": "choose_form",
+          "prompt": "I've decided to take ___ tennis.",
+          "options": [
+            "in",
+            "off",
+            "up",
+            "after"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Начать заниматься — take up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-04",
+          "type": "choose_form",
+          "prompt": "When the director retired, his son took ___ the company.",
+          "options": [
+            "in",
+            "off",
+            "up",
+            "over"
+          ],
+          "answers": [
+            "over"
+          ],
+          "explanation": "Взять контроль — take over.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-05",
+          "type": "word_order",
+          "prompt": "Самолёт взлетел вовремя.",
+          "options": [
+            "off",
+            "the",
+            "took",
+            "plane",
+            "time",
+            "on"
+          ],
+          "answers": [
+            "the plane took off on time"
+          ],
+          "explanation": "Взлетать — take off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-06",
+          "type": "word_order",
+          "prompt": "Я верну эти туфли в магазин.",
+          "options": [
+            "the",
+            "to",
+            "back",
+            "take",
+            "shop",
+            "these",
+            "shoes",
+            "will",
+            "I"
+          ],
+          "answers": [
+            "I will take these shoes back to the shop"
+          ],
+          "explanation": "Вернуть — take back.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-07",
+          "type": "word_order",
+          "prompt": "Он пригласил её на ужин.",
+          "options": [
+            "he",
+            "to",
+            "out",
+            "took",
+            "her",
+            "dinner"
+          ],
+          "answers": [
+            "he took her out to dinner"
+          ],
+          "explanation": "Пригласить — take out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-08",
+          "type": "find_error",
+          "prompt": "My son takes up his grandfather — they're both very tall.",
+          "options": [
+            "My",
+            "son",
+            "takes",
+            "up",
+            "his",
+            "grandfather",
+            "they're",
+            "both",
+            "very",
+            "tall"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Быть похожим — takes after.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-09",
+          "type": "find_error",
+          "prompt": "The company is taking up 50 new workers.",
+          "options": [
+            "The",
+            "company",
+            "is",
+            "taking",
+            "up",
+            "50",
+            "new",
+            "workers"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Нанимать — taking on.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-10",
+          "type": "find_error",
+          "prompt": "I took after jogging last month.",
+          "options": [
+            "I",
+            "took",
+            "after",
+            "jogging",
+            "last",
+            "month"
+          ],
+          "answers": [
+            "after"
+          ],
+          "explanation": "Начать заниматься — took up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Это слишком много, чтобы осмыслить.",
+          "options": [
+            "It's too much to take up.",
+            "It's too much to take in.",
+            "It's too much to take on in.",
+            "It's too much to take after."
+          ],
+          "answers": [
+            "It's too much to take in."
+          ],
+          "explanation": "Осмыслить — take in.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "take-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Я беру свои слова назад.",
+          "options": [
+            "I take it after.",
+            "I take back it.",
+            "I take it back.",
+            "I take over it."
+          ],
+          "answers": [
+            "I take it back."
+          ],
+          "explanation": "Местоимение в середине: take it back.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "put-phrasal",
+      "title": "Фразовые глаголы с put",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| put on | надеть; включить; набрать (вес) | Put on your coat. He's put on weight. |\n| put off | отложить | Don't put it off until tomorrow. |\n| put away | убрать на место | Put your toys away. |\n| put up | поднять; повесить; приютить | Put up your hand. We can put you up. |\n| put up with | терпеть | I can't put up with the noise. |\n| put out | потушить | Firefighters put out the fire. |\n| put down | положить; записать | Put the bag down. |\n| put through | соединить (по телефону) | I'll put you through. |\n| put forward | выдвинуть (идею) | She put forward a plan. |",
+      "exercises": [
+        {
+          "key": "put-phrasal-01",
+          "type": "choose_form",
+          "prompt": "It's cold. Put ___ a sweater.",
+          "options": [
+            "up",
+            "off",
+            "out",
+            "on"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Надеть — put on.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-02",
+          "type": "choose_form",
+          "prompt": "We had to put ___ the meeting until Friday.",
+          "options": [
+            "up",
+            "off",
+            "away",
+            "on"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Отложить — put off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-03",
+          "type": "choose_form",
+          "prompt": "I can't put ___ his rudeness any more.",
+          "options": [
+            "up with",
+            "on with",
+            "up",
+            "off with"
+          ],
+          "answers": [
+            "up with"
+          ],
+          "explanation": "Терпеть — put up with.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-04",
+          "type": "choose_form",
+          "prompt": "It took two hours to put ___ the fire.",
+          "options": [
+            "down",
+            "off",
+            "away",
+            "out"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Потушить — put out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-05",
+          "type": "word_order",
+          "prompt": "Убери свои вещи.",
+          "options": [
+            "put",
+            "away",
+            "your",
+            "things"
+          ],
+          "answers": [
+            "put your things away"
+          ],
+          "explanation": "Убрать — put away.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-06",
+          "type": "word_order",
+          "prompt": "Не откладывай это на завтра.",
+          "options": [
+            "it",
+            "until",
+            "don't",
+            "tomorrow",
+            "put",
+            "off"
+          ],
+          "answers": [
+            "don't put it off until tomorrow"
+          ],
+          "explanation": "Отложить — put off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-07",
+          "type": "word_order",
+          "prompt": "Он набрал вес.",
+          "options": [
+            "weight",
+            "put",
+            "has",
+            "he",
+            "on"
+          ],
+          "answers": [
+            "he has put on weight"
+          ],
+          "explanation": "Набрать вес — put on weight.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-08",
+          "type": "find_error",
+          "prompt": "Please put off your shoes before you come in.",
+          "options": [
+            "Please",
+            "put",
+            "off",
+            "your",
+            "shoes",
+            "before",
+            "you",
+            "come",
+            "in"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Снять — take off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-09",
+          "type": "find_error",
+          "prompt": "I'll put you up to the manager.",
+          "options": [
+            "I'll",
+            "put",
+            "you",
+            "up",
+            "to",
+            "the",
+            "manager"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Соединить по телефону — put you through.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-10",
+          "type": "find_error",
+          "prompt": "How can you put on with her behaviour?",
+          "options": [
+            "How",
+            "can",
+            "you",
+            "put",
+            "on",
+            "with",
+            "her",
+            "behaviour"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Терпеть — put up with.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Можно у вас переночевать?",
+          "options": [
+            "Could you put me on for the night?",
+            "Could you put me off for the night?",
+            "Could you put me up for the night?",
+            "Could you put up me for the night?"
+          ],
+          "answers": [
+            "Could you put me up for the night?"
+          ],
+          "explanation": "Приютить — put up (местоимение в середине).",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "put-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Она выдвинула интересную идею.",
+          "options": [
+            "She put an interesting idea on.",
+            "She put off an interesting idea.",
+            "She put up with an interesting idea.",
+            "She put forward an interesting idea."
+          ],
+          "answers": [
+            "She put forward an interesting idea."
+          ],
+          "explanation": "Выдвинуть — put forward.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "come-go-phrasal",
+      "title": "Фразовые глаголы с come и go",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## come {#come}\n| Глагол | Значение |\n| --- | --- |\n| come back | вернуться |\n| come in | входить |\n| come across | случайно найти, встретить |\n| come up with | придумать (идею) |\n| come round / over | зайти в гости |\n| come up | возникнуть (о проблеме, теме) |\n\n## go {#go}\n| Глагол | Значение |\n| --- | --- |\n| go on | продолжать; происходить (What's going on?) |\n| go out | выйти; гулять, встречаться; погаснуть |\n| go off | сработать (будильник); испортиться (еда); взорваться |\n| go up / down | расти / снижаться (цены) |\n| go through | пройти через, пережить; просмотреть |\n| go over | повторить, проверить |",
+      "exercises": [
+        {
+          "key": "come-go-phrasal-01",
+          "type": "choose_form",
+          "prompt": "What's going ___? Why is everyone shouting?",
+          "options": [
+            "up",
+            "on",
+            "off",
+            "over"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Происходить — go on.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-02",
+          "type": "choose_form",
+          "prompt": "My alarm didn't go ___ this morning.",
+          "options": [
+            "off",
+            "up",
+            "on",
+            "out"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Сработать — go off.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-03",
+          "type": "choose_form",
+          "prompt": "She came ___ a brilliant idea.",
+          "options": [
+            "in with",
+            "over with",
+            "up with",
+            "across with"
+          ],
+          "answers": [
+            "up with"
+          ],
+          "explanation": "Придумать — come up with.",
+          "rule_anchor": "come"
+        },
+        {
+          "key": "come-go-phrasal-04",
+          "type": "choose_form",
+          "prompt": "I came ___ some old photos in the attic.",
+          "options": [
+            "over",
+            "up",
+            "in",
+            "across"
+          ],
+          "answers": [
+            "across"
+          ],
+          "explanation": "Случайно найти — come across.",
+          "rule_anchor": "come"
+        },
+        {
+          "key": "come-go-phrasal-05",
+          "type": "word_order",
+          "prompt": "Продолжай, я слушаю.",
+          "options": [
+            "go",
+            "I'm",
+            "listening",
+            "on"
+          ],
+          "answers": [
+            "go on I'm listening"
+          ],
+          "explanation": "Продолжать — go on.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-06",
+          "type": "word_order",
+          "prompt": "Цены снова выросли.",
+          "options": [
+            "again",
+            "up",
+            "have",
+            "prices",
+            "gone"
+          ],
+          "answers": [
+            "prices have gone up again"
+          ],
+          "explanation": "Расти — go up.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-07",
+          "type": "word_order",
+          "prompt": "Заходи ко мне завтра.",
+          "options": [
+            "come",
+            "tomorrow",
+            "over"
+          ],
+          "answers": [
+            "come over tomorrow"
+          ],
+          "explanation": "Зайти в гости — come over.",
+          "rule_anchor": "come"
+        },
+        {
+          "key": "come-go-phrasal-08",
+          "type": "find_error",
+          "prompt": "The milk has gone out. It smells awful.",
+          "options": [
+            "The",
+            "milk",
+            "has",
+            "gone",
+            "out",
+            "It",
+            "smells",
+            "awful"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Испортиться — gone off.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-09",
+          "type": "find_error",
+          "prompt": "Let's go up the answers before the exam.",
+          "options": [
+            "Let's",
+            "go",
+            "up",
+            "the",
+            "answers",
+            "before",
+            "the",
+            "exam"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Повторить, проверить — go over.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-10",
+          "type": "find_error",
+          "prompt": "We need to come in with a new plan.",
+          "options": [
+            "We",
+            "need",
+            "to",
+            "come",
+            "in",
+            "with",
+            "a",
+            "new",
+            "plan"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Придумать — come up with.",
+          "rule_anchor": "come"
+        },
+        {
+          "key": "come-go-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Свет погас.",
+          "options": [
+            "The lights went off out.",
+            "The lights went down off.",
+            "The lights went out.",
+            "The lights came out."
+          ],
+          "answers": [
+            "The lights went out."
+          ],
+          "explanation": "Погаснуть — go out.",
+          "rule_anchor": "go"
+        },
+        {
+          "key": "come-go-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Возникла проблема.",
+          "options": [
+            "A problem has come up.",
+            "A problem has come across.",
+            "A problem has come in up.",
+            "A problem has gone up."
+          ],
+          "answers": [
+            "A problem has come up."
+          ],
+          "explanation": "Возникнуть — come up.",
+          "rule_anchor": "come"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "turn-phrasal",
+      "title": "Фразовые глаголы с turn",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| turn on / off | включить / выключить | Turn off the lights. |\n| turn up / down | сделать громче / тише; появиться / отказать | Turn the music down. He turned up late. She turned down the offer. |\n| turn into | превратиться | The frog turned into a prince. |\n| turn out | оказаться | It turned out that he was right. |\n| turn around | обернуться, развернуться | Turn around! |\n| turn to | обратиться (за помощью) | You can always turn to me. |\n| turn over | перевернуть | Turn over the page. |",
+      "exercises": [
+        {
+          "key": "turn-phrasal-01",
+          "type": "choose_form",
+          "prompt": "It's too dark. Turn ___ the light, please.",
+          "options": [
+            "down",
+            "into",
+            "on",
+            "off"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Включить — turn on.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-02",
+          "type": "choose_form",
+          "prompt": "She was offered the job, but she turned it ___.",
+          "options": [
+            "up",
+            "off",
+            "down",
+            "over"
+          ],
+          "answers": [
+            "down"
+          ],
+          "explanation": "Отказать — turn down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-03",
+          "type": "choose_form",
+          "prompt": "The trip turned ___ to be a disaster.",
+          "options": [
+            "up",
+            "into",
+            "over",
+            "out"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Оказаться — turn out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-04",
+          "type": "choose_form",
+          "prompt": "In winter the water turns ___ ice.",
+          "options": [
+            "into",
+            "out",
+            "over",
+            "up"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Превратиться — turn into.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-05",
+          "type": "word_order",
+          "prompt": "Сделай музыку тише.",
+          "options": [
+            "down",
+            "the",
+            "music",
+            "turn"
+          ],
+          "answers": [
+            "turn the music down"
+          ],
+          "explanation": "Тише — turn down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-06",
+          "type": "word_order",
+          "prompt": "Он появился в полночь.",
+          "options": [
+            "he",
+            "up",
+            "midnight",
+            "turned",
+            "at"
+          ],
+          "answers": [
+            "he turned up at midnight"
+          ],
+          "explanation": "Появиться — turn up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-07",
+          "type": "word_order",
+          "prompt": "Ты всегда можешь обратиться ко мне.",
+          "options": [
+            "you",
+            "turn",
+            "always",
+            "to",
+            "can",
+            "me"
+          ],
+          "answers": [
+            "you can always turn to me"
+          ],
+          "explanation": "Обратиться — turn to.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-08",
+          "type": "find_error",
+          "prompt": "Turn up the TV, I'm on the phone.",
+          "options": [
+            "Turn",
+            "up",
+            "the",
+            "TV",
+            "I'm",
+            "on",
+            "the",
+            "phone"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Тише — turn down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-09",
+          "type": "find_error",
+          "prompt": "It turned into that she was his sister.",
+          "options": [
+            "It",
+            "turned",
+            "into",
+            "that",
+            "she",
+            "was",
+            "his",
+            "sister"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Оказаться — It turned out that…",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-10",
+          "type": "find_error",
+          "prompt": "Turn on your phones during the exam, please.",
+          "options": [
+            "Turn",
+            "on",
+            "your",
+            "phones",
+            "during",
+            "the",
+            "exam",
+            "please"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Выключить — turn off.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Обернись!",
+          "options": [
+            "Turn into!",
+            "Turn around!",
+            "Turn over!",
+            "Turn out!"
+          ],
+          "answers": [
+            "Turn around!"
+          ],
+          "explanation": "Обернуться — turn around.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "turn-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Переверни страницу.",
+          "options": [
+            "Turn the page into.",
+            "Turn out the page.",
+            "Turn the page around up.",
+            "Turn the page over."
+          ],
+          "answers": [
+            "Turn the page over."
+          ],
+          "explanation": "Перевернуть — turn over.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "give-phrasal",
+      "title": "Фразовые глаголы с give",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| give up | бросить (привычку); сдаться | He gave up smoking. Don't give up! |\n| give back | вернуть | Give me my book back. |\n| give away | отдать бесплатно; выдать (секрет) | She gave away her old clothes. |\n| give in | уступить, сдаться | Finally he gave in and agreed. |\n| give out | раздавать; закончиться (силы) | The teacher gave out the tests. |\n| give off | выделять (запах, тепло) | The fire gave off a lot of heat. |\n\n## give up + V-ing {#ing}\n*give up smoking / eating meat* — после give up герундий.",
+      "exercises": [
+        {
+          "key": "give-phrasal-01",
+          "type": "choose_form",
+          "prompt": "My dad gave ___ smoking last year.",
+          "options": [
+            "up",
+            "away",
+            "in",
+            "out"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Бросить — give up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-02",
+          "type": "choose_form",
+          "prompt": "Can you give me ___ my pen, please?",
+          "options": [
+            "out",
+            "up",
+            "back",
+            "away"
+          ],
+          "answers": [
+            "back"
+          ],
+          "explanation": "Вернуть — give back.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-03",
+          "type": "choose_form",
+          "prompt": "The teacher gave ___ the exam papers.",
+          "options": [
+            "out",
+            "off",
+            "in",
+            "up"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Раздать — give out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-04",
+          "type": "choose_form",
+          "prompt": "She gave up ___ meat ten years ago.",
+          "options": [
+            "eaten",
+            "to eat",
+            "eating",
+            "eat"
+          ],
+          "answers": [
+            "eating"
+          ],
+          "explanation": "Give up + V-ing.",
+          "rule_anchor": "ing"
+        },
+        {
+          "key": "give-phrasal-05",
+          "type": "word_order",
+          "prompt": "Она никогда не сдаётся.",
+          "options": [
+            "she",
+            "gives",
+            "never",
+            "up"
+          ],
+          "answers": [
+            "she never gives up"
+          ],
+          "explanation": "Сдаваться — give up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-06",
+          "type": "word_order",
+          "prompt": "Он отдал свои книги бесплатно.",
+          "options": [
+            "away",
+            "books",
+            "gave",
+            "he",
+            "his"
+          ],
+          "answers": [
+            "he gave away his books"
+          ],
+          "explanation": "Отдать бесплатно — give away.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-07",
+          "type": "word_order",
+          "prompt": "В конце концов она уступила.",
+          "options": [
+            "gave",
+            "in",
+            "she",
+            "the",
+            "end",
+            "in"
+          ],
+          "answers": [
+            "in the end she gave in"
+          ],
+          "explanation": "Уступить — give in.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-08",
+          "type": "find_error",
+          "prompt": "I gave out smoking two years ago.",
+          "options": [
+            "I",
+            "gave",
+            "out",
+            "smoking",
+            "two",
+            "years",
+            "ago"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Бросить — gave up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-09",
+          "type": "find_error",
+          "prompt": "Please give back me my keys.",
+          "options": [
+            "Please",
+            "give",
+            "back",
+            "me",
+            "my",
+            "keys"
+          ],
+          "answers": [
+            "back"
+          ],
+          "explanation": "Местоимение в середине: give me my keys back.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-10",
+          "type": "find_error",
+          "prompt": "He gave up to drink coffee.",
+          "options": [
+            "He",
+            "gave",
+            "up",
+            "to",
+            "drink",
+            "coffee"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Give up + V-ing: gave up drinking.",
+          "rule_anchor": "ing"
+        },
+        {
+          "key": "give-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Не выдавай мой секрет.",
+          "options": [
+            "Don't give my secret away.",
+            "Don't give out my secret away.",
+            "Don't give in my secret.",
+            "Don't give up my secret."
+          ],
+          "answers": [
+            "Don't give my secret away."
+          ],
+          "explanation": "Выдать — give away.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "give-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Эти цветы источают приятный запах.",
+          "options": [
+            "These flowers give off a nice smell.",
+            "These flowers give up a nice smell.",
+            "These flowers give out of a nice smell.",
+            "These flowers give in a nice smell."
+          ],
+          "answers": [
+            "These flowers give off a nice smell."
+          ],
+          "explanation": "Выделять запах — give off.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "break-phrasal",
+      "title": "Фразовые глаголы с break",
+      "level": "B2",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| break down | сломаться (машина); расплакаться | Our car broke down. She broke down in tears. |\n| break up | расстаться; закончиться (занятия) | They broke up last year. School breaks up in July. |\n| break in / into | вломиться | Someone broke into our flat. |\n| break out | начаться (война, пожар); сбежать | A fire broke out. |\n| break off | прервать (отношения, разговор) | They broke off the engagement. |\n| break through | прорваться | The sun broke through the clouds. |\n\n## into и in {#into}\n*break into + место*: *They broke into the house.* Без дополнения — *break in*: *Thieves broke in last night.*",
+      "exercises": [
+        {
+          "key": "break-phrasal-01",
+          "type": "choose_form",
+          "prompt": "Our car broke ___ on the motorway.",
+          "options": [
+            "up",
+            "in",
+            "out",
+            "down"
+          ],
+          "answers": [
+            "down"
+          ],
+          "explanation": "Сломаться — break down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-02",
+          "type": "choose_form",
+          "prompt": "Tom and Anna broke ___ after five years together.",
+          "options": [
+            "down",
+            "off",
+            "out",
+            "up"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Расстаться — break up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-03",
+          "type": "choose_form",
+          "prompt": "The war broke ___ in 1939.",
+          "options": [
+            "out",
+            "down",
+            "up",
+            "into"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Начаться — break out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-04",
+          "type": "choose_form",
+          "prompt": "Thieves broke ___ the museum last night.",
+          "options": [
+            "out",
+            "off",
+            "into",
+            "in"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "С местом — break into.",
+          "rule_anchor": "into"
+        },
+        {
+          "key": "break-phrasal-05",
+          "type": "word_order",
+          "prompt": "Лифт сломался.",
+          "options": [
+            "lift",
+            "the",
+            "down",
+            "has",
+            "broken"
+          ],
+          "answers": [
+            "the lift has broken down"
+          ],
+          "explanation": "Сломаться — break down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-06",
+          "type": "word_order",
+          "prompt": "Ночью кто-то вломился.",
+          "options": [
+            "at",
+            "night",
+            "someone",
+            "broke",
+            "in"
+          ],
+          "answers": [
+            "someone broke in at night"
+          ],
+          "explanation": "Без дополнения — break in.",
+          "rule_anchor": "into"
+        },
+        {
+          "key": "break-phrasal-07",
+          "type": "word_order",
+          "prompt": "Солнце пробилось сквозь облака.",
+          "options": [
+            "broke",
+            "through",
+            "clouds",
+            "sun",
+            "the",
+            "the"
+          ],
+          "answers": [
+            "the sun broke through the clouds"
+          ],
+          "explanation": "Прорваться — break through.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-08",
+          "type": "find_error",
+          "prompt": "A fire broke up in the kitchen.",
+          "options": [
+            "A",
+            "fire",
+            "broke",
+            "up",
+            "in",
+            "the",
+            "kitchen"
+          ],
+          "answers": [
+            "up"
+          ],
+          "explanation": "Начаться — broke out.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-09",
+          "type": "find_error",
+          "prompt": "They broke in our house while we were away.",
+          "options": [
+            "They",
+            "broke",
+            "in",
+            "our",
+            "house",
+            "while",
+            "we",
+            "were",
+            "away"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "С местом — broke into our house.",
+          "rule_anchor": "into"
+        },
+        {
+          "key": "break-phrasal-10",
+          "type": "find_error",
+          "prompt": "She broke out with her boyfriend.",
+          "options": [
+            "She",
+            "broke",
+            "out",
+            "with",
+            "her",
+            "boyfriend"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Расстаться — broke up.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Она расплакалась.",
+          "options": [
+            "She broke out in tears down.",
+            "She broke up in tears.",
+            "She broke down in tears.",
+            "She broke off in tears."
+          ],
+          "answers": [
+            "She broke down in tears."
+          ],
+          "explanation": "Расплакаться — break down.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "break-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Они прервали переговоры.",
+          "options": [
+            "They broke down the talks.",
+            "They broke up with the talks.",
+            "They broke out the talks.",
+            "They broke off the talks."
+          ],
+          "answers": [
+            "They broke off the talks."
+          ],
+          "explanation": "Прервать — break off.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "three-part-phrasal",
+      "title": "Трёхчастные фразовые глаголы",
+      "level": "B2",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Частые {#list}\n| Глагол | Значение |\n| --- | --- |\n| look forward to | ждать с нетерпением |\n| put up with | терпеть |\n| run out of | закончиться (запас) |\n| get on with | ладить; продолжать (работу) |\n| come up with | придумать |\n| keep up with | не отставать |\n| catch up with | догнать |\n| get away with | остаться безнаказанным |\n| cut down on | сократить (потребление) |\n| look down on | смотреть свысока |\n| drop out of | бросить (учёбу) |\n\n## Порядок {#order}\nНеразделяемые: дополнение всегда **после** всех частиц: *put up with **it*** (не ~~put it up with~~).\nПосле *to* в *look forward to* — V-ing.",
+      "exercises": [
+        {
+          "key": "three-part-phrasal-01",
+          "type": "choose_form",
+          "prompt": "We've run ___ milk. Can you buy some?",
+          "options": [
+            "out of",
+            "off of",
+            "down on",
+            "out"
+          ],
+          "answers": [
+            "out of"
+          ],
+          "explanation": "Закончиться — run out of.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-02",
+          "type": "choose_form",
+          "prompt": "You should cut ___ sugar.",
+          "options": [
+            "up with",
+            "out of",
+            "off on",
+            "down on"
+          ],
+          "answers": [
+            "down on"
+          ],
+          "explanation": "Сократить — cut down on.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-03",
+          "type": "choose_form",
+          "prompt": "Walk slowly, I can't keep ___ you!",
+          "options": [
+            "up with",
+            "down on",
+            "out of",
+            "on with"
+          ],
+          "answers": [
+            "up with"
+          ],
+          "explanation": "Не отставать — keep up with.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-04",
+          "type": "choose_form",
+          "prompt": "How do you put ___ all that noise?",
+          "options": [
+            "on with",
+            "up",
+            "up with",
+            "off with"
+          ],
+          "answers": [
+            "up with"
+          ],
+          "explanation": "Терпеть — put up with.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "three-part-phrasal-05",
+          "type": "word_order",
+          "prompt": "Я с нетерпением жду встречи с тобой.",
+          "options": [
+            "meeting",
+            "forward",
+            "you",
+            "look",
+            "I",
+            "to"
+          ],
+          "answers": [
+            "I look forward to meeting you"
+          ],
+          "explanation": "Look forward to + V-ing.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "three-part-phrasal-06",
+          "type": "word_order",
+          "prompt": "Он бросил университет.",
+          "options": [
+            "university",
+            "of",
+            "out",
+            "dropped",
+            "he"
+          ],
+          "answers": [
+            "he dropped out of university"
+          ],
+          "explanation": "Бросить учёбу — drop out of.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-07",
+          "type": "word_order",
+          "prompt": "Мне нужно догнать остальных.",
+          "options": [
+            "the",
+            "catch",
+            "I",
+            "to",
+            "with",
+            "up",
+            "need",
+            "others"
+          ],
+          "answers": [
+            "I need to catch up with the others"
+          ],
+          "explanation": "Догнать — catch up with.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-08",
+          "type": "find_error",
+          "prompt": "I can't put it up with any longer.",
+          "options": [
+            "I",
+            "can't",
+            "put",
+            "it",
+            "up",
+            "with",
+            "any",
+            "longer"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "Дополнение после всех частиц: put up with it.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "three-part-phrasal-09",
+          "type": "find_error",
+          "prompt": "We ran out off petrol on the way.",
+          "options": [
+            "We",
+            "ran",
+            "out",
+            "off",
+            "petrol",
+            "on",
+            "the",
+            "way"
+          ],
+          "answers": [
+            "off"
+          ],
+          "explanation": "Run out of.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-10",
+          "type": "find_error",
+          "prompt": "She always comes up for great ideas.",
+          "options": [
+            "She",
+            "always",
+            "comes",
+            "up",
+            "for",
+            "great",
+            "ideas"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Придумать — comes up with.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "three-part-phrasal-11",
+          "type": "translate_choice",
+          "prompt": "Ему это сошло с рук.",
+          "options": [
+            "He got away with it.",
+            "He got with it away.",
+            "He got it away with.",
+            "He got away it with."
+          ],
+          "answers": [
+            "He got away with it."
+          ],
+          "explanation": "Get away with + дополнение в конце.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "three-part-phrasal-12",
+          "type": "translate_choice",
+          "prompt": "Продолжай работу.",
+          "options": [
+            "Get on your work with.",
+            "Get on with your work.",
+            "Get with on your work.",
+            "Get your work on with."
+          ],
+          "answers": [
+            "Get on with your work."
+          ],
+          "explanation": "Get on with — продолжать.",
+          "rule_anchor": "order"
+        }
+      ]
+    },
+    {
+      "section": "phrasal-verbs",
+      "slug": "phrasal-vs-formal",
+      "title": "Фразовый глагол или нейтральный синоним",
+      "level": "B2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Стиль {#style}\nФразовые глаголы — **разговорные**; в официальных письмах, отчётах и эссе чаще используют однословные синонимы латинского происхождения.\n\n## Пары {#pairs}\n| Фразовый (разговорный) | Нейтральный / формальный |\n| --- | --- |\n| put off | postpone |\n| find out | discover |\n| go up | increase, rise |\n| cut down on | reduce |\n| look into | investigate |\n| set up | establish |\n| carry out | conduct, perform |\n| give up | abandon, quit |\n| come up with | devise, propose |\n| turn down | reject, refuse |\n| get in touch with | contact |\n\n## Совет {#tip}\nВ письме другу — фразовые глаголы звучат естественно. В деловом письме: *We regret to inform you that your application has been rejected* (не ~~turned down~~ — хотя и не ошибка).",
+      "exercises": [
+        {
+          "key": "phrasal-vs-formal-01",
+          "type": "choose_form",
+          "prompt": "(formal) The meeting has been ___ until next week.",
+          "options": [
+            "put out",
+            "postponed",
+            "posted",
+            "turned off"
+          ],
+          "answers": [
+            "postponed"
+          ],
+          "explanation": "Формально — postpone.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-02",
+          "type": "choose_form",
+          "prompt": "(formal) The company was ___ in 1995.",
+          "options": [
+            "got up",
+            "established",
+            "set out",
+            "put up"
+          ],
+          "answers": [
+            "established"
+          ],
+          "explanation": "Формально — establish (= set up).",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-03",
+          "type": "choose_form",
+          "prompt": "(formal) Researchers ___ an experiment.",
+          "options": [
+            "went through",
+            "put out",
+            "carried on",
+            "conducted"
+          ],
+          "answers": [
+            "conducted"
+          ],
+          "explanation": "Формально — conduct (= carry out).",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-04",
+          "type": "choose_form",
+          "prompt": "(informal) We need to ___ what happened.",
+          "options": [
+            "discover out",
+            "investigate out",
+            "find up",
+            "find out"
+          ],
+          "answers": [
+            "find out"
+          ],
+          "explanation": "Разговорно — find out.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "phrasal-vs-formal-05",
+          "type": "word_order",
+          "prompt": "Цены выросли. (формально)",
+          "options": [
+            "increased",
+            "prices",
+            "have"
+          ],
+          "answers": [
+            "prices have increased"
+          ],
+          "explanation": "Формально — increase (= go up).",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-06",
+          "type": "word_order",
+          "prompt": "Мы проведём расследование по этому делу. (формально)",
+          "options": [
+            "will",
+            "investigate",
+            "the",
+            "matter",
+            "we"
+          ],
+          "answers": [
+            "we will investigate the matter"
+          ],
+          "explanation": "Investigate (= look into).",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-07",
+          "type": "word_order",
+          "prompt": "Свяжитесь с нами. (формально)",
+          "options": [
+            "contact",
+            "please",
+            "us"
+          ],
+          "answers": [
+            "please contact us"
+          ],
+          "explanation": "Contact (= get in touch with).",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-08",
+          "type": "find_error",
+          "prompt": "We must reduce down our costs.",
+          "options": [
+            "We",
+            "must",
+            "reduce",
+            "down",
+            "our",
+            "costs"
+          ],
+          "answers": [
+            "down"
+          ],
+          "explanation": "Reduce — без частицы.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-09",
+          "type": "find_error",
+          "prompt": "The police are investigating into the crime.",
+          "options": [
+            "The",
+            "police",
+            "are",
+            "investigating",
+            "into",
+            "the",
+            "crime"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Investigate — без into.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-10",
+          "type": "find_error",
+          "prompt": "Please contact with our office.",
+          "options": [
+            "Please",
+            "contact",
+            "with",
+            "our",
+            "office"
+          ],
+          "answers": [
+            "with"
+          ],
+          "explanation": "Contact — без with.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "phrasal-vs-formal-11",
+          "type": "translate_choice",
+          "prompt": "Ваша заявка отклонена. (официально)",
+          "options": [
+            "Your application has been turned off.",
+            "Your application has been put off.",
+            "Your application has been rejected.",
+            "Your application has been rejected down."
+          ],
+          "answers": [
+            "Your application has been rejected."
+          ],
+          "explanation": "Формально — reject.",
+          "rule_anchor": "tip"
+        },
+        {
+          "key": "phrasal-vs-formal-12",
+          "type": "translate_choice",
+          "prompt": "Нам нужно сократить расходы. (официально)",
+          "options": [
+            "We need to reduce expenses.",
+            "We need to reduce down expenses.",
+            "We need to cut down expenses on.",
+            "We need to cut expenses down on."
+          ],
+          "answers": [
+            "We need to reduce expenses."
+          ],
+          "explanation": "Формально — reduce.",
+          "rule_anchor": "pairs"
+        }
+      ]
+    }
+  ]
+}

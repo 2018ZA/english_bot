@@ -1,0 +1,3351 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "basics",
+      "slug": "to-be-present",
+      "title": "to be: am / is / are",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Подлежащее | Глагол | Сокращение |\n| --- | --- | --- |\n| I | am | I'm |\n| he / she / it | is | he's, she's, it's |\n| we / you / they | are | we're, you're, they're |\n\n## Когда нужен to be {#usage}\nВ русском «быть» в настоящем времени обычно пропускают, в английском — никогда:\n- кто: *I am a student.* — Я студент.\n- какой: *She is tired.* — Она устала.\n- где: *They are at home.* — Они дома.\n- возраст: *He is ten.* — Ему десять лет.\n\n## Типичные ошибки {#mistakes}\n- Пропуск глагола: ~~She tired.~~ → She is tired.\n- Неверная форма: ~~They is~~ → They are; ~~I is~~ → I am.\n- Лишний to be перед смысловым глаголом: ~~I am like tea.~~ → I like tea.",
+      "section_cheatsheet_md": "| Тема | Формула | Пример |\n| --- | --- | --- |\n| to be сейчас | am / is / are | She is a doctor. |\n| to be в прошлом | was / were | We were at home. |\n| there is / are | there is + ед. ч., there are + мн. ч. | There is a cat. |\n| have got | have / has got | She has got a dog. |\n| Порядок слов | подлежащее → глагол → дополнение → место → время | I read books at home every day. |\n| Общий вопрос | вспомогательный глагол + подлежащее + глагол | Do you like tea? |\n| Специальный вопрос | вопросительное слово + общий вопрос | Where do you live? |\n| Вопрос к подлежащему | who / what + глагол без do | Who lives here? |\n| Отрицание | вспомогательный глагол + not | She doesn't smoke. |\n| Повеление | глагол без подлежащего | Open the window. Don't shout. |\n| Разделительный вопрос | утверждение + краткий вопрос с обратным знаком | You're Tom, aren't you? |",
+      "exercises": [
+        {
+          "key": "to-be-present-01",
+          "type": "choose_form",
+          "prompt": "My brother ___ a doctor.",
+          "options": [
+            "are",
+            "be",
+            "is",
+            "am"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "My brother = he, поэтому is.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "to-be-present-02",
+          "type": "choose_form",
+          "prompt": "We ___ from Russia.",
+          "options": [
+            "is",
+            "be",
+            "am",
+            "are"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "С we используем are.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "to-be-present-03",
+          "type": "choose_form",
+          "prompt": "I ___ hungry.",
+          "options": [
+            "are",
+            "be",
+            "am",
+            "is"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "С I всегда am.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "to-be-present-04",
+          "type": "choose_form",
+          "prompt": "The children ___ in the garden.",
+          "options": [
+            "am",
+            "be",
+            "is",
+            "are"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "The children = they, поэтому are.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "to-be-present-05",
+          "type": "word_order",
+          "prompt": "Я дома.",
+          "options": [
+            "I",
+            "home",
+            "am",
+            "at"
+          ],
+          "answers": [
+            "I am at home"
+          ],
+          "explanation": "«Где» тоже требует to be: I am at home.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "to-be-present-06",
+          "type": "word_order",
+          "prompt": "Она очень умная.",
+          "options": [
+            "is",
+            "clever",
+            "very",
+            "she"
+          ],
+          "answers": [
+            "she is very clever"
+          ],
+          "explanation": "Перед прилагательным нужен to be: she is.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "to-be-present-07",
+          "type": "word_order",
+          "prompt": "Ему двенадцать лет.",
+          "options": [
+            "is",
+            "twelve",
+            "he"
+          ],
+          "answers": [
+            "he is twelve"
+          ],
+          "explanation": "Возраст в английском передаётся через to be: he is twelve.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "to-be-present-08",
+          "type": "find_error",
+          "prompt": "She tired today.",
+          "options": [
+            "She",
+            "tired",
+            "today"
+          ],
+          "answers": [
+            "tired"
+          ],
+          "explanation": "Пропущен to be: She is tired today.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "to-be-present-09",
+          "type": "find_error",
+          "prompt": "They is my friends.",
+          "options": [
+            "They",
+            "is",
+            "my",
+            "friends"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "С they нужно are.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "to-be-present-10",
+          "type": "find_error",
+          "prompt": "I am like coffee.",
+          "options": [
+            "I",
+            "am",
+            "like",
+            "coffee"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "Like — смысловой глагол, am не нужен: I like coffee.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "to-be-present-11",
+          "type": "translate_choice",
+          "prompt": "Мы студенты.",
+          "options": [
+            "We are students.",
+            "Us are students.",
+            "We students.",
+            "We is students."
+          ],
+          "answers": [
+            "We are students."
+          ],
+          "explanation": "Нужен глагол are: We are students.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "to-be-present-12",
+          "type": "translate_choice",
+          "prompt": "Это мой телефон.",
+          "options": [
+            "It's my phone.",
+            "Its my phone.",
+            "It my phone.",
+            "It are my phone."
+          ],
+          "answers": [
+            "It's my phone."
+          ],
+          "explanation": "It is → it's (с апострофом). Its — «его/её» (притяжательное).",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "to-be-negatives-questions",
+      "title": "to be: отрицания и вопросы",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Отрицание {#negative}\nСтавим **not** после am / is / are:\n| Полная форма | Краткая форма |\n| --- | --- |\n| I am not | I'm not |\n| he is not | he isn't / he's not |\n| they are not | they aren't / they're not |\n\nФормы ~~amn't~~ нет: только *I'm not*.\n\n## Вопрос {#question}\nМеняем местами подлежащее и глагол: *She is ready.* → *Is she ready?*\nС вопросительным словом: *Where are you?* *How old is he?*\n\n## Краткие ответы {#short}\n*Are you tired?* — *Yes, I am. / No, I'm not.*\nВ утвердительном кратком ответе сокращение не используем: ~~Yes, I'm.~~ → Yes, I am.",
+      "exercises": [
+        {
+          "key": "to-be-negatives-questions-01",
+          "type": "choose_form",
+          "prompt": "She ___ at school now.",
+          "options": [
+            "don't",
+            "not",
+            "isn't",
+            "aren't"
+          ],
+          "answers": [
+            "isn't"
+          ],
+          "explanation": "Отрицание с she: is + not = isn't.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "to-be-negatives-questions-02",
+          "type": "choose_form",
+          "prompt": "___ your parents at home?",
+          "options": [
+            "Do",
+            "Am",
+            "Is",
+            "Are"
+          ],
+          "answers": [
+            "Are"
+          ],
+          "explanation": "Parents = they, вопрос: Are they…?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "to-be-negatives-questions-03",
+          "type": "choose_form",
+          "prompt": "\"Are you a student?\" — \"Yes, I ___.\"",
+          "options": [
+            "is",
+            "do",
+            "am",
+            "'m"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "В кратком утвердительном ответе сокращение не используется: Yes, I am.",
+          "rule_anchor": "short"
+        },
+        {
+          "key": "to-be-negatives-questions-04",
+          "type": "choose_form",
+          "prompt": "How old ___ your sister?",
+          "options": [
+            "are",
+            "does",
+            "is",
+            "has"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Возраст — с to be: How old is she?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "to-be-negatives-questions-05",
+          "type": "word_order",
+          "prompt": "Ты устал?",
+          "options": [
+            "tired",
+            "you",
+            "are"
+          ],
+          "answers": [
+            "are you tired"
+          ],
+          "explanation": "В вопросе глагол to be идёт перед подлежащим.",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "to-be-negatives-questions-06",
+          "type": "word_order",
+          "prompt": "Я не голоден.",
+          "options": [
+            "I",
+            "not",
+            "hungry",
+            "am"
+          ],
+          "answers": [
+            "I am not hungry"
+          ],
+          "explanation": "Отрицание: am + not.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "to-be-negatives-questions-07",
+          "type": "word_order",
+          "prompt": "Где твои ключи?",
+          "options": [
+            "your",
+            "are",
+            "keys",
+            "where"
+          ],
+          "answers": [
+            "where are your keys"
+          ],
+          "explanation": "Вопросительное слово + are + подлежащее.",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "to-be-negatives-questions-08",
+          "type": "find_error",
+          "prompt": "I amn't ready.",
+          "options": [
+            "I",
+            "amn't",
+            "ready"
+          ],
+          "answers": [
+            "amn't"
+          ],
+          "explanation": "Формы amn't нет: I'm not ready.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "to-be-negatives-questions-09",
+          "type": "find_error",
+          "prompt": "Is they your friends?",
+          "options": [
+            "Is",
+            "they",
+            "your",
+            "friends"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "explanation": "С they нужен are: Are they your friends?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "to-be-negatives-questions-10",
+          "type": "find_error",
+          "prompt": "Yes, she's.",
+          "options": [
+            "Yes",
+            "she's"
+          ],
+          "answers": [
+            "she's"
+          ],
+          "explanation": "В кратком ответе без сокращения: Yes, she is.",
+          "rule_anchor": "short"
+        },
+        {
+          "key": "to-be-negatives-questions-11",
+          "type": "translate_choice",
+          "prompt": "Он не врач.",
+          "options": [
+            "He not a doctor.",
+            "He aren't a doctor.",
+            "He isn't a doctor.",
+            "He doesn't a doctor."
+          ],
+          "answers": [
+            "He isn't a doctor."
+          ],
+          "explanation": "Отрицание to be: isn't.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "to-be-negatives-questions-12",
+          "type": "translate_choice",
+          "prompt": "Это далеко?",
+          "options": [
+            "Is far?",
+            "It is far?",
+            "Is it far?",
+            "Does it far?"
+          ],
+          "answers": [
+            "Is it far?"
+          ],
+          "explanation": "Вопрос: Is + it + прилагательное.",
+          "rule_anchor": "question"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "was-were",
+      "title": "to be в прошлом: was / were",
+      "level": "A1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Подлежащее | Утверждение | Отрицание | Вопрос |\n| --- | --- | --- | --- |\n| I / he / she / it | was | wasn't | Was I…? |\n| we / you / they | were | weren't | Were you…? |\n\n## Когда используем {#usage}\nСостояние, место или признак в прошлом: *I was tired yesterday. We were in Paris last year. The film was boring.*\nМаркеры: *yesterday, last week, in 2010, ago, then.*\n\n## Типичные ошибки {#mistakes}\n- ~~I were~~ → I was; ~~they was~~ → they were.\n- Вопрос без инверсии: ~~You were at home?~~ → Were you at home?\n- Лишний did: ~~Did you be at home?~~ → Were you at home?",
+      "exercises": [
+        {
+          "key": "was-were-01",
+          "type": "choose_form",
+          "prompt": "I ___ at the cinema yesterday.",
+          "options": [
+            "did",
+            "were",
+            "was",
+            "am"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "С I в прошлом — was.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "was-were-02",
+          "type": "choose_form",
+          "prompt": "The shops ___ closed last Sunday.",
+          "options": [
+            "was",
+            "were",
+            "are",
+            "did"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Shops — множественное число: were.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "was-were-03",
+          "type": "choose_form",
+          "prompt": "___ you at work on Monday?",
+          "options": [
+            "Was",
+            "Did",
+            "Were",
+            "Are"
+          ],
+          "answers": [
+            "Were"
+          ],
+          "explanation": "Вопрос с you в прошлом: Were you…?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "was-were-04",
+          "type": "choose_form",
+          "prompt": "It ___ very cold last night.",
+          "options": [
+            "were",
+            "is",
+            "was",
+            "did"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "It + was; last night — прошлое.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "was-were-05",
+          "type": "word_order",
+          "prompt": "Мы были в Лондоне в прошлом году.",
+          "options": [
+            "last",
+            "London",
+            "year",
+            "we",
+            "in",
+            "were"
+          ],
+          "answers": [
+            "we were in London last year"
+          ],
+          "explanation": "We + were; маркер last year в конце.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "was-were-06",
+          "type": "word_order",
+          "prompt": "Фильм не был скучным.",
+          "options": [
+            "film",
+            "boring",
+            "wasn't",
+            "the"
+          ],
+          "answers": [
+            "the film wasn't boring"
+          ],
+          "explanation": "Отрицание: was + not = wasn't.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "was-were-07",
+          "type": "word_order",
+          "prompt": "Где ты был вчера?",
+          "options": [
+            "yesterday",
+            "were",
+            "you",
+            "where"
+          ],
+          "answers": [
+            "where were you yesterday"
+          ],
+          "explanation": "Вопросительное слово + were + подлежащее.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "was-were-08",
+          "type": "find_error",
+          "prompt": "They was very happy.",
+          "options": [
+            "They",
+            "was",
+            "very",
+            "happy"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "С they нужно were.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "was-were-09",
+          "type": "find_error",
+          "prompt": "Did you be at home last night?",
+          "options": [
+            "Did",
+            "you",
+            "be",
+            "at",
+            "home",
+            "last",
+            "night"
+          ],
+          "answers": [
+            "Did"
+          ],
+          "explanation": "С to be did не нужен: Were you at home?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "was-were-10",
+          "type": "find_error",
+          "prompt": "I were late for the meeting.",
+          "options": [
+            "I",
+            "were",
+            "late",
+            "for",
+            "the",
+            "meeting"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "С I нужно was.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "was-were-11",
+          "type": "translate_choice",
+          "prompt": "Погода была отличной.",
+          "options": [
+            "The weather were great.",
+            "The weather is great.",
+            "Weather was great.",
+            "The weather was great."
+          ],
+          "answers": [
+            "The weather was great."
+          ],
+          "explanation": "Weather — неисчисляемое, ед. число: was.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "was-were-12",
+          "type": "translate_choice",
+          "prompt": "Вы были дома?",
+          "options": [
+            "Was you at home?",
+            "Were you at home?",
+            "Did you at home?",
+            "You were at home?"
+          ],
+          "answers": [
+            "Were you at home?"
+          ],
+          "explanation": "Вопрос с you: Were you…?",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "there-is-there-are",
+      "title": "there is / there are",
+      "level": "A1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nКонструкция сообщает, что **что-то где-то есть**. В русском место часто стоит в начале, в английском — в конце:\n*На столе книга.* → *There is a book on the table.*\n\n## Формы {#forms}\n| | Ед. ч. / неисчисляемое | Мн. ч. |\n| --- | --- | --- |\n| + | There is (There's) a cat. | There are two cats. |\n| − | There isn't any milk. | There aren't any chairs. |\n| ? | Is there a bank near here? | Are there any shops? |\n\nГлагол согласуется с **первым** существительным: *There is a pen and two pencils.*\n\n## Типичные ошибки {#mistakes}\n- ~~In the room is a table.~~ → There is a table in the room.\n- ~~It is a park near my house.~~ → There is a park near my house.\n- ~~There are a lot of water.~~ → There is a lot of water (water — неисчисляемое).",
+      "exercises": [
+        {
+          "key": "there-is-there-are-01",
+          "type": "choose_form",
+          "prompt": "There ___ a lot of people in the street.",
+          "options": [
+            "has",
+            "be",
+            "are",
+            "is"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "People — множественное число: there are.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-02",
+          "type": "choose_form",
+          "prompt": "There ___ some milk in the fridge.",
+          "options": [
+            "has",
+            "are",
+            "is",
+            "have"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Milk — неисчисляемое: there is.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-03",
+          "type": "choose_form",
+          "prompt": "___ there a chemist's near here?",
+          "options": [
+            "Is",
+            "Are",
+            "Has",
+            "Does"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "explanation": "Вопрос: Is there…?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-04",
+          "type": "choose_form",
+          "prompt": "There ___ a sofa and two armchairs in the room.",
+          "options": [
+            "have",
+            "be",
+            "is",
+            "are"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Глагол согласуется с первым существительным (a sofa).",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-05",
+          "type": "word_order",
+          "prompt": "В нашем городе есть музей.",
+          "options": [
+            "town",
+            "a",
+            "in",
+            "our",
+            "museum",
+            "there",
+            "is"
+          ],
+          "answers": [
+            "there is a museum in our town"
+          ],
+          "explanation": "There is + что + где.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "there-is-there-are-06",
+          "type": "word_order",
+          "prompt": "В холодильнике нет яиц.",
+          "options": [
+            "there",
+            "in",
+            "eggs",
+            "aren't",
+            "the",
+            "any",
+            "fridge"
+          ],
+          "answers": [
+            "there aren't any eggs in the fridge"
+          ],
+          "explanation": "Отрицание с мн. ч.: there aren't any.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-07",
+          "type": "word_order",
+          "prompt": "Здесь поблизости есть кафе?",
+          "options": [
+            "there",
+            "cafe",
+            "is",
+            "a",
+            "near",
+            "here"
+          ],
+          "answers": [
+            "is there a cafe near here"
+          ],
+          "explanation": "Вопрос: is there + существительное.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-08",
+          "type": "find_error",
+          "prompt": "It is a big park near my house.",
+          "options": [
+            "It",
+            "is",
+            "a",
+            "big",
+            "park",
+            "near",
+            "my",
+            "house"
+          ],
+          "answers": [
+            "It"
+          ],
+          "explanation": "Чтобы сказать «есть», нужен there: There is a big park.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "there-is-there-are-09",
+          "type": "find_error",
+          "prompt": "There are a lot of water in the bottle.",
+          "options": [
+            "There",
+            "are",
+            "a",
+            "lot",
+            "of",
+            "water",
+            "in",
+            "the",
+            "bottle"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "Water — неисчисляемое: there is.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "there-is-there-are-10",
+          "type": "find_error",
+          "prompt": "Are there a bank in this street?",
+          "options": [
+            "Are",
+            "there",
+            "a",
+            "bank",
+            "in",
+            "this",
+            "street"
+          ],
+          "answers": [
+            "Are"
+          ],
+          "explanation": "Bank — ед. число: Is there a bank?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-is-there-are-11",
+          "type": "translate_choice",
+          "prompt": "На стене две картины.",
+          "options": [
+            "It is two pictures on the wall.",
+            "On the wall are two pictures.",
+            "There are two pictures on the wall.",
+            "There is two pictures on the wall."
+          ],
+          "answers": [
+            "There are two pictures on the wall."
+          ],
+          "explanation": "Наличие предметов — there are + мн. ч.; место в конце.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "there-is-there-are-12",
+          "type": "translate_choice",
+          "prompt": "В комнате никого нет.",
+          "options": [
+            "In the room isn't anybody.",
+            "There aren't nobody in the room.",
+            "There isn't anybody in the room.",
+            "It isn't anybody in the room."
+          ],
+          "answers": [
+            "There isn't anybody in the room."
+          ],
+          "explanation": "Отрицание: there isn't + anybody.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "have-got",
+      "title": "have got / has got",
+      "level": "A1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**Have got** = «иметь, у меня есть» (вещи, родственники, внешность, болезни). Типично для британского разговорного английского. Значение то же, что у *have*.\n\n## Формы {#forms}\n| | I / you / we / they | he / she / it |\n| --- | --- | --- |\n| + | have got ('ve got) | has got ('s got) |\n| − | haven't got | hasn't got |\n| ? | Have you got…? | Has she got…? |\n\n## have got или have {#compare}\n- *Have got* — только для обладания и только в настоящем времени.\n- С действиями используем *have*: *I have breakfast at 8.* (не ~~have got breakfast~~)\n- В прошлом: *I had a bike.* (не ~~had got~~ в значении «было»)\n- Вопрос с *have*: *Do you have a car?* С *have got*: *Have you got a car?*",
+      "exercises": [
+        {
+          "key": "have-got-01",
+          "type": "choose_form",
+          "prompt": "My sister ___ long hair.",
+          "options": [
+            "has got",
+            "has get",
+            "is got",
+            "have got"
+          ],
+          "answers": [
+            "has got"
+          ],
+          "explanation": "She → has got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-02",
+          "type": "choose_form",
+          "prompt": "___ you got any brothers?",
+          "options": [
+            "Do",
+            "Has",
+            "Are",
+            "Have"
+          ],
+          "answers": [
+            "Have"
+          ],
+          "explanation": "Вопрос: Have you got…?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-03",
+          "type": "choose_form",
+          "prompt": "We ___ a car. We go everywhere by bus.",
+          "options": [
+            "aren't got",
+            "hasn't got",
+            "haven't got",
+            "don't got"
+          ],
+          "answers": [
+            "haven't got"
+          ],
+          "explanation": "We → haven't got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-04",
+          "type": "choose_form",
+          "prompt": "I usually ___ lunch at one o'clock.",
+          "options": [
+            "has got",
+            "have got",
+            "'ve got",
+            "have"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Действие (обедать) — только have, без got.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "have-got-05",
+          "type": "word_order",
+          "prompt": "У него есть собака.",
+          "options": [
+            "a",
+            "got",
+            "dog",
+            "has",
+            "he"
+          ],
+          "answers": [
+            "he has got a dog"
+          ],
+          "explanation": "He → has got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-06",
+          "type": "word_order",
+          "prompt": "У тебя есть ручка?",
+          "options": [
+            "have",
+            "got",
+            "a",
+            "pen",
+            "you"
+          ],
+          "answers": [
+            "have you got a pen"
+          ],
+          "explanation": "Вопрос: have + you + got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-07",
+          "type": "word_order",
+          "prompt": "У меня болит голова.",
+          "options": [
+            "a",
+            "have",
+            "headache",
+            "I",
+            "got"
+          ],
+          "answers": [
+            "I have got a headache"
+          ],
+          "explanation": "Болезни: I have got a headache.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-got-08",
+          "type": "find_error",
+          "prompt": "She have got blue eyes.",
+          "options": [
+            "She",
+            "have",
+            "got",
+            "blue",
+            "eyes"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "С she нужно has got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-09",
+          "type": "find_error",
+          "prompt": "Do you have got a pen?",
+          "options": [
+            "Do",
+            "you",
+            "have",
+            "got",
+            "a",
+            "pen"
+          ],
+          "answers": [
+            "Do"
+          ],
+          "explanation": "С have got do не нужен: Have you got a pen?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-10",
+          "type": "find_error",
+          "prompt": "We have got dinner at seven.",
+          "options": [
+            "We",
+            "have",
+            "got",
+            "dinner",
+            "at",
+            "seven"
+          ],
+          "answers": [
+            "got"
+          ],
+          "explanation": "Действие (ужинать) — have без got: We have dinner.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "have-got-11",
+          "type": "translate_choice",
+          "prompt": "У меня нет времени.",
+          "options": [
+            "I haven't time got.",
+            "I am not have time.",
+            "I haven't got time.",
+            "I don't got time."
+          ],
+          "answers": [
+            "I haven't got time."
+          ],
+          "explanation": "Отрицание: haven't got.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-got-12",
+          "type": "translate_choice",
+          "prompt": "У неё есть сестра?",
+          "options": [
+            "Have she got a sister?",
+            "Does she got a sister?",
+            "Has she got a sister?",
+            "Is she got a sister?"
+          ],
+          "answers": [
+            "Has she got a sister?"
+          ],
+          "explanation": "Вопрос с she: Has she got…?",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "word-order",
+      "title": "Порядок слов в предложении",
+      "level": "A1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Основная схема {#order}\n**Подлежащее → сказуемое → дополнение → (как) → где → когда**\n*I | read | books | at home | in the evening.*\nВ английском порядок жёсткий: подлежащее нужно всегда, даже *it*: *It is cold.* *It is raining.*\n\n## Наречия частоты {#adverbs}\nalways, usually, often, sometimes, never стоят **перед смысловым глаголом**, но **после to be**:\n*She often reads.* *She is often late.*\n\n## Типичные ошибки {#mistakes}\n- Дополнение не отрываем от глагола: ~~I like very much tea.~~ → I like tea very much.\n- Нет подлежащего: ~~Is cold.~~ → It is cold.\n- Время в середине: ~~I yesterday went home.~~ → I went home yesterday.",
+      "exercises": [
+        {
+          "key": "word-order-01",
+          "type": "choose_form",
+          "prompt": "___ is raining again.",
+          "options": [
+            "This",
+            "What",
+            "There",
+            "It"
+          ],
+          "answers": [
+            "It"
+          ],
+          "explanation": "Безличное предложение требует подлежащего it.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "word-order-02",
+          "type": "choose_form",
+          "prompt": "She ___ late for work.",
+          "options": [
+            "never is",
+            "never",
+            "is not never",
+            "is never"
+          ],
+          "answers": [
+            "is never"
+          ],
+          "explanation": "Наречие частоты — после to be: is never.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "word-order-03",
+          "type": "choose_form",
+          "prompt": "We ___ on Sundays.",
+          "options": [
+            "usually play tennis",
+            "usually tennis play",
+            "play tennis usually always",
+            "play usually tennis"
+          ],
+          "answers": [
+            "usually play tennis"
+          ],
+          "explanation": "Наречие частоты — перед смысловым глаголом.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "word-order-04",
+          "type": "choose_form",
+          "prompt": "I like ___.",
+          "options": [
+            "this song very much",
+            "song this very much",
+            "very much this song",
+            "this very much song"
+          ],
+          "answers": [
+            "this song very much"
+          ],
+          "explanation": "Дополнение сразу после глагола, very much — в конце.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "word-order-05",
+          "type": "word_order",
+          "prompt": "Мы встретили Анну в парке вчера.",
+          "options": [
+            "we",
+            "met",
+            "Anna",
+            "in",
+            "yesterday",
+            "the",
+            "park"
+          ],
+          "answers": [
+            "we met Anna in the park yesterday"
+          ],
+          "explanation": "Порядок: кто → что сделал → кого → где → когда.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "word-order-06",
+          "type": "word_order",
+          "prompt": "Он всегда пьёт кофе утром.",
+          "options": [
+            "drinks",
+            "the",
+            "always",
+            "coffee",
+            "in",
+            "he",
+            "morning"
+          ],
+          "answers": [
+            "he always drinks coffee in the morning"
+          ],
+          "explanation": "Always перед смысловым глаголом; время в конце.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "word-order-07",
+          "type": "word_order",
+          "prompt": "Сегодня холодно.",
+          "options": [
+            "it",
+            "is",
+            "today",
+            "cold"
+          ],
+          "answers": [
+            "it is cold today"
+          ],
+          "explanation": "Нужно формальное подлежащее it.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "word-order-08",
+          "type": "find_error",
+          "prompt": "I like very much chocolate.",
+          "options": [
+            "I",
+            "like",
+            "very",
+            "much",
+            "chocolate"
+          ],
+          "answers": [
+            "very"
+          ],
+          "explanation": "Very much ставим после дополнения: I like chocolate very much.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "word-order-09",
+          "type": "find_error",
+          "prompt": "Is very hot today.",
+          "options": [
+            "Is",
+            "very",
+            "hot",
+            "today"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "explanation": "Нет подлежащего: It is very hot today.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "word-order-10",
+          "type": "find_error",
+          "prompt": "He always is busy.",
+          "options": [
+            "He",
+            "always",
+            "is",
+            "busy"
+          ],
+          "answers": [
+            "always"
+          ],
+          "explanation": "После to be: He is always busy.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "word-order-11",
+          "type": "translate_choice",
+          "prompt": "Я часто читаю книги дома.",
+          "options": [
+            "I read books often at home always.",
+            "I read often books at home.",
+            "I often read books at home.",
+            "Often I read at home books."
+          ],
+          "answers": [
+            "I often read books at home."
+          ],
+          "explanation": "Often — перед глаголом, место — в конце.",
+          "rule_anchor": "order"
+        },
+        {
+          "key": "word-order-12",
+          "type": "translate_choice",
+          "prompt": "Вчера я видел Тома в магазине.",
+          "options": [
+            "I saw in the shop Tom yesterday.",
+            "Yesterday saw I Tom in the shop.",
+            "I yesterday saw Tom in the shop.",
+            "I saw Tom in the shop yesterday."
+          ],
+          "answers": [
+            "I saw Tom in the shop yesterday."
+          ],
+          "explanation": "Дополнение после глагола, место перед временем.",
+          "rule_anchor": "order"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "yes-no-questions",
+      "title": "Общие вопросы",
+      "level": "A1",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Вспомогательный глагол + подлежащее + смысловой глагол**\n| Время | Вопрос |\n| --- | --- |\n| to be | Are you ready? |\n| Present Simple | Do you like it? Does she work? |\n| Past Simple | Did they call? |\n| can / will | Can you swim? Will he come? |\n| Present Perfect | Have you seen it? |\n\n## Вспомогательный глагол выбирают по времени {#aux}\nПосле *does* и *did* смысловой глагол — в начальной форме: *Does she live…? Did you see…?*\n\n## Интонация {#mistakes}\nВ русском вопрос можно задать интонацией, в английском нужна инверсия: ~~You like jazz?~~ → Do you like jazz? (без инверсии — только переспрос с удивлением.)",
+      "exercises": [
+        {
+          "key": "yes-no-questions-01",
+          "type": "choose_form",
+          "prompt": "___ your brother play the guitar?",
+          "options": [
+            "Is",
+            "Do",
+            "Has",
+            "Does"
+          ],
+          "answers": [
+            "Does"
+          ],
+          "explanation": "Brother = he, Present Simple: Does.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-02",
+          "type": "choose_form",
+          "prompt": "___ you see the match last night?",
+          "options": [
+            "Were",
+            "Did",
+            "Have",
+            "Do"
+          ],
+          "answers": [
+            "Did"
+          ],
+          "explanation": "Last night — прошлое: Did.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-03",
+          "type": "choose_form",
+          "prompt": "___ you ever been to Spain?",
+          "options": [
+            "Did",
+            "Do",
+            "Are",
+            "Have"
+          ],
+          "answers": [
+            "Have"
+          ],
+          "explanation": "Been — Present Perfect: Have you…?",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-04",
+          "type": "choose_form",
+          "prompt": "Did she ___ the email?",
+          "options": [
+            "send",
+            "sent",
+            "sending",
+            "sends"
+          ],
+          "answers": [
+            "send"
+          ],
+          "explanation": "После did — начальная форма глагола.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-05",
+          "type": "word_order",
+          "prompt": "Ты умеешь плавать?",
+          "options": [
+            "you",
+            "swim",
+            "can"
+          ],
+          "answers": [
+            "can you swim"
+          ],
+          "explanation": "Can + подлежащее + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "yes-no-questions-06",
+          "type": "word_order",
+          "prompt": "Твоя мама работает в больнице?",
+          "options": [
+            "hospital",
+            "work",
+            "mother",
+            "in",
+            "a",
+            "does",
+            "your"
+          ],
+          "answers": [
+            "does your mother work in a hospital"
+          ],
+          "explanation": "Does + подлежащее + глагол без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "yes-no-questions-07",
+          "type": "word_order",
+          "prompt": "Они пришли вовремя?",
+          "options": [
+            "did",
+            "come",
+            "on",
+            "time",
+            "they"
+          ],
+          "answers": [
+            "did they come on time"
+          ],
+          "explanation": "Прошлое: did + подлежащее + начальная форма.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "yes-no-questions-08",
+          "type": "find_error",
+          "prompt": "Does she likes pizza?",
+          "options": [
+            "Does",
+            "she",
+            "likes",
+            "pizza"
+          ],
+          "answers": [
+            "likes"
+          ],
+          "explanation": "После does глагол без -s: Does she like pizza?",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-09",
+          "type": "find_error",
+          "prompt": "Did you went to school yesterday?",
+          "options": [
+            "Did",
+            "you",
+            "went",
+            "to",
+            "school",
+            "yesterday"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "После did — начальная форма: go.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "yes-no-questions-10",
+          "type": "find_error",
+          "prompt": "You are ready?",
+          "options": [
+            "You",
+            "are",
+            "ready"
+          ],
+          "answers": [
+            "You"
+          ],
+          "explanation": "Нужна инверсия: Are you ready?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "yes-no-questions-11",
+          "type": "translate_choice",
+          "prompt": "Ты любишь кофе?",
+          "options": [
+            "Does you like coffee?",
+            "You like coffee?",
+            "Are you like coffee?",
+            "Do you like coffee?"
+          ],
+          "answers": [
+            "Do you like coffee?"
+          ],
+          "explanation": "Present Simple: Do + you + глагол.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "yes-no-questions-12",
+          "type": "translate_choice",
+          "prompt": "Он позвонил тебе?",
+          "options": [
+            "He called you?",
+            "Has he call you?",
+            "Did he call you?",
+            "Did he called you?"
+          ],
+          "answers": [
+            "Did he call you?"
+          ],
+          "explanation": "Прошлое: Did + he + call.",
+          "rule_anchor": "aux"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "wh-questions",
+      "title": "Специальные вопросы",
+      "level": "A1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Вопросительное слово + вспомогательный глагол + подлежащее + глагол**\n*Where do you live? What did she say? Why are you late? When will they arrive?*\n\n## Вопросительные слова {#words}\n| Слово | Значение |\n| --- | --- |\n| what / which | что, какой (which — выбор из известных) |\n| who / whose | кто / чей |\n| where / when / why | где, куда / когда / почему |\n| how / how much / how many / how long / how often | как / сколько / как долго / как часто |\n\nHow much — с неисчисляемыми, how many — с исчисляемыми: *How much water? How many bottles?*\n\n## Типичные ошибки {#mistakes}\n- ~~Where you live?~~ → Where do you live?\n- ~~What she said?~~ → What did she say?\n- ~~How many money?~~ → How much money?",
+      "exercises": [
+        {
+          "key": "wh-questions-01",
+          "type": "choose_form",
+          "prompt": "Where ___ your parents live?",
+          "options": [
+            "does",
+            "are",
+            "do",
+            "is"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Parents = they: do.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wh-questions-02",
+          "type": "choose_form",
+          "prompt": "___ did you go to bed so late?",
+          "options": [
+            "Why",
+            "Which",
+            "Who",
+            "Whose"
+          ],
+          "answers": [
+            "Why"
+          ],
+          "explanation": "Почему — why.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-03",
+          "type": "choose_form",
+          "prompt": "How ___ sugar do you need?",
+          "options": [
+            "much",
+            "many",
+            "long",
+            "often"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Sugar — неисчисляемое: how much.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-04",
+          "type": "choose_form",
+          "prompt": "___ bag is this? — It's mine.",
+          "options": [
+            "Who's",
+            "Whose",
+            "Which",
+            "Who"
+          ],
+          "answers": [
+            "Whose"
+          ],
+          "explanation": "Чей — whose. Who's = who is.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-05",
+          "type": "word_order",
+          "prompt": "Что ты делал вчера?",
+          "options": [
+            "do",
+            "did",
+            "you",
+            "yesterday",
+            "what"
+          ],
+          "answers": [
+            "what did you do yesterday"
+          ],
+          "explanation": "What + did + подлежащее + do.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wh-questions-06",
+          "type": "word_order",
+          "prompt": "Когда начинается урок?",
+          "options": [
+            "does",
+            "start",
+            "when",
+            "lesson",
+            "the"
+          ],
+          "answers": [
+            "when does the lesson start"
+          ],
+          "explanation": "Lesson = it: when + does + start.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "wh-questions-07",
+          "type": "word_order",
+          "prompt": "Сколько тебе лет?",
+          "options": [
+            "old",
+            "how",
+            "you",
+            "are"
+          ],
+          "answers": [
+            "how old are you"
+          ],
+          "explanation": "Возраст: how old + to be.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-08",
+          "type": "find_error",
+          "prompt": "Where you are going?",
+          "options": [
+            "Where",
+            "you",
+            "are",
+            "going"
+          ],
+          "answers": [
+            "you"
+          ],
+          "explanation": "Нужна инверсия: Where are you going?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "wh-questions-09",
+          "type": "find_error",
+          "prompt": "What time the film starts?",
+          "options": [
+            "What",
+            "time",
+            "the",
+            "film",
+            "starts"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Нужен does перед подлежащим: What time does the film start?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "wh-questions-10",
+          "type": "find_error",
+          "prompt": "How many money have you got?",
+          "options": [
+            "How",
+            "many",
+            "money",
+            "have",
+            "you",
+            "got"
+          ],
+          "answers": [
+            "many"
+          ],
+          "explanation": "Money — неисчисляемое: how much.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-11",
+          "type": "translate_choice",
+          "prompt": "Как часто ты ходишь в спортзал?",
+          "options": [
+            "How much do you go to the gym?",
+            "How often you go to the gym?",
+            "How long you go to the gym?",
+            "How often do you go to the gym?"
+          ],
+          "answers": [
+            "How often do you go to the gym?"
+          ],
+          "explanation": "Частота — how often + do-вопрос.",
+          "rule_anchor": "words"
+        },
+        {
+          "key": "wh-questions-12",
+          "type": "translate_choice",
+          "prompt": "Почему она плакала?",
+          "options": [
+            "Why she was crying?",
+            "Why she cried?",
+            "Why was she crying?",
+            "Why did she crying?"
+          ],
+          "answers": [
+            "Why was she crying?"
+          ],
+          "explanation": "Вопросительное слово + was + she + V-ing.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "short-answers",
+      "title": "Краткие ответы",
+      "level": "A1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Yes / No + подлежащее (местоимение) + вспомогательный глагол из вопроса**\n| Вопрос | Да | Нет |\n| --- | --- | --- |\n| Are you busy? | Yes, I am. | No, I'm not. |\n| Do you like tea? | Yes, I do. | No, I don't. |\n| Did she call? | Yes, she did. | No, she didn't. |\n| Can he swim? | Yes, he can. | No, he can't. |\n| Have they finished? | Yes, they have. | No, they haven't. |\n\n## Подлежащее заменяем местоимением {#pronoun}\n*Is your brother at home? — Yes, **he** is.* (не ~~Yes, your brother is~~)\n\n## Типичные ошибки {#mistakes}\n- В утвердительном ответе без сокращения: ~~Yes, I'm.~~ → Yes, I am.\n- Не повторяем смысловой глагол: ~~Yes, I like.~~ → Yes, I do.",
+      "exercises": [
+        {
+          "key": "short-answers-01",
+          "type": "choose_form",
+          "prompt": "\"Do you speak French?\" — \"No, I ___.\"",
+          "options": [
+            "am not",
+            "don't",
+            "not",
+            "doesn't"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Вопрос с do — ответ с don't.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-02",
+          "type": "choose_form",
+          "prompt": "\"Is Kate your sister?\" — \"Yes, ___ is.\"",
+          "options": [
+            "her",
+            "it",
+            "Kate",
+            "she"
+          ],
+          "answers": [
+            "she"
+          ],
+          "explanation": "Подлежащее заменяем местоимением: she.",
+          "rule_anchor": "pronoun"
+        },
+        {
+          "key": "short-answers-03",
+          "type": "choose_form",
+          "prompt": "\"Did they win?\" — \"Yes, they ___.\"",
+          "options": [
+            "do",
+            "were",
+            "did",
+            "won"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Вопрос с did — ответ с did.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-04",
+          "type": "choose_form",
+          "prompt": "\"Have you finished?\" — \"Yes, I ___.\"",
+          "options": [
+            "finished",
+            "did",
+            "have",
+            "'ve"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Без сокращения в утвердительном ответе: I have.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "short-answers-05",
+          "type": "word_order",
+          "prompt": "Ты умеешь водить? — Да, умею.",
+          "options": [
+            "can",
+            "I",
+            "yes"
+          ],
+          "answers": [
+            "yes I can"
+          ],
+          "explanation": "Вопрос с can — ответ с can.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-06",
+          "type": "word_order",
+          "prompt": "Он дома? — Нет.",
+          "options": [
+            "no",
+            "isn't",
+            "he"
+          ],
+          "answers": [
+            "no he isn't"
+          ],
+          "explanation": "Is he…? — No, he isn't.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-07",
+          "type": "word_order",
+          "prompt": "Тебе понравилось? — Да.",
+          "options": [
+            "I",
+            "did",
+            "yes"
+          ],
+          "answers": [
+            "yes I did"
+          ],
+          "explanation": "Did you like it? — Yes, I did.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-08",
+          "type": "find_error",
+          "prompt": "Are you ready? Yes, I'm.",
+          "options": [
+            "Are",
+            "you",
+            "ready",
+            "Yes",
+            "I'm"
+          ],
+          "answers": [
+            "I'm"
+          ],
+          "explanation": "В утвердительном кратком ответе нет сокращения: Yes, I am.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "short-answers-09",
+          "type": "find_error",
+          "prompt": "Do you smoke? No, I'm not.",
+          "options": [
+            "Do",
+            "you",
+            "smoke",
+            "No",
+            "I'm",
+            "not"
+          ],
+          "answers": [
+            "I'm"
+          ],
+          "explanation": "Вопрос с do — ответ с don't: No, I don't.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "short-answers-10",
+          "type": "find_error",
+          "prompt": "Does your dad smoke? No, he isn't.",
+          "options": [
+            "Does",
+            "your",
+            "dad",
+            "smoke",
+            "No",
+            "he",
+            "isn't"
+          ],
+          "answers": [
+            "isn't"
+          ],
+          "explanation": "Вопрос с does — ответ с doesn't.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-11",
+          "type": "translate_choice",
+          "prompt": "Ты видел этот фильм? — Да.",
+          "options": [
+            "Yes, I saw.",
+            "Yes, I have.",
+            "Yes, I did seen.",
+            "Yes, I've."
+          ],
+          "answers": [
+            "Yes, I have."
+          ],
+          "explanation": "Have you seen…? — Yes, I have.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "short-answers-12",
+          "type": "translate_choice",
+          "prompt": "Они работают здесь? — Нет.",
+          "options": [
+            "No, they don't.",
+            "No, they doesn't.",
+            "No, they aren't.",
+            "No, they not."
+          ],
+          "answers": [
+            "No, they don't."
+          ],
+          "explanation": "Do they work…? — No, they don't.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "imperatives",
+      "title": "Повелительное наклонение",
+      "level": "A1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| | Пример |\n| --- | --- |\n| Утверждение | Open the window. Sit down, please. |\n| Отрицание | Don't open the window. Don't be late. |\n| Усиление | Do come in! (вежливо-настойчиво) |\n\nПодлежащего нет, глагол в начальной форме. Отрицание всегда с **don't**, даже с be: *Don't be sad.*\n\n## Вежливость {#polite}\nГолый императив может звучать резко. Смягчаем: *please*, *Could you…?*, *Would you mind + V-ing?*\n*Could you close the door, please?*\n\n## Типичные ошибки {#mistakes}\n- ~~Not touch it!~~ → Don't touch it!\n- ~~Don't be worry.~~ → Don't worry.\n- ~~You sit down!~~ (грубо) → Sit down, please.",
+      "exercises": [
+        {
+          "key": "imperatives-01",
+          "type": "choose_form",
+          "prompt": "___ late for the lesson!",
+          "options": [
+            "Be not",
+            "Don't",
+            "Don't be",
+            "Not be"
+          ],
+          "answers": [
+            "Don't be"
+          ],
+          "explanation": "Отрицание с be: Don't be.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-02",
+          "type": "choose_form",
+          "prompt": "___ the door, please. It's cold.",
+          "options": [
+            "Closing",
+            "To close",
+            "Close",
+            "Closes"
+          ],
+          "answers": [
+            "Close"
+          ],
+          "explanation": "Императив — начальная форма глагола.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-03",
+          "type": "choose_form",
+          "prompt": "Don't ___. Everything will be fine.",
+          "options": [
+            "worried",
+            "worrying",
+            "be worry",
+            "worry"
+          ],
+          "answers": [
+            "worry"
+          ],
+          "explanation": "Don't + глагол: don't worry.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "imperatives-04",
+          "type": "choose_form",
+          "prompt": "___ you help me with this box, please?",
+          "options": [
+            "Could",
+            "Help",
+            "Are",
+            "Do"
+          ],
+          "answers": [
+            "Could"
+          ],
+          "explanation": "Вежливая просьба: Could you…?",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "imperatives-05",
+          "type": "word_order",
+          "prompt": "Не трогай это!",
+          "options": [
+            "don't",
+            "it",
+            "touch"
+          ],
+          "answers": [
+            "don't touch it"
+          ],
+          "explanation": "Отрицание: don't + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-06",
+          "type": "word_order",
+          "prompt": "Пожалуйста, садитесь.",
+          "options": [
+            "sit",
+            "please",
+            "down"
+          ],
+          "answers": [
+            "please sit down"
+          ],
+          "explanation": "Please + императив.",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "imperatives-07",
+          "type": "word_order",
+          "prompt": "Не будь таким грубым.",
+          "options": [
+            "rude",
+            "so",
+            "be",
+            "don't"
+          ],
+          "answers": [
+            "don't be so rude"
+          ],
+          "explanation": "С прилагательным: don't be.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-08",
+          "type": "find_error",
+          "prompt": "Not open the window, please.",
+          "options": [
+            "Not",
+            "open",
+            "the",
+            "window",
+            "please"
+          ],
+          "answers": [
+            "Not"
+          ],
+          "explanation": "Отрицание императива — Don't: Don't open the window.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "imperatives-09",
+          "type": "find_error",
+          "prompt": "Don't be worry about me.",
+          "options": [
+            "Don't",
+            "be",
+            "worry",
+            "about",
+            "me"
+          ],
+          "answers": [
+            "be"
+          ],
+          "explanation": "Worry — глагол: Don't worry.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "imperatives-10",
+          "type": "find_error",
+          "prompt": "Please, to sit down.",
+          "options": [
+            "Please",
+            "to",
+            "sit",
+            "down"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Императив без to: Please sit down.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-11",
+          "type": "translate_choice",
+          "prompt": "Не опаздывай!",
+          "options": [
+            "Be not late!",
+            "Don't late!",
+            "Not be late!",
+            "Don't be late!"
+          ],
+          "answers": [
+            "Don't be late!"
+          ],
+          "explanation": "Don't be + прилагательное.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "imperatives-12",
+          "type": "translate_choice",
+          "prompt": "Не могли бы вы говорить медленнее?",
+          "options": [
+            "Could you speak more slowly, please?",
+            "You could speak more slowly?",
+            "Speak more slowly!",
+            "Could you to speak more slowly?"
+          ],
+          "answers": [
+            "Could you speak more slowly, please?"
+          ],
+          "explanation": "Вежливая просьба: Could you + глагол.",
+          "rule_anchor": "polite"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "lets",
+      "title": "Let's: предложения сделать что-то вместе",
+      "level": "A1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Значение и форма {#forms}\n**Let's (= let us) + глагол** — «давай(те) сделаем»: *Let's go to the cinema.*\nОтрицание: **Let's not** + глагол: *Let's not argue.*\n\n## Другие способы предложить {#other}\n| Конструкция | Пример |\n| --- | --- |\n| Shall we + V? | Shall we dance? |\n| Why don't we + V? | Why don't we take a taxi? |\n| How about / What about + V-ing? | How about going for a walk? |\n\n## Let's или let us {#let-us}\n*Let us* — «позволь(те) нам»: *Let us help you.* (Позвольте нам помочь.) *Let's help him* — «давай поможем ему».",
+      "exercises": [
+        {
+          "key": "lets-01",
+          "type": "choose_form",
+          "prompt": "Let's ___ a pizza tonight.",
+          "options": [
+            "to order",
+            "ordering",
+            "ordered",
+            "order"
+          ],
+          "answers": [
+            "order"
+          ],
+          "explanation": "Let's + глагол без to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-02",
+          "type": "choose_form",
+          "prompt": "It's raining. Let's ___ out.",
+          "options": [
+            "no go",
+            "not to go",
+            "don't go",
+            "not go"
+          ],
+          "answers": [
+            "not go"
+          ],
+          "explanation": "Отрицание: let's not + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-03",
+          "type": "choose_form",
+          "prompt": "How about ___ to the beach?",
+          "options": [
+            "go",
+            "we go",
+            "going",
+            "to go"
+          ],
+          "answers": [
+            "going"
+          ],
+          "explanation": "После how about — V-ing.",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "lets-04",
+          "type": "choose_form",
+          "prompt": "___ we start the meeting?",
+          "options": [
+            "Do",
+            "Shall",
+            "Let's",
+            "Will we"
+          ],
+          "answers": [
+            "Shall"
+          ],
+          "explanation": "Предложение в форме вопроса: Shall we…?",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "lets-05",
+          "type": "word_order",
+          "prompt": "Давай пойдём домой.",
+          "options": [
+            "go",
+            "home",
+            "let's"
+          ],
+          "answers": [
+            "let's go home"
+          ],
+          "explanation": "Let's + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-06",
+          "type": "word_order",
+          "prompt": "Почему бы нам не взять такси?",
+          "options": [
+            "don't",
+            "take",
+            "taxi",
+            "why",
+            "we",
+            "a"
+          ],
+          "answers": [
+            "why don't we take a taxi"
+          ],
+          "explanation": "Why don't we + глагол.",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "lets-07",
+          "type": "word_order",
+          "prompt": "Давай не будем спорить.",
+          "options": [
+            "not",
+            "let's",
+            "argue"
+          ],
+          "answers": [
+            "let's not argue"
+          ],
+          "explanation": "Let's not + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-08",
+          "type": "find_error",
+          "prompt": "Let's to go home.",
+          "options": [
+            "Let's",
+            "to",
+            "go",
+            "home"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После let's инфинитив без to: Let's go.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-09",
+          "type": "find_error",
+          "prompt": "What about to watch a film?",
+          "options": [
+            "What",
+            "about",
+            "to",
+            "watch",
+            "a",
+            "film"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После what about — V-ing: watching.",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "lets-10",
+          "type": "find_error",
+          "prompt": "Let's don't tell him.",
+          "options": [
+            "Let's",
+            "don't",
+            "tell",
+            "him"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "Отрицание: Let's not tell him.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-11",
+          "type": "translate_choice",
+          "prompt": "Давай поужинаем в ресторане.",
+          "options": [
+            "Let's to have dinner in a restaurant.",
+            "Let us to have dinner in a restaurant.",
+            "Let's have dinner in a restaurant.",
+            "Let's having dinner in a restaurant."
+          ],
+          "answers": [
+            "Let's have dinner in a restaurant."
+          ],
+          "explanation": "Let's + глагол без to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "lets-12",
+          "type": "translate_choice",
+          "prompt": "Позвольте нам вам помочь.",
+          "options": [
+            "Let us to help you.",
+            "Let's helping you.",
+            "Let us help you.",
+            "Let's help you."
+          ],
+          "answers": [
+            "Let us help you."
+          ],
+          "explanation": "«Позвольте нам» — let us (без сокращения).",
+          "rule_anchor": "let-us"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "there-was-there-were",
+      "title": "there was / there were / there will be",
+      "level": "A2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Время | Ед. ч. | Мн. ч. |\n| --- | --- | --- |\n| Прошедшее | There was a storm. | There were many guests. |\n| Будущее | There will be a test. | There will be two tests. |\n| Present Perfect | There has been an accident. | There have been problems. |\n\n## Отрицание и вопрос {#question}\n*There wasn't any time. Were there any messages? Will there be a party?*\n\n## Типичные ошибки {#mistakes}\n- ~~There was many people.~~ → There were many people.\n- ~~It will be a meeting tomorrow.~~ → There will be a meeting tomorrow.\n- ~~Will be there a concert?~~ → Will there be a concert?",
+      "exercises": [
+        {
+          "key": "there-was-there-were-01",
+          "type": "choose_form",
+          "prompt": "There ___ a lot of snow last winter.",
+          "options": [
+            "had",
+            "was",
+            "is",
+            "were"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Snow — неисчисляемое, прошедшее: there was.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-02",
+          "type": "choose_form",
+          "prompt": "There ___ three phone calls for you this morning.",
+          "options": [
+            "is",
+            "were",
+            "was been",
+            "was"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Calls — мн. ч., прошлое: there were.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-03",
+          "type": "choose_form",
+          "prompt": "___ there be a meeting tomorrow?",
+          "options": [
+            "Is",
+            "Will",
+            "Does",
+            "Was"
+          ],
+          "answers": [
+            "Will"
+          ],
+          "explanation": "Будущее, вопрос: Will there be…?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "there-was-there-were-04",
+          "type": "choose_form",
+          "prompt": "There ___ an accident on the motorway. Two cars are damaged.",
+          "options": [
+            "has been",
+            "were",
+            "have been",
+            "are"
+          ],
+          "answers": [
+            "has been"
+          ],
+          "explanation": "Результат важен сейчас: there has been (accident — ед. ч.).",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-05",
+          "type": "word_order",
+          "prompt": "Вчера был сильный дождь.",
+          "options": [
+            "there",
+            "rain",
+            "heavy",
+            "was",
+            "yesterday"
+          ],
+          "answers": [
+            "there was heavy rain yesterday"
+          ],
+          "explanation": "Прошедшее: there was.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-06",
+          "type": "word_order",
+          "prompt": "Будет ли там Wi-Fi?",
+          "options": [
+            "be",
+            "Wi-Fi",
+            "there",
+            "will"
+          ],
+          "answers": [
+            "will there be Wi-Fi"
+          ],
+          "explanation": "Вопрос: will + there + be.",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "there-was-there-were-07",
+          "type": "word_order",
+          "prompt": "На вечеринке было много гостей.",
+          "options": [
+            "the",
+            "there",
+            "guests",
+            "party",
+            "were",
+            "at",
+            "many"
+          ],
+          "answers": [
+            "there were many guests at the party"
+          ],
+          "explanation": "Guests — мн. ч.: there were.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-08",
+          "type": "find_error",
+          "prompt": "There was many people at the concert.",
+          "options": [
+            "There",
+            "was",
+            "many",
+            "people",
+            "at",
+            "the",
+            "concert"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "People — мн. ч.: there were.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "there-was-there-were-09",
+          "type": "find_error",
+          "prompt": "Will be there a test on Friday?",
+          "options": [
+            "Will",
+            "be",
+            "there",
+            "a",
+            "test",
+            "on",
+            "Friday"
+          ],
+          "answers": [
+            "be"
+          ],
+          "explanation": "Порядок: Will there be…?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "there-was-there-were-10",
+          "type": "find_error",
+          "prompt": "It will be a party on Saturday.",
+          "options": [
+            "It",
+            "will",
+            "be",
+            "a",
+            "party",
+            "on",
+            "Saturday"
+          ],
+          "answers": [
+            "It"
+          ],
+          "explanation": "Для «будет (событие)» нужен there: There will be a party.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "there-was-there-were-11",
+          "type": "translate_choice",
+          "prompt": "Здесь раньше был кинотеатр.",
+          "options": [
+            "There were a cinema here.",
+            "There was a cinema here.",
+            "It was a cinema here.",
+            "Here was a cinema."
+          ],
+          "answers": [
+            "There was a cinema here."
+          ],
+          "explanation": "Наличие в прошлом: there was + ед. ч.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "there-was-there-were-12",
+          "type": "translate_choice",
+          "prompt": "Завтра будет экзамен?",
+          "options": [
+            "Will be an exam tomorrow?",
+            "Is there will be an exam tomorrow?",
+            "Will be there an exam tomorrow?",
+            "Will there be an exam tomorrow?"
+          ],
+          "answers": [
+            "Will there be an exam tomorrow?"
+          ],
+          "explanation": "Будущее: Will there be…?",
+          "rule_anchor": "question"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "subject-questions",
+      "title": "Вопросы к подлежащему",
+      "level": "A2",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## В чём особенность {#rule}\nЕсли **who** или **what** — само подлежащее (мы спрашиваем, *кто* совершил действие), вспомогательный do/does/did **не нужен**, порядок слов как в утверждении:\n*Who lives here?* (Кто здесь живёт?) *What happened?* (Что случилось?)\nГлагол — как с he/she/it: *Who **knows** the answer?*\n\n## Сравните {#compare}\n| Вопрос к подлежащему | Вопрос к дополнению |\n| --- | --- |\n| Who called you? — Кто тебе звонил? | Who did you call? — Кому ты звонил? |\n| What broke the window? | What did the ball break? |\n\n## Типичные ошибки {#mistakes}\n- ~~Who did break the cup?~~ → Who broke the cup?\n- ~~What did happen?~~ → What happened?\n- ~~Who know?~~ → Who knows?",
+      "exercises": [
+        {
+          "key": "subject-questions-01",
+          "type": "choose_form",
+          "prompt": "Who ___ this cake? It's delicious!",
+          "options": [
+            "made",
+            "make",
+            "did made",
+            "did make"
+          ],
+          "answers": [
+            "made"
+          ],
+          "explanation": "Вопрос к подлежащему в прошлом: Who made…?",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "subject-questions-02",
+          "type": "choose_form",
+          "prompt": "What ___ at the party last night?",
+          "options": [
+            "does happen",
+            "did happen",
+            "happen",
+            "happened"
+          ],
+          "answers": [
+            "happened"
+          ],
+          "explanation": "What — подлежащее: What happened?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-questions-03",
+          "type": "choose_form",
+          "prompt": "Who ___ Spanish in your family?",
+          "options": [
+            "speaks",
+            "does speak",
+            "do speaks",
+            "speak"
+          ],
+          "answers": [
+            "speaks"
+          ],
+          "explanation": "После who глагол как с he: speaks.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "subject-questions-04",
+          "type": "choose_form",
+          "prompt": "Who ___ you meet at the station?",
+          "options": [
+            "was",
+            "—",
+            "did",
+            "does"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Who здесь дополнение (кого?), нужен did.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "subject-questions-05",
+          "type": "word_order",
+          "prompt": "Кто разбил окно?",
+          "options": [
+            "who",
+            "window",
+            "the",
+            "broke"
+          ],
+          "answers": [
+            "who broke the window"
+          ],
+          "explanation": "Вопрос к подлежащему: без did.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "subject-questions-06",
+          "type": "word_order",
+          "prompt": "Кого ты пригласил?",
+          "options": [
+            "you",
+            "did",
+            "invite",
+            "who"
+          ],
+          "answers": [
+            "who did you invite"
+          ],
+          "explanation": "Вопрос к дополнению: who + did + you.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "subject-questions-07",
+          "type": "word_order",
+          "prompt": "Что тебя рассмешило?",
+          "options": [
+            "what",
+            "you",
+            "laugh",
+            "made"
+          ],
+          "answers": [
+            "what made you laugh"
+          ],
+          "explanation": "What — подлежащее: без did.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "subject-questions-08",
+          "type": "find_error",
+          "prompt": "Who did eat my sandwich?",
+          "options": [
+            "Who",
+            "did",
+            "eat",
+            "my",
+            "sandwich"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Вопрос к подлежащему без did: Who ate my sandwich?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-questions-09",
+          "type": "find_error",
+          "prompt": "Who know the answer?",
+          "options": [
+            "Who",
+            "know",
+            "the",
+            "answer"
+          ],
+          "answers": [
+            "know"
+          ],
+          "explanation": "После who — глагол с -s: Who knows?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-questions-10",
+          "type": "find_error",
+          "prompt": "What did happen to your car?",
+          "options": [
+            "What",
+            "did",
+            "happen",
+            "to",
+            "your",
+            "car"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "What — подлежащее: What happened?",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "subject-questions-11",
+          "type": "translate_choice",
+          "prompt": "Кто живёт в этом доме?",
+          "options": [
+            "Who is live in this house?",
+            "Who live in this house?",
+            "Who lives in this house?",
+            "Who does live in this house?"
+          ],
+          "answers": [
+            "Who lives in this house?"
+          ],
+          "explanation": "Вопрос к подлежащему: who + V-s.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "subject-questions-12",
+          "type": "translate_choice",
+          "prompt": "Кому ты написал?",
+          "options": [
+            "Who did you write to?",
+            "Whom wrote you?",
+            "Who wrote to you?",
+            "Who you wrote to?"
+          ],
+          "answers": [
+            "Who did you write to?"
+          ],
+          "explanation": "Вопрос к дополнению: who + did + you + write to.",
+          "rule_anchor": "compare"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "negatives",
+      "title": "Отрицание: not, no, never",
+      "level": "A2",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Одно отрицание в предложении {#one}\nВ английском, в отличие от русского, обычно **одно** отрицание:\n*Я ничего не знаю.* → *I don't know anything.* или *I know nothing.* (не ~~I don't know nothing~~)\n\n## Способы {#ways}\n| Способ | Пример |\n| --- | --- |\n| not с вспомогательным глаголом | She doesn't eat meat. |\n| no + существительное | There is no milk. = There isn't any milk. |\n| never / nobody / nothing / nowhere | I never drink coffee. Nobody came. |\n\n## Слова на any- после not {#any}\nПосле *not* используем *anything, anybody, anywhere, any*: *I didn't see anybody.*\nС *never, nobody, nothing* глагол стоит в утвердительной форме: *Nobody knows.* (не ~~Nobody doesn't know~~)",
+      "exercises": [
+        {
+          "key": "negatives-01",
+          "type": "choose_form",
+          "prompt": "I didn't say ___.",
+          "options": [
+            "none",
+            "something",
+            "nothing",
+            "anything"
+          ],
+          "answers": [
+            "anything"
+          ],
+          "explanation": "После not — anything.",
+          "rule_anchor": "any"
+        },
+        {
+          "key": "negatives-02",
+          "type": "choose_form",
+          "prompt": "___ called while I was out.",
+          "options": [
+            "Nobody",
+            "Not anybody",
+            "Anybody",
+            "None"
+          ],
+          "answers": [
+            "Nobody"
+          ],
+          "explanation": "В начале предложения — nobody; глагол утвердительный.",
+          "rule_anchor": "ways"
+        },
+        {
+          "key": "negatives-03",
+          "type": "choose_form",
+          "prompt": "There's ___ sugar left. We need to buy some.",
+          "options": [
+            "none",
+            "no",
+            "not",
+            "any"
+          ],
+          "answers": [
+            "no"
+          ],
+          "explanation": "No + существительное: no sugar.",
+          "rule_anchor": "ways"
+        },
+        {
+          "key": "negatives-04",
+          "type": "choose_form",
+          "prompt": "She ___ eats fast food.",
+          "options": [
+            "ever",
+            "never",
+            "not never",
+            "doesn't never"
+          ],
+          "answers": [
+            "never"
+          ],
+          "explanation": "Never с утвердительным глаголом.",
+          "rule_anchor": "one"
+        },
+        {
+          "key": "negatives-05",
+          "type": "word_order",
+          "prompt": "Я никогда не был в Японии.",
+          "options": [
+            "to",
+            "I",
+            "have",
+            "been",
+            "Japan",
+            "never"
+          ],
+          "answers": [
+            "I have never been to Japan"
+          ],
+          "explanation": "Never + утвердительная форма.",
+          "rule_anchor": "one"
+        },
+        {
+          "key": "negatives-06",
+          "type": "word_order",
+          "prompt": "Я ничего не видел.",
+          "options": [
+            "I",
+            "see",
+            "didn't",
+            "anything"
+          ],
+          "answers": [
+            "I didn't see anything"
+          ],
+          "explanation": "Didn't + anything: одно отрицание.",
+          "rule_anchor": "any"
+        },
+        {
+          "key": "negatives-07",
+          "type": "word_order",
+          "prompt": "Здесь никто не живёт.",
+          "options": [
+            "here",
+            "nobody",
+            "lives"
+          ],
+          "answers": [
+            "nobody lives here"
+          ],
+          "explanation": "Nobody + утвердительный глагол.",
+          "rule_anchor": "ways"
+        },
+        {
+          "key": "negatives-08",
+          "type": "find_error",
+          "prompt": "I don't know nothing about it.",
+          "options": [
+            "I",
+            "don't",
+            "know",
+            "nothing",
+            "about",
+            "it"
+          ],
+          "answers": [
+            "nothing"
+          ],
+          "explanation": "Двойное отрицание: I don't know anything.",
+          "rule_anchor": "one"
+        },
+        {
+          "key": "negatives-09",
+          "type": "find_error",
+          "prompt": "Nobody doesn't like him.",
+          "options": [
+            "Nobody",
+            "doesn't",
+            "like",
+            "him"
+          ],
+          "answers": [
+            "doesn't"
+          ],
+          "explanation": "После nobody глагол утвердительный: Nobody likes him.",
+          "rule_anchor": "any"
+        },
+        {
+          "key": "negatives-10",
+          "type": "find_error",
+          "prompt": "There isn't no time.",
+          "options": [
+            "There",
+            "isn't",
+            "no",
+            "time"
+          ],
+          "answers": [
+            "no"
+          ],
+          "explanation": "Одно отрицание: There isn't any time / There is no time.",
+          "rule_anchor": "one"
+        },
+        {
+          "key": "negatives-11",
+          "type": "translate_choice",
+          "prompt": "Он нигде не был.",
+          "options": [
+            "He hasn't been nowhere.",
+            "He hasn't been anywhere.",
+            "He hasn't been somewhere.",
+            "He has been anywhere."
+          ],
+          "answers": [
+            "He hasn't been anywhere."
+          ],
+          "explanation": "После not — anywhere.",
+          "rule_anchor": "any"
+        },
+        {
+          "key": "negatives-12",
+          "type": "translate_choice",
+          "prompt": "Мне нечего сказать.",
+          "options": [
+            "I have nothing to say.",
+            "I haven't nothing to say.",
+            "I have anything to say.",
+            "I don't have nothing to say."
+          ],
+          "answers": [
+            "I have nothing to say."
+          ],
+          "explanation": "Одно отрицание: nothing.",
+          "rule_anchor": "one"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "question-tags",
+      "title": "Разделительные вопросы",
+      "level": "B1",
+      "sort_order": 15,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Утверждение + , + вспомогательный глагол + местоимение?**\nЗнак противоположный: утверждение → отрицательный хвост, отрицание → утвердительный.\n*You are tired, aren't you? She doesn't smoke, does she? They went home, didn't they?*\n\n## Особые случаи {#special}\n| Начало | Хвост |\n| --- | --- |\n| I am… | …, aren't I? |\n| Let's… | …, shall we? |\n| Императив | …, will you? |\n| There is… | …, isn't there? |\n| Never / nobody / nothing (отрицательное значение) | утвердительный хвост: Nobody came, did they? |\n\n## Интонация {#intonation}\nГолос вниз — ждём согласия («ведь правда?»). Голос вверх — настоящий вопрос.",
+      "exercises": [
+        {
+          "key": "question-tags-01",
+          "type": "choose_form",
+          "prompt": "You live in Moscow, ___?",
+          "options": [
+            "isn't it",
+            "aren't you",
+            "don't you",
+            "do you"
+          ],
+          "answers": [
+            "don't you"
+          ],
+          "explanation": "Present Simple, утверждение → don't you.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-02",
+          "type": "choose_form",
+          "prompt": "She can't drive, ___?",
+          "options": [
+            "doesn't she",
+            "does she",
+            "can she",
+            "can't she"
+          ],
+          "answers": [
+            "can she"
+          ],
+          "explanation": "Отрицание → утвердительный хвост: can she.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-03",
+          "type": "choose_form",
+          "prompt": "I'm late, ___?",
+          "options": [
+            "amn't I",
+            "isn't I",
+            "aren't I",
+            "am I not"
+          ],
+          "answers": [
+            "aren't I"
+          ],
+          "explanation": "Особый случай: I am… → aren't I?",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "question-tags-04",
+          "type": "choose_form",
+          "prompt": "Let's go, ___?",
+          "options": [
+            "shall we",
+            "will we",
+            "let's we",
+            "don't we"
+          ],
+          "answers": [
+            "shall we"
+          ],
+          "explanation": "После let's — shall we.",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "question-tags-05",
+          "type": "word_order",
+          "prompt": "Ты видел его, не так ли?",
+          "options": [
+            "you",
+            "didn't",
+            "saw",
+            "you",
+            "him"
+          ],
+          "answers": [
+            "you saw him didn't you"
+          ],
+          "explanation": "Past Simple → didn't you.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-06",
+          "type": "word_order",
+          "prompt": "Здесь нет банка, да?",
+          "options": [
+            "there",
+            "isn't",
+            "bank",
+            "a",
+            "is",
+            "here",
+            "there"
+          ],
+          "answers": [
+            "there isn't a bank here is there"
+          ],
+          "explanation": "There isn't → is there.",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "question-tags-07",
+          "type": "word_order",
+          "prompt": "Она не придёт, правда?",
+          "options": [
+            "come",
+            "won't",
+            "she",
+            "will",
+            "she"
+          ],
+          "answers": [
+            "she won't come will she"
+          ],
+          "explanation": "Won't → will she.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-08",
+          "type": "find_error",
+          "prompt": "He works here, isn't he?",
+          "options": [
+            "He",
+            "works",
+            "here",
+            "isn't",
+            "he"
+          ],
+          "answers": [
+            "isn't"
+          ],
+          "explanation": "Present Simple: He works here, doesn't he?",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-09",
+          "type": "find_error",
+          "prompt": "Nobody called, didn't they?",
+          "options": [
+            "Nobody",
+            "called",
+            "didn't",
+            "they"
+          ],
+          "answers": [
+            "didn't"
+          ],
+          "explanation": "Nobody — отрицание, хвост утвердительный: did they?",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "question-tags-10",
+          "type": "find_error",
+          "prompt": "You haven't seen my keys, do you?",
+          "options": [
+            "You",
+            "haven't",
+            "seen",
+            "my",
+            "keys",
+            "do",
+            "you"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Present Perfect, отрицание → утвердительный хвост с have: have you?",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-11",
+          "type": "translate_choice",
+          "prompt": "Сегодня холодно, правда?",
+          "options": [
+            "It's cold today, isn't there?",
+            "It's cold today, is it?",
+            "It's cold today, isn't it?",
+            "It's cold today, doesn't it?"
+          ],
+          "answers": [
+            "It's cold today, isn't it?"
+          ],
+          "explanation": "Is → isn't it.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "question-tags-12",
+          "type": "translate_choice",
+          "prompt": "Закрой дверь, ладно?",
+          "options": [
+            "Close the door, do you?",
+            "Close the door, will you?",
+            "Close the door, don't you?",
+            "Close the door, shall we?"
+          ],
+          "answers": [
+            "Close the door, will you?"
+          ],
+          "explanation": "После императива — will you.",
+          "rule_anchor": "special"
+        }
+      ]
+    },
+    {
+      "section": "basics",
+      "slug": "indirect-questions",
+      "title": "Косвенные (вежливые) вопросы",
+      "level": "B1",
+      "sort_order": 16,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**Вводная фраза + вопросительное слово / if + прямой порядок слов**\n*Where is the station?* → *Could you tell me where the station **is**?*\n*What time does it start?* → *Do you know what time it **starts**?*\nПосле вводной фразы do/does/did **исчезают**, порядок — как в утверждении.\n\n## Вводные фразы {#phrases}\n*Do you know…? Could you tell me…? I wonder… I'd like to know… Can you remember…?*\n\n## Общий вопрос → if / whether {#if}\n*Is he at home?* → *Do you know **if** he is at home?*\n*Does it work?* → *I wonder **whether** it works.*\nЕсли вводная фраза — утверждение (I wonder…), в конце ставим точку.",
+      "exercises": [
+        {
+          "key": "indirect-questions-01",
+          "type": "choose_form",
+          "prompt": "Could you tell me where ___?",
+          "options": [
+            "is the bank",
+            "the bank is",
+            "does the bank",
+            "the bank does"
+          ],
+          "answers": [
+            "the bank is"
+          ],
+          "explanation": "После вводной фразы — прямой порядок: the bank is.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-02",
+          "type": "choose_form",
+          "prompt": "Do you know what time ___?",
+          "options": [
+            "the train leaves",
+            "leaves the train",
+            "does the train leave",
+            "the train does leave"
+          ],
+          "answers": [
+            "the train leaves"
+          ],
+          "explanation": "Do/does исчезает: the train leaves.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-03",
+          "type": "choose_form",
+          "prompt": "I wonder ___ she likes her new job.",
+          "options": [
+            "what",
+            "does",
+            "if",
+            "that"
+          ],
+          "answers": [
+            "if"
+          ],
+          "explanation": "Общий вопрос → if.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "indirect-questions-04",
+          "type": "choose_form",
+          "prompt": "Can you remember where ___ the car?",
+          "options": [
+            "we did park",
+            "we parked",
+            "parked we",
+            "did we park"
+          ],
+          "answers": [
+            "we parked"
+          ],
+          "explanation": "Прямой порядок без did: we parked.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-05",
+          "type": "word_order",
+          "prompt": "Вы не знаете, сколько это стоит?",
+          "options": [
+            "do",
+            "it",
+            "you",
+            "how",
+            "much",
+            "costs",
+            "know"
+          ],
+          "answers": [
+            "do you know how much it costs"
+          ],
+          "explanation": "Вводная фраза + how much + прямой порядок.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-06",
+          "type": "word_order",
+          "prompt": "Интересно, придёт ли он.",
+          "options": [
+            "he",
+            "if",
+            "will",
+            "come",
+            "I",
+            "wonder"
+          ],
+          "answers": [
+            "I wonder if he will come"
+          ],
+          "explanation": "I wonder + if + прямой порядок.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "indirect-questions-07",
+          "type": "word_order",
+          "prompt": "Не подскажете, где туалет?",
+          "options": [
+            "you",
+            "toilet",
+            "where",
+            "me",
+            "could",
+            "the",
+            "is",
+            "tell"
+          ],
+          "answers": [
+            "could you tell me where the toilet is"
+          ],
+          "explanation": "Прямой порядок: the toilet is.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "indirect-questions-08",
+          "type": "find_error",
+          "prompt": "Do you know where does she live?",
+          "options": [
+            "Do",
+            "you",
+            "know",
+            "where",
+            "does",
+            "she",
+            "live"
+          ],
+          "answers": [
+            "does"
+          ],
+          "explanation": "Порядок прямой, без does: where she lives.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-09",
+          "type": "find_error",
+          "prompt": "Could you tell me what time is it?",
+          "options": [
+            "Could",
+            "you",
+            "tell",
+            "me",
+            "what",
+            "time",
+            "is",
+            "it"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Прямой порядок: what time it is.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "indirect-questions-10",
+          "type": "find_error",
+          "prompt": "I wonder that he is at home.",
+          "options": [
+            "I",
+            "wonder",
+            "that",
+            "he",
+            "is",
+            "at",
+            "home"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Общий вопрос → if/whether: I wonder if he is at home.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "indirect-questions-11",
+          "type": "translate_choice",
+          "prompt": "Вы не знаете, открыт ли музей?",
+          "options": [
+            "Do you know if the museum is open?",
+            "Do you know if is the museum open?",
+            "Do you know is the museum open?",
+            "Do you know that the museum is open?"
+          ],
+          "answers": [
+            "Do you know if the museum is open?"
+          ],
+          "explanation": "Общий вопрос → if + прямой порядок.",
+          "rule_anchor": "if"
+        },
+        {
+          "key": "indirect-questions-12",
+          "type": "translate_choice",
+          "prompt": "Скажите, пожалуйста, когда начинается фильм.",
+          "options": [
+            "Could you tell me when the film starts?",
+            "Could you tell me when does the film start?",
+            "Could you tell me when starts the film?",
+            "Could you tell me when the film does start?"
+          ],
+          "answers": [
+            "Could you tell me when the film starts?"
+          ],
+          "explanation": "Прямой порядок без does: the film starts.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    }
+  ]
+}

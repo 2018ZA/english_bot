@@ -1,0 +1,3079 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "advanced",
+      "slug": "emphatic-do",
+      "title": "Эмфатическое do",
+      "level": "B2",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**do / does / did + глагол** в утверждении — усиление: «действительно, всё-таки, правда»:\n*I **do** like your dress!* *She **does** speak French — I've heard her.* *He **did** call, but you were out.*\n\n## Когда используем {#when}\n- Возражение: *\"You don't like him.\" — \"I **do** like him!\"*\n- Подтверждение ожидаемого: *I said he'd come, and he **did** come.*\n- Вежливое приглашение: ***Do** sit down. **Do** come in.*\n\n## Форма {#form}\nПосле do/does/did — начальная форма: ~~She does speaks~~. Ударение — на do.",
+      "section_cheatsheet_md": "| Конструкция | Пример |\n| --- | --- |\n| Never / Rarely / Seldom + инверсия | Never have I seen it. |\n| Not only … but also | Not only is it cheap, but it's also good. |\n| No sooner … than / Hardly … when | No sooner had I sat down than the phone rang. |\n| Only when / Only after / Only then | Only then did I understand. |\n| It is … that (выделение) | It was Tom who called. |\n| What … is | What I need is rest. |\n| Эмфатическое do | I do like it! |\n| Сослагательное | I suggest that he go. |\n| It's time / would rather + Past | It's time we left. |\n| as if / as though | He acts as if he were the boss. |\n| So / Neither do I | So do I. Neither can she. |\n| be to / be about to | The President is to visit Paris. |\n| Вынос в начало | Strange as it may seem, … |\n| Смягчение | It would seem that… He tends to… |",
+      "exercises": [
+        {
+          "key": "emphatic-do-01",
+          "type": "choose_form",
+          "prompt": "\"You never help me!\" — \"That's not true! I ___ help you!\"",
+          "options": [
+            "does",
+            "do",
+            "am",
+            "have"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Возражение — эмфатическое do.",
+          "rule_anchor": "when"
+        },
+        {
+          "key": "emphatic-do-02",
+          "type": "choose_form",
+          "prompt": "She ___ look tired today, doesn't she?",
+          "options": [
+            "is",
+            "did",
+            "does",
+            "do"
+          ],
+          "answers": [
+            "does"
+          ],
+          "explanation": "С she — does + глагол.",
+          "rule_anchor": "form"
+        },
+        {
+          "key": "emphatic-do-03",
+          "type": "choose_form",
+          "prompt": "I ___ tell you about the meeting — you just forgot.",
+          "options": [
+            "have",
+            "do",
+            "was",
+            "did"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "О прошлом — did + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "emphatic-do-04",
+          "type": "choose_form",
+          "prompt": "___ come in and make yourself at home.",
+          "options": [
+            "Are",
+            "Do",
+            "Does",
+            "Did"
+          ],
+          "answers": [
+            "Do"
+          ],
+          "explanation": "Вежливое приглашение: Do come in.",
+          "rule_anchor": "when"
+        },
+        {
+          "key": "emphatic-do-05",
+          "type": "word_order",
+          "prompt": "Я действительно люблю джаз.",
+          "options": [
+            "jazz",
+            "love",
+            "do",
+            "I"
+          ],
+          "answers": [
+            "I do love jazz"
+          ],
+          "explanation": "Do + глагол — усиление.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "emphatic-do-06",
+          "type": "word_order",
+          "prompt": "Он всё-таки позвонил.",
+          "options": [
+            "call",
+            "he",
+            "did"
+          ],
+          "answers": [
+            "he did call"
+          ],
+          "explanation": "Did + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "emphatic-do-07",
+          "type": "word_order",
+          "prompt": "Садитесь же, пожалуйста.",
+          "options": [
+            "sit",
+            "do",
+            "down"
+          ],
+          "answers": [
+            "do sit down"
+          ],
+          "explanation": "Вежливое: Do sit down.",
+          "rule_anchor": "when"
+        },
+        {
+          "key": "emphatic-do-08",
+          "type": "find_error",
+          "prompt": "She does speaks Spanish very well.",
+          "options": [
+            "She",
+            "does",
+            "speaks",
+            "Spanish",
+            "very",
+            "well"
+          ],
+          "answers": [
+            "speaks"
+          ],
+          "explanation": "После does — начальная форма: does speak.",
+          "rule_anchor": "form"
+        },
+        {
+          "key": "emphatic-do-09",
+          "type": "find_error",
+          "prompt": "I did enjoyed the party.",
+          "options": [
+            "I",
+            "did",
+            "enjoyed",
+            "the",
+            "party"
+          ],
+          "answers": [
+            "enjoyed"
+          ],
+          "explanation": "После did — enjoy.",
+          "rule_anchor": "form"
+        },
+        {
+          "key": "emphatic-do-10",
+          "type": "find_error",
+          "prompt": "He do work hard, you know.",
+          "options": [
+            "He",
+            "do",
+            "work",
+            "hard",
+            "you",
+            "know"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "С he — does: He does work hard.",
+          "rule_anchor": "form"
+        },
+        {
+          "key": "emphatic-do-11",
+          "type": "translate_choice",
+          "prompt": "Я правда старался!",
+          "options": [
+            "I was try!",
+            "I do tried!",
+            "I did tried!",
+            "I did try!"
+          ],
+          "answers": [
+            "I did try!"
+          ],
+          "explanation": "Усиление в прошлом: did + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "emphatic-do-12",
+          "type": "translate_choice",
+          "prompt": "Она правда хорошо готовит.",
+          "options": [
+            "She did cooks well.",
+            "She does cooks well.",
+            "She do cooks well.",
+            "She does cook well."
+          ],
+          "answers": [
+            "She does cook well."
+          ],
+          "explanation": "Does + начальная форма.",
+          "rule_anchor": "form"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "its-time-would-rather",
+      "title": "It's time / would rather",
+      "level": "B2",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## It's time {#time}\n- *It's time to go.* — пора идти (просто).\n- *It's (high / about) time + подлежащее + Past Simple* — давно пора (упрёк): *It's time you **went** to bed. It's high time we **left**.*\n\n## would rather {#rather}\n- О себе: **would rather + глагол без to**: *I'd rather stay at home.* *I'd rather not say.*\n- О другом человеке: **would rather + подлежащее + Past Simple**: *I'd rather you **didn't** smoke here.*\n- Сравнение: *I'd rather walk than take the bus.*\n\n## had better vs would rather {#compare}\n*You'd better go* — совет (иначе будет плохо). *I'd rather go* — предпочтение.",
+      "exercises": [
+        {
+          "key": "its-time-would-rather-01",
+          "type": "choose_form",
+          "prompt": "It's late. It's time we ___ home.",
+          "options": [
+            "went",
+            "go",
+            "have gone",
+            "will go"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "It's time + подлежащее + Past.",
+          "rule_anchor": "time"
+        },
+        {
+          "key": "its-time-would-rather-02",
+          "type": "choose_form",
+          "prompt": "I'd rather ___ at home tonight.",
+          "options": [
+            "stayed",
+            "stay",
+            "to stay",
+            "staying"
+          ],
+          "answers": [
+            "stay"
+          ],
+          "explanation": "Would rather о себе — глагол без to.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-03",
+          "type": "choose_form",
+          "prompt": "I'd rather you ___ tell anyone.",
+          "options": [
+            "not",
+            "don't",
+            "won't",
+            "didn't"
+          ],
+          "answers": [
+            "didn't"
+          ],
+          "explanation": "О другом — Past Simple: didn't.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-04",
+          "type": "choose_form",
+          "prompt": "It's high time the government ___ something.",
+          "options": [
+            "do",
+            "did",
+            "does",
+            "has done"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "It's high time + Past.",
+          "rule_anchor": "time"
+        },
+        {
+          "key": "its-time-would-rather-05",
+          "type": "word_order",
+          "prompt": "Пора спать.",
+          "options": [
+            "go",
+            "to",
+            "to",
+            "time",
+            "it's",
+            "bed"
+          ],
+          "answers": [
+            "it's time to go to bed"
+          ],
+          "explanation": "It's time to + глагол.",
+          "rule_anchor": "time"
+        },
+        {
+          "key": "its-time-would-rather-06",
+          "type": "word_order",
+          "prompt": "Я бы лучше пошёл пешком.",
+          "options": [
+            "walk",
+            "I'd",
+            "rather"
+          ],
+          "answers": [
+            "I'd rather walk"
+          ],
+          "explanation": "Would rather + глагол без to.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-07",
+          "type": "word_order",
+          "prompt": "Давно пора тебе найти работу.",
+          "options": [
+            "time",
+            "job",
+            "found",
+            "you",
+            "a",
+            "it's"
+          ],
+          "answers": [
+            "it's time you found a job"
+          ],
+          "explanation": "It's time + Past.",
+          "rule_anchor": "time"
+        },
+        {
+          "key": "its-time-would-rather-08",
+          "type": "find_error",
+          "prompt": "It's time you go to bed.",
+          "options": [
+            "It's",
+            "time",
+            "you",
+            "go",
+            "to",
+            "bed"
+          ],
+          "answers": [
+            "go"
+          ],
+          "explanation": "It's time + Past: you went.",
+          "rule_anchor": "time"
+        },
+        {
+          "key": "its-time-would-rather-09",
+          "type": "find_error",
+          "prompt": "I'd rather to stay here.",
+          "options": [
+            "I'd",
+            "rather",
+            "to",
+            "stay",
+            "here"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Без to: I'd rather stay.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-10",
+          "type": "find_error",
+          "prompt": "I'd rather you don't call me so late.",
+          "options": [
+            "I'd",
+            "rather",
+            "you",
+            "don't",
+            "call",
+            "me",
+            "so",
+            "late"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "explanation": "О другом — Past: you didn't call.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-11",
+          "type": "translate_choice",
+          "prompt": "Я бы предпочёл не говорить об этом.",
+          "options": [
+            "I'd rather not to talk about it.",
+            "I'd not rather talk about it.",
+            "I'd rather not talk about it.",
+            "I'd rather don't talk about it."
+          ],
+          "answers": [
+            "I'd rather not talk about it."
+          ],
+          "explanation": "Отрицание: would rather not + глагол.",
+          "rule_anchor": "rather"
+        },
+        {
+          "key": "its-time-would-rather-12",
+          "type": "translate_choice",
+          "prompt": "Тебе пора повзрослеть.",
+          "options": [
+            "It's time you grow up.",
+            "It's time you will grow up.",
+            "It's time you grew up.",
+            "It's time for you grew up."
+          ],
+          "answers": [
+            "It's time you grew up."
+          ],
+          "explanation": "It's time + Past Simple.",
+          "rule_anchor": "time"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "as-if",
+      "title": "as if / as though",
+      "level": "B2",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Значение {#meaning}\n**as if / as though** — «как будто»: *He talks **as if** he knows everything.*\n\n## Реально или нет {#real}\n- Возможно правда: настоящее время — *She looks as if she **is** tired.* (видимо, устала)\n- Нереально: Past Simple (were) — *He talks as if he **were** the boss.* (а он не босс)\n- Нереально о прошлом: Past Perfect — *She looked as if she **had seen** a ghost.*\n\n## Глаголы {#verbs}\nЧасто после *look, seem, sound, feel, act, behave*: *It sounds as if you had a great time.*\nРазговорно — *like*: *It looks like it's going to rain.*",
+      "exercises": [
+        {
+          "key": "as-if-01",
+          "type": "choose_form",
+          "prompt": "He spends money as if he ___ a millionaire.",
+          "options": [
+            "were",
+            "is being",
+            "will be",
+            "had been be"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Нереально сейчас — were.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-02",
+          "type": "choose_form",
+          "prompt": "You look as if you ___ a ghost!",
+          "options": [
+            "had seen",
+            "have see",
+            "saw had",
+            "see"
+          ],
+          "answers": [
+            "had seen"
+          ],
+          "explanation": "Нереально о прошлом — Past Perfect.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-03",
+          "type": "choose_form",
+          "prompt": "It sounds ___ you had a great holiday.",
+          "options": [
+            "as",
+            "as if",
+            "like as",
+            "such as"
+          ],
+          "answers": [
+            "as if"
+          ],
+          "explanation": "Sound as if.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "as-if-04",
+          "type": "choose_form",
+          "prompt": "It looks as if it ___ going to rain.",
+          "options": [
+            "had",
+            "were be",
+            "will",
+            "is"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Вероятно правда — настоящее время.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-05",
+          "type": "word_order",
+          "prompt": "Он ведёт себя так, будто он здесь главный.",
+          "options": [
+            "as",
+            "he",
+            "if",
+            "charge",
+            "behaves",
+            "he",
+            "in",
+            "were"
+          ],
+          "answers": [
+            "he behaves as if he were in charge"
+          ],
+          "explanation": "Нереально — were.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-06",
+          "type": "word_order",
+          "prompt": "Мне кажется, я заболеваю.",
+          "options": [
+            "ill",
+            "if",
+            "am",
+            "getting",
+            "feel",
+            "I",
+            "as",
+            "I"
+          ],
+          "answers": [
+            "I feel as if I am getting ill"
+          ],
+          "explanation": "Реально — настоящее время.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-07",
+          "type": "word_order",
+          "prompt": "Она вела себя так, будто ничего не случилось.",
+          "options": [
+            "behaved",
+            "happened",
+            "she",
+            "as",
+            "had",
+            "nothing",
+            "if"
+          ],
+          "answers": [
+            "she behaved as if nothing had happened"
+          ],
+          "explanation": "Раньше момента в прошлом — Past Perfect.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-08",
+          "type": "find_error",
+          "prompt": "He acts as if he is the king of the world.",
+          "options": [
+            "He",
+            "acts",
+            "as",
+            "if",
+            "he",
+            "is",
+            "the",
+            "king",
+            "of",
+            "the",
+            "world"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Явно нереально — as if he were.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-09",
+          "type": "find_error",
+          "prompt": "She looked as if she has been crying.",
+          "options": [
+            "She",
+            "looked",
+            "as",
+            "if",
+            "she",
+            "has",
+            "been",
+            "crying"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "В прошлом — had been crying.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-10",
+          "type": "find_error",
+          "prompt": "It sounds as you had a great time.",
+          "options": [
+            "It",
+            "sounds",
+            "as",
+            "you",
+            "had",
+            "a",
+            "great",
+            "time"
+          ],
+          "answers": [
+            "as"
+          ],
+          "explanation": "Нужно as if: It sounds as if you had a great time.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "as-if-11",
+          "type": "translate_choice",
+          "prompt": "Ты выглядишь так, будто не спал.",
+          "options": [
+            "You look as if haven't you slept.",
+            "You look as you haven't slept.",
+            "You look as if you didn't slept.",
+            "You look as if you haven't slept."
+          ],
+          "answers": [
+            "You look as if you haven't slept."
+          ],
+          "explanation": "Вероятно правда — Present Perfect.",
+          "rule_anchor": "real"
+        },
+        {
+          "key": "as-if-12",
+          "type": "translate_choice",
+          "prompt": "Он говорит так, будто всё знает.",
+          "options": [
+            "He talks as like he knows everything.",
+            "He talks as if he knew everything.",
+            "He talks as if he knowing everything.",
+            "He talks as if knows he everything."
+          ],
+          "answers": [
+            "He talks as if he knew everything."
+          ],
+          "explanation": "Нереально — Past Simple.",
+          "rule_anchor": "real"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "so-neither",
+      "title": "So do I / Neither do I",
+      "level": "B2",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Согласие {#formula}\n- С утверждением: **So + вспомогательный + подлежащее** — «я тоже»: *\"I like jazz.\" — \"**So do I**.\"*\n- С отрицанием: **Neither / Nor + вспомогательный + подлежащее** — «я тоже не»: *\"I can't swim.\" — \"**Neither can I**.\"*\n\n## Вспомогательный глагол {#aux}\nТот же, что в первой фразе (или do/does/did для Simple): *\"I'm tired.\" — \"So am I.\" \"She went home.\" — \"So did I.\" \"I've never been there.\" — \"Neither have I.\"*\n\n## Несогласие {#disagree}\n*\"I love it.\" — \"I don't.\"* *\"I can't drive.\" — \"I can.\"*\nРазговорно: *Me too. / Me neither.*",
+      "exercises": [
+        {
+          "key": "so-neither-01",
+          "type": "choose_form",
+          "prompt": "\"I'm hungry.\" — \"So ___ I.\"",
+          "options": [
+            "do",
+            "is",
+            "am",
+            "have"
+          ],
+          "answers": [
+            "am"
+          ],
+          "explanation": "To be → am.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "so-neither-02",
+          "type": "choose_form",
+          "prompt": "\"I don't like horror films.\" — \"___ do I.\"",
+          "options": [
+            "So",
+            "Too",
+            "Neither",
+            "Either"
+          ],
+          "answers": [
+            "Neither"
+          ],
+          "explanation": "Отрицание — Neither.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "so-neither-03",
+          "type": "choose_form",
+          "prompt": "\"We went to the concert.\" — \"So ___ we.\"",
+          "options": [
+            "do",
+            "did",
+            "were",
+            "went"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Past Simple → did.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "so-neither-04",
+          "type": "choose_form",
+          "prompt": "\"I haven't finished yet.\" — \"Neither ___ I.\"",
+          "options": [
+            "am",
+            "have",
+            "haven't",
+            "do"
+          ],
+          "answers": [
+            "have"
+          ],
+          "explanation": "Present Perfect → have.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "so-neither-05",
+          "type": "word_order",
+          "prompt": "Я тоже. (на «I love pizza»)",
+          "options": [
+            "do",
+            "I",
+            "so"
+          ],
+          "answers": [
+            "so do I"
+          ],
+          "explanation": "So + do + I.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "so-neither-06",
+          "type": "word_order",
+          "prompt": "Я тоже не могу. (на «I can't come»)",
+          "options": [
+            "can",
+            "I",
+            "neither"
+          ],
+          "answers": [
+            "neither can I"
+          ],
+          "explanation": "Neither + can + I.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "so-neither-07",
+          "type": "word_order",
+          "prompt": "А я нет. (на «I like football»)",
+          "options": [
+            "don't",
+            "I"
+          ],
+          "answers": [
+            "I don't"
+          ],
+          "explanation": "Несогласие с утверждением.",
+          "rule_anchor": "disagree"
+        },
+        {
+          "key": "so-neither-08",
+          "type": "find_error",
+          "prompt": "\"I can speak French.\" — \"So do I.\"",
+          "options": [
+            "I",
+            "can",
+            "speak",
+            "French",
+            "So",
+            "do",
+            "I"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Вспомогательный can: So can I.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "so-neither-09",
+          "type": "find_error",
+          "prompt": "\"I'm not tired.\" — \"Neither I am.\"",
+          "options": [
+            "I'm",
+            "not",
+            "tired",
+            "Neither",
+            "I",
+            "am"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "Инверсия: Neither am I.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "so-neither-10",
+          "type": "find_error",
+          "prompt": "I don't smoke. Neither doesn't my wife.",
+          "options": [
+            "I",
+            "don't",
+            "smoke",
+            "Neither",
+            "doesn't",
+            "my",
+            "wife"
+          ],
+          "answers": [
+            "doesn't"
+          ],
+          "explanation": "После neither — утвердительная форма: Neither does my wife.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "so-neither-11",
+          "type": "translate_choice",
+          "prompt": "«Я была в Париже». — «Я тоже».",
+          "options": [
+            "\"I've been to Paris.\" — \"So I have.\"",
+            "\"I've been to Paris.\" — \"Neither have I.\"",
+            "\"I've been to Paris.\" — \"So did I.\"",
+            "\"I've been to Paris.\" — \"So have I.\""
+          ],
+          "answers": [
+            "\"I've been to Paris.\" — \"So have I.\""
+          ],
+          "explanation": "Present Perfect → So have I.",
+          "rule_anchor": "aux"
+        },
+        {
+          "key": "so-neither-12",
+          "type": "translate_choice",
+          "prompt": "«Я не люблю рыбу». — «Я тоже».",
+          "options": [
+            "\"I don't like fish.\" — \"I do too.\"",
+            "\"I don't like fish.\" — \"So do I.\"",
+            "\"I don't like fish.\" — \"Neither do I.\"",
+            "\"I don't like fish.\" — \"Neither don't I.\""
+          ],
+          "answers": [
+            "\"I don't like fish.\" — \"Neither do I.\""
+          ],
+          "explanation": "Отрицание → Neither do I.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "causative-advanced",
+      "title": "get somebody to do / have somebody do",
+      "level": "B2",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Конструкции {#forms}\n| Конструкция | Значение | Пример |\n| --- | --- | --- |\n| have + кто-то + глагол | поручить (как само собой) | I'll have my assistant call you. |\n| get + кто-то + to + глагол | уговорить, добиться | I got my brother to help me. |\n| make + кто-то + глагол | заставить | She made him apologise. |\n| have / get + что-то + V3 | сделать руками других | I had the car repaired. |\n\n## Разница have и get {#difference}\n*have sb do* — обычное поручение (по работе, услуга). *get sb to do* — нужно было уговаривать.\n\n## Ошибки {#mistakes}\n~~I had him to call you.~~ → I had him call you. ~~I got him help.~~ → I got him to help.",
+      "exercises": [
+        {
+          "key": "causative-advanced-01",
+          "type": "choose_form",
+          "prompt": "I'll have my secretary ___ you the documents.",
+          "options": [
+            "to send",
+            "sent",
+            "send",
+            "sending"
+          ],
+          "answers": [
+            "send"
+          ],
+          "explanation": "Have + кто-то + глагол без to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-02",
+          "type": "choose_form",
+          "prompt": "I finally got my dad ___ me his car.",
+          "options": [
+            "lend",
+            "to lend",
+            "lent",
+            "lending"
+          ],
+          "answers": [
+            "to lend"
+          ],
+          "explanation": "Get + кто-то + to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-03",
+          "type": "choose_form",
+          "prompt": "The teacher made us ___ the essay again.",
+          "options": [
+            "write",
+            "writing",
+            "to write",
+            "written"
+          ],
+          "answers": [
+            "write"
+          ],
+          "explanation": "Make + кто-то + глагол без to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-04",
+          "type": "choose_form",
+          "prompt": "We had our windows ___ last week.",
+          "options": [
+            "clean",
+            "to clean",
+            "cleaned",
+            "cleaning"
+          ],
+          "answers": [
+            "cleaned"
+          ],
+          "explanation": "Have + что-то + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-05",
+          "type": "word_order",
+          "prompt": "Я попрошу его вам перезвонить.",
+          "options": [
+            "back",
+            "you",
+            "him",
+            "I'll",
+            "have",
+            "call"
+          ],
+          "answers": [
+            "I'll have him call you back"
+          ],
+          "explanation": "Have + кто-то + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-06",
+          "type": "word_order",
+          "prompt": "Я уговорил друга пойти со мной.",
+          "options": [
+            "got",
+            "to",
+            "me",
+            "come",
+            "I",
+            "my",
+            "with",
+            "friend"
+          ],
+          "answers": [
+            "I got my friend to come with me"
+          ],
+          "explanation": "Get + кто-то + to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "causative-advanced-07",
+          "type": "word_order",
+          "prompt": "Она заставила его извиниться.",
+          "options": [
+            "him",
+            "apologise",
+            "she",
+            "made"
+          ],
+          "answers": [
+            "she made him apologise"
+          ],
+          "explanation": "Make + кто-то + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-08",
+          "type": "find_error",
+          "prompt": "I had the mechanic to check the brakes.",
+          "options": [
+            "I",
+            "had",
+            "the",
+            "mechanic",
+            "to",
+            "check",
+            "the",
+            "brakes"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Have + кто-то + глагол без to: had the mechanic check.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "causative-advanced-09",
+          "type": "find_error",
+          "prompt": "Can you get your sister help us?",
+          "options": [
+            "Can",
+            "you",
+            "get",
+            "your",
+            "sister",
+            "help",
+            "us"
+          ],
+          "answers": [
+            "help"
+          ],
+          "explanation": "Get + кто-то + to: get your sister to help.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "causative-advanced-10",
+          "type": "find_error",
+          "prompt": "I'm having my hair cutting tomorrow.",
+          "options": [
+            "I'm",
+            "having",
+            "my",
+            "hair",
+            "cutting",
+            "tomorrow"
+          ],
+          "answers": [
+            "cutting"
+          ],
+          "explanation": "Have + что-то + V3: my hair cut.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "causative-advanced-11",
+          "type": "translate_choice",
+          "prompt": "Я уговорил её остаться.",
+          "options": [
+            "I got her staying.",
+            "I got her to stay.",
+            "I got her stay.",
+            "I had her to stay."
+          ],
+          "answers": [
+            "I got her to stay."
+          ],
+          "explanation": "Уговорить — get + кто-то + to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "causative-advanced-12",
+          "type": "translate_choice",
+          "prompt": "Мне надо отремонтировать телефон.",
+          "options": [
+            "I need to have my phone to repair.",
+            "I need to get my phone repaired.",
+            "I need to get repaired my phone.",
+            "I need to get my phone repair."
+          ],
+          "answers": [
+            "I need to get my phone repaired."
+          ],
+          "explanation": "Get + что-то + V3.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "inversion-negative",
+      "title": "Инверсия после never, rarely, seldom",
+      "level": "C1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\nОтрицательное или ограничительное наречие **в начале** + **вспомогательный глагол + подлежащее** (как в вопросе):\n*I have **never** seen such a mess.* → ***Never have I seen** such a mess.*\n*We **rarely** go out.* → ***Rarely do we** go out.*\n\n## Наречия {#adverbs}\n*never, rarely, seldom, hardly ever, little, nowhere, at no time, on no account, under no circumstances, in no way.*\n*Little did he know…* — он и не подозревал.\n\n## Стиль {#style}\nИнверсия — книжная, эмоциональная, для акцента. В Present/Past Simple добавляем **do/does/did**: *Seldom does she complain.*",
+      "exercises": [
+        {
+          "key": "inversion-negative-01",
+          "type": "choose_form",
+          "prompt": "Never ___ such a beautiful sunset.",
+          "options": [
+            "I saw",
+            "I have seen",
+            "did I saw",
+            "have I seen"
+          ],
+          "answers": [
+            "have I seen"
+          ],
+          "explanation": "После Never — инверсия: have I seen.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "inversion-negative-02",
+          "type": "choose_form",
+          "prompt": "Rarely ___ late for work.",
+          "options": [
+            "she is",
+            "does she",
+            "she does",
+            "is she"
+          ],
+          "answers": [
+            "is she"
+          ],
+          "explanation": "С be — инверсия is she.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "inversion-negative-03",
+          "type": "choose_form",
+          "prompt": "Seldom ___ about his problems.",
+          "options": [
+            "he talks",
+            "he does talk",
+            "does he talk",
+            "talks he"
+          ],
+          "answers": [
+            "does he talk"
+          ],
+          "explanation": "Present Simple — does + подлежащее + глагол.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "inversion-negative-04",
+          "type": "choose_form",
+          "prompt": "Little ___ that the house was haunted.",
+          "options": [
+            "they did know",
+            "knew they",
+            "did they know",
+            "they knew"
+          ],
+          "answers": [
+            "did they know"
+          ],
+          "explanation": "Little did they know — они и не подозревали.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "inversion-negative-05",
+          "type": "word_order",
+          "prompt": "Я никогда не слышал такой глупости.",
+          "options": [
+            "I",
+            "nonsense",
+            "never",
+            "such",
+            "heard",
+            "have"
+          ],
+          "answers": [
+            "never have I heard such nonsense"
+          ],
+          "explanation": "Never + have + I + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "inversion-negative-06",
+          "type": "word_order",
+          "prompt": "Ни при каких обстоятельствах не открывайте дверь.",
+          "options": [
+            "under",
+            "circumstances",
+            "you",
+            "no",
+            "the",
+            "door",
+            "open",
+            "should"
+          ],
+          "answers": [
+            "under no circumstances should you open the door"
+          ],
+          "explanation": "Under no circumstances + should + you.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "inversion-negative-07",
+          "type": "word_order",
+          "prompt": "Редко мы видим такое мастерство.",
+          "options": [
+            "we",
+            "rarely",
+            "such",
+            "skill",
+            "see",
+            "do"
+          ],
+          "answers": [
+            "rarely do we see such skill"
+          ],
+          "explanation": "Rarely + do + we.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "inversion-negative-08",
+          "type": "find_error",
+          "prompt": "Never I have felt so happy.",
+          "options": [
+            "Never",
+            "I",
+            "have",
+            "felt",
+            "so",
+            "happy"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "Инверсия: Never have I felt so happy.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "inversion-negative-09",
+          "type": "find_error",
+          "prompt": "Seldom we go to the theatre these days.",
+          "options": [
+            "Seldom",
+            "we",
+            "go",
+            "to",
+            "the",
+            "theatre",
+            "these",
+            "days"
+          ],
+          "answers": [
+            "we"
+          ],
+          "explanation": "Инверсия: Seldom do we go…",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "inversion-negative-10",
+          "type": "find_error",
+          "prompt": "Rarely did she complained about her work.",
+          "options": [
+            "Rarely",
+            "did",
+            "she",
+            "complained",
+            "about",
+            "her",
+            "work"
+          ],
+          "answers": [
+            "complained"
+          ],
+          "explanation": "После did — начальная форма: complain.",
+          "rule_anchor": "style"
+        },
+        {
+          "key": "inversion-negative-11",
+          "type": "translate_choice",
+          "prompt": "Я и не подозревал, что это ловушка.",
+          "options": [
+            "Little did I knew it was a trap.",
+            "Little I knew it was a trap did.",
+            "Little did I know it was a trap.",
+            "Little knew I it was a trap."
+          ],
+          "answers": [
+            "Little did I know it was a trap."
+          ],
+          "explanation": "Little did I know.",
+          "rule_anchor": "adverbs"
+        },
+        {
+          "key": "inversion-negative-12",
+          "type": "translate_choice",
+          "prompt": "Ни в коем случае не трогайте этот провод.",
+          "options": [
+            "On no account should you touched this wire.",
+            "On no account should you touch this wire.",
+            "On no account you should touch this wire.",
+            "On no account touch you this wire."
+          ],
+          "answers": [
+            "On no account should you touch this wire."
+          ],
+          "explanation": "On no account + should + you.",
+          "rule_anchor": "adverbs"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "inversion-only",
+      "title": "Инверсия: not only, no sooner, only when",
+      "level": "C1",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## not only … but also {#not-only}\n***Not only** is she clever, **but** she is **also** kind.*\n***Not only did** he forget my birthday, but he also forgot our anniversary.*\n\n## no sooner / hardly {#no-sooner}\n«Едва …, как …» — обычно Past Perfect:\n***No sooner had** I sat down **than** the phone rang.*\n***Hardly / Scarcely had** we arrived **when** it started to rain.*\nПары: *no sooner … than*, *hardly / scarcely … when*.\n\n## only + время {#only}\n*Only when / Only after / Only then / Only by* — инверсия **в главном** предложении:\n***Only when** I got home **did I realise** I'd lost my wallet.*",
+      "exercises": [
+        {
+          "key": "inversion-only-01",
+          "type": "choose_form",
+          "prompt": "Not only ___ late, but he also forgot the tickets.",
+          "options": [
+            "was he",
+            "he did",
+            "did he",
+            "he was"
+          ],
+          "answers": [
+            "was he"
+          ],
+          "explanation": "Not only + инверсия: was he.",
+          "rule_anchor": "not-only"
+        },
+        {
+          "key": "inversion-only-02",
+          "type": "choose_form",
+          "prompt": "No sooner had we left ___ it started to snow.",
+          "options": [
+            "that",
+            "then",
+            "when",
+            "than"
+          ],
+          "answers": [
+            "than"
+          ],
+          "explanation": "No sooner … than.",
+          "rule_anchor": "no-sooner"
+        },
+        {
+          "key": "inversion-only-03",
+          "type": "choose_form",
+          "prompt": "Hardly had I closed my eyes ___ the alarm went off.",
+          "options": [
+            "as",
+            "then",
+            "than",
+            "when"
+          ],
+          "answers": [
+            "when"
+          ],
+          "explanation": "Hardly … when.",
+          "rule_anchor": "no-sooner"
+        },
+        {
+          "key": "inversion-only-04",
+          "type": "choose_form",
+          "prompt": "Only after the meeting ___ the truth.",
+          "options": [
+            "did I learn",
+            "I learned",
+            "learned I",
+            "I did learn"
+          ],
+          "answers": [
+            "did I learn"
+          ],
+          "explanation": "Инверсия в главной части: did I learn.",
+          "rule_anchor": "only"
+        },
+        {
+          "key": "inversion-only-05",
+          "type": "word_order",
+          "prompt": "Едва мы приехали, как пошёл дождь.",
+          "options": [
+            "it",
+            "started",
+            "arrived",
+            "rain",
+            "sooner",
+            "no",
+            "than",
+            "to",
+            "we",
+            "had"
+          ],
+          "answers": [
+            "no sooner had we arrived than it started to rain"
+          ],
+          "explanation": "No sooner + had + we + V3 + than.",
+          "rule_anchor": "no-sooner"
+        },
+        {
+          "key": "inversion-only-06",
+          "type": "word_order",
+          "prompt": "Только тогда я понял ошибку.",
+          "options": [
+            "understand",
+            "only",
+            "did",
+            "the",
+            "I",
+            "then",
+            "mistake"
+          ],
+          "answers": [
+            "only then did I understand the mistake"
+          ],
+          "explanation": "Only then + did + I.",
+          "rule_anchor": "only"
+        },
+        {
+          "key": "inversion-only-07",
+          "type": "word_order",
+          "prompt": "Она не только поёт, но и танцует.",
+          "options": [
+            "but",
+            "she",
+            "sing",
+            "only",
+            "also",
+            "dances",
+            "she",
+            "does",
+            "not"
+          ],
+          "answers": [
+            "not only does she sing but she also dances"
+          ],
+          "explanation": "Not only + does + she.",
+          "rule_anchor": "not-only"
+        },
+        {
+          "key": "inversion-only-08",
+          "type": "find_error",
+          "prompt": "No sooner I had sat down than the bell rang.",
+          "options": [
+            "No",
+            "sooner",
+            "I",
+            "had",
+            "sat",
+            "down",
+            "than",
+            "the",
+            "bell",
+            "rang"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "Инверсия: No sooner had I sat down.",
+          "rule_anchor": "no-sooner"
+        },
+        {
+          "key": "inversion-only-09",
+          "type": "find_error",
+          "prompt": "Only when he left I realised the truth.",
+          "options": [
+            "Only",
+            "when",
+            "he",
+            "left",
+            "I",
+            "realised",
+            "the",
+            "truth"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "Инверсия в главной части: did I realise.",
+          "rule_anchor": "only"
+        },
+        {
+          "key": "inversion-only-10",
+          "type": "find_error",
+          "prompt": "Hardly had the film started than the lights went out.",
+          "options": [
+            "Hardly",
+            "had",
+            "the",
+            "film",
+            "started",
+            "than",
+            "the",
+            "lights",
+            "went",
+            "out"
+          ],
+          "answers": [
+            "than"
+          ],
+          "explanation": "Hardly … when.",
+          "rule_anchor": "no-sooner"
+        },
+        {
+          "key": "inversion-only-11",
+          "type": "translate_choice",
+          "prompt": "Только когда я увидел его, я поверил.",
+          "options": [
+            "Only when I saw him did I believe it.",
+            "Only when did I see him I believed it.",
+            "Only when I saw him I believed it.",
+            "Only when I saw him I did believe it."
+          ],
+          "answers": [
+            "Only when I saw him did I believe it."
+          ],
+          "explanation": "Инверсия в главном: did I believe.",
+          "rule_anchor": "only"
+        },
+        {
+          "key": "inversion-only-12",
+          "type": "translate_choice",
+          "prompt": "Он не только опоздал, но и забыл документы.",
+          "options": [
+            "Not only he was late, but he also forgot the documents.",
+            "Not only was late he, but also he forgot the documents.",
+            "Not only was he late, but he also forgot the documents.",
+            "Not only he late was, but he forgot also the documents."
+          ],
+          "answers": [
+            "Not only was he late, but he also forgot the documents."
+          ],
+          "explanation": "Not only + was he.",
+          "rule_anchor": "not-only"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "cleft-it",
+      "title": "It is … that: выделение",
+      "level": "C1",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**It is / was + выделяемая часть + that / who + остальное**\n*Tom broke the window.* → ***It was Tom who** broke the window.* (именно Том)\n→ ***It was the window that** Tom broke.* (именно окно)\n→ ***It was yesterday that** Tom broke the window.*\n\n## who или that {#who-that}\nО людях — *who* или *that*; обо всём остальном — *that*.\nГлагол после *It is* всегда в ед. ч.: *It **is** my parents who…*\n\n## Отрицание {#negative}\n*It wasn't me who did it.* *It isn't money that makes people happy.*\n*It was not until … that* — только (тогда): *It wasn't until midnight that he came home.*",
+      "exercises": [
+        {
+          "key": "cleft-it-01",
+          "type": "choose_form",
+          "prompt": "It was my brother ___ told me the news.",
+          "options": [
+            "what",
+            "which",
+            "whom he",
+            "who"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "О человеке — who.",
+          "rule_anchor": "who-that"
+        },
+        {
+          "key": "cleft-it-02",
+          "type": "choose_form",
+          "prompt": "It ___ in Paris that they first met.",
+          "options": [
+            "were",
+            "had",
+            "was",
+            "did"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "It + was + выделение.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-it-03",
+          "type": "choose_form",
+          "prompt": "It's not money ___ makes people happy.",
+          "options": [
+            "who",
+            "which it",
+            "that",
+            "what"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "Не о человеке — that.",
+          "rule_anchor": "who-that"
+        },
+        {
+          "key": "cleft-it-04",
+          "type": "choose_form",
+          "prompt": "It wasn't until I read the letter ___ I understood.",
+          "options": [
+            "when",
+            "that",
+            "then",
+            "than"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "It was not until … that.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "cleft-it-05",
+          "type": "word_order",
+          "prompt": "Именно Анна выиграла конкурс.",
+          "options": [
+            "competition",
+            "was",
+            "it",
+            "the",
+            "Anna",
+            "won",
+            "who"
+          ],
+          "answers": [
+            "it was Anna who won the competition"
+          ],
+          "explanation": "It was + Anna + who.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-it-06",
+          "type": "word_order",
+          "prompt": "Именно в Лондоне они познакомились.",
+          "options": [
+            "they",
+            "met",
+            "that",
+            "in",
+            "it",
+            "was",
+            "London"
+          ],
+          "answers": [
+            "it was in London that they met"
+          ],
+          "explanation": "It was + место + that.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-it-07",
+          "type": "word_order",
+          "prompt": "Только в полночь он вернулся домой.",
+          "options": [
+            "came",
+            "wasn't",
+            "it",
+            "home",
+            "until",
+            "he",
+            "midnight",
+            "that"
+          ],
+          "answers": [
+            "it wasn't until midnight that he came home"
+          ],
+          "explanation": "It wasn't until … that.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "cleft-it-08",
+          "type": "find_error",
+          "prompt": "It were my parents who paid for everything.",
+          "options": [
+            "It",
+            "were",
+            "my",
+            "parents",
+            "who",
+            "paid",
+            "for",
+            "everything"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Всегда It is / It was: It was my parents.",
+          "rule_anchor": "who-that"
+        },
+        {
+          "key": "cleft-it-09",
+          "type": "find_error",
+          "prompt": "It was the car what she wanted.",
+          "options": [
+            "It",
+            "was",
+            "the",
+            "car",
+            "what",
+            "she",
+            "wanted"
+          ],
+          "answers": [
+            "what"
+          ],
+          "explanation": "Выделение — that: It was the car that she wanted.",
+          "rule_anchor": "who-that"
+        },
+        {
+          "key": "cleft-it-10",
+          "type": "find_error",
+          "prompt": "It was not until 2010 when the law changed.",
+          "options": [
+            "It",
+            "was",
+            "not",
+            "until",
+            "2010",
+            "when",
+            "the",
+            "law",
+            "changed"
+          ],
+          "answers": [
+            "when"
+          ],
+          "explanation": "It was not until … that.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "cleft-it-11",
+          "type": "translate_choice",
+          "prompt": "Именно этого я и боялся.",
+          "options": [
+            "It were this that I was afraid of.",
+            "It was this what I was afraid of.",
+            "It was this that I was afraid of.",
+            "It was this I was afraid of it."
+          ],
+          "answers": [
+            "It was this that I was afraid of."
+          ],
+          "explanation": "It was … that.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-it-12",
+          "type": "translate_choice",
+          "prompt": "Не я разбил окно.",
+          "options": [
+            "It wasn't me who broke the window.",
+            "It wasn't I who broke it the window.",
+            "It wasn't me which broke the window.",
+            "It weren't me who broke the window."
+          ],
+          "answers": [
+            "It wasn't me who broke the window."
+          ],
+          "explanation": "Отрицание: It wasn't + me + who.",
+          "rule_anchor": "negative"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "cleft-what",
+      "title": "What I need is…: выделение с what",
+      "level": "C1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\n**What + подлежащее + глагол + is / was + выделяемое**\n*I need a holiday.* → ***What I need is** a holiday.*\n*She hates rudeness.* → ***What she hates is** rudeness.*\n\n## Выделение действия {#action}\n**What … do is / was + (to) глагол**:\n*He called the police.* → ***What he did was (to) call** the police.*\n***What happened was (that)** the car broke down.*\n\n## Другие варианты {#other}\n*All I want is…* (всё, что мне нужно), *The thing that…, The reason why… is that…, The place where…*\n*The reason why I came is that I need help.* (не ~~is because~~ в строгом стиле)",
+      "exercises": [
+        {
+          "key": "cleft-what-01",
+          "type": "choose_form",
+          "prompt": "___ I need is a good night's sleep.",
+          "options": [
+            "Which",
+            "It",
+            "What",
+            "That"
+          ],
+          "answers": [
+            "What"
+          ],
+          "explanation": "What + подлежащее + глагол + is.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-what-02",
+          "type": "choose_form",
+          "prompt": "What he did ___ call the police.",
+          "options": [
+            "has",
+            "did",
+            "were",
+            "was"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "What … did was + глагол.",
+          "rule_anchor": "action"
+        },
+        {
+          "key": "cleft-what-03",
+          "type": "choose_form",
+          "prompt": "___ I want is to be left alone.",
+          "options": [
+            "It",
+            "All",
+            "That",
+            "Which"
+          ],
+          "answers": [
+            "All"
+          ],
+          "explanation": "All I want is…",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "cleft-what-04",
+          "type": "choose_form",
+          "prompt": "What happened ___ that we missed the bus.",
+          "options": [
+            "is happened",
+            "was",
+            "did",
+            "were"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "What happened was (that)…",
+          "rule_anchor": "action"
+        },
+        {
+          "key": "cleft-what-05",
+          "type": "word_order",
+          "prompt": "Мне нужна чашка кофе. (выделить)",
+          "options": [
+            "a",
+            "coffee",
+            "I",
+            "need",
+            "is",
+            "of",
+            "cup",
+            "what"
+          ],
+          "answers": [
+            "what I need is a cup of coffee"
+          ],
+          "explanation": "What I need is…",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-what-06",
+          "type": "word_order",
+          "prompt": "Всё, что тебе нужно, — это любовь.",
+          "options": [
+            "love",
+            "all",
+            "is",
+            "you",
+            "need"
+          ],
+          "answers": [
+            "all you need is love"
+          ],
+          "explanation": "All you need is…",
+          "rule_anchor": "other"
+        },
+        {
+          "key": "cleft-what-07",
+          "type": "word_order",
+          "prompt": "Я позвонил в полицию. (выделить действие)",
+          "options": [
+            "what",
+            "did",
+            "police",
+            "I",
+            "was",
+            "the",
+            "call"
+          ],
+          "answers": [
+            "what I did was call the police"
+          ],
+          "explanation": "What I did was + глагол.",
+          "rule_anchor": "action"
+        },
+        {
+          "key": "cleft-what-08",
+          "type": "find_error",
+          "prompt": "That I like about him is his honesty.",
+          "options": [
+            "That",
+            "I",
+            "like",
+            "about",
+            "him",
+            "is",
+            "his",
+            "honesty"
+          ],
+          "answers": [
+            "That"
+          ],
+          "explanation": "Выделение — What I like about him…",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-what-09",
+          "type": "find_error",
+          "prompt": "What Tom did was he left the room.",
+          "options": [
+            "What",
+            "Tom",
+            "did",
+            "was",
+            "he",
+            "left",
+            "the",
+            "room"
+          ],
+          "answers": [
+            "he"
+          ],
+          "explanation": "What Tom did was (to) leave the room.",
+          "rule_anchor": "action"
+        },
+        {
+          "key": "cleft-what-10",
+          "type": "find_error",
+          "prompt": "What I need it is more time.",
+          "options": [
+            "What",
+            "I",
+            "need",
+            "it",
+            "is",
+            "more",
+            "time"
+          ],
+          "answers": [
+            "it"
+          ],
+          "explanation": "What I need is more time.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-what-11",
+          "type": "translate_choice",
+          "prompt": "Что меня удивило — так это его спокойствие.",
+          "options": [
+            "That surprised me was his calmness.",
+            "Which surprised me was his calmness.",
+            "What surprised me it was his calmness.",
+            "What surprised me was his calmness."
+          ],
+          "answers": [
+            "What surprised me was his calmness."
+          ],
+          "explanation": "What + глагол + was.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "cleft-what-12",
+          "type": "translate_choice",
+          "prompt": "Причина, по которой я пришёл, в том, что мне нужна помощь.",
+          "options": [
+            "The reason why I came is that I need help.",
+            "The reason why I came is because of I need help.",
+            "The reason I came it is that I need help.",
+            "The reason why I came that is I need help."
+          ],
+          "answers": [
+            "The reason why I came is that I need help."
+          ],
+          "explanation": "The reason why … is that…",
+          "rule_anchor": "other"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "subjunctive",
+      "title": "Сослагательное наклонение: I suggest he go",
+      "level": "C1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Схема {#formula}\nПосле глаголов и выражений **требования, совета, необходимости** — **начальная форма глагола без -s** для всех лиц:\n*I suggest that he **go** home.* *It is essential that she **be** on time.* *They demanded that the law **be** changed.*\n\n## Слова-сигналы {#triggers}\n*suggest, recommend, insist, demand, request, propose, ask; it is essential / vital / important / necessary that…*\n\n## Британский вариант {#should}\nВ британском английском часто — **should + глагол**: *I suggest that he **should** go.* Также встречается обычное время: *I suggest that he goes.*\nОтрицание: *It's important that he **not** be late.* / *that he **shouldn't** be late.*",
+      "exercises": [
+        {
+          "key": "subjunctive-01",
+          "type": "choose_form",
+          "prompt": "The doctor recommended that she ___ more water.",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking",
+            "drank"
+          ],
+          "answers": [
+            "drink"
+          ],
+          "explanation": "Subjunctive — начальная форма без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "subjunctive-02",
+          "type": "choose_form",
+          "prompt": "It is essential that every student ___ present.",
+          "options": [
+            "be",
+            "is",
+            "being",
+            "was"
+          ],
+          "answers": [
+            "be"
+          ],
+          "explanation": "После essential that — be.",
+          "rule_anchor": "triggers"
+        },
+        {
+          "key": "subjunctive-03",
+          "type": "choose_form",
+          "prompt": "They insisted that he ___ the money back.",
+          "options": [
+            "paid",
+            "to pay",
+            "pays",
+            "pay"
+          ],
+          "answers": [
+            "pay"
+          ],
+          "explanation": "После insist that — начальная форма.",
+          "rule_anchor": "triggers"
+        },
+        {
+          "key": "subjunctive-04",
+          "type": "choose_form",
+          "prompt": "I suggest that you ___ wait until tomorrow.",
+          "options": [
+            "will",
+            "must to",
+            "should",
+            "would"
+          ],
+          "answers": [
+            "should"
+          ],
+          "explanation": "Британский вариант: should + глагол.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "subjunctive-05",
+          "type": "word_order",
+          "prompt": "Я предлагаю, чтобы он ушёл.",
+          "options": [
+            "leave",
+            "suggest",
+            "I",
+            "that",
+            "he"
+          ],
+          "answers": [
+            "I suggest that he leave"
+          ],
+          "explanation": "Начальная форма без -s.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "subjunctive-06",
+          "type": "word_order",
+          "prompt": "Важно, чтобы она не опоздала.",
+          "options": [
+            "not",
+            "is",
+            "important",
+            "it",
+            "late",
+            "she",
+            "that",
+            "be"
+          ],
+          "answers": [
+            "it is important that she not be late"
+          ],
+          "explanation": "Отрицание: not be.",
+          "rule_anchor": "should"
+        },
+        {
+          "key": "subjunctive-07",
+          "type": "word_order",
+          "prompt": "Они потребовали, чтобы закон изменили.",
+          "options": [
+            "the",
+            "changed",
+            "they",
+            "that",
+            "law",
+            "demanded",
+            "be"
+          ],
+          "answers": [
+            "they demanded that the law be changed"
+          ],
+          "explanation": "Пассив: be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "subjunctive-08",
+          "type": "find_error",
+          "prompt": "It's vital that he is told the truth immediately.",
+          "options": [
+            "It's",
+            "vital",
+            "that",
+            "he",
+            "is",
+            "told",
+            "the",
+            "truth",
+            "immediately"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Subjunctive: that he be told.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "subjunctive-09",
+          "type": "find_error",
+          "prompt": "The manager requested that she sends the report.",
+          "options": [
+            "The",
+            "manager",
+            "requested",
+            "that",
+            "she",
+            "sends",
+            "the",
+            "report"
+          ],
+          "answers": [
+            "sends"
+          ],
+          "explanation": "Без -s: that she send.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "subjunctive-10",
+          "type": "find_error",
+          "prompt": "I recommend that you to see a lawyer.",
+          "options": [
+            "I",
+            "recommend",
+            "that",
+            "you",
+            "to",
+            "see",
+            "a",
+            "lawyer"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Без to: that you see a lawyer.",
+          "rule_anchor": "triggers"
+        },
+        {
+          "key": "subjunctive-11",
+          "type": "translate_choice",
+          "prompt": "Необходимо, чтобы все пришли вовремя.",
+          "options": [
+            "It is necessary that everyone arriving on time.",
+            "It is necessary that everyone to arrive on time.",
+            "It is necessary that everyone arrives on time to.",
+            "It is necessary that everyone arrive on time."
+          ],
+          "answers": [
+            "It is necessary that everyone arrive on time."
+          ],
+          "explanation": "После necessary that — начальная форма.",
+          "rule_anchor": "triggers"
+        },
+        {
+          "key": "subjunctive-12",
+          "type": "translate_choice",
+          "prompt": "Врач настоял, чтобы я отдохнул.",
+          "options": [
+            "The doctor insisted me to rest.",
+            "The doctor insisted that I rest.",
+            "The doctor insisted that I resting.",
+            "The doctor insisted that I to rest."
+          ],
+          "answers": [
+            "The doctor insisted that I rest."
+          ],
+          "explanation": "Insist that + начальная форма.",
+          "rule_anchor": "triggers"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "be-to-about-to",
+      "title": "be to, be about to, be on the point of",
+      "level": "C1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## be to {#be-to}\nОфициальный план, график, распоряжение (новости, документы):\n*The President **is to visit** China next month.* *You **are to report** to the manager.* (вы должны)\n*was to* — судьба: *They didn't know they **were** never **to meet** again.*\n\n## be about to {#about-to}\nВот-вот: *Hurry! The train **is about to leave**.* *I **was about to call** you.*\n\n## be on the point / verge of + V-ing {#point}\nОчень близко к действию (часто драматично): *She **was on the point of giving up** when help arrived.*\n*be due to* — по расписанию: *The plane **is due to land** at 5.*",
+      "exercises": [
+        {
+          "key": "be-to-about-to-01",
+          "type": "choose_form",
+          "prompt": "The Prime Minister ___ meet the Queen tomorrow.",
+          "options": [
+            "is on the point to",
+            "is about",
+            "is due",
+            "is to"
+          ],
+          "answers": [
+            "is to"
+          ],
+          "explanation": "Официальный план — be to.",
+          "rule_anchor": "be-to"
+        },
+        {
+          "key": "be-to-about-to-02",
+          "type": "choose_form",
+          "prompt": "Hurry up! The film is about ___.",
+          "options": [
+            "start",
+            "to start",
+            "starting",
+            "to starting"
+          ],
+          "answers": [
+            "to start"
+          ],
+          "explanation": "Be about to + глагол.",
+          "rule_anchor": "about-to"
+        },
+        {
+          "key": "be-to-about-to-03",
+          "type": "choose_form",
+          "prompt": "He was on the point ___ when the phone rang.",
+          "options": [
+            "leaving",
+            "of leave",
+            "of leaving",
+            "to leave"
+          ],
+          "answers": [
+            "of leaving"
+          ],
+          "explanation": "Be on the point of + V-ing.",
+          "rule_anchor": "point"
+        },
+        {
+          "key": "be-to-about-to-04",
+          "type": "choose_form",
+          "prompt": "The train is ___ arrive at 10:15.",
+          "options": [
+            "to be",
+            "on the point",
+            "about",
+            "due to"
+          ],
+          "answers": [
+            "due to"
+          ],
+          "explanation": "По расписанию — due to.",
+          "rule_anchor": "point"
+        },
+        {
+          "key": "be-to-about-to-05",
+          "type": "word_order",
+          "prompt": "Я как раз собирался тебе позвонить.",
+          "options": [
+            "you",
+            "was",
+            "call",
+            "to",
+            "about",
+            "I"
+          ],
+          "answers": [
+            "I was about to call you"
+          ],
+          "explanation": "Was about to.",
+          "rule_anchor": "about-to"
+        },
+        {
+          "key": "be-to-about-to-06",
+          "type": "word_order",
+          "prompt": "Встреча должна состояться в понедельник.",
+          "options": [
+            "on",
+            "to",
+            "place",
+            "is",
+            "Monday",
+            "take",
+            "meeting",
+            "the"
+          ],
+          "answers": [
+            "the meeting is to take place on Monday"
+          ],
+          "explanation": "Is to — официальный план.",
+          "rule_anchor": "be-to"
+        },
+        {
+          "key": "be-to-about-to-07",
+          "type": "word_order",
+          "prompt": "Она была на грани слёз.",
+          "options": [
+            "verge",
+            "of",
+            "crying",
+            "was",
+            "the",
+            "she",
+            "on"
+          ],
+          "answers": [
+            "she was on the verge of crying"
+          ],
+          "explanation": "On the verge of + V-ing.",
+          "rule_anchor": "point"
+        },
+        {
+          "key": "be-to-about-to-08",
+          "type": "find_error",
+          "prompt": "The concert is about start.",
+          "options": [
+            "The",
+            "concert",
+            "is",
+            "about",
+            "start"
+          ],
+          "answers": [
+            "start"
+          ],
+          "explanation": "Be about to + глагол: is about to start.",
+          "rule_anchor": "about-to"
+        },
+        {
+          "key": "be-to-about-to-09",
+          "type": "find_error",
+          "prompt": "Ministers are to meeting in Brussels next week.",
+          "options": [
+            "Ministers",
+            "are",
+            "to",
+            "meeting",
+            "in",
+            "Brussels",
+            "next",
+            "week"
+          ],
+          "answers": [
+            "meeting"
+          ],
+          "explanation": "Be to + глагол: are to meet.",
+          "rule_anchor": "be-to"
+        },
+        {
+          "key": "be-to-about-to-10",
+          "type": "find_error",
+          "prompt": "We were on the point to sell the house.",
+          "options": [
+            "We",
+            "were",
+            "on",
+            "the",
+            "point",
+            "to",
+            "sell",
+            "the",
+            "house"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "On the point of selling.",
+          "rule_anchor": "point"
+        },
+        {
+          "key": "be-to-about-to-11",
+          "type": "translate_choice",
+          "prompt": "Самолёт вот-вот взлетит.",
+          "options": [
+            "The plane is about taking off.",
+            "The plane about to takes off.",
+            "The plane is to about take off.",
+            "The plane is about to take off."
+          ],
+          "answers": [
+            "The plane is about to take off."
+          ],
+          "explanation": "Be about to.",
+          "rule_anchor": "about-to"
+        },
+        {
+          "key": "be-to-about-to-12",
+          "type": "translate_choice",
+          "prompt": "Вам следует явиться к девяти.",
+          "options": [
+            "You are about to report at nine.",
+            "You are to reporting at nine.",
+            "You are to report at nine.",
+            "You to report are at nine."
+          ],
+          "answers": [
+            "You are to report at nine."
+          ],
+          "explanation": "Be to — распоряжение.",
+          "rule_anchor": "be-to"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "hedging",
+      "title": "Смягчение высказываний",
+      "level": "C1",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Зачем {#why}\nВ академической и деловой речи избегают категоричности — так звучит вежливее и точнее.\n\n## Средства {#devices}\n| Средство | Пример |\n| --- | --- |\n| модальные | This may / might / could be the reason. |\n| глаголы | It seems / appears that…; Prices tend to rise. |\n| безличный пассив | It is believed / suggested that… |\n| наречия | possibly, probably, apparently, arguably, relatively |\n| would | It would seem that… I would say… |\n| ограничители | to some extent, in most cases, generally |\n\n## Вежливые формулы {#polite}\n*I'm afraid I can't…*, *I was wondering if…*, *It might be better to…*, *Wouldn't it be a good idea to…?*",
+      "exercises": [
+        {
+          "key": "hedging-01",
+          "type": "choose_form",
+          "prompt": "It ___ that the experiment was successful.",
+          "options": [
+            "appearing",
+            "appears",
+            "appear",
+            "is appearing"
+          ],
+          "answers": [
+            "appears"
+          ],
+          "explanation": "It appears that… — смягчение.",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-02",
+          "type": "choose_form",
+          "prompt": "People ___ to spend more in December.",
+          "options": [
+            "tending",
+            "tend",
+            "are tend",
+            "tends"
+          ],
+          "answers": [
+            "tend"
+          ],
+          "explanation": "Tend to — «как правило».",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-03",
+          "type": "choose_form",
+          "prompt": "I was ___ if you could help me.",
+          "options": [
+            "wondered",
+            "wondering",
+            "to wonder",
+            "wonder"
+          ],
+          "answers": [
+            "wondering"
+          ],
+          "explanation": "Вежливо: I was wondering if…",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "hedging-04",
+          "type": "choose_form",
+          "prompt": "This is ___ the best film of the year.",
+          "options": [
+            "arguably",
+            "argue",
+            "arguing",
+            "argued"
+          ],
+          "answers": [
+            "arguably"
+          ],
+          "explanation": "Arguably — «пожалуй».",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-05",
+          "type": "word_order",
+          "prompt": "Похоже, что они ошиблись.",
+          "options": [
+            "seems",
+            "it",
+            "they",
+            "that",
+            "made",
+            "a",
+            "mistake"
+          ],
+          "answers": [
+            "it seems that they made a mistake"
+          ],
+          "explanation": "It seems that…",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-06",
+          "type": "word_order",
+          "prompt": "Я бы сказал, что это слишком дорого.",
+          "options": [
+            "expensive",
+            "I",
+            "it's",
+            "say",
+            "too",
+            "would"
+          ],
+          "answers": [
+            "I would say it's too expensive"
+          ],
+          "explanation": "I would say…",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-07",
+          "type": "word_order",
+          "prompt": "В какой-то степени ты прав.",
+          "options": [
+            "right",
+            "are",
+            "to",
+            "you",
+            "extent",
+            "some"
+          ],
+          "answers": [
+            "to some extent you are right"
+          ],
+          "explanation": "To some extent.",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-08",
+          "type": "find_error",
+          "prompt": "It would seems that nobody knew.",
+          "options": [
+            "It",
+            "would",
+            "seems",
+            "that",
+            "nobody",
+            "knew"
+          ],
+          "answers": [
+            "seems"
+          ],
+          "explanation": "После would — начальная форма: would seem.",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-09",
+          "type": "find_error",
+          "prompt": "Young people tend spending more online.",
+          "options": [
+            "Young",
+            "people",
+            "tend",
+            "spending",
+            "more",
+            "online"
+          ],
+          "answers": [
+            "spending"
+          ],
+          "explanation": "Tend to + глагол: tend to spend.",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-10",
+          "type": "find_error",
+          "prompt": "I was wonder if you were free tonight.",
+          "options": [
+            "I",
+            "was",
+            "wonder",
+            "if",
+            "you",
+            "were",
+            "free",
+            "tonight"
+          ],
+          "answers": [
+            "wonder"
+          ],
+          "explanation": "Вежливо: I was wondering if…",
+          "rule_anchor": "polite"
+        },
+        {
+          "key": "hedging-11",
+          "type": "translate_choice",
+          "prompt": "По-видимому, проблема в программе.",
+          "options": [
+            "The problem is appearing in the software to be.",
+            "The problem appears being in the software.",
+            "The problem appear to be in the software.",
+            "The problem appears to be in the software."
+          ],
+          "answers": [
+            "The problem appears to be in the software."
+          ],
+          "explanation": "Appear to be — по-видимому.",
+          "rule_anchor": "devices"
+        },
+        {
+          "key": "hedging-12",
+          "type": "translate_choice",
+          "prompt": "Может быть, лучше подождать.",
+          "options": [
+            "It might is better to wait.",
+            "It might be better wait.",
+            "It might better to wait.",
+            "It might be better to wait."
+          ],
+          "answers": [
+            "It might be better to wait."
+          ],
+          "explanation": "It might be better to…",
+          "rule_anchor": "polite"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "fronting",
+      "title": "Вынос в начало: Strange as it may seem",
+      "level": "C2",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## as / though с прилагательным {#as-though}\n**Прилагательное / наречие + as / though + подлежащее + глагол** = although:\n***Strange as it may seem**, I've never seen the sea.* (Как ни странно…)\n***Tired as she was**, she kept working.* (Хотя она устала…)\n***Much as I like him**, I can't agree.* (Как бы он мне ни нравился…)\n\n## Вынос дополнения {#object}\nДля контраста или эмфазы дополнение ставят в начало: ***That** I can't accept.* ***This film** I've seen three times.*\n\n## Вынос места с инверсией {#place}\n***On the hill stood** an old castle.* ***Here comes** the bus!* (с существительным — инверсия; с местоимением нет: *Here it comes.*)",
+      "exercises": [
+        {
+          "key": "fronting-01",
+          "type": "choose_form",
+          "prompt": "___ as it may sound, I enjoy cleaning.",
+          "options": [
+            "However strange",
+            "Though strange",
+            "Strangely",
+            "Strange"
+          ],
+          "answers": [
+            "Strange"
+          ],
+          "explanation": "Прилагательное + as + подлежащее.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-02",
+          "type": "choose_form",
+          "prompt": "___ as I like her, I can't lend her any more money.",
+          "options": [
+            "So",
+            "Very",
+            "Much",
+            "Many"
+          ],
+          "answers": [
+            "Much"
+          ],
+          "explanation": "Much as — как бы ни.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-03",
+          "type": "choose_form",
+          "prompt": "On the top of the hill ___.",
+          "options": [
+            "stand an old church",
+            "stood an old church",
+            "an old church it stood",
+            "did an old church stand"
+          ],
+          "answers": [
+            "stood an old church"
+          ],
+          "explanation": "Место в начале + инверсия.",
+          "rule_anchor": "place"
+        },
+        {
+          "key": "fronting-04",
+          "type": "choose_form",
+          "prompt": "Here ___! Let's get on.",
+          "options": [
+            "comes the bus",
+            "come the bus",
+            "the bus is come",
+            "does the bus come"
+          ],
+          "answers": [
+            "comes the bus"
+          ],
+          "explanation": "Here + глагол + существительное.",
+          "rule_anchor": "place"
+        },
+        {
+          "key": "fronting-05",
+          "type": "word_order",
+          "prompt": "Как ни странно, он прав.",
+          "options": [
+            "is",
+            "may",
+            "right",
+            "strange",
+            "it",
+            "he",
+            "seem",
+            "as"
+          ],
+          "answers": [
+            "strange as it may seem he is right"
+          ],
+          "explanation": "Strange as it may seem.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-06",
+          "type": "word_order",
+          "prompt": "Хотя он был уставшим, он продолжал работать.",
+          "options": [
+            "tired",
+            "kept",
+            "he",
+            "was",
+            "as",
+            "he",
+            "working"
+          ],
+          "answers": [
+            "tired as he was he kept working"
+          ],
+          "explanation": "Прилагательное + as + подлежащее + глагол.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-07",
+          "type": "word_order",
+          "prompt": "Вот и он!",
+          "options": [
+            "comes",
+            "here",
+            "he"
+          ],
+          "answers": [
+            "here he comes"
+          ],
+          "explanation": "С местоимением — без инверсии: Here he comes.",
+          "rule_anchor": "place"
+        },
+        {
+          "key": "fronting-08",
+          "type": "find_error",
+          "prompt": "Strange as may it seem, I believe him.",
+          "options": [
+            "Strange",
+            "as",
+            "may",
+            "it",
+            "seem",
+            "I",
+            "believe",
+            "him"
+          ],
+          "answers": [
+            "may"
+          ],
+          "explanation": "Порядок: Strange as it may seem.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-09",
+          "type": "find_error",
+          "prompt": "Here comes he!",
+          "options": [
+            "Here",
+            "comes",
+            "he"
+          ],
+          "answers": [
+            "comes"
+          ],
+          "explanation": "С местоимением — без инверсии: Here he comes!",
+          "rule_anchor": "place"
+        },
+        {
+          "key": "fronting-10",
+          "type": "find_error",
+          "prompt": "Tired as was she, she finished the report.",
+          "options": [
+            "Tired",
+            "as",
+            "was",
+            "she",
+            "she",
+            "finished",
+            "the",
+            "report"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Прямой порядок: Tired as she was.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-11",
+          "type": "translate_choice",
+          "prompt": "Как бы я ни любил этот город, я уезжаю.",
+          "options": [
+            "Much as I love this city, I'm leaving.",
+            "Many as I love this city, I'm leaving.",
+            "Much as love I this city, I'm leaving.",
+            "As much I love this city, I'm leaving."
+          ],
+          "answers": [
+            "Much as I love this city, I'm leaving."
+          ],
+          "explanation": "Much as + подлежащее + глагол.",
+          "rule_anchor": "as-though"
+        },
+        {
+          "key": "fronting-12",
+          "type": "translate_choice",
+          "prompt": "В углу стоял старый рояль.",
+          "options": [
+            "In the corner stood an old piano.",
+            "In the corner stood it an old piano.",
+            "In the corner an old piano it stood.",
+            "In the corner did stand an old piano."
+          ],
+          "answers": [
+            "In the corner stood an old piano."
+          ],
+          "explanation": "Место в начале + инверсия.",
+          "rule_anchor": "place"
+        }
+      ]
+    },
+    {
+      "section": "advanced",
+      "slug": "nominalisation",
+      "title": "Номинализация в академическом стиле",
+      "level": "C2",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Что это {#what}\nЗамена глаголов и прилагательных существительными — делает текст более формальным и плотным:\n*The company **expanded** rapidly, which **surprised** analysts.* → *The **rapid expansion** of the company came as a **surprise** to analysts.*\n\n## Типичные преобразования {#patterns}\n| Глагол / прилагательное | Существительное |\n| --- | --- |\n| prices increased | an increase in prices |\n| they decided to close | the decision to close |\n| people were unemployed | unemployment |\n| it is important | the importance of |\n| we analysed the data | (the) analysis of the data |\n\n## Связка через of и предлоги {#of}\n*the development **of** new drugs, a reduction **in** costs, the failure **to** act.*\nНе злоупотребляйте: слишком много номинализаций делает текст тяжёлым.",
+      "exercises": [
+        {
+          "key": "nominalisation-01",
+          "type": "choose_form",
+          "prompt": "There has been a sharp ___ in house prices.",
+          "options": [
+            "increase",
+            "increasing",
+            "increasingly",
+            "increased"
+          ],
+          "answers": [
+            "increase"
+          ],
+          "explanation": "Номинализация: an increase in.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-02",
+          "type": "choose_form",
+          "prompt": "The ___ of the new road took three years.",
+          "options": [
+            "constructed",
+            "constructing",
+            "construction",
+            "construct"
+          ],
+          "answers": [
+            "construction"
+          ],
+          "explanation": "Существительное: construction of.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-03",
+          "type": "choose_form",
+          "prompt": "Their ___ to close the factory shocked everyone.",
+          "options": [
+            "decision",
+            "decide",
+            "deciding",
+            "decisive"
+          ],
+          "answers": [
+            "decision"
+          ],
+          "explanation": "The decision to + глагол.",
+          "rule_anchor": "of"
+        },
+        {
+          "key": "nominalisation-04",
+          "type": "choose_form",
+          "prompt": "The ___ of the results took several weeks.",
+          "options": [
+            "analysing",
+            "analytic",
+            "analysis",
+            "analyse"
+          ],
+          "answers": [
+            "analysis"
+          ],
+          "explanation": "The analysis of.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-05",
+          "type": "word_order",
+          "prompt": "Отсутствие доказательств — серьёзная проблема.",
+          "options": [
+            "of",
+            "problem",
+            "evidence",
+            "the",
+            "lack",
+            "serious",
+            "a",
+            "is"
+          ],
+          "answers": [
+            "the lack of evidence is a serious problem"
+          ],
+          "explanation": "The lack of + сущ.",
+          "rule_anchor": "of"
+        },
+        {
+          "key": "nominalisation-06",
+          "type": "word_order",
+          "prompt": "Сокращение расходов необходимо.",
+          "options": [
+            "is",
+            "costs",
+            "reduction",
+            "in",
+            "necessary",
+            "a"
+          ],
+          "answers": [
+            "a reduction in costs is necessary"
+          ],
+          "explanation": "A reduction in.",
+          "rule_anchor": "of"
+        },
+        {
+          "key": "nominalisation-07",
+          "type": "word_order",
+          "prompt": "Мы признаём важность образования.",
+          "options": [
+            "education",
+            "we",
+            "of",
+            "importance",
+            "recognise",
+            "the"
+          ],
+          "answers": [
+            "we recognise the importance of education"
+          ],
+          "explanation": "The importance of.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-08",
+          "type": "find_error",
+          "prompt": "The develop of new technologies is expensive.",
+          "options": [
+            "The",
+            "develop",
+            "of",
+            "new",
+            "technologies",
+            "is",
+            "expensive"
+          ],
+          "answers": [
+            "develop"
+          ],
+          "explanation": "Существительное: development.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-09",
+          "type": "find_error",
+          "prompt": "The importance on education cannot be overstated.",
+          "options": [
+            "The",
+            "importance",
+            "on",
+            "education",
+            "cannot",
+            "be",
+            "overstated"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "The importance of: The importance of education.",
+          "rule_anchor": "of"
+        },
+        {
+          "key": "nominalisation-10",
+          "type": "find_error",
+          "prompt": "The fail to act quickly caused problems.",
+          "options": [
+            "The",
+            "fail",
+            "to",
+            "act",
+            "quickly",
+            "caused",
+            "problems"
+          ],
+          "answers": [
+            "fail"
+          ],
+          "explanation": "Существительное: failure.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-11",
+          "type": "translate_choice",
+          "prompt": "Рост населения создаёт проблемы.",
+          "options": [
+            "The growth of the population creates problems.",
+            "The grown of the population creates problems.",
+            "The growing of population create problems.",
+            "The grow of the population creates problems."
+          ],
+          "answers": [
+            "The growth of the population creates problems."
+          ],
+          "explanation": "Grow → growth.",
+          "rule_anchor": "patterns"
+        },
+        {
+          "key": "nominalisation-12",
+          "type": "translate_choice",
+          "prompt": "Его неспособность принять решение раздражала всех.",
+          "options": [
+            "His inability to make a decision annoyed everyone.",
+            "His inability of make a decision annoyed everyone.",
+            "His unable to make a decision annoyed everyone.",
+            "His disability to make a decision annoyed everyone."
+          ],
+          "answers": [
+            "His inability to make a decision annoyed everyone."
+          ],
+          "explanation": "Unable → inability to.",
+          "rule_anchor": "of"
+        }
+      ]
+    }
+  ]
+}

@@ -43,8 +43,9 @@ describe('CEFR-J', () => {
     const { entries, skipped } = parseCefrj(readFileSync(fixture('cefrj.csv'), 'utf8'));
     const be = entries.filter((e) => e.headword === 'be');
     expect(be).toEqual([{ headword: 'be', pos: 'verb', level: 'A1', order: 2 }]);
-    // `be` (A2 дубль), `is` (C1) и `to` (infinitive-to) пропущены.
-    expect(skipped).toBe(3);
+    // `be` (A2 дубль) и `to` (infinitive-to) пропущены; C1/C2 теперь допустимые уровни.
+    expect(skipped).toBe(2);
+    expect(entries.find((e) => e.headword === 'is')).toMatchObject({ level: 'C1' });
     expect(entries.find((e) => e.headword === 'travel')).toMatchObject({ level: 'A2', order: 1 });
   });
 

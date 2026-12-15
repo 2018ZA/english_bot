@@ -1,0 +1,2779 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "nouns",
+      "slug": "plural-nouns",
+      "title": "Множественное число существительных",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Основное правило {#rule}\nДобавляем **-s**: *book → books, car → cars.*\n\n## Особые окончания {#spelling}\n| Окончание | Правило | Пример |\n| --- | --- | --- |\n| -s, -ss, -sh, -ch, -x | + es | bus → buses, box → boxes, watch → watches |\n| согласная + y | y → ies | city → cities, baby → babies |\n| гласная + y | + s | day → days, boy → boys |\n| -f / -fe | часто → ves | knife → knives, leaf → leaves (но roof → roofs) |\n| согласная + o | часто + es | potato → potatoes, tomato → tomatoes (но photo → photos, piano → pianos) |\n\n## Произношение {#pronunciation}\n/s/ после глухих (books), /z/ после звонких (dogs), /ɪz/ после шипящих (boxes, buses).",
+      "section_cheatsheet_md": "| Тема | Правило | Пример |\n| --- | --- | --- |\n| Множественное число | -s / -es / -ies / -ves | books, boxes, cities, knives |\n| Неправильные формы | меняется корень | man → men, child → children |\n| Исчисляемые | a/an, числа, many | two apples, many cars |\n| Неисчисляемые | без a/an и -s, much | water, advice, much money |\n| a / an | первое упоминание, «один из» | I saw a dog. |\n| the | известный, единственный | The dog was big. The sun. |\n| Без артикля | общее значение мн. ч. и неисчисляемых | Dogs are friendly. I like music. |\n| 's | принадлежность людям и животным | my mother's car |\n| of | принадлежность предметам | the end of the film |\n| Порции | a piece of, a cup of, a bottle of | a piece of advice |",
+      "exercises": [
+        {
+          "key": "plural-nouns-01",
+          "type": "choose_form",
+          "prompt": "I bought three ___ at the market.",
+          "options": [
+            "tomatos",
+            "tomatoies",
+            "tomatoe",
+            "tomatoes"
+          ],
+          "answers": [
+            "tomatoes"
+          ],
+          "explanation": "Согласная + o → -es: tomatoes.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-02",
+          "type": "choose_form",
+          "prompt": "There are many ___ in this street.",
+          "options": [
+            "shopies",
+            "shops",
+            "shopes",
+            "shop"
+          ],
+          "answers": [
+            "shops"
+          ],
+          "explanation": "Обычное правило: + s.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "plural-nouns-03",
+          "type": "choose_form",
+          "prompt": "We visited five ___ in two weeks.",
+          "options": [
+            "cities",
+            "cityes",
+            "city",
+            "citys"
+          ],
+          "answers": [
+            "cities"
+          ],
+          "explanation": "Согласная + y → ies.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-04",
+          "type": "choose_form",
+          "prompt": "Be careful with those ___. They're very sharp.",
+          "options": [
+            "knives",
+            "knifves",
+            "knifes",
+            "knive"
+          ],
+          "answers": [
+            "knives"
+          ],
+          "explanation": "-fe → ves: knives.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-05",
+          "type": "word_order",
+          "prompt": "У меня два брата.",
+          "options": [
+            "brothers",
+            "two",
+            "I",
+            "have"
+          ],
+          "answers": [
+            "I have two brothers"
+          ],
+          "explanation": "Множественное число: brother → brothers.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "plural-nouns-06",
+          "type": "word_order",
+          "prompt": "Дети играют с коробками.",
+          "options": [
+            "playing",
+            "boxes",
+            "with",
+            "the",
+            "children",
+            "are"
+          ],
+          "answers": [
+            "the children are playing with boxes"
+          ],
+          "explanation": "-x → -es: boxes.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-07",
+          "type": "word_order",
+          "prompt": "Эти ключи мои.",
+          "options": [
+            "are",
+            "these",
+            "mine",
+            "keys"
+          ],
+          "answers": [
+            "these keys are mine"
+          ],
+          "explanation": "Гласная + y → + s: keys.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-08",
+          "type": "find_error",
+          "prompt": "I need two new dresss for the party.",
+          "options": [
+            "I",
+            "need",
+            "two",
+            "new",
+            "dresss",
+            "for",
+            "the",
+            "party"
+          ],
+          "answers": [
+            "dresss"
+          ],
+          "explanation": "-ss → -es: dresses.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-09",
+          "type": "find_error",
+          "prompt": "The babys are sleeping.",
+          "options": [
+            "The",
+            "babys",
+            "are",
+            "sleeping"
+          ],
+          "answers": [
+            "babys"
+          ],
+          "explanation": "Согласная + y → ies: babies.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-10",
+          "type": "find_error",
+          "prompt": "We spent three days in the mountain.",
+          "options": [
+            "We",
+            "spent",
+            "three",
+            "days",
+            "in",
+            "the",
+            "mountain"
+          ],
+          "answers": [
+            "mountain"
+          ],
+          "explanation": "Горы — множественное число: in the mountains.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "plural-nouns-11",
+          "type": "translate_choice",
+          "prompt": "Мне нравятся эти фотографии.",
+          "options": [
+            "I like these photos.",
+            "I like this photos.",
+            "I like these photo.",
+            "I like these photoes."
+          ],
+          "answers": [
+            "I like these photos."
+          ],
+          "explanation": "Photo → photos (исключение).",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "plural-nouns-12",
+          "type": "translate_choice",
+          "prompt": "Осенью падают листья.",
+          "options": [
+            "Leaves fall in autumn.",
+            "Leave fall in autumn.",
+            "Leaves falls in autumn.",
+            "Leafs fall in autumn."
+          ],
+          "answers": [
+            "Leaves fall in autumn."
+          ],
+          "explanation": "Leaf → leaves.",
+          "rule_anchor": "spelling"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "irregular-plurals",
+      "title": "Неправильное множественное число",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Основные формы {#forms}\n| Ед. ч. | Мн. ч. |\n| --- | --- |\n| man / woman | men / women |\n| child | children |\n| person | people |\n| foot / tooth | feet / teeth |\n| mouse | mice |\n| sheep, fish, deer | sheep, fish, deer (не меняются) |\n\n## Только множественное число {#plural-only}\n*jeans, trousers, scissors, glasses, clothes* — глагол во мн. ч.: *My jeans **are** new.* Чтобы посчитать: *a pair of jeans*.\n*People* — мн. ч.: *People **are** kind.*\n\n## Типичные ошибки {#mistakes}\n~~childs, mans, peoples (= люди), foots~~ → children, men, people, feet.",
+      "exercises": [
+        {
+          "key": "irregular-plurals-01",
+          "type": "choose_form",
+          "prompt": "Three ___ are waiting for you downstairs.",
+          "options": [
+            "mans",
+            "mens",
+            "men",
+            "man"
+          ],
+          "answers": [
+            "men"
+          ],
+          "explanation": "Man → men.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "irregular-plurals-02",
+          "type": "choose_form",
+          "prompt": "How many ___ are there in your class?",
+          "options": [
+            "child",
+            "childs",
+            "children",
+            "childrens"
+          ],
+          "answers": [
+            "children"
+          ],
+          "explanation": "Child → children.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "irregular-plurals-03",
+          "type": "choose_form",
+          "prompt": "My new trousers ___ too long.",
+          "options": [
+            "does",
+            "was",
+            "is",
+            "are"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "Trousers — только мн. ч.: are.",
+          "rule_anchor": "plural-only"
+        },
+        {
+          "key": "irregular-plurals-04",
+          "type": "choose_form",
+          "prompt": "Brush your ___ twice a day.",
+          "options": [
+            "teeth",
+            "tooths",
+            "teeths",
+            "tooth"
+          ],
+          "answers": [
+            "teeth"
+          ],
+          "explanation": "Tooth → teeth.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "irregular-plurals-05",
+          "type": "word_order",
+          "prompt": "Люди здесь очень дружелюбные.",
+          "options": [
+            "very",
+            "friendly",
+            "are",
+            "people",
+            "here"
+          ],
+          "answers": [
+            "people here are very friendly"
+          ],
+          "explanation": "People — мн. ч.: are.",
+          "rule_anchor": "plural-only"
+        },
+        {
+          "key": "irregular-plurals-06",
+          "type": "word_order",
+          "prompt": "У меня болят ноги.",
+          "options": [
+            "feet",
+            "my",
+            "hurt"
+          ],
+          "answers": [
+            "my feet hurt"
+          ],
+          "explanation": "Foot → feet.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "irregular-plurals-07",
+          "type": "word_order",
+          "prompt": "Где мои очки?",
+          "options": [
+            "my",
+            "where",
+            "glasses",
+            "are"
+          ],
+          "answers": [
+            "where are my glasses"
+          ],
+          "explanation": "Glasses — мн. ч.: are.",
+          "rule_anchor": "plural-only"
+        },
+        {
+          "key": "irregular-plurals-08",
+          "type": "find_error",
+          "prompt": "Two womans came into the room.",
+          "options": [
+            "Two",
+            "womans",
+            "came",
+            "into",
+            "the",
+            "room"
+          ],
+          "answers": [
+            "womans"
+          ],
+          "explanation": "Woman → women.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "irregular-plurals-09",
+          "type": "find_error",
+          "prompt": "There are a lot of peoples in the park.",
+          "options": [
+            "There",
+            "are",
+            "a",
+            "lot",
+            "of",
+            "peoples",
+            "in",
+            "the",
+            "park"
+          ],
+          "answers": [
+            "peoples"
+          ],
+          "explanation": "Люди — people (без -s).",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "irregular-plurals-10",
+          "type": "find_error",
+          "prompt": "My jeans is dirty.",
+          "options": [
+            "My",
+            "jeans",
+            "is",
+            "dirty"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Jeans — мн. ч.: are.",
+          "rule_anchor": "plural-only"
+        },
+        {
+          "key": "irregular-plurals-11",
+          "type": "translate_choice",
+          "prompt": "Я видел двух мышей.",
+          "options": [
+            "I saw two mouse.",
+            "I saw two mouses.",
+            "I saw two mices.",
+            "I saw two mice."
+          ],
+          "answers": [
+            "I saw two mice."
+          ],
+          "explanation": "Mouse → mice.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "irregular-plurals-12",
+          "type": "translate_choice",
+          "prompt": "Мне нужны новые ножницы.",
+          "options": [
+            "I need a new scissor.",
+            "I need new scissor.",
+            "I need a new scissors.",
+            "I need a new pair of scissors."
+          ],
+          "answers": [
+            "I need a new pair of scissors."
+          ],
+          "explanation": "Scissors — только мн. ч.; один предмет — a pair of.",
+          "rule_anchor": "plural-only"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "countable-uncountable",
+      "title": "Исчисляемые и неисчисляемые",
+      "level": "A1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Различие {#rule}\n| Исчисляемые | Неисчисляемые |\n| --- | --- |\n| a/an в ед. ч., есть мн. ч. | без a/an и без -s |\n| *an apple, two apples* | *water, money, rice* |\n| many, a few | much, a little |\n\n## Неисчисляемые, которые удивляют {#tricky}\n*advice, information, news, furniture, luggage, homework, weather, bread, hair, work, travel* — в английском неисчисляемые:\n*This information **is** useful. The news **is** good.* (не ~~informations~~, ~~a news~~)\n\n## Как посчитать {#count}\n*a piece of advice, a piece of furniture, an item of news, a loaf of bread.*",
+      "exercises": [
+        {
+          "key": "countable-uncountable-01",
+          "type": "choose_form",
+          "prompt": "Can you give me some ___ about hotels?",
+          "options": [
+            "an information",
+            "informations",
+            "information",
+            "information's"
+          ],
+          "answers": [
+            "information"
+          ],
+          "explanation": "Information — неисчисляемое.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-02",
+          "type": "choose_form",
+          "prompt": "The news ___ very good today.",
+          "options": [
+            "are",
+            "have",
+            "were",
+            "is"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "News — неисчисляемое, глагол в ед. ч.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-03",
+          "type": "choose_form",
+          "prompt": "We haven't got ___ time.",
+          "options": [
+            "few",
+            "much",
+            "many",
+            "a few"
+          ],
+          "answers": [
+            "much"
+          ],
+          "explanation": "Time (время) — неисчисляемое: much.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "countable-uncountable-04",
+          "type": "choose_form",
+          "prompt": "She gave me ___.",
+          "options": [
+            "good advices",
+            "an advice",
+            "some good advice",
+            "a good advice"
+          ],
+          "answers": [
+            "some good advice"
+          ],
+          "explanation": "Advice — неисчисляемое.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-05",
+          "type": "word_order",
+          "prompt": "У меня много домашней работы.",
+          "options": [
+            "lot",
+            "I",
+            "have",
+            "a",
+            "of",
+            "homework"
+          ],
+          "answers": [
+            "I have a lot of homework"
+          ],
+          "explanation": "Homework — неисчисляемое.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-06",
+          "type": "word_order",
+          "prompt": "Сколько у тебя багажа?",
+          "options": [
+            "have",
+            "you",
+            "luggage",
+            "much",
+            "got",
+            "how"
+          ],
+          "answers": [
+            "how much luggage have you got"
+          ],
+          "explanation": "Luggage — неисчисляемое: how much.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-07",
+          "type": "word_order",
+          "prompt": "Мне нужен совет.",
+          "options": [
+            "advice",
+            "piece",
+            "of",
+            "a",
+            "I",
+            "need"
+          ],
+          "answers": [
+            "I need a piece of advice"
+          ],
+          "explanation": "Один совет — a piece of advice.",
+          "rule_anchor": "count"
+        },
+        {
+          "key": "countable-uncountable-08",
+          "type": "find_error",
+          "prompt": "We bought new furnitures for the kitchen.",
+          "options": [
+            "We",
+            "bought",
+            "new",
+            "furnitures",
+            "for",
+            "the",
+            "kitchen"
+          ],
+          "answers": [
+            "furnitures"
+          ],
+          "explanation": "Furniture — неисчисляемое, без -s.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-09",
+          "type": "find_error",
+          "prompt": "Her hairs are very long.",
+          "options": [
+            "Her",
+            "hairs",
+            "are",
+            "very",
+            "long"
+          ],
+          "answers": [
+            "hairs"
+          ],
+          "explanation": "Волосы на голове — hair, ед. ч.: Her hair is long.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-10",
+          "type": "find_error",
+          "prompt": "There isn't many milk left.",
+          "options": [
+            "There",
+            "isn't",
+            "many",
+            "milk",
+            "left"
+          ],
+          "answers": [
+            "many"
+          ],
+          "explanation": "Milk — неисчисляемое: much.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "countable-uncountable-11",
+          "type": "translate_choice",
+          "prompt": "Какая сегодня ужасная погода!",
+          "options": [
+            "What terrible weathers today!",
+            "What terrible weather today!",
+            "What a terrible weather today!",
+            "How terrible weather today!"
+          ],
+          "answers": [
+            "What terrible weather today!"
+          ],
+          "explanation": "Weather — неисчисляемое, без a.",
+          "rule_anchor": "tricky"
+        },
+        {
+          "key": "countable-uncountable-12",
+          "type": "translate_choice",
+          "prompt": "Это полезная информация.",
+          "options": [
+            "This is a useful information.",
+            "This is an useful information.",
+            "This is useful information.",
+            "These are useful informations."
+          ],
+          "answers": [
+            "This is useful information."
+          ],
+          "explanation": "Information — неисчисляемое.",
+          "rule_anchor": "tricky"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "a-an",
+      "title": "Неопределённый артикль a / an",
+      "level": "A1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Когда нужен {#usage}\nТолько с **исчисляемыми существительными в единственном числе**:\n- что-то одно, любое, «какой-то»: *I want a sandwich.*\n- первое упоминание: *I saw a dog.*\n- профессия и «кто это»: *She is a doctor. It's a pen.*\n- «один в»: *twice a week, 50 km an hour.*\n\n## a или an {#sound}\nРешает **звук**, а не буква: **an** перед гласным звуком, **a** перед согласным.\n*an apple, an hour* (h не читается), *an MP3* (эм), *a university* (юни), *a European, a one-way ticket*.\n\n## Без a/an {#mistakes}\n- Неисчисляемые: ~~a water~~, ~~a music~~.\n- Множественное число: ~~a books~~.\n- Перед прилагательным без существительного: *It's nice.* но *It's a nice car.*",
+      "exercises": [
+        {
+          "key": "a-an-01",
+          "type": "choose_form",
+          "prompt": "My father is ___ engineer.",
+          "options": [
+            "a",
+            "—",
+            "the",
+            "an"
+          ],
+          "answers": [
+            "an"
+          ],
+          "explanation": "Engineer начинается с гласного звука: an.",
+          "rule_anchor": "sound"
+        },
+        {
+          "key": "a-an-02",
+          "type": "choose_form",
+          "prompt": "It takes ___ hour to get there.",
+          "options": [
+            "a",
+            "an",
+            "—",
+            "one an"
+          ],
+          "answers": [
+            "an"
+          ],
+          "explanation": "H не читается — гласный звук: an hour.",
+          "rule_anchor": "sound"
+        },
+        {
+          "key": "a-an-03",
+          "type": "choose_form",
+          "prompt": "She studies at ___ university in Leeds.",
+          "options": [
+            "one",
+            "a",
+            "an",
+            "—"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "University начинается со звука [j]: a.",
+          "rule_anchor": "sound"
+        },
+        {
+          "key": "a-an-04",
+          "type": "choose_form",
+          "prompt": "I'd like ___ glass of water, please.",
+          "options": [
+            "the",
+            "—",
+            "a",
+            "an"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Один стакан, исчисляемое: a glass.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "a-an-05",
+          "type": "word_order",
+          "prompt": "Моя сестра — учитель.",
+          "options": [
+            "teacher",
+            "is",
+            "sister",
+            "a",
+            "my"
+          ],
+          "answers": [
+            "my sister is a teacher"
+          ],
+          "explanation": "Профессия — с a.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "a-an-06",
+          "type": "word_order",
+          "prompt": "Я хожу в спортзал два раза в неделю.",
+          "options": [
+            "I",
+            "to",
+            "week",
+            "a",
+            "go",
+            "the",
+            "twice",
+            "gym"
+          ],
+          "answers": [
+            "I go to the gym twice a week"
+          ],
+          "explanation": "«В неделю» — a week.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "a-an-07",
+          "type": "word_order",
+          "prompt": "Это интересная книга.",
+          "options": [
+            "book",
+            "is",
+            "it",
+            "interesting",
+            "an"
+          ],
+          "answers": [
+            "it is an interesting book"
+          ],
+          "explanation": "Interesting начинается с гласного звука: an.",
+          "rule_anchor": "sound"
+        },
+        {
+          "key": "a-an-08",
+          "type": "find_error",
+          "prompt": "He is a honest man.",
+          "options": [
+            "He",
+            "is",
+            "a",
+            "honest",
+            "man"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "H не читается: an honest man.",
+          "rule_anchor": "sound"
+        },
+        {
+          "key": "a-an-09",
+          "type": "find_error",
+          "prompt": "I'd like a information about the course.",
+          "options": [
+            "I'd",
+            "like",
+            "a",
+            "information",
+            "about",
+            "the",
+            "course"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Information — неисчисляемое, без a.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "a-an-10",
+          "type": "find_error",
+          "prompt": "She is very good doctor.",
+          "options": [
+            "She",
+            "is",
+            "very",
+            "good",
+            "doctor"
+          ],
+          "answers": [
+            "good"
+          ],
+          "explanation": "Перед прилагательным с существительным нужен артикль: a very good doctor.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "a-an-11",
+          "type": "translate_choice",
+          "prompt": "Он архитектор.",
+          "options": [
+            "He is the architect.",
+            "He is architect.",
+            "He is an architect.",
+            "He is a architect."
+          ],
+          "answers": [
+            "He is an architect."
+          ],
+          "explanation": "Профессия: an architect (гласный звук).",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "a-an-12",
+          "type": "translate_choice",
+          "prompt": "Это была ошибка.",
+          "options": [
+            "It was a mistake.",
+            "It was an mistake.",
+            "It was mistake.",
+            "It was the mistake."
+          ],
+          "answers": [
+            "It was a mistake."
+          ],
+          "explanation": "Исчисляемое в ед. ч.: a mistake.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "the",
+      "title": "Определённый артикль the",
+      "level": "A1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Когда нужен {#usage}\n- Предмет уже упоминался или понятен из ситуации: *I saw a film. **The** film was boring. Close **the** door, please.*\n- Единственный в своём роде: *the sun, the moon, the world, the Internet.*\n- С превосходной степенью и порядковыми числительными: *the best, the first.*\n- Музыкальные инструменты: *play **the** piano.*\n- Уточнение с of: *the history of Russia.*\n\n## Произношение {#sound}\n[ðə] перед согласным звуком (*the book*), [ðiː] перед гласным (*the apple*).\n\n## Фиксированные сочетания {#phrases}\n*in the morning, at the weekend, go to the cinema, the same, the right / the left, in the country.*",
+      "exercises": [
+        {
+          "key": "the-01",
+          "type": "choose_form",
+          "prompt": "I bought a shirt and a jacket. ___ jacket was expensive.",
+          "options": [
+            "An",
+            "—",
+            "The",
+            "A"
+          ],
+          "answers": [
+            "The"
+          ],
+          "explanation": "Второе упоминание: the.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-02",
+          "type": "choose_form",
+          "prompt": "___ moon goes round the Earth.",
+          "options": [
+            "One",
+            "—",
+            "A",
+            "The"
+          ],
+          "answers": [
+            "The"
+          ],
+          "explanation": "Единственный предмет: the moon.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-03",
+          "type": "choose_form",
+          "prompt": "She plays ___ violin very well.",
+          "options": [
+            "an",
+            "a",
+            "—",
+            "the"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Музыкальные инструменты — с the.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-04",
+          "type": "choose_form",
+          "prompt": "It's ___ best day of my life!",
+          "options": [
+            "—",
+            "the",
+            "most",
+            "a"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Превосходная степень — с the.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-05",
+          "type": "word_order",
+          "prompt": "Закрой, пожалуйста, окно.",
+          "options": [
+            "window",
+            "please",
+            "the",
+            "close"
+          ],
+          "answers": [
+            "please close the window"
+          ],
+          "explanation": "Понятно, о каком окне речь: the.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-06",
+          "type": "word_order",
+          "prompt": "Я встаю рано утром.",
+          "options": [
+            "I",
+            "morning",
+            "early",
+            "get",
+            "the",
+            "up",
+            "in"
+          ],
+          "answers": [
+            "I get up early in the morning"
+          ],
+          "explanation": "Сочетание in the morning.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "the-07",
+          "type": "word_order",
+          "prompt": "Это первый урок.",
+          "options": [
+            "lesson",
+            "the",
+            "is",
+            "first",
+            "this"
+          ],
+          "answers": [
+            "this is the first lesson"
+          ],
+          "explanation": "Порядковое числительное — с the.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-08",
+          "type": "find_error",
+          "prompt": "Sun is shining today.",
+          "options": [
+            "Sun",
+            "is",
+            "shining",
+            "today"
+          ],
+          "answers": [
+            "Sun"
+          ],
+          "explanation": "Единственный в своём роде: The sun.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-09",
+          "type": "find_error",
+          "prompt": "My brother plays a guitar very well.",
+          "options": [
+            "My",
+            "brother",
+            "plays",
+            "a",
+            "guitar",
+            "very",
+            "well"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Инструмент — с the: plays the guitar.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-10",
+          "type": "find_error",
+          "prompt": "We live on same street.",
+          "options": [
+            "We",
+            "live",
+            "on",
+            "same",
+            "street"
+          ],
+          "answers": [
+            "same"
+          ],
+          "explanation": "Same — всегда с the: on the same street.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "the-11",
+          "type": "translate_choice",
+          "prompt": "Он самый высокий в классе.",
+          "options": [
+            "He is the tallest in the class.",
+            "He is a tallest in the class.",
+            "He is tallest in class.",
+            "He is the most tall in the class."
+          ],
+          "answers": [
+            "He is the tallest in the class."
+          ],
+          "explanation": "Превосходная степень с the: the tallest.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "the-12",
+          "type": "translate_choice",
+          "prompt": "Я видел собаку. Собака была чёрная.",
+          "options": [
+            "I saw the dog. A dog was black.",
+            "I saw dog. Dog was black.",
+            "I saw a dog. A dog was black.",
+            "I saw a dog. The dog was black."
+          ],
+          "answers": [
+            "I saw a dog. The dog was black."
+          ],
+          "explanation": "Первое упоминание — a, второе — the.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "possessive-s",
+      "title": "Притяжательный падеж 's",
+      "level": "A1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Формы {#forms}\n| Владелец | Форма | Пример |\n| --- | --- | --- |\n| ед. ч. | 's | my sister's room |\n| мн. ч. на -s | ' | my parents' house |\n| мн. ч. без -s | 's | the children's toys, men's clothes |\n| имя на -s | 's (или ') | James's car |\n\n## Когда используем {#usage}\nС людьми и животными: *Tom's bike, the dog's bowl*.\nС организациями и временем: *the company's profits, today's news, a week's holiday.*\nМесто по имени владельца: *at my grandmother's* (= у бабушки дома), *at the dentist's*.\n\n## Два владельца {#two}\nОбщая вещь: *Tom and Anna's flat.* Разные вещи: *Tom's and Anna's phones.*",
+      "exercises": [
+        {
+          "key": "possessive-s-01",
+          "type": "choose_form",
+          "prompt": "This is my ___ car.",
+          "options": [
+            "father",
+            "fathers'",
+            "father's",
+            "fathers"
+          ],
+          "answers": [
+            "father's"
+          ],
+          "explanation": "Один владелец: father's.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-02",
+          "type": "choose_form",
+          "prompt": "My ___ house is near the sea.",
+          "options": [
+            "parent's",
+            "parents'",
+            "parents",
+            "parents's"
+          ],
+          "answers": [
+            "parents'"
+          ],
+          "explanation": "Мн. ч. на -s — только апостроф: parents'.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-03",
+          "type": "choose_form",
+          "prompt": "The ___ toys are all over the floor.",
+          "options": [
+            "children",
+            "childrens'",
+            "children's",
+            "childs'"
+          ],
+          "answers": [
+            "children's"
+          ],
+          "explanation": "Children — мн. ч. без -s: children's.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-04",
+          "type": "choose_form",
+          "prompt": "I read about it in ___ newspaper.",
+          "options": [
+            "today's",
+            "the today",
+            "today",
+            "todays"
+          ],
+          "answers": [
+            "today's"
+          ],
+          "explanation": "Время: today's newspaper.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "possessive-s-05",
+          "type": "word_order",
+          "prompt": "Это комната моей сестры.",
+          "options": [
+            "room",
+            "my",
+            "sister's",
+            "this",
+            "is"
+          ],
+          "answers": [
+            "this is my sister's room"
+          ],
+          "explanation": "Sister's — один владелец.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-06",
+          "type": "word_order",
+          "prompt": "Я был у бабушки.",
+          "options": [
+            "my",
+            "was",
+            "I",
+            "at",
+            "grandmother's"
+          ],
+          "answers": [
+            "I was at my grandmother's"
+          ],
+          "explanation": "At + имя владельца 's = у кого-то дома.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "possessive-s-07",
+          "type": "word_order",
+          "prompt": "Где тетради учеников?",
+          "options": [
+            "are",
+            "where",
+            "notebooks",
+            "the",
+            "students'"
+          ],
+          "answers": [
+            "where are the students' notebooks"
+          ],
+          "explanation": "Students — мн. ч. на -s: students'.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-08",
+          "type": "find_error",
+          "prompt": "This is the bag of my friend.",
+          "options": [
+            "This",
+            "is",
+            "the",
+            "bag",
+            "of",
+            "my",
+            "friend"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "С людьми — 's: my friend's bag.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "possessive-s-09",
+          "type": "find_error",
+          "prompt": "The womens' changing room is on the left.",
+          "options": [
+            "The",
+            "womens'",
+            "changing",
+            "room",
+            "is",
+            "on",
+            "the",
+            "left"
+          ],
+          "answers": [
+            "womens'"
+          ],
+          "explanation": "Women — мн. ч. без -s: women's.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-10",
+          "type": "find_error",
+          "prompt": "My brothers car is red.",
+          "options": [
+            "My",
+            "brothers",
+            "car",
+            "is",
+            "red"
+          ],
+          "answers": [
+            "brothers"
+          ],
+          "explanation": "Нужен апостроф: my brother's car.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "possessive-s-11",
+          "type": "translate_choice",
+          "prompt": "Это машина Тома и Анны (общая).",
+          "options": [
+            "This is Tom and Anna's car.",
+            "This is Tom's and Anna's car.",
+            "This is Tom and Annas car.",
+            "This is the car of Tom and Anna."
+          ],
+          "answers": [
+            "This is Tom and Anna's car."
+          ],
+          "explanation": "Общая вещь — 's только у второго имени.",
+          "rule_anchor": "two"
+        },
+        {
+          "key": "possessive-s-12",
+          "type": "translate_choice",
+          "prompt": "Мне нужен двухнедельный отпуск.",
+          "options": [
+            "I need two week's holiday.",
+            "I need two weeks holiday's.",
+            "I need holiday of two weeks'.",
+            "I need two weeks' holiday."
+          ],
+          "answers": [
+            "I need two weeks' holiday."
+          ],
+          "explanation": "Время во мн. ч.: two weeks'.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "a-vs-the",
+      "title": "a/an vs the",
+      "level": "A2",
+      "sort_order": 7,
+      "is_comparison": true,
+      "theory_md": "## Главный вопрос {#rule}\n**Понятно ли собеседнику, о каком именно предмете речь?**\n- Нет, «один из», «какой-то» → *a/an*: *Is there **a** bank near here?*\n- Да, конкретный, известный обоим → *the*: *I'm going to **the** bank.* (наш обычный банк)\n\n## Описание и определение {#description}\n*She is **a** teacher.* (кто она — описание)\n*She is **the** teacher I told you about.* (именно та)\n*He lives in **a** big house.* — *He lives in **the** big house on the corner.*\n\n## Одно на всех {#unique}\nЕсли в ситуации предмет один, — *the*: *the kitchen* (в квартире одна кухня), *the station* (в городке один вокзал), *the president*.",
+      "exercises": [
+        {
+          "key": "a-vs-the-01",
+          "type": "choose_form",
+          "prompt": "We stayed at ___ hotel. ___ hotel was very clean.",
+          "options": [
+            "the / The",
+            "a / The",
+            "the / A",
+            "a / A"
+          ],
+          "answers": [
+            "a / The"
+          ],
+          "explanation": "Первое упоминание — a, затем — the.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "a-vs-the-02",
+          "type": "choose_form",
+          "prompt": "Can you pass me ___ salt, please?",
+          "options": [
+            "the",
+            "a",
+            "some a",
+            "—"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Соль на столе — конкретная: the salt.",
+          "rule_anchor": "unique"
+        },
+        {
+          "key": "a-vs-the-03",
+          "type": "choose_form",
+          "prompt": "My aunt is ___ nurse.",
+          "options": [
+            "the",
+            "a",
+            "an",
+            "—"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Описание профессии: a nurse.",
+          "rule_anchor": "description"
+        },
+        {
+          "key": "a-vs-the-04",
+          "type": "choose_form",
+          "prompt": "Who is ___ man over there in the red coat?",
+          "options": [
+            "a",
+            "—",
+            "the",
+            "an"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Указали, какой именно: the man in the red coat.",
+          "rule_anchor": "description"
+        },
+        {
+          "key": "a-vs-the-05",
+          "type": "word_order",
+          "prompt": "Мне нужна ручка.",
+          "options": [
+            "I",
+            "pen",
+            "a",
+            "need"
+          ],
+          "answers": [
+            "I need a pen"
+          ],
+          "explanation": "Любая ручка — a.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "a-vs-the-06",
+          "type": "word_order",
+          "prompt": "Где ключи от машины?",
+          "options": [
+            "where",
+            "are",
+            "the",
+            "keys",
+            "car"
+          ],
+          "answers": [
+            "where are the car keys"
+          ],
+          "explanation": "Конкретные ключи: the.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "a-vs-the-07",
+          "type": "word_order",
+          "prompt": "Это фильм, о котором я тебе говорил.",
+          "options": [
+            "you",
+            "told",
+            "the",
+            "this",
+            "I",
+            "about",
+            "film",
+            "is"
+          ],
+          "answers": [
+            "this is the film I told you about"
+          ],
+          "explanation": "Определение «о котором» делает предмет конкретным: the.",
+          "rule_anchor": "description"
+        },
+        {
+          "key": "a-vs-the-08",
+          "type": "find_error",
+          "prompt": "I'm looking for the cheap hotel. Do you know any?",
+          "options": [
+            "I'm",
+            "looking",
+            "for",
+            "the",
+            "cheap",
+            "hotel",
+            "Do",
+            "you",
+            "know",
+            "any"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Ищем любой дешёвый отель, не конкретный: a cheap hotel.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "a-vs-the-09",
+          "type": "find_error",
+          "prompt": "Is there the post office near here?",
+          "options": [
+            "Is",
+            "there",
+            "the",
+            "post",
+            "office",
+            "near",
+            "here"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Спрашиваем о любом: Is there a post office…?",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "a-vs-the-10",
+          "type": "find_error",
+          "prompt": "My mother is the doctor.",
+          "options": [
+            "My",
+            "mother",
+            "is",
+            "the",
+            "doctor"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Описание профессии: a doctor.",
+          "rule_anchor": "description"
+        },
+        {
+          "key": "a-vs-the-11",
+          "type": "translate_choice",
+          "prompt": "Я живу в маленькой квартире.",
+          "options": [
+            "I live in a small flat.",
+            "I live in small flat.",
+            "I live in an small flat.",
+            "I live in the small flat."
+          ],
+          "answers": [
+            "I live in a small flat."
+          ],
+          "explanation": "Описание (одна из многих): a small flat.",
+          "rule_anchor": "description"
+        },
+        {
+          "key": "a-vs-the-12",
+          "type": "translate_choice",
+          "prompt": "Выключи, пожалуйста, свет в кухне.",
+          "options": [
+            "Please turn off a light in a kitchen.",
+            "Please turn off the light in the kitchen.",
+            "Please turn off light in kitchen.",
+            "Please turn off a light in the kitchen."
+          ],
+          "answers": [
+            "Please turn off the light in the kitchen."
+          ],
+          "explanation": "Конкретный свет в нашей кухне: the.",
+          "rule_anchor": "unique"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "zero-article",
+      "title": "Нулевой артикль",
+      "level": "A2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Общее значение {#general}\nБез артикля говорим о **вещах вообще** — с множественным числом и неисчисляемыми:\n*Dogs are loyal. I love music. Money isn't everything.*\nСравните: *The music in this café is too loud.* (конкретная)\n\n## Устойчивые случаи {#phrases}\n| Без артикля | Пример |\n| --- | --- |\n| приёмы пищи | have breakfast, after lunch |\n| транспорт с by | by bus, by train |\n| места по назначению | go to school / work / bed, be in hospital / prison |\n| дни, месяцы, праздники | on Monday, in May, at Christmas |\n| языки, предметы, спорт | speak English, study maths, play football |\n| at home, next week, last year | |\n\n## Школа как здание {#building}\n*He goes to school.* (учится) — *His mother went to **the** school to talk to the teacher.* (пришла в здание)",
+      "exercises": [
+        {
+          "key": "zero-article-01",
+          "type": "choose_form",
+          "prompt": "___ cats sleep a lot.",
+          "options": [
+            "Some the",
+            "The",
+            "—",
+            "A"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "Говорим о кошках вообще: без артикля.",
+          "rule_anchor": "general"
+        },
+        {
+          "key": "zero-article-02",
+          "type": "choose_form",
+          "prompt": "We usually have ___ dinner at seven.",
+          "options": [
+            "an",
+            "a",
+            "—",
+            "the"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "Приёмы пищи — без артикля.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-03",
+          "type": "choose_form",
+          "prompt": "I go to work by ___ bus.",
+          "options": [
+            "the",
+            "—",
+            "a",
+            "one"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "By + транспорт — без артикля.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-04",
+          "type": "choose_form",
+          "prompt": "___ water in this river is very cold.",
+          "options": [
+            "—",
+            "Some",
+            "The",
+            "A"
+          ],
+          "answers": [
+            "The"
+          ],
+          "explanation": "Конкретная вода в этой реке: the.",
+          "rule_anchor": "general"
+        },
+        {
+          "key": "zero-article-05",
+          "type": "word_order",
+          "prompt": "Я люблю классическую музыку.",
+          "options": [
+            "love",
+            "classical",
+            "music",
+            "I"
+          ],
+          "answers": [
+            "I love classical music"
+          ],
+          "explanation": "Музыка вообще — без артикля.",
+          "rule_anchor": "general"
+        },
+        {
+          "key": "zero-article-06",
+          "type": "word_order",
+          "prompt": "Она говорит по-немецки.",
+          "options": [
+            "German",
+            "speaks",
+            "she"
+          ],
+          "answers": [
+            "she speaks German"
+          ],
+          "explanation": "Языки — без артикля.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-07",
+          "type": "word_order",
+          "prompt": "Он пошёл спать в полночь.",
+          "options": [
+            "bed",
+            "to",
+            "he",
+            "went",
+            "at",
+            "midnight"
+          ],
+          "answers": [
+            "he went to bed at midnight"
+          ],
+          "explanation": "Go to bed — без артикля.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-08",
+          "type": "find_error",
+          "prompt": "The life is beautiful.",
+          "options": [
+            "The",
+            "life",
+            "is",
+            "beautiful"
+          ],
+          "answers": [
+            "The"
+          ],
+          "explanation": "Жизнь вообще — без артикля: Life is beautiful.",
+          "rule_anchor": "general"
+        },
+        {
+          "key": "zero-article-09",
+          "type": "find_error",
+          "prompt": "Let's play the football after school.",
+          "options": [
+            "Let's",
+            "play",
+            "the",
+            "football",
+            "after",
+            "school"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Спорт — без артикля: play football.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-10",
+          "type": "find_error",
+          "prompt": "See you on the Monday.",
+          "options": [
+            "See",
+            "you",
+            "on",
+            "the",
+            "Monday"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Дни недели — без артикля: on Monday.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "zero-article-11",
+          "type": "translate_choice",
+          "prompt": "Дети любят сладости.",
+          "options": [
+            "Children loves sweets.",
+            "The children love the sweets.",
+            "A children love sweets.",
+            "Children love sweets."
+          ],
+          "answers": [
+            "Children love sweets."
+          ],
+          "explanation": "Общее утверждение — без артикля.",
+          "rule_anchor": "general"
+        },
+        {
+          "key": "zero-article-12",
+          "type": "translate_choice",
+          "prompt": "Мой брат в больнице.",
+          "options": [
+            "My brother is in hospital.",
+            "My brother is at hospital.",
+            "My brother is in hospitals.",
+            "My brother is in the hospitals."
+          ],
+          "answers": [
+            "My brother is in hospital."
+          ],
+          "explanation": "Как пациент — in hospital (брит.), без артикля.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "partitives",
+      "title": "Порции: a piece of, a cup of",
+      "level": "A2",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Зачем {#usage}\nНеисчисляемое нельзя посчитать напрямую: ~~two breads~~. Используем слово-«порцию»: *two loaves of bread*.\n\n## Частые сочетания {#phrases}\n| Порция | Пример |\n| --- | --- |\n| a piece of | advice, information, cake, paper, furniture |\n| a slice of | bread, pizza, cheese |\n| a bottle / glass of | water, wine, milk |\n| a cup / mug of | tea, coffee |\n| a loaf of | bread |\n| a bar of | chocolate, soap |\n| a packet / box of | biscuits, cereal |\n| a can / tin of | cola, beans |\n| a kilo of | apples, meat |\n\n## Множественное число {#plural}\n-s получает порция, а не вещество: *two cups of coffee, three pieces of advice.*",
+      "exercises": [
+        {
+          "key": "partitives-01",
+          "type": "choose_form",
+          "prompt": "Could I have a ___ of tea, please?",
+          "options": [
+            "loaf",
+            "bar",
+            "piece",
+            "cup"
+          ],
+          "answers": [
+            "cup"
+          ],
+          "explanation": "Чай — a cup of tea.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "partitives-02",
+          "type": "choose_form",
+          "prompt": "She gave me two useful pieces of ___.",
+          "options": [
+            "advice's",
+            "an advice",
+            "advices",
+            "advice"
+          ],
+          "answers": [
+            "advice"
+          ],
+          "explanation": "Advice остаётся без -s.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "partitives-03",
+          "type": "choose_form",
+          "prompt": "I ate a ___ of chocolate.",
+          "options": [
+            "bar",
+            "slice",
+            "glass",
+            "loaf"
+          ],
+          "answers": [
+            "bar"
+          ],
+          "explanation": "Шоколад — a bar of chocolate.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "partitives-04",
+          "type": "choose_form",
+          "prompt": "Buy two ___ of bread on your way home.",
+          "options": [
+            "loaves",
+            "loafs",
+            "loaf",
+            "piece"
+          ],
+          "answers": [
+            "loaves"
+          ],
+          "explanation": "Loaf → loaves; -s получает порция.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "partitives-05",
+          "type": "word_order",
+          "prompt": "Можно мне кусок пиццы?",
+          "options": [
+            "pizza",
+            "slice",
+            "have",
+            "can",
+            "I",
+            "a",
+            "of"
+          ],
+          "answers": [
+            "can I have a slice of pizza"
+          ],
+          "explanation": "Пицца — a slice of.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "partitives-06",
+          "type": "word_order",
+          "prompt": "Я купил бутылку воды.",
+          "options": [
+            "of",
+            "water",
+            "I",
+            "bottle",
+            "a",
+            "bought"
+          ],
+          "answers": [
+            "I bought a bottle of water"
+          ],
+          "explanation": "A bottle of water.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "partitives-07",
+          "type": "word_order",
+          "prompt": "Дай мне лист бумаги.",
+          "options": [
+            "paper",
+            "a",
+            "of",
+            "give",
+            "piece",
+            "me"
+          ],
+          "answers": [
+            "give me a piece of paper"
+          ],
+          "explanation": "Paper (бумага) — неисчисляемое: a piece of paper.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "partitives-08",
+          "type": "find_error",
+          "prompt": "I'd like two breads, please.",
+          "options": [
+            "I'd",
+            "like",
+            "two",
+            "breads",
+            "please"
+          ],
+          "answers": [
+            "breads"
+          ],
+          "explanation": "Bread — неисчисляемое: two loaves of bread.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "partitives-09",
+          "type": "find_error",
+          "prompt": "She drank three glass of milk.",
+          "options": [
+            "She",
+            "drank",
+            "three",
+            "glass",
+            "of",
+            "milk"
+          ],
+          "answers": [
+            "glass"
+          ],
+          "explanation": "-s у порции: three glasses of milk.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "partitives-10",
+          "type": "find_error",
+          "prompt": "We need a new furniture for the bedroom.",
+          "options": [
+            "We",
+            "need",
+            "a",
+            "new",
+            "furniture",
+            "for",
+            "the",
+            "bedroom"
+          ],
+          "answers": [
+            "a"
+          ],
+          "explanation": "Furniture — неисчисляемое: some furniture / a piece of furniture.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "partitives-11",
+          "type": "translate_choice",
+          "prompt": "Можно мне ещё чашку кофе?",
+          "options": [
+            "Can I have another cup of coffee?",
+            "Can I have another cups of coffee?",
+            "Can I have another piece of coffee?",
+            "Can I have another coffee cup of?"
+          ],
+          "answers": [
+            "Can I have another cup of coffee?"
+          ],
+          "explanation": "Порция кофе — a cup of.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "partitives-12",
+          "type": "translate_choice",
+          "prompt": "Я купил килограмм яблок.",
+          "options": [
+            "I bought a kilo apples.",
+            "I bought a kilo of apples.",
+            "I bought kilo of apples.",
+            "I bought a kilos of apple."
+          ],
+          "answers": [
+            "I bought a kilo of apples."
+          ],
+          "explanation": "A kilo of + существительное.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "articles-geography",
+      "title": "Артикли с географическими названиями",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## С the {#with-the}\n| Что | Пример |\n| --- | --- |\n| океаны, моря, реки, каналы | the Atlantic, the Black Sea, the Volga, the Thames |\n| горные цепи, группы островов | the Alps, the Urals, the Canaries |\n| пустыни | the Sahara |\n| страны со словами republic, kingdom, states и во мн. ч. | the UK, the USA, the Czech Republic, the Netherlands |\n| стороны света как регионы | the north of England, the Middle East |\n\n## Без артикля {#without}\n| Что | Пример |\n| --- | --- |\n| континенты, большинство стран | Europe, Asia, France, Russia |\n| города, улицы, площади | Moscow, Oxford Street, Red Square |\n| отдельные горы и озёра | Everest, Elbrus, Lake Baikal |\n| отдельные острова | Sicily, Cuba |\n\n## Названия с of {#of}\n*the University of London, the Tower of London, the Gulf of Mexico* — с the.",
+      "exercises": [
+        {
+          "key": "articles-geography-01",
+          "type": "choose_form",
+          "prompt": "The Danube flows into ___ Black Sea.",
+          "options": [
+            "the",
+            "a",
+            "—",
+            "an"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Моря — с the.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-02",
+          "type": "choose_form",
+          "prompt": "They climbed ___ Mount Everest last year.",
+          "options": [
+            "—",
+            "a",
+            "an",
+            "the"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "Отдельные горы — без артикля.",
+          "rule_anchor": "without"
+        },
+        {
+          "key": "articles-geography-03",
+          "type": "choose_form",
+          "prompt": "My cousin lives in ___ Netherlands.",
+          "options": [
+            "a",
+            "the",
+            "an",
+            "—"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "Название во мн. ч.: the Netherlands.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-04",
+          "type": "choose_form",
+          "prompt": "We spent a week on ___ Lake Baikal.",
+          "options": [
+            "a",
+            "—",
+            "an",
+            "the"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "Lake + название — без артикля.",
+          "rule_anchor": "without"
+        },
+        {
+          "key": "articles-geography-05",
+          "type": "word_order",
+          "prompt": "Он живёт в США.",
+          "options": [
+            "USA",
+            "in",
+            "the",
+            "he",
+            "lives"
+          ],
+          "answers": [
+            "he lives in the USA"
+          ],
+          "explanation": "States в названии: the USA.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-06",
+          "type": "word_order",
+          "prompt": "Мы поехали в Альпы.",
+          "options": [
+            "to",
+            "we",
+            "went",
+            "Alps",
+            "the"
+          ],
+          "answers": [
+            "we went to the Alps"
+          ],
+          "explanation": "Горные цепи — с the.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-07",
+          "type": "word_order",
+          "prompt": "Париж — столица Франции.",
+          "options": [
+            "is",
+            "the",
+            "capital",
+            "France",
+            "Paris",
+            "of"
+          ],
+          "answers": [
+            "Paris is the capital of France"
+          ],
+          "explanation": "Город и страна — без артикля.",
+          "rule_anchor": "without"
+        },
+        {
+          "key": "articles-geography-08",
+          "type": "find_error",
+          "prompt": "The London is a very big city.",
+          "options": [
+            "The",
+            "London",
+            "is",
+            "a",
+            "very",
+            "big",
+            "city"
+          ],
+          "answers": [
+            "The"
+          ],
+          "explanation": "Города — без артикля: London.",
+          "rule_anchor": "without"
+        },
+        {
+          "key": "articles-geography-09",
+          "type": "find_error",
+          "prompt": "We sailed across Atlantic.",
+          "options": [
+            "We",
+            "sailed",
+            "across",
+            "Atlantic"
+          ],
+          "answers": [
+            "Atlantic"
+          ],
+          "explanation": "Океаны — с the: the Atlantic.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-10",
+          "type": "find_error",
+          "prompt": "She studies at University of Oxford.",
+          "options": [
+            "She",
+            "studies",
+            "at",
+            "University",
+            "of",
+            "Oxford"
+          ],
+          "answers": [
+            "University"
+          ],
+          "explanation": "Название с of — с the: the University of Oxford.",
+          "rule_anchor": "of"
+        },
+        {
+          "key": "articles-geography-11",
+          "type": "translate_choice",
+          "prompt": "Нил — самая длинная река в Африке.",
+          "options": [
+            "The Nile is longest river in Africa.",
+            "Nile is the longest river in the Africa.",
+            "The Nile is the longest river in Africa.",
+            "Nile is the longest river in Africa."
+          ],
+          "answers": [
+            "The Nile is the longest river in Africa."
+          ],
+          "explanation": "Реки — с the, континенты — без артикля.",
+          "rule_anchor": "with-the"
+        },
+        {
+          "key": "articles-geography-12",
+          "type": "translate_choice",
+          "prompt": "Мы гуляли по Оксфорд-стрит.",
+          "options": [
+            "We walked along an Oxford Street.",
+            "We walked along the Oxford Street.",
+            "We walked along Oxford the Street.",
+            "We walked along Oxford Street."
+          ],
+          "answers": [
+            "We walked along Oxford Street."
+          ],
+          "explanation": "Улицы — без артикля.",
+          "rule_anchor": "without"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "possessive-vs-of",
+      "title": "'s или of",
+      "level": "B1",
+      "sort_order": 11,
+      "is_comparison": true,
+      "theory_md": "## Правило выбора {#rule}\n| 's | of |\n| --- | --- |\n| люди и животные: *my friend's name* | предметы, места: *the name of the street* |\n| организации, страны: *the government's plan* | части предметов: *the top of the page*, *the end of the film* |\n| время: *yesterday's meeting* | длинный владелец: *the son of the woman who lives next door* |\n\n## Двойной притяжательный {#double}\n*a friend of mine, a colleague of my father's* — «один из моих друзей».\n\n## Типичные ошибки {#mistakes}\n~~the car's door~~ — допустимо, но естественнее *the car door*; ~~the film's end~~ → the end of the film; ~~the page's top~~ → the top of the page.",
+      "exercises": [
+        {
+          "key": "possessive-vs-of-01",
+          "type": "choose_form",
+          "prompt": "Can you write ___?",
+          "options": [
+            "the hotel's of name",
+            "the name of the hotel",
+            "hotel's the name",
+            "the name's hotel"
+          ],
+          "answers": [
+            "the name of the hotel"
+          ],
+          "explanation": "Предметы и места — of.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-02",
+          "type": "choose_form",
+          "prompt": "We didn't see ___ because we left early.",
+          "options": [
+            "the film end's",
+            "end of film's",
+            "the film's of end",
+            "the end of the film"
+          ],
+          "answers": [
+            "the end of the film"
+          ],
+          "explanation": "Часть чего-то — of.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-03",
+          "type": "choose_form",
+          "prompt": "___ new car is very fast.",
+          "options": [
+            "My neighbour's",
+            "Neighbour of my",
+            "My neighbours's",
+            "The of my neighbour"
+          ],
+          "answers": [
+            "My neighbour's"
+          ],
+          "explanation": "Человек-владелец — 's.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-04",
+          "type": "choose_form",
+          "prompt": "She's ___ — we work in the same office.",
+          "options": [
+            "a colleague of me",
+            "a colleague of mine",
+            "a mine colleague",
+            "a colleague my"
+          ],
+          "answers": [
+            "a colleague of mine"
+          ],
+          "explanation": "Двойной притяжательный: a colleague of mine.",
+          "rule_anchor": "double"
+        },
+        {
+          "key": "possessive-vs-of-05",
+          "type": "word_order",
+          "prompt": "Посмотри на верх страницы.",
+          "options": [
+            "the",
+            "of",
+            "the",
+            "look",
+            "page",
+            "top",
+            "at"
+          ],
+          "answers": [
+            "look at the top of the page"
+          ],
+          "explanation": "Часть предмета — of.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-06",
+          "type": "word_order",
+          "prompt": "Он друг моего брата.",
+          "options": [
+            "of",
+            "friend",
+            "a",
+            "my",
+            "he",
+            "brother's",
+            "is"
+          ],
+          "answers": [
+            "he is a friend of my brother's"
+          ],
+          "explanation": "Один из друзей: a friend of my brother's.",
+          "rule_anchor": "double"
+        },
+        {
+          "key": "possessive-vs-of-07",
+          "type": "word_order",
+          "prompt": "Вчерашняя встреча была длинной.",
+          "options": [
+            "meeting",
+            "long",
+            "yesterday's",
+            "was"
+          ],
+          "answers": [
+            "yesterday's meeting was long"
+          ],
+          "explanation": "Время — 's.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-08",
+          "type": "find_error",
+          "prompt": "Please read the page's top first.",
+          "options": [
+            "Please",
+            "read",
+            "the",
+            "page's",
+            "top",
+            "first"
+          ],
+          "answers": [
+            "page's"
+          ],
+          "explanation": "Часть предмета: the top of the page.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "possessive-vs-of-09",
+          "type": "find_error",
+          "prompt": "The car of my sister is in the garage.",
+          "options": [
+            "The",
+            "car",
+            "of",
+            "my",
+            "sister",
+            "is",
+            "in",
+            "the",
+            "garage"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Владелец — человек: my sister's car.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-10",
+          "type": "find_error",
+          "prompt": "He is a friend of me.",
+          "options": [
+            "He",
+            "is",
+            "a",
+            "friend",
+            "of",
+            "me"
+          ],
+          "answers": [
+            "me"
+          ],
+          "explanation": "Двойной притяжательный: a friend of mine.",
+          "rule_anchor": "double"
+        },
+        {
+          "key": "possessive-vs-of-11",
+          "type": "translate_choice",
+          "prompt": "Мне нравится название этой песни.",
+          "options": [
+            "I like this name's song.",
+            "I like the name this song.",
+            "I like this song's of name.",
+            "I like the name of this song."
+          ],
+          "answers": [
+            "I like the name of this song."
+          ],
+          "explanation": "Название предмета — of.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "possessive-vs-of-12",
+          "type": "translate_choice",
+          "prompt": "Это идея моего отца.",
+          "options": [
+            "It's the idea of my father's of.",
+            "It's my father's idea.",
+            "It's idea my father.",
+            "It's my fathers idea."
+          ],
+          "answers": [
+            "It's my father's idea."
+          ],
+          "explanation": "Владелец — человек: 's.",
+          "rule_anchor": "rule"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "compound-nouns",
+      "title": "Составные существительные",
+      "level": "B1",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Как устроены {#structure}\n**Существительное + существительное**: первое работает как прилагательное и **не имеет -s**.\n*a bus stop, a tennis ball, a shoe shop* (не ~~shoes shop~~), *a car park*.\nГлавное слово — **последнее**: *a garden chair* — стул; *a chair garden* — бессмыслица.\n\n## С числами {#numbers}\n*a ten-minute walk, a five-star hotel, a two-hour film* — число + существительное **без -s**, через дефис.\n\n## Написание {#spelling}\nОтдельно (*bus stop*), слитно (*toothbrush, bedroom*) или через дефис (*mother-in-law*) — проверяйте по словарю.\nМн. ч. — у главного слова: *bus stops, toothbrushes*; но *mothers-in-law, passers-by*.",
+      "exercises": [
+        {
+          "key": "compound-nouns-01",
+          "type": "choose_form",
+          "prompt": "I'm going to buy new trainers at the ___.",
+          "options": [
+            "shop shoe",
+            "shoe's shopping",
+            "shoes shop",
+            "shoe shop"
+          ],
+          "answers": [
+            "shoe shop"
+          ],
+          "explanation": "Первое существительное без -s: shoe shop.",
+          "rule_anchor": "structure"
+        },
+        {
+          "key": "compound-nouns-02",
+          "type": "choose_form",
+          "prompt": "It's only a ___ walk from here.",
+          "options": [
+            "minute-ten",
+            "ten-minutes",
+            "ten-minute",
+            "ten minutes' of"
+          ],
+          "answers": [
+            "ten-minute"
+          ],
+          "explanation": "Число + существительное через дефис без -s.",
+          "rule_anchor": "numbers"
+        },
+        {
+          "key": "compound-nouns-03",
+          "type": "choose_form",
+          "prompt": "We need a new ___ for the computer.",
+          "options": [
+            "cable power",
+            "power cable",
+            "powers cable",
+            "power's cables"
+          ],
+          "answers": [
+            "power cable"
+          ],
+          "explanation": "Главное слово — последнее: power cable (кабель).",
+          "rule_anchor": "structure"
+        },
+        {
+          "key": "compound-nouns-04",
+          "type": "choose_form",
+          "prompt": "We stayed in a ___ hotel.",
+          "options": [
+            "five-star",
+            "five stars",
+            "five-stars",
+            "star-five"
+          ],
+          "answers": [
+            "five-star"
+          ],
+          "explanation": "Без -s: a five-star hotel.",
+          "rule_anchor": "numbers"
+        },
+        {
+          "key": "compound-nouns-05",
+          "type": "word_order",
+          "prompt": "Где ближайшая автобусная остановка?",
+          "options": [
+            "is",
+            "bus",
+            "where",
+            "nearest",
+            "stop",
+            "the"
+          ],
+          "answers": [
+            "where is the nearest bus stop"
+          ],
+          "explanation": "Bus stop — составное существительное.",
+          "rule_anchor": "structure"
+        },
+        {
+          "key": "compound-nouns-06",
+          "type": "word_order",
+          "prompt": "Это был двухчасовой фильм.",
+          "options": [
+            "a",
+            "film",
+            "was",
+            "two-hour",
+            "it"
+          ],
+          "answers": [
+            "it was a two-hour film"
+          ],
+          "explanation": "Two-hour — без -s.",
+          "rule_anchor": "numbers"
+        },
+        {
+          "key": "compound-nouns-07",
+          "type": "word_order",
+          "prompt": "Мне нужна новая зубная щётка.",
+          "options": [
+            "a",
+            "new",
+            "need",
+            "toothbrush",
+            "I"
+          ],
+          "answers": [
+            "I need a new toothbrush"
+          ],
+          "explanation": "Toothbrush пишется слитно.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "compound-nouns-08",
+          "type": "find_error",
+          "prompt": "We waited at the stop bus for an hour.",
+          "options": [
+            "We",
+            "waited",
+            "at",
+            "the",
+            "stop",
+            "bus",
+            "for",
+            "an",
+            "hour"
+          ],
+          "answers": [
+            "stop"
+          ],
+          "explanation": "Главное слово последнее: bus stop.",
+          "rule_anchor": "structure"
+        },
+        {
+          "key": "compound-nouns-09",
+          "type": "find_error",
+          "prompt": "She bought a three-months ticket.",
+          "options": [
+            "She",
+            "bought",
+            "a",
+            "three-months",
+            "ticket"
+          ],
+          "answers": [
+            "three-months"
+          ],
+          "explanation": "Без -s: a three-month ticket.",
+          "rule_anchor": "numbers"
+        },
+        {
+          "key": "compound-nouns-10",
+          "type": "find_error",
+          "prompt": "My two sister-in-laws live in Kiev.",
+          "options": [
+            "My",
+            "two",
+            "sister-in-laws",
+            "live",
+            "in",
+            "Kiev"
+          ],
+          "answers": [
+            "sister-in-laws"
+          ],
+          "explanation": "Мн. ч. у главного слова: sisters-in-law.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "compound-nouns-11",
+          "type": "translate_choice",
+          "prompt": "Это пятиэтажное здание.",
+          "options": [
+            "It is a five storeys' building.",
+            "It is a five-storey building.",
+            "It is a five-storeys building.",
+            "It is a building five-storey."
+          ],
+          "answers": [
+            "It is a five-storey building."
+          ],
+          "explanation": "Число + существительное без -s.",
+          "rule_anchor": "numbers"
+        },
+        {
+          "key": "compound-nouns-12",
+          "type": "translate_choice",
+          "prompt": "Где кофейные чашки?",
+          "options": [
+            "Where are the coffee's cups?",
+            "Where are the coffee cups?",
+            "Where are the coffees cups?",
+            "Where are the cups coffee?"
+          ],
+          "answers": [
+            "Where are the coffee cups?"
+          ],
+          "explanation": "Первое слово без -s, мн. ч. у главного: coffee cups.",
+          "rule_anchor": "structure"
+        }
+      ]
+    },
+    {
+      "section": "nouns",
+      "slug": "collective-nouns",
+      "title": "Собирательные существительные",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": false,
+      "theory_md": "## Группа как одно или как люди {#rule}\n*family, team, government, staff, class, company, audience* могут иметь глагол:\n- **в ед. ч.** — группа как единое целое: *The team **is** in first place.*\n- **во мн. ч.** (особенно в британском) — члены группы: *The team **are** celebrating with their fans.*\n\n## Всегда мн. ч. {#plural}\n*police, people, cattle* — глагол во мн. ч.: *The police **are** looking for him.* (не ~~is~~)\nОдин человек: *a police officer*.\n\n## Местоимения {#pronouns}\nЕсли глагол во мн. ч., местоимение тоже: *The family **are** having **their** dinner.*",
+      "exercises": [
+        {
+          "key": "collective-nouns-01",
+          "type": "choose_form",
+          "prompt": "The police ___ investigating the robbery.",
+          "options": [
+            "has",
+            "is",
+            "are",
+            "was"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "Police — всегда мн. ч.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "collective-nouns-02",
+          "type": "choose_form",
+          "prompt": "Our team ___ the best in the league.",
+          "options": [
+            "were be",
+            "have",
+            "are being",
+            "is"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Команда как целое: is.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "collective-nouns-03",
+          "type": "choose_form",
+          "prompt": "The family ___ arguing about where to go on holiday.",
+          "options": [
+            "is",
+            "has",
+            "does",
+            "are"
+          ],
+          "answers": [
+            "are"
+          ],
+          "explanation": "Члены семьи по отдельности: are.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "collective-nouns-04",
+          "type": "choose_form",
+          "prompt": "A ___ stopped me and asked for my passport.",
+          "options": [
+            "police officer",
+            "polices",
+            "policeman officer",
+            "police"
+          ],
+          "answers": [
+            "police officer"
+          ],
+          "explanation": "Один человек — a police officer.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "collective-nouns-05",
+          "type": "word_order",
+          "prompt": "Полиция ищет свидетелей.",
+          "options": [
+            "are",
+            "witnesses",
+            "looking",
+            "the",
+            "police",
+            "for"
+          ],
+          "answers": [
+            "the police are looking for witnesses"
+          ],
+          "explanation": "Police + are.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "collective-nouns-06",
+          "type": "word_order",
+          "prompt": "Зрители аплодируют.",
+          "options": [
+            "audience",
+            "the",
+            "clapping",
+            "are"
+          ],
+          "answers": [
+            "the audience are clapping"
+          ],
+          "explanation": "Отдельные люди хлопают: are.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "collective-nouns-07",
+          "type": "word_order",
+          "prompt": "Персонал очень дружелюбный.",
+          "options": [
+            "very",
+            "are",
+            "staff",
+            "friendly",
+            "the"
+          ],
+          "answers": [
+            "the staff are very friendly"
+          ],
+          "explanation": "Staff как люди: are.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "collective-nouns-08",
+          "type": "find_error",
+          "prompt": "The police is coming.",
+          "options": [
+            "The",
+            "police",
+            "is",
+            "coming"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Police — мн. ч.: The police are coming.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "collective-nouns-09",
+          "type": "find_error",
+          "prompt": "A police came to our house.",
+          "options": [
+            "A",
+            "police",
+            "came",
+            "to",
+            "our",
+            "house"
+          ],
+          "answers": [
+            "police"
+          ],
+          "explanation": "Один человек: a police officer.",
+          "rule_anchor": "plural"
+        },
+        {
+          "key": "collective-nouns-10",
+          "type": "find_error",
+          "prompt": "The team are proud of its results.",
+          "options": [
+            "The",
+            "team",
+            "are",
+            "proud",
+            "of",
+            "its",
+            "results"
+          ],
+          "answers": [
+            "its"
+          ],
+          "explanation": "При глаголе во мн. ч. местоимение тоже мн. ч.: their results.",
+          "rule_anchor": "pronouns"
+        },
+        {
+          "key": "collective-nouns-11",
+          "type": "translate_choice",
+          "prompt": "Правительство обсуждает новый закон.",
+          "options": [
+            "The governments is discussing a new law.",
+            "Government discuss a new law.",
+            "The government is discussing a new law.",
+            "The government discussing a new law."
+          ],
+          "answers": [
+            "The government is discussing a new law."
+          ],
+          "explanation": "Правительство как целое: is (допустимо и are).",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "collective-nouns-12",
+          "type": "translate_choice",
+          "prompt": "Полиция арестовала двух мужчин.",
+          "options": [
+            "The polices have arrested two men.",
+            "A police arrested two men.",
+            "The police has arrested two men.",
+            "The police have arrested two men."
+          ],
+          "answers": [
+            "The police have arrested two men."
+          ],
+          "explanation": "Police — мн. ч.: have.",
+          "rule_anchor": "plural"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2158 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "passive",
+      "slug": "passive-present-simple",
+      "title": "Passive: Present Simple",
+      "level": "B1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Когда используем {#usage}\nСтрадательный залог нужен, когда **важно действие или объект**, а не тот, кто его совершает (или он неизвестен, очевиден):\n*English **is spoken** all over the world. The office **is cleaned** every evening.*\n\n## Формула {#formula}\n**am / is / are + V3** (третья форма)\n| | Пример |\n| --- | --- |\n| + | Cars are made here. |\n| − | Cars aren't made here. |\n| ? | Are cars made here? |\n\n## Типичные ошибки {#mistakes}\n- Пропуск to be: ~~The room cleaned every day.~~ → The room is cleaned.\n- V2 вместо V3: ~~is wrote~~ → is written.",
+      "section_cheatsheet_md": "| Время | Формула пассива | Пример |\n| --- | --- | --- |\n| Present Simple | am/is/are + V3 | It is made in China. |\n| Present Continuous | am/is/are being + V3 | It is being repaired. |\n| Past Simple | was/were + V3 | It was built in 1900. |\n| Past Continuous | was/were being + V3 | It was being painted. |\n| Present Perfect | have/has been + V3 | It has been sold. |\n| Past Perfect | had been + V3 | It had been stolen. |\n| Future | will be + V3 | It will be finished. |\n| Модальные | modal + be + V3 | It must be done. |\n| Инфинитив | to be + V3 | I want to be invited. |\n| get-пассив | get + V3 | He got hurt. |\n| have sth done | have + объект + V3 | I had my hair cut. |\n| It is said that… | безличный пассив | It is said that he is rich. |",
+      "exercises": [
+        {
+          "key": "passive-present-simple-01",
+          "type": "choose_form",
+          "prompt": "Coffee ___ in Brazil.",
+          "options": [
+            "grows",
+            "grown",
+            "is grew",
+            "is grown"
+          ],
+          "answers": [
+            "is grown"
+          ],
+          "explanation": "Пассив: is + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-02",
+          "type": "choose_form",
+          "prompt": "These cars ___ in Germany.",
+          "options": [
+            "are made",
+            "is made",
+            "are make",
+            "make"
+          ],
+          "answers": [
+            "are made"
+          ],
+          "explanation": "Мн. ч.: are + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-03",
+          "type": "choose_form",
+          "prompt": "The rooms ___ every day.",
+          "options": [
+            "cleaned",
+            "is cleaning",
+            "are cleaned",
+            "are clean"
+          ],
+          "answers": [
+            "are cleaned"
+          ],
+          "explanation": "Пропускать to be нельзя.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-present-simple-04",
+          "type": "choose_form",
+          "prompt": "___ Russian spoken in Latvia?",
+          "options": [
+            "Are",
+            "Is",
+            "Does",
+            "Do"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "explanation": "Вопрос: Is + подлежащее + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-05",
+          "type": "word_order",
+          "prompt": "Этот журнал издаётся каждый месяц.",
+          "options": [
+            "published",
+            "month",
+            "this",
+            "every",
+            "is",
+            "magazine"
+          ],
+          "answers": [
+            "this magazine is published every month"
+          ],
+          "explanation": "Is + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-06",
+          "type": "word_order",
+          "prompt": "Здесь не говорят по-английски.",
+          "options": [
+            "isn't",
+            "English",
+            "here",
+            "spoken"
+          ],
+          "answers": [
+            "English isn't spoken here"
+          ],
+          "explanation": "Отрицание: isn't + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-07",
+          "type": "word_order",
+          "prompt": "Где производят эти телефоны?",
+          "options": [
+            "phones",
+            "made",
+            "these",
+            "are",
+            "where"
+          ],
+          "answers": [
+            "where are these phones made"
+          ],
+          "explanation": "Вопрос: where + are + подлежащее + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-present-simple-08",
+          "type": "find_error",
+          "prompt": "The letters delivered at nine every morning.",
+          "options": [
+            "The",
+            "letters",
+            "delivered",
+            "at",
+            "nine",
+            "every",
+            "morning"
+          ],
+          "answers": [
+            "delivered"
+          ],
+          "explanation": "Нужен to be: are delivered.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-present-simple-09",
+          "type": "find_error",
+          "prompt": "This book is wrote in simple English.",
+          "options": [
+            "This",
+            "book",
+            "is",
+            "wrote",
+            "in",
+            "simple",
+            "English"
+          ],
+          "answers": [
+            "wrote"
+          ],
+          "explanation": "V3: is written.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-present-simple-10",
+          "type": "find_error",
+          "prompt": "Paper is make from wood.",
+          "options": [
+            "Paper",
+            "is",
+            "make",
+            "from",
+            "wood"
+          ],
+          "answers": [
+            "make"
+          ],
+          "explanation": "V3: is made.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-present-simple-11",
+          "type": "translate_choice",
+          "prompt": "Этот сыр делают во Франции.",
+          "options": [
+            "This cheese made in France.",
+            "This cheese is made in France.",
+            "This cheese makes in France.",
+            "This cheese is make in France."
+          ],
+          "answers": [
+            "This cheese is made in France."
+          ],
+          "explanation": "Пассив: is + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "passive-present-simple-12",
+          "type": "translate_choice",
+          "prompt": "Меня зовут Анна.",
+          "options": [
+            "I calls Anna.",
+            "My name is Anna.",
+            "I am called Anna is.",
+            "Me call Anna."
+          ],
+          "answers": [
+            "My name is Anna."
+          ],
+          "explanation": "Обычно: My name is Anna (или I'm called Anna).",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "passive-past-simple",
+      "title": "Passive: Past Simple",
+      "level": "B1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Формула {#formula}\n**was / were + V3**\n*The Eiffel Tower **was built** in 1889. The windows **were broken** last night.*\n\n## Когда используем {#usage}\nИсторические факты, новости, отчёты: *The bridge was opened in 2010. Two people were injured.*\nЕсли важно, кто сделал, — **by**: *The book was written **by** Tolstoy.*\n\n## Типичные ошибки {#mistakes}\n- ~~was build~~ → was built (V3).\n- ~~I was born on…~~ — правильно! Born — пассив: *I was born in 1995.* (не ~~I born~~, ~~I am born~~)",
+      "exercises": [
+        {
+          "key": "passive-past-simple-01",
+          "type": "choose_form",
+          "prompt": "This church ___ in the 15th century.",
+          "options": [
+            "was built",
+            "built",
+            "was build",
+            "is built"
+          ],
+          "answers": [
+            "was built"
+          ],
+          "explanation": "Пассив в прошлом: was + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-02",
+          "type": "choose_form",
+          "prompt": "The thieves ___ by the police yesterday.",
+          "options": [
+            "was caught",
+            "were caught",
+            "caught",
+            "were catch"
+          ],
+          "answers": [
+            "were caught"
+          ],
+          "explanation": "Мн. ч.: were + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-03",
+          "type": "choose_form",
+          "prompt": "I ___ in Novosibirsk.",
+          "options": [
+            "born",
+            "am born",
+            "was born",
+            "have born"
+          ],
+          "answers": [
+            "was born"
+          ],
+          "explanation": "Родился — was born.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-past-simple-04",
+          "type": "choose_form",
+          "prompt": "\"Hamlet\" was written ___ Shakespeare.",
+          "options": [
+            "by",
+            "with",
+            "of",
+            "from"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Автор — by.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "passive-past-simple-05",
+          "type": "word_order",
+          "prompt": "Окно было разбито вчера.",
+          "options": [
+            "the",
+            "yesterday",
+            "window",
+            "was",
+            "broken"
+          ],
+          "answers": [
+            "the window was broken yesterday"
+          ],
+          "explanation": "Was + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-06",
+          "type": "word_order",
+          "prompt": "Когда был изобретён телефон?",
+          "options": [
+            "the",
+            "invented",
+            "telephone",
+            "when",
+            "was"
+          ],
+          "answers": [
+            "when was the telephone invented"
+          ],
+          "explanation": "Вопрос: when + was + подлежащее + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-07",
+          "type": "word_order",
+          "prompt": "Никто не пострадал.",
+          "options": [
+            "was",
+            "hurt",
+            "nobody"
+          ],
+          "answers": [
+            "nobody was hurt"
+          ],
+          "explanation": "Was + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-08",
+          "type": "find_error",
+          "prompt": "My bike was steal last week.",
+          "options": [
+            "My",
+            "bike",
+            "was",
+            "steal",
+            "last",
+            "week"
+          ],
+          "answers": [
+            "steal"
+          ],
+          "explanation": "V3: was stolen.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-past-simple-09",
+          "type": "find_error",
+          "prompt": "The match were cancelled because of rain.",
+          "options": [
+            "The",
+            "match",
+            "were",
+            "cancelled",
+            "because",
+            "of",
+            "rain"
+          ],
+          "answers": [
+            "were"
+          ],
+          "explanation": "Match — ед. ч.: was cancelled.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-10",
+          "type": "find_error",
+          "prompt": "She born in 2001.",
+          "options": [
+            "She",
+            "born",
+            "in",
+            "2001"
+          ],
+          "answers": [
+            "born"
+          ],
+          "explanation": "Нужен to be: She was born.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-past-simple-11",
+          "type": "translate_choice",
+          "prompt": "Этот дом построили в 1990 году.",
+          "options": [
+            "This house was build in 1990.",
+            "This house built in 1990.",
+            "This house was built in 1990.",
+            "This house is built in 1990."
+          ],
+          "answers": [
+            "This house was built in 1990."
+          ],
+          "explanation": "Was + V3 (built).",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-past-simple-12",
+          "type": "translate_choice",
+          "prompt": "Нас пригласили на свадьбу.",
+          "options": [
+            "We were invite to the wedding.",
+            "We were invited to the wedding.",
+            "We was invited to the wedding.",
+            "We invited to the wedding."
+          ],
+          "answers": [
+            "We were invited to the wedding."
+          ],
+          "explanation": "Were + V3.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "passive-tenses",
+      "title": "Passive в других временах",
+      "level": "B1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Формулы {#formula}\n| Время | Пассив | Пример |\n| --- | --- | --- |\n| Present Continuous | is/are being + V3 | The road is being repaired. |\n| Past Continuous | was/were being + V3 | I felt I was being watched. |\n| Present Perfect | has/have been + V3 | My car has been stolen. |\n| Past Perfect | had been + V3 | The film had been seen by millions. |\n| Future Simple | will be + V3 | The results will be announced tomorrow. |\n| going to | is going to be + V3 | The hotel is going to be closed. |\n\n## Логика {#logic}\nВремя показывает **be**, а смысловой глагол всегда в **V3**: *is being done, has been done, will be done.*",
+      "exercises": [
+        {
+          "key": "passive-tenses-01",
+          "type": "choose_form",
+          "prompt": "Sorry, the room isn't ready. It ___ now.",
+          "options": [
+            "is cleaning",
+            "is being cleaned",
+            "is cleaned being",
+            "has cleaned"
+          ],
+          "answers": [
+            "is being cleaned"
+          ],
+          "explanation": "Процесс сейчас: is being + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-02",
+          "type": "choose_form",
+          "prompt": "My wallet ___! I can't find it anywhere.",
+          "options": [
+            "is stolen been",
+            "has been stolen",
+            "has stolen",
+            "was being stole"
+          ],
+          "answers": [
+            "has been stolen"
+          ],
+          "explanation": "Результат сейчас: has been + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-03",
+          "type": "choose_form",
+          "prompt": "The new bridge ___ next year.",
+          "options": [
+            "will be open",
+            "will open be",
+            "will be opened",
+            "is opened will"
+          ],
+          "answers": [
+            "will be opened"
+          ],
+          "explanation": "Будущее: will be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-04",
+          "type": "choose_form",
+          "prompt": "When we arrived, the food ___ already ___.",
+          "options": [
+            "had / eaten",
+            "has / been eaten",
+            "was / eaten been",
+            "had / been eaten"
+          ],
+          "answers": [
+            "had / been eaten"
+          ],
+          "explanation": "Раньше другого прошлого: had been + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-05",
+          "type": "word_order",
+          "prompt": "Дорогу ремонтируют.",
+          "options": [
+            "is",
+            "being",
+            "road",
+            "the",
+            "repaired"
+          ],
+          "answers": [
+            "the road is being repaired"
+          ],
+          "explanation": "Is being + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-06",
+          "type": "word_order",
+          "prompt": "Письмо уже отправлено.",
+          "options": [
+            "has",
+            "letter",
+            "been",
+            "the",
+            "already",
+            "sent"
+          ],
+          "answers": [
+            "the letter has already been sent"
+          ],
+          "explanation": "Has been + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-07",
+          "type": "word_order",
+          "prompt": "Результаты объявят завтра.",
+          "options": [
+            "tomorrow",
+            "be",
+            "will",
+            "the",
+            "announced",
+            "results"
+          ],
+          "answers": [
+            "the results will be announced tomorrow"
+          ],
+          "explanation": "Will be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-08",
+          "type": "find_error",
+          "prompt": "The house is being build at the moment.",
+          "options": [
+            "The",
+            "house",
+            "is",
+            "being",
+            "build",
+            "at",
+            "the",
+            "moment"
+          ],
+          "answers": [
+            "build"
+          ],
+          "explanation": "V3: is being built.",
+          "rule_anchor": "logic"
+        },
+        {
+          "key": "passive-tenses-09",
+          "type": "find_error",
+          "prompt": "The tickets have been sell out.",
+          "options": [
+            "The",
+            "tickets",
+            "have",
+            "been",
+            "sell",
+            "out"
+          ],
+          "answers": [
+            "sell"
+          ],
+          "explanation": "V3: have been sold out.",
+          "rule_anchor": "logic"
+        },
+        {
+          "key": "passive-tenses-10",
+          "type": "find_error",
+          "prompt": "The work will finished by Monday.",
+          "options": [
+            "The",
+            "work",
+            "will",
+            "finished",
+            "by",
+            "Monday"
+          ],
+          "answers": [
+            "finished"
+          ],
+          "explanation": "Нужен be: will be finished.",
+          "rule_anchor": "logic"
+        },
+        {
+          "key": "passive-tenses-11",
+          "type": "translate_choice",
+          "prompt": "За мной следили.",
+          "options": [
+            "I being followed.",
+            "I was being followed.",
+            "I was been followed.",
+            "I was following."
+          ],
+          "answers": [
+            "I was being followed."
+          ],
+          "explanation": "Past Continuous Passive: was being + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-tenses-12",
+          "type": "translate_choice",
+          "prompt": "Ей уже сообщили.",
+          "options": [
+            "She has already told.",
+            "She was already been told.",
+            "She has already been told.",
+            "She has already being told."
+          ],
+          "answers": [
+            "She has already been told."
+          ],
+          "explanation": "Present Perfect Passive: has been + V3.",
+          "rule_anchor": "formula"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "passive-modals",
+      "title": "Passive с модальными глаголами",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Формула {#formula}\n**модальный + be + V3**\n*This must be done today. The book can be bought online. Tickets should be booked in advance.*\n\n## О прошлом {#past}\n**модальный + have been + V3**: *The letter should have been sent yesterday.* (должны были отправить)\n*It might have been stolen.* (возможно, украли)\n\n## Типичные ошибки {#mistakes}\n- ~~must done~~ → must be done; ~~can be find~~ → can be found.\n- ~~should been~~ → should be / should have been.",
+      "exercises": [
+        {
+          "key": "passive-modals-01",
+          "type": "choose_form",
+          "prompt": "The form must ___ in black ink.",
+          "options": [
+            "complete",
+            "completed",
+            "been completed",
+            "be completed"
+          ],
+          "answers": [
+            "be completed"
+          ],
+          "explanation": "Модальный + be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-02",
+          "type": "choose_form",
+          "prompt": "Mobile phones can't ___ during the exam.",
+          "options": [
+            "used",
+            "use",
+            "being used",
+            "be used"
+          ],
+          "answers": [
+            "be used"
+          ],
+          "explanation": "Can't be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-03",
+          "type": "choose_form",
+          "prompt": "This bill should ___ last week.",
+          "options": [
+            "have been paid",
+            "been paid",
+            "have paid",
+            "be paid"
+          ],
+          "answers": [
+            "have been paid"
+          ],
+          "explanation": "О прошлом: should have been + V3.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "passive-modals-04",
+          "type": "choose_form",
+          "prompt": "The tickets ___ at the door.",
+          "options": [
+            "can be buy",
+            "can bought",
+            "can buy",
+            "can be bought"
+          ],
+          "answers": [
+            "can be bought"
+          ],
+          "explanation": "Can be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-05",
+          "type": "word_order",
+          "prompt": "Это нужно сделать сегодня.",
+          "options": [
+            "done",
+            "must",
+            "this",
+            "today",
+            "be"
+          ],
+          "answers": [
+            "this must be done today"
+          ],
+          "explanation": "Must be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-06",
+          "type": "word_order",
+          "prompt": "Мясо следует хранить в холодильнике.",
+          "options": [
+            "be",
+            "should",
+            "fridge",
+            "in",
+            "kept",
+            "the",
+            "meat"
+          ],
+          "answers": [
+            "meat should be kept in the fridge"
+          ],
+          "explanation": "Should be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-07",
+          "type": "word_order",
+          "prompt": "Возможно, ключи потеряли.",
+          "options": [
+            "lost",
+            "keys",
+            "been",
+            "the",
+            "have",
+            "may"
+          ],
+          "answers": [
+            "the keys may have been lost"
+          ],
+          "explanation": "May have been + V3.",
+          "rule_anchor": "past"
+        },
+        {
+          "key": "passive-modals-08",
+          "type": "find_error",
+          "prompt": "The rules must be follow by everyone.",
+          "options": [
+            "The",
+            "rules",
+            "must",
+            "be",
+            "follow",
+            "by",
+            "everyone"
+          ],
+          "answers": [
+            "follow"
+          ],
+          "explanation": "V3: must be followed.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-modals-09",
+          "type": "find_error",
+          "prompt": "The car should been repaired.",
+          "options": [
+            "The",
+            "car",
+            "should",
+            "been",
+            "repaired"
+          ],
+          "answers": [
+            "been"
+          ],
+          "explanation": "Should be repaired / should have been repaired.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-modals-10",
+          "type": "find_error",
+          "prompt": "Your passport can be find in the drawer.",
+          "options": [
+            "Your",
+            "passport",
+            "can",
+            "be",
+            "find",
+            "in",
+            "the",
+            "drawer"
+          ],
+          "answers": [
+            "find"
+          ],
+          "explanation": "V3: can be found.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "passive-modals-11",
+          "type": "translate_choice",
+          "prompt": "Животных нельзя кормить.",
+          "options": [
+            "The animals must not be feed.",
+            "The animals must not fed.",
+            "The animals must not feed.",
+            "The animals must not be fed."
+          ],
+          "answers": [
+            "The animals must not be fed."
+          ],
+          "explanation": "Must not be + V3.",
+          "rule_anchor": "formula"
+        },
+        {
+          "key": "passive-modals-12",
+          "type": "translate_choice",
+          "prompt": "Об этом надо было сказать раньше.",
+          "options": [
+            "It should be said earlier have.",
+            "It should have said earlier.",
+            "It should been said earlier.",
+            "It should have been said earlier."
+          ],
+          "answers": [
+            "It should have been said earlier."
+          ],
+          "explanation": "О прошлом: should have been + V3.",
+          "rule_anchor": "past"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "passive-by-agent",
+      "title": "Пассив: когда нужен by",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Когда опускаем деятеля {#omit}\nДеятеля **не называем**, если он:\n- неизвестен: *My car was stolen.*\n- очевиден: *He was arrested.* (полицией — понятно)\n- неважен: *The bridge was built in 1900.*\n- это люди вообще: *English is spoken here.* (не ~~by people~~)\n\n## Когда нужен by {#by}\nЕсли деятель — **новая, важная информация**: *The Mona Lisa was painted **by Leonardo da Vinci**.*\nИнструмент — **with**: *The door was opened **with** a key.* *by* — кто, *with* — чем.\n\n## Выбор залога {#choice}\nОбычно подлежащим делаем то, что уже известно, а новое ставим в конец предложения.",
+      "exercises": [
+        {
+          "key": "passive-by-agent-01",
+          "type": "choose_form",
+          "prompt": "The novel was written ___ a young teacher.",
+          "options": [
+            "from",
+            "of",
+            "with",
+            "by"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Деятель — by.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-02",
+          "type": "choose_form",
+          "prompt": "The letter was opened ___ a knife.",
+          "options": [
+            "of",
+            "by",
+            "from",
+            "with"
+          ],
+          "answers": [
+            "with"
+          ],
+          "explanation": "Инструмент — with.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-03",
+          "type": "choose_form",
+          "prompt": "My bike ___ last week.",
+          "options": [
+            "stole",
+            "was stolen by someone",
+            "was stolen by people",
+            "was stolen"
+          ],
+          "answers": [
+            "was stolen"
+          ],
+          "explanation": "Деятель неизвестен — не называем.",
+          "rule_anchor": "omit"
+        },
+        {
+          "key": "passive-by-agent-04",
+          "type": "choose_form",
+          "prompt": "English ___ in many countries.",
+          "options": [
+            "speaks",
+            "is spoken by people",
+            "is speaking",
+            "is spoken"
+          ],
+          "answers": [
+            "is spoken"
+          ],
+          "explanation": "Люди вообще — by не нужно.",
+          "rule_anchor": "omit"
+        },
+        {
+          "key": "passive-by-agent-05",
+          "type": "word_order",
+          "prompt": "Его арестовали вчера.",
+          "options": [
+            "was",
+            "arrested",
+            "he",
+            "yesterday"
+          ],
+          "answers": [
+            "he was arrested yesterday"
+          ],
+          "explanation": "Деятель очевиден — без by.",
+          "rule_anchor": "omit"
+        },
+        {
+          "key": "passive-by-agent-06",
+          "type": "word_order",
+          "prompt": "Эту картину написал Пикассо.",
+          "options": [
+            "painted",
+            "by",
+            "Picasso",
+            "was",
+            "picture",
+            "this"
+          ],
+          "answers": [
+            "this picture was painted by Picasso"
+          ],
+          "explanation": "Важный деятель — by.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-07",
+          "type": "word_order",
+          "prompt": "Торт был нарезан ножом.",
+          "options": [
+            "cake",
+            "the",
+            "cut",
+            "a",
+            "with",
+            "was",
+            "knife"
+          ],
+          "answers": [
+            "the cake was cut with a knife"
+          ],
+          "explanation": "Инструмент — with.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-08",
+          "type": "find_error",
+          "prompt": "The window was broken with my neighbour's son.",
+          "options": [
+            "The",
+            "window",
+            "was",
+            "broken",
+            "with",
+            "my",
+            "neighbour's",
+            "son"
+          ],
+          "answers": [
+            "with"
+          ],
+          "explanation": "Деятель — by: by my neighbour's son.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-09",
+          "type": "find_error",
+          "prompt": "This castle was built by somebody in 1350.",
+          "options": [
+            "This",
+            "castle",
+            "was",
+            "built",
+            "by",
+            "somebody",
+            "in",
+            "1350"
+          ],
+          "answers": [
+            "somebody"
+          ],
+          "explanation": "Неизвестный деятель не называем: was built in 1350.",
+          "rule_anchor": "omit"
+        },
+        {
+          "key": "passive-by-agent-10",
+          "type": "find_error",
+          "prompt": "The meal was cooked from a famous chef.",
+          "options": [
+            "The",
+            "meal",
+            "was",
+            "cooked",
+            "from",
+            "a",
+            "famous",
+            "chef"
+          ],
+          "answers": [
+            "from"
+          ],
+          "explanation": "Деятель — by a famous chef.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-11",
+          "type": "translate_choice",
+          "prompt": "Америку открыл Колумб.",
+          "options": [
+            "America was discovered with Columbus.",
+            "America was discovered from Columbus.",
+            "America was discovered by Columbus.",
+            "America discovered by Columbus."
+          ],
+          "answers": [
+            "America was discovered by Columbus."
+          ],
+          "explanation": "Деятель — by.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "passive-by-agent-12",
+          "type": "translate_choice",
+          "prompt": "Здесь говорят по-французски.",
+          "options": [
+            "French is spoken here.",
+            "Here speak French.",
+            "French is spoken here by people.",
+            "French speaks here."
+          ],
+          "answers": [
+            "French is spoken here."
+          ],
+          "explanation": "Люди вообще — без by.",
+          "rule_anchor": "omit"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "active-vs-passive",
+      "title": "Active vs Passive",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": true,
+      "theory_md": "## Как превратить {#transform}\n1. Дополнение актива → подлежащее пассива.\n2. **be** в том же времени + **V3**.\n3. Подлежащее актива → *by …* (или опускаем).\n*Tom repaired the car.* → *The car was repaired (by Tom).*\n\n## Когда пассив невозможен {#intransitive}\nУ глаголов без дополнения пассива нет: *happen, arrive, die, sleep, come, seem*: ~~It was happened~~ → It happened.\n\n## Выбор {#choice}\nАктивный залог — живая речь, акцент на деятеле. Пассив — новости, наука, инструкции, официальный стиль.",
+      "exercises": [
+        {
+          "key": "active-vs-passive-01",
+          "type": "choose_form",
+          "prompt": "The accident ___ at 5 p.m.",
+          "options": [
+            "has been happened",
+            "happened",
+            "is happened",
+            "was happened"
+          ],
+          "answers": [
+            "happened"
+          ],
+          "explanation": "Happen — без дополнения, пассива нет.",
+          "rule_anchor": "intransitive"
+        },
+        {
+          "key": "active-vs-passive-02",
+          "type": "choose_form",
+          "prompt": "Somebody cleans the office every day. → The office ___ every day.",
+          "options": [
+            "was cleaned",
+            "is cleaning",
+            "cleans",
+            "is cleaned"
+          ],
+          "answers": [
+            "is cleaned"
+          ],
+          "explanation": "Present Simple → is + V3.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-03",
+          "type": "choose_form",
+          "prompt": "They have cancelled the flight. → The flight ___.",
+          "options": [
+            "has cancelled",
+            "was cancelled been",
+            "has been cancelled",
+            "is cancelling"
+          ],
+          "answers": [
+            "has been cancelled"
+          ],
+          "explanation": "Present Perfect → has been + V3.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-04",
+          "type": "choose_form",
+          "prompt": "The guests ___ at seven.",
+          "options": [
+            "had been arrived",
+            "are arrived",
+            "were arrived",
+            "arrived"
+          ],
+          "answers": [
+            "arrived"
+          ],
+          "explanation": "Arrive — без дополнения.",
+          "rule_anchor": "intransitive"
+        },
+        {
+          "key": "active-vs-passive-05",
+          "type": "word_order",
+          "prompt": "Его укусила собака.",
+          "options": [
+            "by",
+            "bitten",
+            "he",
+            "a",
+            "was",
+            "dog"
+          ],
+          "answers": [
+            "he was bitten by a dog"
+          ],
+          "explanation": "Was + V3 + by.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-06",
+          "type": "word_order",
+          "prompt": "Что случилось?",
+          "options": [
+            "happened",
+            "what"
+          ],
+          "answers": [
+            "what happened"
+          ],
+          "explanation": "Happen — только актив.",
+          "rule_anchor": "intransitive"
+        },
+        {
+          "key": "active-vs-passive-07",
+          "type": "word_order",
+          "prompt": "Мост закроют на ремонт.",
+          "options": [
+            "be",
+            "will",
+            "bridge",
+            "for",
+            "the",
+            "closed",
+            "repairs"
+          ],
+          "answers": [
+            "the bridge will be closed for repairs"
+          ],
+          "explanation": "Will be + V3.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-08",
+          "type": "find_error",
+          "prompt": "The meeting was happened yesterday.",
+          "options": [
+            "The",
+            "meeting",
+            "was",
+            "happened",
+            "yesterday"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Happen не бывает в пассиве: The meeting happened.",
+          "rule_anchor": "intransitive"
+        },
+        {
+          "key": "active-vs-passive-09",
+          "type": "find_error",
+          "prompt": "The museum visited by many tourists every year.",
+          "options": [
+            "The",
+            "museum",
+            "visited",
+            "by",
+            "many",
+            "tourists",
+            "every",
+            "year"
+          ],
+          "answers": [
+            "visited"
+          ],
+          "explanation": "Нужен be: is visited.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-10",
+          "type": "find_error",
+          "prompt": "My grandfather was died in 2010.",
+          "options": [
+            "My",
+            "grandfather",
+            "was",
+            "died",
+            "in",
+            "2010"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Die — без пассива: died.",
+          "rule_anchor": "intransitive"
+        },
+        {
+          "key": "active-vs-passive-11",
+          "type": "translate_choice",
+          "prompt": "Обед готовит мой отец.",
+          "options": [
+            "Lunch cooked by my father.",
+            "Lunch is cooked by my father.",
+            "Lunch cooks by my father.",
+            "Lunch is cooking by my father."
+          ],
+          "answers": [
+            "Lunch is cooked by my father."
+          ],
+          "explanation": "Пассив: is + V3 + by.",
+          "rule_anchor": "transform"
+        },
+        {
+          "key": "active-vs-passive-12",
+          "type": "translate_choice",
+          "prompt": "Поезд прибыл вовремя.",
+          "options": [
+            "The train was arrived on time.",
+            "The train arrived on time.",
+            "The train has been arrived on time.",
+            "The train is arrived on time."
+          ],
+          "answers": [
+            "The train arrived on time."
+          ],
+          "explanation": "Arrive — без пассива.",
+          "rule_anchor": "intransitive"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "passive-questions",
+      "title": "Вопросы и отрицания в Passive",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": false,
+      "theory_md": "## Вопрос {#question}\nПервый вспомогательный глагол — перед подлежащим:\n*Is it made…? Was it built…? Has it been sold? Will it be finished? Can it be done?*\nС вопросительным словом: *When was it built? Where are they made?*\n\n## Вопрос к подлежащему {#subject}\n*Who was the book written by?* (предлог в конце) или формально *By whom was the book written?*\n*What is this made of?*\n\n## Отрицание {#negative}\nnot — после первого вспомогательного: *It isn't made. It wasn't built. It hasn't been sold. It won't be finished.*",
+      "exercises": [
+        {
+          "key": "passive-questions-01",
+          "type": "choose_form",
+          "prompt": "When ___ this bridge built?",
+          "options": [
+            "was",
+            "did",
+            "is",
+            "has"
+          ],
+          "answers": [
+            "was"
+          ],
+          "explanation": "Past Passive: When was… built?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-02",
+          "type": "choose_form",
+          "prompt": "___ the tickets been sold yet?",
+          "options": [
+            "Have",
+            "Are",
+            "Did",
+            "Were"
+          ],
+          "answers": [
+            "Have"
+          ],
+          "explanation": "Present Perfect Passive: Have… been sold?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-03",
+          "type": "choose_form",
+          "prompt": "Who was this song written ___?",
+          "options": [
+            "of",
+            "with",
+            "from",
+            "by"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Who… by? — кем.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "passive-questions-04",
+          "type": "choose_form",
+          "prompt": "The work ___ finished yet.",
+          "options": [
+            "wasn't been",
+            "isn't been",
+            "didn't",
+            "hasn't been"
+          ],
+          "answers": [
+            "hasn't been"
+          ],
+          "explanation": "Отрицание: hasn't been + V3.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "passive-questions-05",
+          "type": "word_order",
+          "prompt": "Где делают эти часы?",
+          "options": [
+            "these",
+            "are",
+            "where",
+            "made",
+            "watches"
+          ],
+          "answers": [
+            "where are these watches made"
+          ],
+          "explanation": "Where + are + подлежащее + V3.",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-06",
+          "type": "word_order",
+          "prompt": "Кем была написана эта картина?",
+          "options": [
+            "this",
+            "painted",
+            "who",
+            "by",
+            "picture",
+            "was"
+          ],
+          "answers": [
+            "who was this picture painted by"
+          ],
+          "explanation": "Who… by?",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "passive-questions-07",
+          "type": "word_order",
+          "prompt": "Из чего это сделано?",
+          "options": [
+            "of",
+            "what",
+            "is",
+            "it",
+            "made"
+          ],
+          "answers": [
+            "what is it made of"
+          ],
+          "explanation": "Made of — из чего.",
+          "rule_anchor": "subject"
+        },
+        {
+          "key": "passive-questions-08",
+          "type": "find_error",
+          "prompt": "When did the Colosseum built?",
+          "options": [
+            "When",
+            "did",
+            "the",
+            "Colosseum",
+            "built"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Пассив: When was the Colosseum built?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-09",
+          "type": "find_error",
+          "prompt": "Was the letters sent yesterday?",
+          "options": [
+            "Was",
+            "the",
+            "letters",
+            "sent",
+            "yesterday"
+          ],
+          "answers": [
+            "Was"
+          ],
+          "explanation": "Letters — мн. ч.: Were the letters sent?",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-10",
+          "type": "find_error",
+          "prompt": "The car didn't been repaired yet.",
+          "options": [
+            "The",
+            "car",
+            "didn't",
+            "been",
+            "repaired",
+            "yet"
+          ],
+          "answers": [
+            "didn't"
+          ],
+          "explanation": "Present Perfect: hasn't been repaired.",
+          "rule_anchor": "negative"
+        },
+        {
+          "key": "passive-questions-11",
+          "type": "translate_choice",
+          "prompt": "Вас пригласили?",
+          "options": [
+            "Are you been invited?",
+            "Have you been invited?",
+            "Have you invited?",
+            "Did you been invited?"
+          ],
+          "answers": [
+            "Have you been invited?"
+          ],
+          "explanation": "Have + подлежащее + been + V3.",
+          "rule_anchor": "question"
+        },
+        {
+          "key": "passive-questions-12",
+          "type": "translate_choice",
+          "prompt": "Его ещё не нашли.",
+          "options": [
+            "He hasn't been found yet.",
+            "He didn't found yet.",
+            "He wasn't been found yet.",
+            "He hasn't found yet."
+          ],
+          "answers": [
+            "He hasn't been found yet."
+          ],
+          "explanation": "Отрицание: hasn't been + V3.",
+          "rule_anchor": "negative"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "get-passive",
+      "title": "get + V3",
+      "level": "B2",
+      "sort_order": 8,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**get + V3** — разговорный пассив, часто о неожиданных, неприятных или случайных событиях:\n*He got hurt. My bag got stolen. They got married. I got lost.*\n\n## Формы {#forms}\nGet меняется по временам: *got injured, is getting repaired, will get paid, has got broken.*\nВопрос и отрицание — с do: *Did you get paid? I didn't get invited.*\n\n## Устойчивые сочетания {#phrases}\n*get married, get divorced, get dressed, get lost, get started, get stuck, get involved, get fired, get promoted.*",
+      "exercises": [
+        {
+          "key": "get-passive-01",
+          "type": "choose_form",
+          "prompt": "He ___ in a car accident last year.",
+          "options": [
+            "was got injured",
+            "got injure",
+            "get injured",
+            "got injured"
+          ],
+          "answers": [
+            "got injured"
+          ],
+          "explanation": "Get-пассив: got + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "get-passive-02",
+          "type": "choose_form",
+          "prompt": "We ___ in the old town and asked for directions.",
+          "options": [
+            "get losted",
+            "got lose",
+            "got lost",
+            "were lost get"
+          ],
+          "answers": [
+            "got lost"
+          ],
+          "explanation": "Устойчивое: get lost.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-03",
+          "type": "choose_form",
+          "prompt": "___ you get paid last month?",
+          "options": [
+            "Have",
+            "Got",
+            "Were",
+            "Did"
+          ],
+          "answers": [
+            "Did"
+          ],
+          "explanation": "Вопрос с get — через did.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "get-passive-04",
+          "type": "choose_form",
+          "prompt": "They ___ married next June.",
+          "options": [
+            "get being",
+            "getting",
+            "are getting",
+            "are got"
+          ],
+          "answers": [
+            "are getting"
+          ],
+          "explanation": "Планы: are getting married.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-05",
+          "type": "word_order",
+          "prompt": "Его уволили.",
+          "options": [
+            "fired",
+            "got",
+            "he"
+          ],
+          "answers": [
+            "he got fired"
+          ],
+          "explanation": "Get fired.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-06",
+          "type": "word_order",
+          "prompt": "Нас не пригласили.",
+          "options": [
+            "didn't",
+            "invited",
+            "get",
+            "we"
+          ],
+          "answers": [
+            "we didn't get invited"
+          ],
+          "explanation": "Отрицание — didn't get + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "get-passive-07",
+          "type": "word_order",
+          "prompt": "Одевайся быстрее!",
+          "options": [
+            "get",
+            "quickly",
+            "dressed"
+          ],
+          "answers": [
+            "get dressed quickly"
+          ],
+          "explanation": "Get dressed.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-08",
+          "type": "find_error",
+          "prompt": "My phone got stole on the train.",
+          "options": [
+            "My",
+            "phone",
+            "got",
+            "stole",
+            "on",
+            "the",
+            "train"
+          ],
+          "answers": [
+            "stole"
+          ],
+          "explanation": "V3: got stolen.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "get-passive-09",
+          "type": "find_error",
+          "prompt": "Were you get hurt?",
+          "options": [
+            "Were",
+            "you",
+            "get",
+            "hurt"
+          ],
+          "answers": [
+            "Were"
+          ],
+          "explanation": "Вопрос: Did you get hurt?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "get-passive-10",
+          "type": "find_error",
+          "prompt": "They got marry in Paris.",
+          "options": [
+            "They",
+            "got",
+            "marry",
+            "in",
+            "Paris"
+          ],
+          "answers": [
+            "marry"
+          ],
+          "explanation": "Get married.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-11",
+          "type": "translate_choice",
+          "prompt": "Мы застряли в пробке.",
+          "options": [
+            "We were got stuck in traffic.",
+            "We got stick in traffic.",
+            "We get stucked in traffic.",
+            "We got stuck in traffic."
+          ],
+          "answers": [
+            "We got stuck in traffic."
+          ],
+          "explanation": "Get stuck.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "get-passive-12",
+          "type": "translate_choice",
+          "prompt": "Его повысили.",
+          "options": [
+            "He got promoted.",
+            "He gets promoting.",
+            "He was got promoted.",
+            "He got promote."
+          ],
+          "answers": [
+            "He got promoted."
+          ],
+          "explanation": "Get promoted.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "have-something-done",
+      "title": "have something done",
+      "level": "B2",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**have + объект + V3** — кто-то делает что-то **для нас** (обычно за плату):\n*I had my hair cut.* (меня подстригли, не я сам) *We're having the kitchen painted.*\nСравните: *I cut my hair.* — сам себя подстриг.\n\n## Формы {#forms}\nМеняется только *have*: *I have it done / had it done / am having it done / will have it done / have had it done.*\nРазговорный вариант — **get**: *I need to get my car fixed.*\n\n## Неприятность {#experience}\nТакже — о неприятности, которая с нами случилась: *She had her bag stolen.* (у неё украли сумку)",
+      "exercises": [
+        {
+          "key": "have-something-done-01",
+          "type": "choose_form",
+          "prompt": "I ___ my eyes tested yesterday.",
+          "options": [
+            "got to",
+            "made",
+            "did",
+            "had"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Have something done: had + объект + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-something-done-02",
+          "type": "choose_form",
+          "prompt": "We are having our house ___.",
+          "options": [
+            "paint",
+            "painting",
+            "painted",
+            "to paint"
+          ],
+          "answers": [
+            "painted"
+          ],
+          "explanation": "Объект + V3.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-something-done-03",
+          "type": "choose_form",
+          "prompt": "She had her phone ___ on the bus.",
+          "options": [
+            "stealing",
+            "steal",
+            "stolen",
+            "stole"
+          ],
+          "answers": [
+            "stolen"
+          ],
+          "explanation": "Неприятность: had + объект + V3.",
+          "rule_anchor": "experience"
+        },
+        {
+          "key": "have-something-done-04",
+          "type": "choose_form",
+          "prompt": "You should ___ your car serviced.",
+          "options": [
+            "let",
+            "get",
+            "make",
+            "do"
+          ],
+          "answers": [
+            "get"
+          ],
+          "explanation": "Разговорный вариант — get.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-something-done-05",
+          "type": "word_order",
+          "prompt": "Я постригся.",
+          "options": [
+            "I",
+            "my",
+            "cut",
+            "had",
+            "hair"
+          ],
+          "answers": [
+            "I had my hair cut"
+          ],
+          "explanation": "Подстригли в парикмахерской: had + hair + cut.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-something-done-06",
+          "type": "word_order",
+          "prompt": "Нам нужно починить крышу.",
+          "options": [
+            "roof",
+            "to",
+            "we",
+            "repaired",
+            "need",
+            "the",
+            "have"
+          ],
+          "answers": [
+            "we need to have the roof repaired"
+          ],
+          "explanation": "Have + объект + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-something-done-07",
+          "type": "word_order",
+          "prompt": "У него украли кошелёк.",
+          "options": [
+            "stolen",
+            "he",
+            "had",
+            "his",
+            "wallet"
+          ],
+          "answers": [
+            "he had his wallet stolen"
+          ],
+          "explanation": "Неприятность: had + объект + V3.",
+          "rule_anchor": "experience"
+        },
+        {
+          "key": "have-something-done-08",
+          "type": "find_error",
+          "prompt": "I had cut my hair at the hairdresser's.",
+          "options": [
+            "I",
+            "had",
+            "cut",
+            "my",
+            "hair",
+            "at",
+            "the",
+            "hairdresser's"
+          ],
+          "answers": [
+            "cut"
+          ],
+          "explanation": "Порядок: I had my hair cut.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-something-done-09",
+          "type": "find_error",
+          "prompt": "We're having a new kitchen fit next week.",
+          "options": [
+            "We're",
+            "having",
+            "a",
+            "new",
+            "kitchen",
+            "fit",
+            "next",
+            "week"
+          ],
+          "answers": [
+            "fit"
+          ],
+          "explanation": "V3: fitted.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-something-done-10",
+          "type": "find_error",
+          "prompt": "She made her nails done yesterday.",
+          "options": [
+            "She",
+            "made",
+            "her",
+            "nails",
+            "done",
+            "yesterday"
+          ],
+          "answers": [
+            "made"
+          ],
+          "explanation": "Have/get something done: had her nails done.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "have-something-done-11",
+          "type": "translate_choice",
+          "prompt": "Где ты делаешь маникюр?",
+          "options": [
+            "Where do you make your nails?",
+            "Where do you have your nails do?",
+            "Where do you have your nails done?",
+            "Where do you have done your nails?"
+          ],
+          "answers": [
+            "Where do you have your nails done?"
+          ],
+          "explanation": "Have + объект + V3.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "have-something-done-12",
+          "type": "translate_choice",
+          "prompt": "Мне нужно напечатать эти документы.",
+          "options": [
+            "I need these documents print.",
+            "I need to get these documents printed.",
+            "I need to make these documents printed.",
+            "I need to get printed these documents."
+          ],
+          "answers": [
+            "I need to get these documents printed."
+          ],
+          "explanation": "Get + объект + V3.",
+          "rule_anchor": "forms"
+        }
+      ]
+    },
+    {
+      "section": "passive",
+      "slug": "impersonal-passive",
+      "title": "It is said that… / He is said to…",
+      "level": "C1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Две конструкции {#forms}\nС глаголами *say, think, believe, know, report, expect, consider, claim*:\n| Конструкция | Пример |\n| --- | --- |\n| It + is said + that… | It is said that he is very rich. |\n| Подлежащее + is said + to-инфинитив | He is said to be very rich. |\n\n## Время инфинитива {#tenses}\n- то же время: *He is believed **to live** abroad.*\n- процесс сейчас: *She is thought **to be working** on a new book.*\n- раньше: *The thief is reported **to have escaped**.*\n\n## Стиль {#style}\nТипично для новостей и академических текстов: дистанция от утверждения, «по данным…».",
+      "exercises": [
+        {
+          "key": "impersonal-passive-01",
+          "type": "choose_form",
+          "prompt": "It ___ that the company will close.",
+          "options": [
+            "reported is",
+            "reports",
+            "is reported",
+            "is reporting"
+          ],
+          "answers": [
+            "is reported"
+          ],
+          "explanation": "Безличный пассив: It is reported that…",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-02",
+          "type": "choose_form",
+          "prompt": "She is said ___ ten languages.",
+          "options": [
+            "that she speaks",
+            "speaks",
+            "to speak",
+            "speaking"
+          ],
+          "answers": [
+            "to speak"
+          ],
+          "explanation": "Подлежащее + is said + to-инфинитив.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-03",
+          "type": "choose_form",
+          "prompt": "The president is believed ___ the country yesterday.",
+          "options": [
+            "to be left",
+            "to leave",
+            "leaving",
+            "to have left"
+          ],
+          "answers": [
+            "to have left"
+          ],
+          "explanation": "Раньше — to have + V3.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "impersonal-passive-04",
+          "type": "choose_form",
+          "prompt": "He is thought ___ on a new film at the moment.",
+          "options": [
+            "to be working",
+            "working",
+            "to work",
+            "to have worked"
+          ],
+          "answers": [
+            "to be working"
+          ],
+          "explanation": "Процесс сейчас: to be + V-ing.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "impersonal-passive-05",
+          "type": "word_order",
+          "prompt": "Говорят, что он очень богат.",
+          "options": [
+            "that",
+            "is",
+            "it",
+            "said",
+            "is",
+            "very",
+            "rich",
+            "he"
+          ],
+          "answers": [
+            "it is said that he is very rich"
+          ],
+          "explanation": "It is said that…",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-06",
+          "type": "word_order",
+          "prompt": "Считается, что она лучший врач в городе.",
+          "options": [
+            "is",
+            "considered",
+            "doctor",
+            "in",
+            "best",
+            "to",
+            "be",
+            "town",
+            "she",
+            "the"
+          ],
+          "answers": [
+            "she is considered to be the best doctor in town"
+          ],
+          "explanation": "Is considered to be…",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-07",
+          "type": "word_order",
+          "prompt": "Сообщается, что двое пострадали.",
+          "options": [
+            "to",
+            "are",
+            "people",
+            "have",
+            "reported",
+            "injured",
+            "been",
+            "two"
+          ],
+          "answers": [
+            "two people are reported to have been injured"
+          ],
+          "explanation": "Раньше: to have been + V3.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "impersonal-passive-08",
+          "type": "find_error",
+          "prompt": "He is said that he lives in Spain.",
+          "options": [
+            "He",
+            "is",
+            "said",
+            "that",
+            "he",
+            "lives",
+            "in",
+            "Spain"
+          ],
+          "answers": [
+            "that"
+          ],
+          "explanation": "С подлежащим — инфинитив: He is said to live in Spain.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-09",
+          "type": "find_error",
+          "prompt": "It is believed that the painting to be stolen.",
+          "options": [
+            "It",
+            "is",
+            "believed",
+            "that",
+            "the",
+            "painting",
+            "to",
+            "be",
+            "stolen"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "После that — полное предложение: It is believed that the painting was stolen.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "impersonal-passive-10",
+          "type": "find_error",
+          "prompt": "The suspect is thought to escape last night.",
+          "options": [
+            "The",
+            "suspect",
+            "is",
+            "thought",
+            "to",
+            "escape",
+            "last",
+            "night"
+          ],
+          "answers": [
+            "escape"
+          ],
+          "explanation": "Раньше: is thought to have escaped.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "impersonal-passive-11",
+          "type": "translate_choice",
+          "prompt": "Считается, что этот замок построили в XII веке.",
+          "options": [
+            "The castle believes to have been built in the 12th century.",
+            "The castle is believed to have been built in the 12th century.",
+            "The castle is believed to build in the 12th century.",
+            "It is believed the castle to be built in the 12th century."
+          ],
+          "answers": [
+            "The castle is believed to have been built in the 12th century."
+          ],
+          "explanation": "Раньше + пассив: to have been built.",
+          "rule_anchor": "tenses"
+        },
+        {
+          "key": "impersonal-passive-12",
+          "type": "translate_choice",
+          "prompt": "Ожидается, что цены вырастут.",
+          "options": [
+            "Prices are expected rising.",
+            "Prices are expected to rise.",
+            "Prices expect to rise.",
+            "It is expected prices to rise."
+          ],
+          "answers": [
+            "Prices are expected to rise."
+          ],
+          "explanation": "Подлежащее + are expected + to.",
+          "rule_anchor": "forms"
+        }
+      ]
+    }
+  ]
+}

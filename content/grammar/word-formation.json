@@ -1,0 +1,2988 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "word-formation",
+      "slug": "person-suffixes",
+      "title": "Названия людей: -er, -or, -ist, -ian, -ee",
+      "level": "A2",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Суффиксы {#suffixes}\n| Суффикс | Пример |\n| --- | --- |\n| -er | teacher, driver, singer, player, farmer |\n| -or | actor, director, doctor, visitor, inventor |\n| -ist | artist, pianist, dentist, scientist, tourist |\n| -ian | musician, electrician, politician, librarian |\n| -ant / -ent | assistant, student, accountant |\n| -ee | employee, trainee, interviewee (тот, над кем действие) |\n\n## -er или -ee {#er-ee}\n*employer* — работодатель, *employee* — сотрудник; *interviewer* — тот, кто проводит собеседование, *interviewee* — кандидат.\n\n## Исключения {#exceptions}\n*cook* — повар (cooker — плита!), *chef*, *thief*, *spy*, *guide*.",
+      "section_cheatsheet_md": "| Что образуем | Суффиксы / приставки | Пример |\n| --- | --- | --- |\n| Существительное | -tion, -ment, -ness, -ity, -ance, -er/-or | education, happiness |\n| Прилагательное | -ful, -less, -able, -ous, -al, -ive, -y | careful, useless, famous |\n| Глагол | -ise, -en, -ify | modernise, widen, simplify |\n| Отрицание | un-, in-, im-, il-, ir-, dis- | unhappy, impossible, dislike |\n| Повтор, степень | re-, over-, under-, mis- | rewrite, overcook, misunderstand |\n| Человек | -er, -or, -ist, -ian, -ee | teacher, actor, pianist, employee |\n| Трудные пары | make/do, say/tell, lend/borrow, bring/take, rise/raise | |",
+      "exercises": [
+        {
+          "key": "person-suffixes-01",
+          "type": "choose_form",
+          "prompt": "My uncle plays the piano. He's a ___.",
+          "options": [
+            "pianian",
+            "pianor",
+            "pianer",
+            "pianist"
+          ],
+          "answers": [
+            "pianist"
+          ],
+          "explanation": "Piano → pianist.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-02",
+          "type": "choose_form",
+          "prompt": "We need an ___ to fix the lights.",
+          "options": [
+            "electrician",
+            "electricist",
+            "electricer",
+            "electricor"
+          ],
+          "answers": [
+            "electrician"
+          ],
+          "explanation": "Electric → electrician.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-03",
+          "type": "choose_form",
+          "prompt": "My mum is a great ___. Her soups are amazing.",
+          "options": [
+            "cookee",
+            "cooker",
+            "cook",
+            "cookist"
+          ],
+          "answers": [
+            "cook"
+          ],
+          "explanation": "Повар — cook (cooker — плита).",
+          "rule_anchor": "exceptions"
+        },
+        {
+          "key": "person-suffixes-04",
+          "type": "choose_form",
+          "prompt": "The company has 200 ___.",
+          "options": [
+            "employers",
+            "employees",
+            "employists",
+            "employors"
+          ],
+          "answers": [
+            "employees"
+          ],
+          "explanation": "Сотрудники — employees.",
+          "rule_anchor": "er-ee"
+        },
+        {
+          "key": "person-suffixes-05",
+          "type": "word_order",
+          "prompt": "Мой брат — актёр.",
+          "options": [
+            "my",
+            "an",
+            "is",
+            "brother",
+            "actor"
+          ],
+          "answers": [
+            "my brother is an actor"
+          ],
+          "explanation": "Act → actor.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-06",
+          "type": "word_order",
+          "prompt": "Она известная учёная.",
+          "options": [
+            "famous",
+            "a",
+            "scientist",
+            "is",
+            "she"
+          ],
+          "answers": [
+            "she is a famous scientist"
+          ],
+          "explanation": "Science → scientist.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-07",
+          "type": "word_order",
+          "prompt": "Работодатель и сотрудник подписали договор.",
+          "options": [
+            "employer",
+            "and",
+            "the",
+            "signed",
+            "a",
+            "employee",
+            "the",
+            "contract"
+          ],
+          "answers": [
+            "the employer and the employee signed a contract"
+          ],
+          "explanation": "Employer — работодатель, employee — сотрудник.",
+          "rule_anchor": "er-ee"
+        },
+        {
+          "key": "person-suffixes-08",
+          "type": "find_error",
+          "prompt": "He works as a librarer.",
+          "options": [
+            "He",
+            "works",
+            "as",
+            "a",
+            "librarer"
+          ],
+          "answers": [
+            "librarer"
+          ],
+          "explanation": "Library → librarian.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-09",
+          "type": "find_error",
+          "prompt": "My sister is a talented musicist.",
+          "options": [
+            "My",
+            "sister",
+            "is",
+            "a",
+            "talented",
+            "musicist"
+          ],
+          "answers": [
+            "musicist"
+          ],
+          "explanation": "Music → musician.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-10",
+          "type": "find_error",
+          "prompt": "Put the pan on the cook.",
+          "options": [
+            "Put",
+            "the",
+            "pan",
+            "on",
+            "the",
+            "cook"
+          ],
+          "answers": [
+            "cook"
+          ],
+          "explanation": "Плита — cooker.",
+          "rule_anchor": "exceptions"
+        },
+        {
+          "key": "person-suffixes-11",
+          "type": "translate_choice",
+          "prompt": "Мой отец — фермер.",
+          "options": [
+            "My father is a farmian.",
+            "My father is a farmor.",
+            "My father is a farmer.",
+            "My father is a farmist."
+          ],
+          "answers": [
+            "My father is a farmer."
+          ],
+          "explanation": "Farm → farmer.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "person-suffixes-12",
+          "type": "translate_choice",
+          "prompt": "Туристы фотографировали собор.",
+          "options": [
+            "The tourists were taking photos of the cathedral.",
+            "The tourians were taking photos of the cathedral.",
+            "The tourers were taking photos of the cathedral.",
+            "The tourees were taking photos of the cathedral."
+          ],
+          "answers": [
+            "The tourists were taking photos of the cathedral."
+          ],
+          "explanation": "Tour → tourist.",
+          "rule_anchor": "suffixes"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "make-do",
+      "title": "make или do",
+      "level": "A2",
+      "sort_order": 2,
+      "is_comparison": true,
+      "theory_md": "## Общий принцип {#rule}\n| do | make |\n| --- | --- |\n| работа, деятельность, задачи | создание, результат, производство |\n| *do homework, do the housework, do a job* | *make a cake, make a film, make a plan* |\n| *What do you do?* (профессия) | *made in China* |\n\n## Устойчивые сочетания {#phrases}\n- **do**: the shopping, the dishes, the washing, exercise, sport, your best, a favour, business, damage, harm, an exam (сдавать)\n- **make**: a mistake, a decision, a noise, a phone call, money, friends, progress, an effort, an excuse, a mess, the bed, a choice, a suggestion\n\n## Вопрос с do {#question}\n*What are you doing?* — что делаешь (сейчас). *What are you making?* — что мастеришь/готовишь.",
+      "exercises": [
+        {
+          "key": "make-do-01",
+          "type": "choose_form",
+          "prompt": "I always ___ mistakes with articles.",
+          "options": [
+            "have",
+            "do",
+            "take",
+            "make"
+          ],
+          "answers": [
+            "make"
+          ],
+          "explanation": "Make a mistake.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-02",
+          "type": "choose_form",
+          "prompt": "Have you ___ your homework?",
+          "options": [
+            "made",
+            "had",
+            "done",
+            "taken"
+          ],
+          "answers": [
+            "done"
+          ],
+          "explanation": "Do homework.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "make-do-03",
+          "type": "choose_form",
+          "prompt": "Could you ___ me a favour?",
+          "options": [
+            "take",
+            "do",
+            "make",
+            "give"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Do a favour.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-04",
+          "type": "choose_form",
+          "prompt": "Don't ___ so much noise! The baby's sleeping.",
+          "options": [
+            "do",
+            "have",
+            "give",
+            "make"
+          ],
+          "answers": [
+            "make"
+          ],
+          "explanation": "Make a noise.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-05",
+          "type": "word_order",
+          "prompt": "Мне нужно принять решение.",
+          "options": [
+            "a",
+            "I",
+            "make",
+            "need",
+            "decision",
+            "to"
+          ],
+          "answers": [
+            "I need to make a decision"
+          ],
+          "explanation": "Make a decision.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-06",
+          "type": "word_order",
+          "prompt": "Я делаю зарядку каждое утро.",
+          "options": [
+            "I",
+            "do",
+            "every",
+            "exercise",
+            "morning"
+          ],
+          "answers": [
+            "I do exercise every morning"
+          ],
+          "explanation": "Do exercise.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-07",
+          "type": "word_order",
+          "prompt": "Он делает большие успехи.",
+          "options": [
+            "progress",
+            "is",
+            "great",
+            "making",
+            "he"
+          ],
+          "answers": [
+            "he is making great progress"
+          ],
+          "explanation": "Make progress.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-08",
+          "type": "find_error",
+          "prompt": "I need to do a phone call.",
+          "options": [
+            "I",
+            "need",
+            "to",
+            "do",
+            "a",
+            "phone",
+            "call"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Make a phone call.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-09",
+          "type": "find_error",
+          "prompt": "She makes the shopping on Saturdays.",
+          "options": [
+            "She",
+            "makes",
+            "the",
+            "shopping",
+            "on",
+            "Saturdays"
+          ],
+          "answers": [
+            "makes"
+          ],
+          "explanation": "Do the shopping.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-10",
+          "type": "find_error",
+          "prompt": "They did a lot of money in business.",
+          "options": [
+            "They",
+            "did",
+            "a",
+            "lot",
+            "of",
+            "money",
+            "in",
+            "business"
+          ],
+          "answers": [
+            "did"
+          ],
+          "explanation": "Make money.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-11",
+          "type": "translate_choice",
+          "prompt": "Застели кровать.",
+          "options": [
+            "Do the bed make.",
+            "Make your bed done.",
+            "Do your bed.",
+            "Make your bed."
+          ],
+          "answers": [
+            "Make your bed."
+          ],
+          "explanation": "Make the bed.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "make-do-12",
+          "type": "translate_choice",
+          "prompt": "Постарайся изо всех сил.",
+          "options": [
+            "Make the best of you.",
+            "Make your best.",
+            "Do your better.",
+            "Do your best."
+          ],
+          "answers": [
+            "Do your best."
+          ],
+          "explanation": "Do your best.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "look-see-watch",
+      "title": "look / see / watch",
+      "level": "A2",
+      "sort_order": 3,
+      "is_comparison": true,
+      "theory_md": "## Различия {#difference}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| see | видеть (непроизвольно) | I can see the sea. |\n| look (at) | смотреть, направить взгляд | Look at this photo! |\n| watch | наблюдать, смотреть (за движением, долго) | We watched TV. Watch the children. |\n\n## Особые случаи {#special}\n- *see a film* (в кинотеатре) / *watch a film* (дома) — оба верны.\n- *see* = понимать (*I see.*), встречаться (*I'm seeing the doctor*).\n- *look* + прилагательное = выглядеть: *You look tired.*\n\n## Предлог {#preposition}\n*look **at** sth*, но *look!* без дополнения. *Watch* и *see* — без предлога.",
+      "exercises": [
+        {
+          "key": "look-see-watch-01",
+          "type": "choose_form",
+          "prompt": "___ at the board, please.",
+          "options": [
+            "Watch",
+            "See",
+            "Seeing",
+            "Look"
+          ],
+          "answers": [
+            "Look"
+          ],
+          "explanation": "Направить взгляд — look at.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-02",
+          "type": "choose_form",
+          "prompt": "Did you ___ the football match last night?",
+          "options": [
+            "see at",
+            "watch",
+            "look",
+            "look at"
+          ],
+          "answers": [
+            "watch"
+          ],
+          "explanation": "Наблюдать за игрой — watch.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-03",
+          "type": "choose_form",
+          "prompt": "I can't ___ anything. It's too dark.",
+          "options": [
+            "watch",
+            "look at",
+            "look",
+            "see"
+          ],
+          "answers": [
+            "see"
+          ],
+          "explanation": "Видеть — see.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-04",
+          "type": "choose_form",
+          "prompt": "You ___ happy today.",
+          "options": [
+            "look",
+            "watch",
+            "see",
+            "are seeing"
+          ],
+          "answers": [
+            "look"
+          ],
+          "explanation": "Выглядеть — look + прилагательное.",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "look-see-watch-05",
+          "type": "word_order",
+          "prompt": "Посмотри на это!",
+          "options": [
+            "at",
+            "look",
+            "this"
+          ],
+          "answers": [
+            "look at this"
+          ],
+          "explanation": "Look at + дополнение.",
+          "rule_anchor": "preposition"
+        },
+        {
+          "key": "look-see-watch-06",
+          "type": "word_order",
+          "prompt": "Я вижу горы из окна.",
+          "options": [
+            "see",
+            "from",
+            "the",
+            "my",
+            "window",
+            "mountains",
+            "can",
+            "I"
+          ],
+          "answers": [
+            "I can see the mountains from my window"
+          ],
+          "explanation": "Видеть — see.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-07",
+          "type": "word_order",
+          "prompt": "Присмотри за моей сумкой.",
+          "options": [
+            "my",
+            "bag",
+            "watch"
+          ],
+          "answers": [
+            "watch my bag"
+          ],
+          "explanation": "Следить — watch.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-08",
+          "type": "find_error",
+          "prompt": "Look this picture!",
+          "options": [
+            "Look",
+            "this",
+            "picture"
+          ],
+          "answers": [
+            "Look"
+          ],
+          "explanation": "Нужен предлог: Look at this picture!",
+          "rule_anchor": "preposition"
+        },
+        {
+          "key": "look-see-watch-09",
+          "type": "find_error",
+          "prompt": "I looked a strange man in the street.",
+          "options": [
+            "I",
+            "looked",
+            "a",
+            "strange",
+            "man",
+            "in",
+            "the",
+            "street"
+          ],
+          "answers": [
+            "looked"
+          ],
+          "explanation": "Заметил — saw a strange man.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-10",
+          "type": "find_error",
+          "prompt": "We saw at the stars all night.",
+          "options": [
+            "We",
+            "saw",
+            "at",
+            "the",
+            "stars",
+            "all",
+            "night"
+          ],
+          "answers": [
+            "saw"
+          ],
+          "explanation": "Долго наблюдали — watched the stars.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "look-see-watch-11",
+          "type": "translate_choice",
+          "prompt": "Понятно.",
+          "options": [
+            "I see.",
+            "I look.",
+            "I watch.",
+            "I'm seeing."
+          ],
+          "answers": [
+            "I see."
+          ],
+          "explanation": "See = понимать.",
+          "rule_anchor": "special"
+        },
+        {
+          "key": "look-see-watch-12",
+          "type": "translate_choice",
+          "prompt": "Дети смотрят мультфильмы.",
+          "options": [
+            "The children are looking cartoons.",
+            "The children are seeing cartoons at.",
+            "The children are looking at cartoons on.",
+            "The children are watching cartoons."
+          ],
+          "answers": [
+            "The children are watching cartoons."
+          ],
+          "explanation": "Смотреть телевизор, мультфильмы — watch.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "noun-suffixes",
+      "title": "Суффиксы существительных",
+      "level": "B1",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## От глаголов {#from-verbs}\n| Суффикс | Пример |\n| --- | --- |\n| -tion / -sion | inform → information, decide → decision |\n| -ment | develop → development, agree → agreement |\n| -ance / -ence | perform → performance, exist → existence |\n| -al | arrive → arrival, refuse → refusal |\n| -ing | meet → meeting, build → building |\n\n## От прилагательных {#from-adjectives}\n| Суффикс | Пример |\n| --- | --- |\n| -ness | happy → happiness, kind → kindness |\n| -ity | possible → possibility, popular → popularity |\n| -ance / -ence | important → importance, different → difference |\n| -th | strong → strength, long → length, wide → width |\n\n## Правописание {#spelling}\n*-y → -i*: happy → happiness. Иногда меняется корень: *decide → decision, explain → explanation, long → length.*",
+      "exercises": [
+        {
+          "key": "noun-suffixes-01",
+          "type": "choose_form",
+          "prompt": "We need to make a ___ quickly.",
+          "options": [
+            "decision",
+            "deciding",
+            "decisive",
+            "decide"
+          ],
+          "answers": [
+            "decision"
+          ],
+          "explanation": "После a — существительное: decision.",
+          "rule_anchor": "from-verbs"
+        },
+        {
+          "key": "noun-suffixes-02",
+          "type": "choose_form",
+          "prompt": "Thank you for your ___.",
+          "options": [
+            "kind",
+            "kindly",
+            "kinding",
+            "kindness"
+          ],
+          "answers": [
+            "kindness"
+          ],
+          "explanation": "От прилагательного kind — kindness.",
+          "rule_anchor": "from-adjectives"
+        },
+        {
+          "key": "noun-suffixes-03",
+          "type": "choose_form",
+          "prompt": "What's the ___ of this room?",
+          "options": [
+            "longth",
+            "length",
+            "longness",
+            "long"
+          ],
+          "answers": [
+            "length"
+          ],
+          "explanation": "Long → length.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "noun-suffixes-04",
+          "type": "choose_form",
+          "prompt": "The ___ of the new road took two years.",
+          "options": [
+            "constructive",
+            "construction",
+            "construct",
+            "constructing of"
+          ],
+          "answers": [
+            "construction"
+          ],
+          "explanation": "Construct → construction.",
+          "rule_anchor": "from-verbs"
+        },
+        {
+          "key": "noun-suffixes-05",
+          "type": "word_order",
+          "prompt": "Нам нужна информация.",
+          "options": [
+            "information",
+            "some",
+            "we",
+            "need"
+          ],
+          "answers": [
+            "we need some information"
+          ],
+          "explanation": "Inform → information.",
+          "rule_anchor": "from-verbs"
+        },
+        {
+          "key": "noun-suffixes-06",
+          "type": "word_order",
+          "prompt": "Счастье важнее денег.",
+          "options": [
+            "important",
+            "more",
+            "than",
+            "money",
+            "happiness",
+            "is"
+          ],
+          "answers": [
+            "happiness is more important than money"
+          ],
+          "explanation": "Happy → happiness.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "noun-suffixes-07",
+          "type": "word_order",
+          "prompt": "Между ними большая разница.",
+          "options": [
+            "between",
+            "big",
+            "them",
+            "is",
+            "a",
+            "there",
+            "difference"
+          ],
+          "answers": [
+            "there is a big difference between them"
+          ],
+          "explanation": "Different → difference.",
+          "rule_anchor": "from-adjectives"
+        },
+        {
+          "key": "noun-suffixes-08",
+          "type": "find_error",
+          "prompt": "His explaination was clear.",
+          "options": [
+            "His",
+            "explaination",
+            "was",
+            "clear"
+          ],
+          "answers": [
+            "explaination"
+          ],
+          "explanation": "Правильно: explanation (без i).",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "noun-suffixes-09",
+          "type": "find_error",
+          "prompt": "We had a long discuss about it.",
+          "options": [
+            "We",
+            "had",
+            "a",
+            "long",
+            "discuss",
+            "about",
+            "it"
+          ],
+          "answers": [
+            "discuss"
+          ],
+          "explanation": "Нужно существительное: discussion.",
+          "rule_anchor": "from-verbs"
+        },
+        {
+          "key": "noun-suffixes-10",
+          "type": "find_error",
+          "prompt": "I admire her strongness.",
+          "options": [
+            "I",
+            "admire",
+            "her",
+            "strongness"
+          ],
+          "answers": [
+            "strongness"
+          ],
+          "explanation": "Strong → strength.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "noun-suffixes-11",
+          "type": "translate_choice",
+          "prompt": "Его выступление было отличным.",
+          "options": [
+            "His performance was excellent.",
+            "His performment was excellent.",
+            "His perform was excellent.",
+            "His performing was excellent."
+          ],
+          "answers": [
+            "His performance was excellent."
+          ],
+          "explanation": "Perform → performance.",
+          "rule_anchor": "from-verbs"
+        },
+        {
+          "key": "noun-suffixes-12",
+          "type": "translate_choice",
+          "prompt": "Это большая возможность.",
+          "options": [
+            "It's a great opportune.",
+            "It's a great opportunation.",
+            "It's a great opportunity.",
+            "It's a great opportunness."
+          ],
+          "answers": [
+            "It's a great opportunity."
+          ],
+          "explanation": "Opportune → opportunity (-ity).",
+          "rule_anchor": "from-adjectives"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "adjective-suffixes",
+      "title": "Суффиксы прилагательных",
+      "level": "B1",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Основные суффиксы {#suffixes}\n| Суффикс | Значение | Пример |\n| --- | --- | --- |\n| -ful | полный чего-то | useful, careful, beautiful |\n| -less | без чего-то | useless, careless, homeless |\n| -able / -ible | можно сделать | readable, washable, visible |\n| -ous | обладающий качеством | famous, dangerous, nervous |\n| -al | относящийся к | national, musical, natural |\n| -ive | склонный, способный | active, creative, expensive |\n| -y | с чем-то, похожий | sunny, rainy, sleepy |\n| -ic | относящийся к | historic, economic, artistic |\n\n## -ful и -less {#ful-less}\nПары: *helpful / helpless, careful / careless, hopeful / hopeless, painful / painless.*\nНе у всех: ~~beautiless~~. Пишется **-ful** с одной l: ~~beautifull~~.\n\n## Правописание {#spelling}\n*-y → -i*: beauty → beautiful, fury → furious; *-e* часто выпадает: fame → famous, create → creative.",
+      "exercises": [
+        {
+          "key": "adjective-suffixes-01",
+          "type": "choose_form",
+          "prompt": "The film was very ___. I cried at the end.",
+          "options": [
+            "emotionous",
+            "emotionful",
+            "emotionless",
+            "emotional"
+          ],
+          "answers": [
+            "emotional"
+          ],
+          "explanation": "Emotion → emotional (-al).",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-02",
+          "type": "choose_form",
+          "prompt": "Thank you, you've been very ___.",
+          "options": [
+            "helpful",
+            "helpable",
+            "helpous",
+            "helpless"
+          ],
+          "answers": [
+            "helpful"
+          ],
+          "explanation": "Полезный — helpful.",
+          "rule_anchor": "ful-less"
+        },
+        {
+          "key": "adjective-suffixes-03",
+          "type": "choose_form",
+          "prompt": "It's ___ to swim in this river.",
+          "options": [
+            "dangerous",
+            "dangerful",
+            "dangerless",
+            "dangery"
+          ],
+          "answers": [
+            "dangerous"
+          ],
+          "explanation": "Danger → dangerous.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-04",
+          "type": "choose_form",
+          "prompt": "This old phone is completely ___.",
+          "options": [
+            "usable",
+            "useful",
+            "useless",
+            "useous"
+          ],
+          "answers": [
+            "useless"
+          ],
+          "explanation": "Бесполезный — useless.",
+          "rule_anchor": "ful-less"
+        },
+        {
+          "key": "adjective-suffixes-05",
+          "type": "word_order",
+          "prompt": "Она очень творческий человек.",
+          "options": [
+            "very",
+            "creative",
+            "she",
+            "a",
+            "is",
+            "person"
+          ],
+          "answers": [
+            "she is a very creative person"
+          ],
+          "explanation": "Create → creative.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "adjective-suffixes-06",
+          "type": "word_order",
+          "prompt": "Сегодня солнечно.",
+          "options": [
+            "it's",
+            "today",
+            "sunny"
+          ],
+          "answers": [
+            "it's sunny today"
+          ],
+          "explanation": "Sun → sunny.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-07",
+          "type": "word_order",
+          "prompt": "Этот фильм знаменит.",
+          "options": [
+            "film",
+            "is",
+            "this",
+            "famous"
+          ],
+          "answers": [
+            "this film is famous"
+          ],
+          "explanation": "Fame → famous.",
+          "rule_anchor": "spelling"
+        },
+        {
+          "key": "adjective-suffixes-08",
+          "type": "find_error",
+          "prompt": "It was a beautifull day.",
+          "options": [
+            "It",
+            "was",
+            "a",
+            "beautifull",
+            "day"
+          ],
+          "answers": [
+            "beautifull"
+          ],
+          "explanation": "Пишется с одной l: beautiful.",
+          "rule_anchor": "ful-less"
+        },
+        {
+          "key": "adjective-suffixes-09",
+          "type": "find_error",
+          "prompt": "He is a very care driver.",
+          "options": [
+            "He",
+            "is",
+            "a",
+            "very",
+            "care",
+            "driver"
+          ],
+          "answers": [
+            "care"
+          ],
+          "explanation": "Нужно прилагательное: careful.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-10",
+          "type": "find_error",
+          "prompt": "The new law is good for the nation economy.",
+          "options": [
+            "The",
+            "new",
+            "law",
+            "is",
+            "good",
+            "for",
+            "the",
+            "nation",
+            "economy"
+          ],
+          "answers": [
+            "nation"
+          ],
+          "explanation": "Нужно прилагательное: the national economy.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-11",
+          "type": "translate_choice",
+          "prompt": "Этот свитер можно стирать в машине.",
+          "options": [
+            "This sweater is machine-washable.",
+            "This sweater is machine-washless.",
+            "This sweater is machine-washous.",
+            "This sweater is machine-washful."
+          ],
+          "answers": [
+            "This sweater is machine-washable."
+          ],
+          "explanation": "Можно сделать — -able.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "adjective-suffixes-12",
+          "type": "translate_choice",
+          "prompt": "Он был безработным год.",
+          "options": [
+            "He was jobous for a year.",
+            "He was jobable for a year.",
+            "He was jobful for a year.",
+            "He was jobless for a year."
+          ],
+          "answers": [
+            "He was jobless for a year."
+          ],
+          "explanation": "Без чего-то — -less.",
+          "rule_anchor": "ful-less"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "negative-prefixes",
+      "title": "Отрицательные приставки",
+      "level": "B1",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## Приставки {#prefixes}\n| Приставка | Пример |\n| --- | --- |\n| un- | unhappy, unusual, unable, unknown |\n| in- | incorrect, informal, independent |\n| im- (перед p, m) | impossible, impolite, immature |\n| il- (перед l) | illegal, illogical |\n| ir- (перед r) | irregular, irresponsible |\n| dis- | dishonest, disagree, dislike, disappear |\n\n## Глаголы {#verbs}\n*un-* и *dis-* у глаголов — обратное действие: *undo, unlock, unpack; disagree, disappear, disconnect.*\n\n## Совет {#tip}\nПравило im/il/ir надёжно; выбор между un- и in- — запоминаем со словом: *unable* но *inability*.",
+      "exercises": [
+        {
+          "key": "negative-prefixes-01",
+          "type": "choose_form",
+          "prompt": "It's ___ to finish all this work today.",
+          "options": [
+            "impossible",
+            "unpossible",
+            "inpossible",
+            "dispossible"
+          ],
+          "answers": [
+            "impossible"
+          ],
+          "explanation": "Перед p — im-.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-02",
+          "type": "choose_form",
+          "prompt": "Parking here is ___.",
+          "options": [
+            "dislegal",
+            "unlegal",
+            "inlegal",
+            "illegal"
+          ],
+          "answers": [
+            "illegal"
+          ],
+          "explanation": "Перед l — il-.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-03",
+          "type": "choose_form",
+          "prompt": "He was ___ and lied to everyone.",
+          "options": [
+            "dishonest",
+            "imhonest",
+            "unhonest",
+            "inhonest"
+          ],
+          "answers": [
+            "dishonest"
+          ],
+          "explanation": "Honest → dishonest.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-04",
+          "type": "choose_form",
+          "prompt": "Please ___ your suitcase and put your clothes away.",
+          "options": [
+            "unpack",
+            "dispack",
+            "impack",
+            "inpack"
+          ],
+          "answers": [
+            "unpack"
+          ],
+          "explanation": "Обратное действие — un-: unpack.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "negative-prefixes-05",
+          "type": "word_order",
+          "prompt": "Я не согласен с тобой.",
+          "options": [
+            "with",
+            "I",
+            "you",
+            "disagree"
+          ],
+          "answers": [
+            "I disagree with you"
+          ],
+          "explanation": "Disagree — dis-.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "negative-prefixes-06",
+          "type": "word_order",
+          "prompt": "Это неправильный ответ.",
+          "options": [
+            "is",
+            "incorrect",
+            "answer",
+            "an",
+            "this"
+          ],
+          "answers": [
+            "this is an incorrect answer"
+          ],
+          "explanation": "Correct → incorrect.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-07",
+          "type": "word_order",
+          "prompt": "Он очень безответственный.",
+          "options": [
+            "very",
+            "irresponsible",
+            "he",
+            "is"
+          ],
+          "answers": [
+            "he is very irresponsible"
+          ],
+          "explanation": "Перед r — ir-.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-08",
+          "type": "find_error",
+          "prompt": "It's unpolite to talk with your mouth full.",
+          "options": [
+            "It's",
+            "unpolite",
+            "to",
+            "talk",
+            "with",
+            "your",
+            "mouth",
+            "full"
+          ],
+          "answers": [
+            "unpolite"
+          ],
+          "explanation": "Перед p — im-: impolite.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-09",
+          "type": "find_error",
+          "prompt": "\"Go\" is an unregular verb.",
+          "options": [
+            "Go",
+            "is",
+            "an",
+            "unregular",
+            "verb"
+          ],
+          "answers": [
+            "unregular"
+          ],
+          "explanation": "Перед r — ir-: irregular.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-10",
+          "type": "find_error",
+          "prompt": "The cat unappeared behind the sofa.",
+          "options": [
+            "The",
+            "cat",
+            "unappeared",
+            "behind",
+            "the",
+            "sofa"
+          ],
+          "answers": [
+            "unappeared"
+          ],
+          "explanation": "Исчезнуть — disappeared.",
+          "rule_anchor": "verbs"
+        },
+        {
+          "key": "negative-prefixes-11",
+          "type": "translate_choice",
+          "prompt": "Это необычная ситуация.",
+          "options": [
+            "It's an unusual situation.",
+            "It's an imusual situation.",
+            "It's an inusual situation.",
+            "It's a disusual situation."
+          ],
+          "answers": [
+            "It's an unusual situation."
+          ],
+          "explanation": "Usual → unusual.",
+          "rule_anchor": "prefixes"
+        },
+        {
+          "key": "negative-prefixes-12",
+          "type": "translate_choice",
+          "prompt": "Она очень независимая.",
+          "options": [
+            "She is very undependent.",
+            "She is very imdependent.",
+            "She is very disdependent.",
+            "She is very independent."
+          ],
+          "answers": [
+            "She is very independent."
+          ],
+          "explanation": "Dependent → independent.",
+          "rule_anchor": "prefixes"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "say-tell-speak-talk",
+      "title": "say / tell / speak / talk",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": true,
+      "theory_md": "## Различия {#difference}\n| Глагол | Акцент | Пример |\n| --- | --- | --- |\n| say | слова, что сказано | She said hello. |\n| tell | кому + что (история, правда) | Tell me a story. |\n| speak | способность, язык, формальный разговор | Do you speak English? Can I speak to the manager? |\n| talk | беседа, разговор | We talked for hours. Let's talk about it. |\n\n## Предлоги {#prepositions}\n*speak / talk **to** / **with** sb* (с кем), *speak / talk **about** sth* (о чём).\n*say sth **to** sb*, но *tell **sb** sth* (без to).\n\n## Устойчивые {#phrases}\n*speak English, speak up, talk nonsense, small talk, tell the truth/lies/a joke, say sorry/please.*",
+      "exercises": [
+        {
+          "key": "say-tell-speak-talk-01",
+          "type": "choose_form",
+          "prompt": "Do you ___ Spanish?",
+          "options": [
+            "say",
+            "tell",
+            "speak",
+            "talk"
+          ],
+          "answers": [
+            "speak"
+          ],
+          "explanation": "Языки — speak.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-02",
+          "type": "choose_form",
+          "prompt": "Can you ___ me a joke?",
+          "options": [
+            "speak",
+            "talk",
+            "say",
+            "tell"
+          ],
+          "answers": [
+            "tell"
+          ],
+          "explanation": "Tell a joke.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-tell-speak-talk-03",
+          "type": "choose_form",
+          "prompt": "We ___ about the film for an hour.",
+          "options": [
+            "spoke to",
+            "told",
+            "said",
+            "talked"
+          ],
+          "answers": [
+            "talked"
+          ],
+          "explanation": "Беседа — talk about.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-04",
+          "type": "choose_form",
+          "prompt": "He didn't ___ anything at the meeting.",
+          "options": [
+            "speak to",
+            "say",
+            "talk",
+            "tell"
+          ],
+          "answers": [
+            "say"
+          ],
+          "explanation": "Say anything.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-05",
+          "type": "word_order",
+          "prompt": "Можно поговорить с менеджером?",
+          "options": [
+            "can",
+            "speak",
+            "I",
+            "manager",
+            "to",
+            "the"
+          ],
+          "answers": [
+            "can I speak to the manager"
+          ],
+          "explanation": "Формальный разговор — speak to.",
+          "rule_anchor": "prepositions"
+        },
+        {
+          "key": "say-tell-speak-talk-06",
+          "type": "word_order",
+          "prompt": "Он всегда говорит правду.",
+          "options": [
+            "always",
+            "he",
+            "truth",
+            "the",
+            "tells"
+          ],
+          "answers": [
+            "he always tells the truth"
+          ],
+          "explanation": "Tell the truth.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-tell-speak-talk-07",
+          "type": "word_order",
+          "prompt": "Нам надо поговорить.",
+          "options": [
+            "need",
+            "we",
+            "talk",
+            "to"
+          ],
+          "answers": [
+            "we need to talk"
+          ],
+          "explanation": "Беседа — talk.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-08",
+          "type": "find_error",
+          "prompt": "She talks three languages fluently.",
+          "options": [
+            "She",
+            "talks",
+            "three",
+            "languages",
+            "fluently"
+          ],
+          "answers": [
+            "talks"
+          ],
+          "explanation": "Языки — speaks.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-09",
+          "type": "find_error",
+          "prompt": "He said me the news.",
+          "options": [
+            "He",
+            "said",
+            "me",
+            "the",
+            "news"
+          ],
+          "answers": [
+            "said"
+          ],
+          "explanation": "Кому — told me the news.",
+          "rule_anchor": "prepositions"
+        },
+        {
+          "key": "say-tell-speak-talk-10",
+          "type": "find_error",
+          "prompt": "Don't say lies to me!",
+          "options": [
+            "Don't",
+            "say",
+            "lies",
+            "to",
+            "me"
+          ],
+          "answers": [
+            "say"
+          ],
+          "explanation": "Лгать — tell lies: Don't tell me lies!",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "say-tell-speak-talk-11",
+          "type": "translate_choice",
+          "prompt": "О чём вы разговариваете?",
+          "options": [
+            "What are you speaking about to?",
+            "What are you saying about?",
+            "What are you talking about?",
+            "What are you telling about?"
+          ],
+          "answers": [
+            "What are you talking about?"
+          ],
+          "explanation": "Беседа — talk about.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "say-tell-speak-talk-12",
+          "type": "translate_choice",
+          "prompt": "Говори громче, пожалуйста.",
+          "options": [
+            "Speak up, please.",
+            "Talk loud up, please.",
+            "Say up, please.",
+            "Tell up, please."
+          ],
+          "answers": [
+            "Speak up, please."
+          ],
+          "explanation": "Speak up — говорить громче.",
+          "rule_anchor": "phrases"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "lend-borrow-rob-steal",
+      "title": "lend / borrow, rob / steal",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": true,
+      "theory_md": "## lend и borrow {#lend-borrow}\n| lend (lent, lent) | borrow |\n| --- | --- |\n| давать взаймы | брать взаймы |\n| *lend sb sth / lend sth to sb* | *borrow sth from sb* |\n| *Can you lend me £5?* | *Can I borrow £5 from you?* |\n\n## rob и steal {#rob-steal}\n| steal (stole, stolen) | rob |\n| --- | --- |\n| украсть **вещь** | ограбить **человека или место** |\n| *They stole my bag.* | *They robbed me. They robbed a bank.* |\n| *steal sth from sb* | *rob sb of sth* |\n\n## Пассив {#passive}\n*My phone was stolen.* (вещь) — *I was robbed.* (человек). ~~I was stolen~~ = меня похитили.",
+      "exercises": [
+        {
+          "key": "lend-borrow-rob-steal-01",
+          "type": "choose_form",
+          "prompt": "Could you ___ me your pen for a minute?",
+          "options": [
+            "lend",
+            "lend from",
+            "borrow to",
+            "borrow"
+          ],
+          "answers": [
+            "lend"
+          ],
+          "explanation": "Дать взаймы — lend.",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-02",
+          "type": "choose_form",
+          "prompt": "Can I ___ your car tomorrow?",
+          "options": [
+            "lend",
+            "rob",
+            "borrow",
+            "lend to"
+          ],
+          "answers": [
+            "borrow"
+          ],
+          "explanation": "Взять взаймы — borrow.",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-03",
+          "type": "choose_form",
+          "prompt": "Two men ___ the jewellery shop last night.",
+          "options": [
+            "robbed",
+            "stolen",
+            "stealed",
+            "stole"
+          ],
+          "answers": [
+            "robbed"
+          ],
+          "explanation": "Ограбить место — rob.",
+          "rule_anchor": "rob-steal"
+        },
+        {
+          "key": "lend-borrow-rob-steal-04",
+          "type": "choose_form",
+          "prompt": "Someone ___ my wallet on the train.",
+          "options": [
+            "robbed",
+            "robbered",
+            "stealed",
+            "stole"
+          ],
+          "answers": [
+            "stole"
+          ],
+          "explanation": "Украсть вещь — steal (stole).",
+          "rule_anchor": "rob-steal"
+        },
+        {
+          "key": "lend-borrow-rob-steal-05",
+          "type": "word_order",
+          "prompt": "Я взял книгу у друга.",
+          "options": [
+            "a",
+            "borrowed",
+            "friend",
+            "from",
+            "my",
+            "book",
+            "I"
+          ],
+          "answers": [
+            "I borrowed a book from my friend"
+          ],
+          "explanation": "Borrow from.",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-06",
+          "type": "word_order",
+          "prompt": "Он одолжил мне свою машину.",
+          "options": [
+            "car",
+            "he",
+            "me",
+            "lent",
+            "his"
+          ],
+          "answers": [
+            "he lent me his car"
+          ],
+          "explanation": "Lend + кому + что.",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-07",
+          "type": "word_order",
+          "prompt": "У неё украли телефон.",
+          "options": [
+            "stolen",
+            "was",
+            "phone",
+            "her"
+          ],
+          "answers": [
+            "her phone was stolen"
+          ],
+          "explanation": "Вещь — was stolen.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "lend-borrow-rob-steal-08",
+          "type": "find_error",
+          "prompt": "Can you borrow me some money?",
+          "options": [
+            "Can",
+            "you",
+            "borrow",
+            "me",
+            "some",
+            "money"
+          ],
+          "answers": [
+            "borrow"
+          ],
+          "explanation": "Дать — lend: Can you lend me some money?",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-09",
+          "type": "find_error",
+          "prompt": "Thieves stole the bank yesterday.",
+          "options": [
+            "Thieves",
+            "stole",
+            "the",
+            "bank",
+            "yesterday"
+          ],
+          "answers": [
+            "stole"
+          ],
+          "explanation": "Место — robbed the bank.",
+          "rule_anchor": "rob-steal"
+        },
+        {
+          "key": "lend-borrow-rob-steal-10",
+          "type": "find_error",
+          "prompt": "I was stolen on my way home.",
+          "options": [
+            "I",
+            "was",
+            "stolen",
+            "on",
+            "my",
+            "way",
+            "home"
+          ],
+          "answers": [
+            "stolen"
+          ],
+          "explanation": "Человек — I was robbed.",
+          "rule_anchor": "passive"
+        },
+        {
+          "key": "lend-borrow-rob-steal-11",
+          "type": "translate_choice",
+          "prompt": "Можно я возьму твой зонт?",
+          "options": [
+            "Can I borrow from your umbrella?",
+            "Can I lend your umbrella?",
+            "Can you borrow me your umbrella?",
+            "Can I borrow your umbrella?"
+          ],
+          "answers": [
+            "Can I borrow your umbrella?"
+          ],
+          "explanation": "Взять — borrow.",
+          "rule_anchor": "lend-borrow"
+        },
+        {
+          "key": "lend-borrow-rob-steal-12",
+          "type": "translate_choice",
+          "prompt": "Его ограбили в парке.",
+          "options": [
+            "He was stole in the park.",
+            "He robbed in the park.",
+            "He was robbed in the park.",
+            "He was stolen in the park."
+          ],
+          "answers": [
+            "He was robbed in the park."
+          ],
+          "explanation": "Человек — was robbed.",
+          "rule_anchor": "passive"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "bring-take-fetch",
+      "title": "bring / take / fetch",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": true,
+      "theory_md": "## Направление {#direction}\n| Глагол | Значение | Пример |\n| --- | --- | --- |\n| bring | принести **сюда** (к говорящему) | Bring me some water, please. |\n| take | взять, унести **туда** (от говорящего) | Take the rubbish out. Take an umbrella. |\n| fetch | сходить и принести | Can you fetch my glasses from the bedroom? |\n\n## Время и транспорт {#phrases}\n*take* — занимать время, ехать на транспорте, брать с собой: *It takes 20 minutes. Take the bus. Take your passport.*\n*bring up* — воспитывать; *take after* — быть похожим на родителя.\n\n## Формы {#forms}\nbring — brought — brought; take — took — taken; fetch — fetched.",
+      "exercises": [
+        {
+          "key": "bring-take-fetch-01",
+          "type": "choose_form",
+          "prompt": "Please ___ me a glass of water.",
+          "options": [
+            "bring",
+            "take",
+            "fetch to",
+            "carry from"
+          ],
+          "answers": [
+            "bring"
+          ],
+          "explanation": "К говорящему — bring.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-02",
+          "type": "choose_form",
+          "prompt": "Don't forget to ___ your umbrella when you go out.",
+          "options": [
+            "bring",
+            "take",
+            "carry to",
+            "fetch"
+          ],
+          "answers": [
+            "take"
+          ],
+          "explanation": "С собой туда — take.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-03",
+          "type": "choose_form",
+          "prompt": "It ___ two hours to get there.",
+          "options": [
+            "takes",
+            "brings",
+            "fetches",
+            "gets"
+          ],
+          "answers": [
+            "takes"
+          ],
+          "explanation": "Занимать время — take.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "bring-take-fetch-04",
+          "type": "choose_form",
+          "prompt": "She ___ some cakes to our party yesterday.",
+          "options": [
+            "brought",
+            "brang",
+            "took us",
+            "bringed"
+          ],
+          "answers": [
+            "brought"
+          ],
+          "explanation": "Bring → brought (к нам).",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "bring-take-fetch-05",
+          "type": "word_order",
+          "prompt": "Принеси мне книгу.",
+          "options": [
+            "bring",
+            "the",
+            "me",
+            "book"
+          ],
+          "answers": [
+            "bring me the book"
+          ],
+          "explanation": "К говорящему — bring.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-06",
+          "type": "word_order",
+          "prompt": "Отнеси это письмо на почту.",
+          "options": [
+            "to",
+            "this",
+            "the",
+            "office",
+            "post",
+            "letter",
+            "take"
+          ],
+          "answers": [
+            "take this letter to the post office"
+          ],
+          "explanation": "От говорящего — take.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-07",
+          "type": "word_order",
+          "prompt": "Сходи принеси мои очки.",
+          "options": [
+            "glasses",
+            "my",
+            "fetch"
+          ],
+          "answers": [
+            "fetch my glasses"
+          ],
+          "explanation": "Сходить и принести — fetch.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-08",
+          "type": "find_error",
+          "prompt": "Can you bring the rubbish out, please?",
+          "options": [
+            "Can",
+            "you",
+            "bring",
+            "the",
+            "rubbish",
+            "out",
+            "please"
+          ],
+          "answers": [
+            "bring"
+          ],
+          "explanation": "От говорящего — take the rubbish out.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-09",
+          "type": "find_error",
+          "prompt": "When you come tomorrow, take your photos.",
+          "options": [
+            "When",
+            "you",
+            "come",
+            "tomorrow",
+            "take",
+            "your",
+            "photos"
+          ],
+          "answers": [
+            "take"
+          ],
+          "explanation": "К говорящему — bring your photos.",
+          "rule_anchor": "direction"
+        },
+        {
+          "key": "bring-take-fetch-10",
+          "type": "find_error",
+          "prompt": "He brang flowers for his mother.",
+          "options": [
+            "He",
+            "brang",
+            "flowers",
+            "for",
+            "his",
+            "mother"
+          ],
+          "answers": [
+            "brang"
+          ],
+          "explanation": "Форма: brought.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "bring-take-fetch-11",
+          "type": "translate_choice",
+          "prompt": "Обычно я езжу на работу на метро.",
+          "options": [
+            "I usually fetch the metro to work.",
+            "I usually take the metro to work.",
+            "I usually bring the metro to work.",
+            "I usually take on the metro to work."
+          ],
+          "answers": [
+            "I usually take the metro to work."
+          ],
+          "explanation": "Транспорт — take.",
+          "rule_anchor": "phrases"
+        },
+        {
+          "key": "bring-take-fetch-12",
+          "type": "translate_choice",
+          "prompt": "Можешь привести с собой друга.",
+          "options": [
+            "You can fetch a friend with.",
+            "You can take a friend here.",
+            "You can bring with a friend.",
+            "You can bring a friend."
+          ],
+          "answers": [
+            "You can bring a friend."
+          ],
+          "explanation": "К говорящему (на нашу встречу) — bring.",
+          "rule_anchor": "direction"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "get-meanings",
+      "title": "Значения get",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Основные значения {#meanings}\n| get + … | Значение | Пример |\n| --- | --- | --- |\n| существительное | получать, покупать, брать | I got a letter. I'll get some bread. |\n| прилагательное | становиться | It's getting dark. He got angry. |\n| место (to, home) | добираться | How do you get to work? I got home late. |\n| V3 | пассив, событие | get married, get lost, get dressed |\n| кто-то + to do | убедить сделать | I got him to help me. |\n\n## Разговорное {#informal}\n*I don't get it.* — не понимаю. *Get out!* — вон! *get on (well) with* — ладить.\n\n## Стиль {#style}\nВ официальной речи лучше точные синонимы: *receive, obtain, become, arrive, understand*.",
+      "exercises": [
+        {
+          "key": "get-meanings-01",
+          "type": "choose_form",
+          "prompt": "It's ___ cold. Close the window.",
+          "options": [
+            "taking",
+            "doing",
+            "getting",
+            "making"
+          ],
+          "answers": [
+            "getting"
+          ],
+          "explanation": "Становиться — get + прилагательное.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-02",
+          "type": "choose_form",
+          "prompt": "What time did you get ___ last night?",
+          "options": [
+            "in home",
+            "home",
+            "at home",
+            "to home"
+          ],
+          "answers": [
+            "home"
+          ],
+          "explanation": "Get home — без to.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-03",
+          "type": "choose_form",
+          "prompt": "I'll ___ some milk on the way home.",
+          "options": [
+            "get",
+            "make",
+            "do",
+            "take on"
+          ],
+          "answers": [
+            "get"
+          ],
+          "explanation": "Купить — get.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-04",
+          "type": "choose_form",
+          "prompt": "I finally got him ___ the doctor.",
+          "options": [
+            "to see",
+            "see",
+            "seeing",
+            "saw"
+          ],
+          "answers": [
+            "to see"
+          ],
+          "explanation": "Get + кто-то + to do — убедить.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-05",
+          "type": "word_order",
+          "prompt": "Я не понимаю.",
+          "options": [
+            "don't",
+            "get",
+            "it",
+            "I"
+          ],
+          "answers": [
+            "I don't get it"
+          ],
+          "explanation": "Разговорное: I don't get it.",
+          "rule_anchor": "informal"
+        },
+        {
+          "key": "get-meanings-06",
+          "type": "word_order",
+          "prompt": "Как ты добираешься до работы?",
+          "options": [
+            "get",
+            "how",
+            "work",
+            "to",
+            "you",
+            "do"
+          ],
+          "answers": [
+            "how do you get to work"
+          ],
+          "explanation": "Get to — добираться.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-07",
+          "type": "word_order",
+          "prompt": "Они поженились в мае.",
+          "options": [
+            "they",
+            "got",
+            "married",
+            "May",
+            "in"
+          ],
+          "answers": [
+            "they got married in May"
+          ],
+          "explanation": "Get married.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-08",
+          "type": "find_error",
+          "prompt": "She got angrily when she saw the mess.",
+          "options": [
+            "She",
+            "got",
+            "angrily",
+            "when",
+            "she",
+            "saw",
+            "the",
+            "mess"
+          ],
+          "answers": [
+            "angrily"
+          ],
+          "explanation": "Get + прилагательное: got angry.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-09",
+          "type": "find_error",
+          "prompt": "We got to home at midnight.",
+          "options": [
+            "We",
+            "got",
+            "to",
+            "home",
+            "at",
+            "midnight"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Get home — без to.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-10",
+          "type": "find_error",
+          "prompt": "I got my brother help me with the car.",
+          "options": [
+            "I",
+            "got",
+            "my",
+            "brother",
+            "help",
+            "me",
+            "with",
+            "the",
+            "car"
+          ],
+          "answers": [
+            "help"
+          ],
+          "explanation": "Get + кто-то + to do: got my brother to help.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "get-meanings-11",
+          "type": "translate_choice",
+          "prompt": "Я хорошо лажу с соседями.",
+          "options": [
+            "I get with well my neighbours.",
+            "I get on good to my neighbours.",
+            "I get well on my neighbours.",
+            "I get on well with my neighbours."
+          ],
+          "answers": [
+            "I get on well with my neighbours."
+          ],
+          "explanation": "Get on with — ладить.",
+          "rule_anchor": "informal"
+        },
+        {
+          "key": "get-meanings-12",
+          "type": "translate_choice",
+          "prompt": "Ты получил моё письмо?",
+          "options": [
+            "Did you take my email?",
+            "Did you get my email?",
+            "Did you got my email?",
+            "Have you get my email?"
+          ],
+          "answers": [
+            "Did you get my email?"
+          ],
+          "explanation": "Получить — get.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "verb-prefixes",
+      "title": "Приставки re-, over-, under-, mis-",
+      "level": "B2",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Значения {#meanings}\n| Приставка | Значение | Пример |\n| --- | --- | --- |\n| re- | снова, заново | rewrite, rebuild, reconsider, restart |\n| over- | слишком, сверх | oversleep, overeat, overestimate, overcharge |\n| under- | недостаточно | underestimate, undercook, underpay |\n| mis- | неправильно | misunderstand, misspell, mislead, misplace |\n| out- | превзойти | outrun, outlive, outnumber |\n| pre- | заранее | prepay, preview, preheat |\n\n## Дефис {#hyphen}\nОбычно пишется слитно: *rewrite, overeat*. Дефис — когда без него путаница: *re-cover* (покрыть снова) ≠ *recover* (выздороветь).",
+      "exercises": [
+        {
+          "key": "verb-prefixes-01",
+          "type": "choose_form",
+          "prompt": "I ___ and missed my train.",
+          "options": [
+            "overslept",
+            "resleeped",
+            "misslept",
+            "underslept"
+          ],
+          "answers": [
+            "overslept"
+          ],
+          "explanation": "Проспал — overslept.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-02",
+          "type": "choose_form",
+          "prompt": "Sorry, I ___ what you said.",
+          "options": [
+            "overunderstood",
+            "ununderstood",
+            "misunderstood",
+            "disunderstood"
+          ],
+          "answers": [
+            "misunderstood"
+          ],
+          "explanation": "Неправильно понял — mis-.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-03",
+          "type": "choose_form",
+          "prompt": "Don't ___ him. He's cleverer than he looks.",
+          "options": [
+            "misestimate",
+            "overestimate",
+            "reestimate",
+            "underestimate"
+          ],
+          "answers": [
+            "underestimate"
+          ],
+          "explanation": "Недооценивать — underestimate.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-04",
+          "type": "choose_form",
+          "prompt": "Please ___ the oven to 200 °C.",
+          "options": [
+            "misheat",
+            "reheat",
+            "overheat",
+            "preheat"
+          ],
+          "answers": [
+            "preheat"
+          ],
+          "explanation": "Заранее нагреть — preheat.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-05",
+          "type": "word_order",
+          "prompt": "Перепиши это сочинение.",
+          "options": [
+            "this",
+            "essay",
+            "rewrite"
+          ],
+          "answers": [
+            "rewrite this essay"
+          ],
+          "explanation": "Re- = заново.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-06",
+          "type": "word_order",
+          "prompt": "Меня обсчитали в ресторане.",
+          "options": [
+            "in",
+            "was",
+            "restaurant",
+            "I",
+            "overcharged",
+            "the"
+          ],
+          "answers": [
+            "I was overcharged in the restaurant"
+          ],
+          "explanation": "Over- — слишком (много взяли).",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-07",
+          "type": "word_order",
+          "prompt": "Ты неправильно написал моё имя.",
+          "options": [
+            "you",
+            "misspelled",
+            "name",
+            "my"
+          ],
+          "answers": [
+            "you misspelled my name"
+          ],
+          "explanation": "Mis- = неправильно.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-08",
+          "type": "find_error",
+          "prompt": "The waiter overcharged us, so we paid less than we should.",
+          "options": [
+            "The",
+            "waiter",
+            "overcharged",
+            "us",
+            "so",
+            "we",
+            "paid",
+            "less",
+            "than",
+            "we",
+            "should"
+          ],
+          "answers": [
+            "overcharged"
+          ],
+          "explanation": "Взять меньше, чем нужно, — undercharged.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-09",
+          "type": "find_error",
+          "prompt": "I mislooked my keys again.",
+          "options": [
+            "I",
+            "mislooked",
+            "my",
+            "keys",
+            "again"
+          ],
+          "answers": [
+            "mislooked"
+          ],
+          "explanation": "Положить не туда — misplaced.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-10",
+          "type": "find_error",
+          "prompt": "The chicken is overcooked — it's still pink inside.",
+          "options": [
+            "The",
+            "chicken",
+            "is",
+            "overcooked",
+            "it's",
+            "still",
+            "pink",
+            "inside"
+          ],
+          "answers": [
+            "overcooked"
+          ],
+          "explanation": "Недожарена — undercooked.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-11",
+          "type": "translate_choice",
+          "prompt": "Они перестроили старый мост.",
+          "options": [
+            "They rebuilt the old bridge.",
+            "They misbuilt the old bridge.",
+            "They overbuilt the old bridge.",
+            "They outbuilt the old bridge."
+          ],
+          "answers": [
+            "They rebuilt the old bridge."
+          ],
+          "explanation": "Re- = заново.",
+          "rule_anchor": "meanings"
+        },
+        {
+          "key": "verb-prefixes-12",
+          "type": "translate_choice",
+          "prompt": "Не переедай перед сном.",
+          "options": [
+            "Don't miseat before bed.",
+            "Don't overeat before bed.",
+            "Don't undereat before bed.",
+            "Don't reeat before bed."
+          ],
+          "answers": [
+            "Don't overeat before bed."
+          ],
+          "explanation": "Over- = слишком.",
+          "rule_anchor": "meanings"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "verb-suffixes",
+      "title": "Суффиксы глаголов: -ise, -en, -ify",
+      "level": "B2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Суффиксы {#suffixes}\n| Суффикс | Значение | Пример |\n| --- | --- | --- |\n| -ise (-ize амер.) | делать каким-то | modern → modernise, real → realise, critic → criticise |\n| -en | делать (более) | wide → widen, short → shorten, dark → darken, strong → strengthen |\n| -ify | делать | simple → simplify, class → classify, pure → purify |\n| -ate | действие | active → activate, motive → motivate |\n| en- (приставка) | сделать, ввести в состояние | able → enable, large → enlarge, sure → ensure |\n\n## Британское и американское {#spelling}\n*-ise* — британский вариант (organise, realise), *-ize* — американский (organize). Внутри одного текста — один вариант.",
+      "exercises": [
+        {
+          "key": "verb-suffixes-01",
+          "type": "choose_form",
+          "prompt": "They want to ___ the road. It's too narrow.",
+          "options": [
+            "widen",
+            "widify",
+            "enwide",
+            "widise"
+          ],
+          "answers": [
+            "widen"
+          ],
+          "explanation": "Wide → widen.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-02",
+          "type": "choose_form",
+          "prompt": "Can you ___ the explanation? It's too complicated.",
+          "options": [
+            "ensimple",
+            "simplify",
+            "simplen",
+            "simplise"
+          ],
+          "answers": [
+            "simplify"
+          ],
+          "explanation": "Simple → simplify.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-03",
+          "type": "choose_form",
+          "prompt": "The government plans to ___ the old factories.",
+          "options": [
+            "modernify",
+            "modernen",
+            "enmodern",
+            "modernise"
+          ],
+          "answers": [
+            "modernise"
+          ],
+          "explanation": "Modern → modernise.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-04",
+          "type": "choose_form",
+          "prompt": "This app will ___ you to work faster.",
+          "options": [
+            "enable",
+            "ablify",
+            "ablen",
+            "ablise"
+          ],
+          "answers": [
+            "enable"
+          ],
+          "explanation": "Able → enable.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-05",
+          "type": "word_order",
+          "prompt": "Я понял, что опаздываю.",
+          "options": [
+            "late",
+            "realised",
+            "I",
+            "was",
+            "I"
+          ],
+          "answers": [
+            "I realised I was late"
+          ],
+          "explanation": "Real → realise.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-06",
+          "type": "word_order",
+          "prompt": "Нам нужно укрепить команду.",
+          "options": [
+            "strengthen",
+            "the",
+            "to",
+            "need",
+            "we",
+            "team"
+          ],
+          "answers": [
+            "we need to strengthen the team"
+          ],
+          "explanation": "Strong → strengthen.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-07",
+          "type": "word_order",
+          "prompt": "Можешь сократить текст?",
+          "options": [
+            "shorten",
+            "you",
+            "the",
+            "can",
+            "text"
+          ],
+          "answers": [
+            "can you shorten the text"
+          ],
+          "explanation": "Short → shorten.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-08",
+          "type": "find_error",
+          "prompt": "We need to shortify this report.",
+          "options": [
+            "We",
+            "need",
+            "to",
+            "shortify",
+            "this",
+            "report"
+          ],
+          "answers": [
+            "shortify"
+          ],
+          "explanation": "Short → shorten.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-09",
+          "type": "find_error",
+          "prompt": "Please enlarger the photo.",
+          "options": [
+            "Please",
+            "enlarger",
+            "the",
+            "photo"
+          ],
+          "answers": [
+            "enlarger"
+          ],
+          "explanation": "Глагол: enlarge.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-10",
+          "type": "find_error",
+          "prompt": "Our teacher always motivatises us.",
+          "options": [
+            "Our",
+            "teacher",
+            "always",
+            "motivatises",
+            "us"
+          ],
+          "answers": [
+            "motivatises"
+          ],
+          "explanation": "Motive → motivate: motivates.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-11",
+          "type": "translate_choice",
+          "prompt": "Он раскритиковал мой план.",
+          "options": [
+            "He criticified my plan.",
+            "He criticened my plan.",
+            "He criticised my plan.",
+            "He encriticised my plan."
+          ],
+          "answers": [
+            "He criticised my plan."
+          ],
+          "explanation": "Critic → criticise.",
+          "rule_anchor": "suffixes"
+        },
+        {
+          "key": "verb-suffixes-12",
+          "type": "translate_choice",
+          "prompt": "Вода была очищена.",
+          "options": [
+            "The water was purified.",
+            "The water was purised.",
+            "The water was puren.",
+            "The water was enpured."
+          ],
+          "answers": [
+            "The water was purified."
+          ],
+          "explanation": "Pure → purify.",
+          "rule_anchor": "suffixes"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "rise-raise-lie-lay",
+      "title": "rise / raise, lie / lay",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": true,
+      "theory_md": "## rise и raise {#rise-raise}\n| rise (rose, risen) | raise (raised, raised) |\n| --- | --- |\n| подниматься **сам** (без дополнения) | поднимать **что-то** |\n| *The sun rises in the east. Prices rose.* | *Raise your hand. They raised prices.* |\n\n## lie и lay {#lie-lay}\n| lie (lay, lain) | lay (laid, laid) |\n| --- | --- |\n| лежать (без дополнения) | класть что-то |\n| *I lay on the sofa all day.* | *She laid the book on the table. Lay the table.* |\n*lie (lied, lied)* — лгать — правильный глагол!\n\n## Ловушка {#trap}\n*lay* — это и прошедшее от *lie*, и настоящее от *lay*: *Yesterday I lay in bed* (лежал) / *Lay it here* (положи).",
+      "exercises": [
+        {
+          "key": "rise-raise-lie-lay-01",
+          "type": "choose_form",
+          "prompt": "The sun ___ at 6 a.m. today.",
+          "options": [
+            "rised",
+            "rose",
+            "raised",
+            "risen"
+          ],
+          "answers": [
+            "rose"
+          ],
+          "explanation": "Поднялось само — rise (rose).",
+          "rule_anchor": "rise-raise"
+        },
+        {
+          "key": "rise-raise-lie-lay-02",
+          "type": "choose_form",
+          "prompt": "If you have a question, ___ your hand.",
+          "options": [
+            "raise",
+            "arise",
+            "rise",
+            "rise up"
+          ],
+          "answers": [
+            "raise"
+          ],
+          "explanation": "Поднять что-то — raise.",
+          "rule_anchor": "rise-raise"
+        },
+        {
+          "key": "rise-raise-lie-lay-03",
+          "type": "choose_form",
+          "prompt": "I'm tired. I'm going to ___ down for a while.",
+          "options": [
+            "lain",
+            "laid",
+            "lay",
+            "lie"
+          ],
+          "answers": [
+            "lie"
+          ],
+          "explanation": "Лежать — lie.",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-04",
+          "type": "choose_form",
+          "prompt": "She ___ the baby in the cot.",
+          "options": [
+            "lay",
+            "lied",
+            "laid",
+            "lain"
+          ],
+          "answers": [
+            "laid"
+          ],
+          "explanation": "Положить кого-то — lay (laid).",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-05",
+          "type": "word_order",
+          "prompt": "Цены выросли на 10 процентов.",
+          "options": [
+            "rose",
+            "percent",
+            "ten",
+            "prices",
+            "by"
+          ],
+          "answers": [
+            "prices rose by ten percent"
+          ],
+          "explanation": "Сами выросли — rise (rose).",
+          "rule_anchor": "rise-raise"
+        },
+        {
+          "key": "rise-raise-lie-lay-06",
+          "type": "word_order",
+          "prompt": "Накрой на стол.",
+          "options": [
+            "lay",
+            "table",
+            "the"
+          ],
+          "answers": [
+            "lay the table"
+          ],
+          "explanation": "Lay the table.",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-07",
+          "type": "word_order",
+          "prompt": "Вчера я весь день лежал в кровати.",
+          "options": [
+            "lay",
+            "bed",
+            "day",
+            "in",
+            "yesterday",
+            "I",
+            "all"
+          ],
+          "answers": [
+            "yesterday I lay in bed all day"
+          ],
+          "explanation": "Lie → lay (прошедшее).",
+          "rule_anchor": "trap"
+        },
+        {
+          "key": "rise-raise-lie-lay-08",
+          "type": "find_error",
+          "prompt": "The government rose taxes last year.",
+          "options": [
+            "The",
+            "government",
+            "rose",
+            "taxes",
+            "last",
+            "year"
+          ],
+          "answers": [
+            "rose"
+          ],
+          "explanation": "Подняло налоги — raised.",
+          "rule_anchor": "rise-raise"
+        },
+        {
+          "key": "rise-raise-lie-lay-09",
+          "type": "find_error",
+          "prompt": "Don't lay on the wet grass.",
+          "options": [
+            "Don't",
+            "lay",
+            "on",
+            "the",
+            "wet",
+            "grass"
+          ],
+          "answers": [
+            "lay"
+          ],
+          "explanation": "Лежать — lie: Don't lie on the wet grass.",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-10",
+          "type": "find_error",
+          "prompt": "He lay to me about his age.",
+          "options": [
+            "He",
+            "lay",
+            "to",
+            "me",
+            "about",
+            "his",
+            "age"
+          ],
+          "answers": [
+            "lay"
+          ],
+          "explanation": "Лгал — lied.",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-11",
+          "type": "translate_choice",
+          "prompt": "Он положил ключи на стол.",
+          "options": [
+            "He laid the keys on the table.",
+            "He lay the keys on the table.",
+            "He raised the keys on the table.",
+            "He lied the keys on the table."
+          ],
+          "answers": [
+            "He laid the keys on the table."
+          ],
+          "explanation": "Положил — lay (laid).",
+          "rule_anchor": "lie-lay"
+        },
+        {
+          "key": "rise-raise-lie-lay-12",
+          "type": "translate_choice",
+          "prompt": "Температура поднялась ночью.",
+          "options": [
+            "The temperature was risen at night.",
+            "The temperature rose at night.",
+            "The temperature rised at night.",
+            "The temperature raised at night."
+          ],
+          "answers": [
+            "The temperature rose at night."
+          ],
+          "explanation": "Сама поднялась — rise (rose).",
+          "rule_anchor": "rise-raise"
+        }
+      ]
+    },
+    {
+      "section": "word-formation",
+      "slug": "confusing-words",
+      "title": "Похожие слова: affect / effect, lose / loose",
+      "level": "B2",
+      "sort_order": 14,
+      "is_comparison": false,
+      "theory_md": "## Пары {#pairs}\n| Пара | Разница |\n| --- | --- |\n| affect / effect | affect — глагол (влиять), effect — существительное (эффект) |\n| lose / loose | lose — терять, loose — свободный, болтающийся |\n| advice / advise | advice — совет (сущ.), advise — советовать (глагол) |\n| practice / practise | practice — сущ., practise — глагол (брит.) |\n| economic / economical | economic — экономический, economical — экономный |\n| sensible / sensitive | sensible — разумный, sensitive — чувствительный |\n| actual / current | actual — фактический, current — текущий (актуальный!) |\n\n## «Ложные друзья» {#false-friends}\n*magazine* — журнал (не магазин), *fabric* — ткань, *sympathetic* — сочувствующий, *accurate* — точный, *complexion* — цвет лица, *genial* — добродушный.",
+      "exercises": [
+        {
+          "key": "confusing-words-01",
+          "type": "choose_form",
+          "prompt": "The weather can ___ your mood.",
+          "options": [
+            "effective",
+            "effect",
+            "affect",
+            "affection"
+          ],
+          "answers": [
+            "affect"
+          ],
+          "explanation": "Глагол «влиять» — affect.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-02",
+          "type": "choose_form",
+          "prompt": "Don't ___ your keys again!",
+          "options": [
+            "lost",
+            "lose",
+            "loose",
+            "loss"
+          ],
+          "answers": [
+            "lose"
+          ],
+          "explanation": "Терять — lose.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-03",
+          "type": "choose_form",
+          "prompt": "Can you give me some ___?",
+          "options": [
+            "advise",
+            "advising",
+            "advices",
+            "advice"
+          ],
+          "answers": [
+            "advice"
+          ],
+          "explanation": "Существительное — advice.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-04",
+          "type": "choose_form",
+          "prompt": "He's very ___ — he cries at sad films.",
+          "options": [
+            "sensible",
+            "sensitive",
+            "sensory",
+            "sensational"
+          ],
+          "answers": [
+            "sensitive"
+          ],
+          "explanation": "Чувствительный — sensitive.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-05",
+          "type": "word_order",
+          "prompt": "Я тебе советую отдохнуть.",
+          "options": [
+            "to",
+            "advise",
+            "I",
+            "you",
+            "rest"
+          ],
+          "answers": [
+            "I advise you to rest"
+          ],
+          "explanation": "Глагол — advise.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-06",
+          "type": "word_order",
+          "prompt": "Мне нужно больше практики.",
+          "options": [
+            "I",
+            "practice",
+            "more",
+            "need"
+          ],
+          "answers": [
+            "I need more practice"
+          ],
+          "explanation": "Существительное — practice.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-07",
+          "type": "word_order",
+          "prompt": "Каково текущее положение?",
+          "options": [
+            "what",
+            "current",
+            "situation",
+            "is",
+            "the"
+          ],
+          "answers": [
+            "what is the current situation"
+          ],
+          "explanation": "Текущий — current.",
+          "rule_anchor": "false-friends"
+        },
+        {
+          "key": "confusing-words-08",
+          "type": "find_error",
+          "prompt": "The new medicine had a good affect.",
+          "options": [
+            "The",
+            "new",
+            "medicine",
+            "had",
+            "a",
+            "good",
+            "affect"
+          ],
+          "answers": [
+            "affect"
+          ],
+          "explanation": "Существительное — effect.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-09",
+          "type": "find_error",
+          "prompt": "These trousers are too lose.",
+          "options": [
+            "These",
+            "trousers",
+            "are",
+            "too",
+            "lose"
+          ],
+          "answers": [
+            "lose"
+          ],
+          "explanation": "Свободный — loose.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-10",
+          "type": "find_error",
+          "prompt": "I bought this sweater in a fashion magazine near my house.",
+          "options": [
+            "I",
+            "bought",
+            "this",
+            "sweater",
+            "in",
+            "a",
+            "fashion",
+            "magazine",
+            "near",
+            "my",
+            "house"
+          ],
+          "answers": [
+            "magazine"
+          ],
+          "explanation": "Магазин — shop; magazine — журнал.",
+          "rule_anchor": "false-friends"
+        },
+        {
+          "key": "confusing-words-11",
+          "type": "translate_choice",
+          "prompt": "Это разумное решение.",
+          "options": [
+            "It's a sensitive decision.",
+            "It's a sensible decision.",
+            "It's a sense decision.",
+            "It's a sensational decision."
+          ],
+          "answers": [
+            "It's a sensible decision."
+          ],
+          "explanation": "Разумный — sensible.",
+          "rule_anchor": "pairs"
+        },
+        {
+          "key": "confusing-words-12",
+          "type": "translate_choice",
+          "prompt": "Эта машина очень экономичная.",
+          "options": [
+            "This car is very economist.",
+            "This car is very economic.",
+            "This car is very economy.",
+            "This car is very economical."
+          ],
+          "answers": [
+            "This car is very economical."
+          ],
+          "explanation": "Экономный — economical.",
+          "rule_anchor": "pairs"
+        }
+      ]
+    }
+  ]
+}

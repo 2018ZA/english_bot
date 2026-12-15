@@ -1,0 +1,2807 @@
+{
+  "type": "grammar",
+  "items": [
+    {
+      "section": "prepositions",
+      "slug": "prepositions-of-place",
+      "title": "in / on / at: место",
+      "level": "A1",
+      "sort_order": 1,
+      "is_comparison": false,
+      "theory_md": "## Основное значение {#rule}\n| Предлог | Значение | Пример |\n| --- | --- | --- |\n| in | внутри, в пространстве | in the box, in the room, in London, in the park |\n| on | на поверхности | on the table, on the wall, on the floor |\n| at | в точке, у места (где происходит действие) | at the door, at the bus stop, at work |\n\n## Устойчивые случаи {#fixed}\n- **at**: at home, at work, at school, at university, at the station, at the party, at the top/bottom, at the address\n- **on**: on the bus/train/plane, on the first floor, on the left/right, on the page, on TV, on the Internet\n- **in**: in a car/taxi, in bed, in hospital, in the picture, in the street (брит.), in the sky\n\n## Город и адрес {#address}\n*in Moscow, in Russia* — *at 15 Baker Street* (точный адрес) — *on Baker Street* (улица).",
+      "section_cheatsheet_md": "| Тема | Правило | Пример |\n| --- | --- | --- |\n| Место | in внутри, on на поверхности, at в точке | in the box, on the wall, at the door |\n| Время | in месяц/год/часть дня, on день/дата, at час/праздник | in May, on Monday, at 5 o'clock |\n| Положение | under, behind, in front of, next to, between, opposite | between the bank and the café |\n| Движение | to, into, out of, across, through, along, past | walk across the road |\n| for / since | for + период, since + начальная точка | for two years, since 2020 |\n| during / while | during + сущ., while + предложение | during the film, while I was eating |\n| by / until | by — не позже, until — вплоть до | by Friday, until Friday |\n| Транспорт | by + транспорт, on foot, in my car | by bus, on foot |\n| Прил. + предлог | good at, afraid of, interested in | She's good at maths. |\n| Глагол + предлог | wait for, depend on, listen to | Wait for me! |",
+      "exercises": [
+        {
+          "key": "prepositions-of-place-01",
+          "type": "choose_form",
+          "prompt": "Your keys are ___ the table.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "into"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "На поверхности — on.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-place-02",
+          "type": "choose_form",
+          "prompt": "She's waiting for you ___ the bus stop.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "to"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Точка, место встречи — at.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-place-03",
+          "type": "choose_form",
+          "prompt": "I live ___ a small flat ___ the second floor.",
+          "options": [
+            "at / in",
+            "in / on",
+            "in / at",
+            "on / at"
+          ],
+          "answers": [
+            "in / on"
+          ],
+          "explanation": "В квартире — in; на этаже — on.",
+          "rule_anchor": "fixed"
+        },
+        {
+          "key": "prepositions-of-place-04",
+          "type": "choose_form",
+          "prompt": "My brother is ___ university now.",
+          "options": [
+            "to",
+            "on",
+            "at",
+            "in"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Устойчивое: at university.",
+          "rule_anchor": "fixed"
+        },
+        {
+          "key": "prepositions-of-place-05",
+          "type": "word_order",
+          "prompt": "Дети в саду.",
+          "options": [
+            "the",
+            "are",
+            "children",
+            "garden",
+            "the",
+            "in"
+          ],
+          "answers": [
+            "the children are in the garden"
+          ],
+          "explanation": "Внутри пространства — in.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-place-06",
+          "type": "word_order",
+          "prompt": "Я на работе.",
+          "options": [
+            "work",
+            "am",
+            "I",
+            "at"
+          ],
+          "answers": [
+            "I am at work"
+          ],
+          "explanation": "Устойчивое: at work.",
+          "rule_anchor": "fixed"
+        },
+        {
+          "key": "prepositions-of-place-07",
+          "type": "word_order",
+          "prompt": "Картина на стене.",
+          "options": [
+            "wall",
+            "the",
+            "is",
+            "picture",
+            "the",
+            "on"
+          ],
+          "answers": [
+            "the picture is on the wall"
+          ],
+          "explanation": "На поверхности — on.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-place-08",
+          "type": "find_error",
+          "prompt": "I left my phone in the bus.",
+          "options": [
+            "I",
+            "left",
+            "my",
+            "phone",
+            "in",
+            "the",
+            "bus"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Автобус — on the bus.",
+          "rule_anchor": "fixed"
+        },
+        {
+          "key": "prepositions-of-place-09",
+          "type": "find_error",
+          "prompt": "We stayed on home all weekend.",
+          "options": [
+            "We",
+            "stayed",
+            "on",
+            "home",
+            "all",
+            "weekend"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Устойчивое: at home.",
+          "rule_anchor": "fixed"
+        },
+        {
+          "key": "prepositions-of-place-10",
+          "type": "find_error",
+          "prompt": "He lives at London.",
+          "options": [
+            "He",
+            "lives",
+            "at",
+            "London"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Город — in London.",
+          "rule_anchor": "address"
+        },
+        {
+          "key": "prepositions-of-place-11",
+          "type": "translate_choice",
+          "prompt": "Встретимся у входа.",
+          "options": [
+            "Let's meet to the entrance.",
+            "Let's meet at the entrance.",
+            "Let's meet in the entrance.",
+            "Let's meet on the entrance."
+          ],
+          "answers": [
+            "Let's meet at the entrance."
+          ],
+          "explanation": "Точка встречи — at.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-place-12",
+          "type": "translate_choice",
+          "prompt": "Мама в постели.",
+          "options": [
+            "Mum is on the bed sleeping in.",
+            "Mum is on bed.",
+            "Mum is in bed.",
+            "Mum is at bed."
+          ],
+          "answers": [
+            "Mum is in bed."
+          ],
+          "explanation": "Устойчивое: in bed (лежит в кровати).",
+          "rule_anchor": "fixed"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "prepositions-of-time",
+      "title": "in / on / at: время",
+      "level": "A1",
+      "sort_order": 2,
+      "is_comparison": false,
+      "theory_md": "## Правило {#rule}\n| Предлог | Когда | Пример |\n| --- | --- | --- |\n| at | точное время, праздничные периоды | at 7 o'clock, at noon, at night, at Christmas, at the weekend |\n| on | дни и даты | on Monday, on 5 May, on my birthday, on Friday morning |\n| in | месяцы, годы, сезоны, века, части дня | in May, in 2020, in summer, in the morning |\n\n## Без предлога {#none}\nПеред *this, next, last, every, each, tomorrow, yesterday, today*: *I'll see you next Monday.* (не ~~on next Monday~~)\n\n## in = «через» {#in-future}\n*in + период* о будущем — «через»: *I'll be back in ten minutes.*",
+      "exercises": [
+        {
+          "key": "prepositions-of-time-01",
+          "type": "choose_form",
+          "prompt": "The film starts ___ 8 p.m.",
+          "options": [
+            "in",
+            "—",
+            "at",
+            "on"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Точное время — at.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-02",
+          "type": "choose_form",
+          "prompt": "I was born ___ 1998.",
+          "options": [
+            "on",
+            "in",
+            "—",
+            "at"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Год — in.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-03",
+          "type": "choose_form",
+          "prompt": "We're having a party ___ Saturday evening.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "—"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "День (даже с частью дня) — on.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-04",
+          "type": "choose_form",
+          "prompt": "See you ___ next week!",
+          "options": [
+            "—",
+            "on",
+            "in",
+            "at"
+          ],
+          "answers": [
+            "—"
+          ],
+          "explanation": "Перед next предлог не нужен.",
+          "rule_anchor": "none"
+        },
+        {
+          "key": "prepositions-of-time-05",
+          "type": "word_order",
+          "prompt": "Я позвоню тебе через час.",
+          "options": [
+            "in",
+            "I",
+            "call",
+            "an",
+            "hour",
+            "will",
+            "you"
+          ],
+          "answers": [
+            "I will call you in an hour"
+          ],
+          "explanation": "«Через» — in + период.",
+          "rule_anchor": "in-future"
+        },
+        {
+          "key": "prepositions-of-time-06",
+          "type": "word_order",
+          "prompt": "Магазин закрыт по воскресеньям.",
+          "options": [
+            "the",
+            "shop",
+            "is",
+            "Sundays",
+            "on",
+            "closed"
+          ],
+          "answers": [
+            "the shop is closed on Sundays"
+          ],
+          "explanation": "Дни — on.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-07",
+          "type": "word_order",
+          "prompt": "Мы ездим к бабушке летом.",
+          "options": [
+            "we",
+            "our",
+            "visit",
+            "grandmother",
+            "in",
+            "summer"
+          ],
+          "answers": [
+            "we visit our grandmother in summer"
+          ],
+          "explanation": "Сезоны — in.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-08",
+          "type": "find_error",
+          "prompt": "I usually read in night.",
+          "options": [
+            "I",
+            "usually",
+            "read",
+            "in",
+            "night"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Устойчивое: at night.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-09",
+          "type": "find_error",
+          "prompt": "Her birthday is in 12 March.",
+          "options": [
+            "Her",
+            "birthday",
+            "is",
+            "in",
+            "12",
+            "March"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Дата — on: on 12 March.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-10",
+          "type": "find_error",
+          "prompt": "We met on last Friday.",
+          "options": [
+            "We",
+            "met",
+            "on",
+            "last",
+            "Friday"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Перед last предлог не нужен: We met last Friday.",
+          "rule_anchor": "none"
+        },
+        {
+          "key": "prepositions-of-time-11",
+          "type": "translate_choice",
+          "prompt": "Урок начинается в девять утра.",
+          "options": [
+            "The lesson starts at nine in the morning.",
+            "The lesson starts in nine on the morning.",
+            "The lesson starts at nine at the morning.",
+            "The lesson starts on nine in the morning."
+          ],
+          "answers": [
+            "The lesson starts at nine in the morning."
+          ],
+          "explanation": "Час — at, часть дня — in the morning.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-of-time-12",
+          "type": "translate_choice",
+          "prompt": "Что ты делаешь в выходные?",
+          "options": [
+            "What are you doing at the weekend?",
+            "What are you doing on weekend the?",
+            "What are you doing in weekend?",
+            "What are you doing to the weekend?"
+          ],
+          "answers": [
+            "What are you doing at the weekend?"
+          ],
+          "explanation": "Британский вариант: at the weekend (амер. on the weekend).",
+          "rule_anchor": "rule"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "place-under-behind",
+      "title": "under, behind, between, opposite",
+      "level": "A1",
+      "sort_order": 3,
+      "is_comparison": false,
+      "theory_md": "## Предлоги положения {#position}\n| Предлог | Значение |\n| --- | --- |\n| under / below | под / ниже |\n| over / above | над / выше |\n| in front of | перед |\n| behind | за, позади |\n| next to / beside | рядом с |\n| near | недалеко от |\n| between | между (двумя) |\n| among | среди (многих) |\n| opposite | напротив |\n\n## Типичные ошибки {#mistakes}\n- ~~in front the house~~ → in front of the house; ~~next the bank~~ → next to the bank.\n- ~~near to~~ лишнее to: *near the station.*\n- *in front of* — перед (снаружи), *opposite* — напротив через улицу/стол.",
+      "exercises": [
+        {
+          "key": "place-under-behind-01",
+          "type": "choose_form",
+          "prompt": "The cat is sleeping ___ the bed.",
+          "options": [
+            "down",
+            "under",
+            "below of",
+            "in under"
+          ],
+          "answers": [
+            "under"
+          ],
+          "explanation": "Под — under.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-02",
+          "type": "choose_form",
+          "prompt": "There's a café ___ the bank and the post office.",
+          "options": [
+            "between",
+            "opposite of",
+            "next",
+            "among"
+          ],
+          "answers": [
+            "between"
+          ],
+          "explanation": "Между двумя — between.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-03",
+          "type": "choose_form",
+          "prompt": "Our house is ___ the school, just across the road.",
+          "options": [
+            "opposite",
+            "next",
+            "in front",
+            "behind of"
+          ],
+          "answers": [
+            "opposite"
+          ],
+          "explanation": "Напротив через дорогу — opposite.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "place-under-behind-04",
+          "type": "choose_form",
+          "prompt": "Park your car ___ the shop.",
+          "options": [
+            "in front of",
+            "in front",
+            "in the front",
+            "front of"
+          ],
+          "answers": [
+            "in front of"
+          ],
+          "explanation": "Перед — in front of.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "place-under-behind-05",
+          "type": "word_order",
+          "prompt": "Аптека рядом с банком.",
+          "options": [
+            "the",
+            "next",
+            "bank",
+            "to",
+            "is",
+            "chemist's",
+            "the"
+          ],
+          "answers": [
+            "the chemist's is next to the bank"
+          ],
+          "explanation": "Рядом с — next to.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-06",
+          "type": "word_order",
+          "prompt": "Он спрятался за деревом.",
+          "options": [
+            "hid",
+            "behind",
+            "the",
+            "he",
+            "tree"
+          ],
+          "answers": [
+            "he hid behind the tree"
+          ],
+          "explanation": "За — behind.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-07",
+          "type": "word_order",
+          "prompt": "Мы живём недалеко от вокзала.",
+          "options": [
+            "near",
+            "station",
+            "the",
+            "we",
+            "live"
+          ],
+          "answers": [
+            "we live near the station"
+          ],
+          "explanation": "Near без to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "place-under-behind-08",
+          "type": "find_error",
+          "prompt": "There's a bus stop in front the hotel.",
+          "options": [
+            "There's",
+            "a",
+            "bus",
+            "stop",
+            "in",
+            "front",
+            "the",
+            "hotel"
+          ],
+          "answers": [
+            "front"
+          ],
+          "explanation": "In front of the hotel.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "place-under-behind-09",
+          "type": "find_error",
+          "prompt": "She sat next her mother.",
+          "options": [
+            "She",
+            "sat",
+            "next",
+            "her",
+            "mother"
+          ],
+          "answers": [
+            "next"
+          ],
+          "explanation": "Рядом с — next to.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "place-under-behind-10",
+          "type": "find_error",
+          "prompt": "I found my keys between the books on the shelf.",
+          "options": [
+            "I",
+            "found",
+            "my",
+            "keys",
+            "between",
+            "the",
+            "books",
+            "on",
+            "the",
+            "shelf"
+          ],
+          "answers": [
+            "between"
+          ],
+          "explanation": "Среди многих — among.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-11",
+          "type": "translate_choice",
+          "prompt": "Над столом висит лампа.",
+          "options": [
+            "There's a lamp above the table.",
+            "There's a lamp under the table.",
+            "There's a lamp over of the table.",
+            "There's a lamp on above the table."
+          ],
+          "answers": [
+            "There's a lamp above the table."
+          ],
+          "explanation": "Над — above / over.",
+          "rule_anchor": "position"
+        },
+        {
+          "key": "place-under-behind-12",
+          "type": "translate_choice",
+          "prompt": "Кинотеатр напротив парка.",
+          "options": [
+            "The cinema is front of the park.",
+            "The cinema is opposite the park.",
+            "The cinema is opposite of the park.",
+            "The cinema is in opposite the park."
+          ],
+          "answers": [
+            "The cinema is opposite the park."
+          ],
+          "explanation": "Opposite без of.",
+          "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "prepositions-of-movement",
+      "title": "Предлоги движения",
+      "level": "A2",
+      "sort_order": 4,
+      "is_comparison": false,
+      "theory_md": "## Основные {#movement}\n| Предлог | Значение | Пример |\n| --- | --- | --- |\n| to | к, в (направление) | go to school |\n| into / out of | внутрь / изнутри | walk into the room, get out of the car |\n| onto / off | на / с поверхности | jump onto the table, fall off the bike |\n| up / down | вверх / вниз | climb up the hill |\n| across | через (поверхность) | walk across the road |\n| through | сквозь, через (внутри) | go through the tunnel |\n| along | вдоль | walk along the river |\n| past | мимо | drive past the church |\n| over / under | над / под (с движением) | jump over the fence |\n| towards | по направлению к | run towards the exit |\n\n## Без to {#home}\n*go home, come here, go there, go downstairs, go abroad* — без to.\n*arrive **in** (город, страна), arrive **at** (здание, место)* — не ~~arrive to~~.",
+      "exercises": [
+        {
+          "key": "prepositions-of-movement-01",
+          "type": "choose_form",
+          "prompt": "She walked ___ the room and sat down.",
+          "options": [
+            "at",
+            "in to",
+            "onto",
+            "into"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Внутрь — into.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-02",
+          "type": "choose_form",
+          "prompt": "We went ___ the tunnel.",
+          "options": [
+            "over",
+            "through",
+            "across",
+            "along"
+          ],
+          "answers": [
+            "through"
+          ],
+          "explanation": "Сквозь — through.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-03",
+          "type": "choose_form",
+          "prompt": "We arrived ___ Paris at midnight.",
+          "options": [
+            "to",
+            "at",
+            "in",
+            "into"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Arrive in + город.",
+          "rule_anchor": "home"
+        },
+        {
+          "key": "prepositions-of-movement-04",
+          "type": "choose_form",
+          "prompt": "Let's go ___. I'm tired.",
+          "options": [
+            "to home",
+            "at home",
+            "home",
+            "in home"
+          ],
+          "answers": [
+            "home"
+          ],
+          "explanation": "Go home — без to.",
+          "rule_anchor": "home"
+        },
+        {
+          "key": "prepositions-of-movement-05",
+          "type": "word_order",
+          "prompt": "Он вышел из машины.",
+          "options": [
+            "got",
+            "he",
+            "out",
+            "of",
+            "car",
+            "the"
+          ],
+          "answers": [
+            "he got out of the car"
+          ],
+          "explanation": "Изнутри — out of.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-06",
+          "type": "word_order",
+          "prompt": "Мы гуляли вдоль реки.",
+          "options": [
+            "the",
+            "along",
+            "walked",
+            "we",
+            "river"
+          ],
+          "answers": [
+            "we walked along the river"
+          ],
+          "explanation": "Вдоль — along.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-07",
+          "type": "word_order",
+          "prompt": "Она перешла через дорогу.",
+          "options": [
+            "road",
+            "across",
+            "walked",
+            "the",
+            "she"
+          ],
+          "answers": [
+            "she walked across the road"
+          ],
+          "explanation": "Через поверхность — across.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-08",
+          "type": "find_error",
+          "prompt": "We arrived to the airport late.",
+          "options": [
+            "We",
+            "arrived",
+            "to",
+            "the",
+            "airport",
+            "late"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Arrive at + место: arrived at the airport.",
+          "rule_anchor": "home"
+        },
+        {
+          "key": "prepositions-of-movement-09",
+          "type": "find_error",
+          "prompt": "I'm going to home now.",
+          "options": [
+            "I'm",
+            "going",
+            "to",
+            "home",
+            "now"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Go home — без to.",
+          "rule_anchor": "home"
+        },
+        {
+          "key": "prepositions-of-movement-10",
+          "type": "find_error",
+          "prompt": "He fell out the bike and hurt his arm.",
+          "options": [
+            "He",
+            "fell",
+            "out",
+            "the",
+            "bike",
+            "and",
+            "hurt",
+            "his",
+            "arm"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "С поверхности — off: fell off the bike.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-11",
+          "type": "translate_choice",
+          "prompt": "Мы проехали мимо твоего дома.",
+          "options": [
+            "We drove past your house.",
+            "We drove along of your house.",
+            "We drove across your house.",
+            "We drove through your house."
+          ],
+          "answers": [
+            "We drove past your house."
+          ],
+          "explanation": "Мимо — past.",
+          "rule_anchor": "movement"
+        },
+        {
+          "key": "prepositions-of-movement-12",
+          "type": "translate_choice",
+          "prompt": "Кошка запрыгнула на стол.",
+          "options": [
+            "The cat jumped onto of the table.",
+            "The cat jumped at the table.",
+            "The cat jumped onto the table.",
+            "The cat jumped into the table."
+          ],
+          "answers": [
+            "The cat jumped onto the table."
+          ],
+          "explanation": "На поверхность — onto.",
+          "rule_anchor": "movement"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "for-since",
+      "title": "for / since / ago",
+      "level": "A2",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## for и since {#rule}\n| for + период | since + начальная точка |\n| --- | --- |\n| for two hours, for ten years, for a long time | since 2015, since Monday, since I was a child |\nОбычно с Present Perfect: *I've lived here **for** five years / **since** 2019.*\n\n## ago {#ago}\n*ago* — «тому назад», ставится **после** периода, только с Past Simple: *I moved here five years **ago**.*\n\n## Вопрос {#how-long}\n*How long have you…?* — ответ с for или since.\n*When did you…?* — ответ с ago или датой.",
+      "exercises": [
+        {
+          "key": "for-since-01",
+          "type": "choose_form",
+          "prompt": "I've known Anna ___ 2010.",
+          "options": [
+            "since",
+            "from",
+            "ago",
+            "for"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Начальная точка — since.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-02",
+          "type": "choose_form",
+          "prompt": "We've been waiting ___ forty minutes.",
+          "options": [
+            "during",
+            "for",
+            "ago",
+            "since"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Период — for.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-03",
+          "type": "choose_form",
+          "prompt": "They got married three years ___.",
+          "options": [
+            "since",
+            "ago",
+            "before ago",
+            "for"
+          ],
+          "answers": [
+            "ago"
+          ],
+          "explanation": "Тому назад — ago после периода.",
+          "rule_anchor": "ago"
+        },
+        {
+          "key": "for-since-04",
+          "type": "choose_form",
+          "prompt": "___ have you had this car?",
+          "options": [
+            "Since when long",
+            "How long",
+            "When",
+            "How much"
+          ],
+          "answers": [
+            "How long"
+          ],
+          "explanation": "Длительность — How long.",
+          "rule_anchor": "how-long"
+        },
+        {
+          "key": "for-since-05",
+          "type": "word_order",
+          "prompt": "Я живу здесь с детства.",
+          "options": [
+            "I",
+            "a",
+            "child",
+            "here",
+            "have",
+            "I",
+            "lived",
+            "was",
+            "since"
+          ],
+          "answers": [
+            "I have lived here since I was a child"
+          ],
+          "explanation": "Since + начальная точка.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-06",
+          "type": "word_order",
+          "prompt": "Мы приехали два дня назад.",
+          "options": [
+            "two",
+            "we",
+            "arrived",
+            "ago",
+            "days"
+          ],
+          "answers": [
+            "we arrived two days ago"
+          ],
+          "explanation": "Ago + Past Simple.",
+          "rule_anchor": "ago"
+        },
+        {
+          "key": "for-since-07",
+          "type": "word_order",
+          "prompt": "Она работает здесь десять лет.",
+          "options": [
+            "years",
+            "worked",
+            "ten",
+            "has",
+            "for",
+            "she",
+            "here"
+          ],
+          "answers": [
+            "she has worked here for ten years"
+          ],
+          "explanation": "For + период + Present Perfect.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-08",
+          "type": "find_error",
+          "prompt": "I haven't seen him since two years.",
+          "options": [
+            "I",
+            "haven't",
+            "seen",
+            "him",
+            "since",
+            "two",
+            "years"
+          ],
+          "answers": [
+            "since"
+          ],
+          "explanation": "Период — for: for two years.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-09",
+          "type": "find_error",
+          "prompt": "She has left an hour ago.",
+          "options": [
+            "She",
+            "has",
+            "left",
+            "an",
+            "hour",
+            "ago"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "С ago — Past Simple: She left an hour ago.",
+          "rule_anchor": "ago"
+        },
+        {
+          "key": "for-since-10",
+          "type": "find_error",
+          "prompt": "We have lived here for 2018.",
+          "options": [
+            "We",
+            "have",
+            "lived",
+            "here",
+            "for",
+            "2018"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Начальная точка — since 2018.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-11",
+          "type": "translate_choice",
+          "prompt": "Я не ел с утра.",
+          "options": [
+            "I didn't eat since morning ago.",
+            "I haven't eaten for the morning.",
+            "I don't eat since the morning.",
+            "I haven't eaten since the morning."
+          ],
+          "answers": [
+            "I haven't eaten since the morning."
+          ],
+          "explanation": "Since + начальная точка, Present Perfect.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "for-since-12",
+          "type": "translate_choice",
+          "prompt": "Как давно ты изучаешь английский?",
+          "options": [
+            "How long are you learning English?",
+            "How long have you been learning English?",
+            "How long do you learn English?",
+            "When have you been learning English?"
+          ],
+          "answers": [
+            "How long have you been learning English?"
+          ],
+          "explanation": "How long + Present Perfect (Continuous).",
+          "rule_anchor": "how-long"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "transport-prepositions",
+      "title": "Предлоги с транспортом",
+      "level": "A2",
+      "sort_order": 6,
+      "is_comparison": false,
+      "theory_md": "## by + транспорт {#by}\nСпособ передвижения в общем, **без артикля**: *by car, by bus, by train, by plane, by taxi, by bike.*\nИсключение: **on foot** — пешком.\n\n## Конкретное транспортное средство {#in-on}\n| in | on |\n| --- | --- |\n| маленькие (нельзя встать в полный рост) | большие и общественные, велосипеды |\n| in a car, in a taxi, in my car | on the bus, on a train, on a plane, on a ship, on my bike |\n\n## Сесть и выйти {#get}\n*get in(to) / get out of* — машина, такси; *get on / get off* — автобус, поезд, самолёт, велосипед.",
+      "exercises": [
+        {
+          "key": "transport-prepositions-01",
+          "type": "choose_form",
+          "prompt": "I usually go to work ___ bus.",
+          "options": [
+            "on",
+            "by",
+            "with",
+            "in"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Способ — by + транспорт без артикля.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "transport-prepositions-02",
+          "type": "choose_form",
+          "prompt": "We went to the village ___ foot.",
+          "options": [
+            "by",
+            "in",
+            "with",
+            "on"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Пешком — on foot.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "transport-prepositions-03",
+          "type": "choose_form",
+          "prompt": "There were a lot of people ___ the train.",
+          "options": [
+            "in",
+            "by",
+            "on",
+            "at"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Поезд — on.",
+          "rule_anchor": "in-on"
+        },
+        {
+          "key": "transport-prepositions-04",
+          "type": "choose_form",
+          "prompt": "Hurry up and get ___ the taxi!",
+          "options": [
+            "into",
+            "onto",
+            "on",
+            "at"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Такси — get into.",
+          "rule_anchor": "get"
+        },
+        {
+          "key": "transport-prepositions-05",
+          "type": "word_order",
+          "prompt": "Я поеду туда на такси.",
+          "options": [
+            "I",
+            "go",
+            "will",
+            "by",
+            "there",
+            "taxi"
+          ],
+          "answers": [
+            "I will go there by taxi"
+          ],
+          "explanation": "Способ: by taxi.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "transport-prepositions-06",
+          "type": "word_order",
+          "prompt": "Она приехала на своей машине.",
+          "options": [
+            "she",
+            "car",
+            "in",
+            "came",
+            "her"
+          ],
+          "answers": [
+            "she came in her car"
+          ],
+          "explanation": "Конкретная машина — in.",
+          "rule_anchor": "in-on"
+        },
+        {
+          "key": "transport-prepositions-07",
+          "type": "word_order",
+          "prompt": "Выходи из автобуса на следующей остановке.",
+          "options": [
+            "off",
+            "next",
+            "stop",
+            "bus",
+            "the",
+            "get",
+            "the",
+            "at"
+          ],
+          "answers": [
+            "get off the bus at the next stop"
+          ],
+          "explanation": "Автобус — get off.",
+          "rule_anchor": "get"
+        },
+        {
+          "key": "transport-prepositions-08",
+          "type": "find_error",
+          "prompt": "We travelled to Spain by the plane.",
+          "options": [
+            "We",
+            "travelled",
+            "to",
+            "Spain",
+            "by",
+            "the",
+            "plane"
+          ],
+          "answers": [
+            "the"
+          ],
+          "explanation": "By + транспорт без артикля: by plane.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "transport-prepositions-09",
+          "type": "find_error",
+          "prompt": "I left my umbrella in the bus.",
+          "options": [
+            "I",
+            "left",
+            "my",
+            "umbrella",
+            "in",
+            "the",
+            "bus"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Автобус — on the bus.",
+          "rule_anchor": "in-on"
+        },
+        {
+          "key": "transport-prepositions-10",
+          "type": "find_error",
+          "prompt": "She got out the bus near the park.",
+          "options": [
+            "She",
+            "got",
+            "out",
+            "the",
+            "bus",
+            "near",
+            "the",
+            "park"
+          ],
+          "answers": [
+            "out"
+          ],
+          "explanation": "Автобус — got off the bus.",
+          "rule_anchor": "get"
+        },
+        {
+          "key": "transport-prepositions-11",
+          "type": "translate_choice",
+          "prompt": "Он ездит на работу на велосипеде.",
+          "options": [
+            "He goes to work by bike.",
+            "He goes to work with bike.",
+            "He goes to work on the bike by.",
+            "He goes to work by a bike."
+          ],
+          "answers": [
+            "He goes to work by bike."
+          ],
+          "explanation": "Способ — by bike.",
+          "rule_anchor": "by"
+        },
+        {
+          "key": "transport-prepositions-12",
+          "type": "translate_choice",
+          "prompt": "Мы сели в поезд в Москве.",
+          "options": [
+            "We got on the train in Moscow.",
+            "We got into the train to Moscow.",
+            "We sat on the train in Moscow.",
+            "We got in the train in Moscow."
+          ],
+          "answers": [
+            "We got on the train in Moscow."
+          ],
+          "explanation": "Поезд — get on.",
+          "rule_anchor": "get"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "during-while-for",
+      "title": "during / while / for",
+      "level": "B1",
+      "sort_order": 7,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| Слово | После него | Отвечает на вопрос | Пример |\n| --- | --- | --- | --- |\n| during | существительное | когда? (в течение события) | during the film, during the war |\n| while | подлежащее + глагол | когда? | while I was watching the film |\n| for | период | как долго? | for two hours |\n\n## Сравните {#compare}\n*I fell asleep **during** the lesson.* — во время урока (когда).\n*I slept **for** an hour.* — сколько.\n*I fell asleep **while** the teacher was talking.* — пока (предложение).\n\n## Типичная ошибка {#mistakes}\n~~during two weeks~~ (сколько) → for two weeks; ~~while the film~~ → during the film.",
+      "exercises": [
+        {
+          "key": "during-while-for-01",
+          "type": "choose_form",
+          "prompt": "It started to rain ___ the match.",
+          "options": [
+            "since",
+            "for",
+            "during",
+            "while"
+          ],
+          "answers": [
+            "during"
+          ],
+          "explanation": "Перед существительным — during.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-02",
+          "type": "choose_form",
+          "prompt": "I met him ___ I was living in London.",
+          "options": [
+            "during",
+            "for",
+            "meanwhile",
+            "while"
+          ],
+          "answers": [
+            "while"
+          ],
+          "explanation": "Перед предложением — while.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-03",
+          "type": "choose_form",
+          "prompt": "We stayed in Rome ___ a week.",
+          "options": [
+            "while",
+            "since",
+            "during",
+            "for"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Сколько — for.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-04",
+          "type": "choose_form",
+          "prompt": "Please don't talk ___ the exam.",
+          "options": [
+            "along",
+            "during",
+            "for",
+            "while"
+          ],
+          "answers": [
+            "during"
+          ],
+          "explanation": "Перед существительным — during.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "during-while-for-05",
+          "type": "word_order",
+          "prompt": "Во время отпуска я много читал.",
+          "options": [
+            "the",
+            "I",
+            "holiday",
+            "lot",
+            "read",
+            "during",
+            "a"
+          ],
+          "answers": [
+            "I read a lot during the holiday"
+          ],
+          "explanation": "During + существительное.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-06",
+          "type": "word_order",
+          "prompt": "Пока ты спал, звонила мама.",
+          "options": [
+            "were",
+            "called",
+            "you",
+            "Mum",
+            "sleeping",
+            "while"
+          ],
+          "answers": [
+            "while you were sleeping Mum called"
+          ],
+          "explanation": "While + предложение.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-07",
+          "type": "word_order",
+          "prompt": "Я ждал два часа.",
+          "options": [
+            "for",
+            "two",
+            "hours",
+            "waited",
+            "I"
+          ],
+          "answers": [
+            "I waited for two hours"
+          ],
+          "explanation": "Длительность — for.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-08",
+          "type": "find_error",
+          "prompt": "I lived in Spain during three years.",
+          "options": [
+            "I",
+            "lived",
+            "in",
+            "Spain",
+            "during",
+            "three",
+            "years"
+          ],
+          "answers": [
+            "during"
+          ],
+          "explanation": "Сколько — for three years.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "during-while-for-09",
+          "type": "find_error",
+          "prompt": "She called me while the meeting.",
+          "options": [
+            "She",
+            "called",
+            "me",
+            "while",
+            "the",
+            "meeting"
+          ],
+          "answers": [
+            "while"
+          ],
+          "explanation": "Перед существительным — during the meeting.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "during-while-for-10",
+          "type": "find_error",
+          "prompt": "During I was cooking, the phone rang.",
+          "options": [
+            "During",
+            "I",
+            "was",
+            "cooking",
+            "the",
+            "phone",
+            "rang"
+          ],
+          "answers": [
+            "During"
+          ],
+          "explanation": "Перед предложением — while.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "during-while-for-11",
+          "type": "translate_choice",
+          "prompt": "Он заснул во время фильма.",
+          "options": [
+            "He fell asleep while the film.",
+            "He fell asleep during film was on.",
+            "He fell asleep during the film.",
+            "He fell asleep for the film."
+          ],
+          "answers": [
+            "He fell asleep during the film."
+          ],
+          "explanation": "During + существительное.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "during-while-for-12",
+          "type": "translate_choice",
+          "prompt": "Мы разговаривали целый час.",
+          "options": [
+            "We talked since a whole hour.",
+            "We talked for a whole hour.",
+            "We talked while a whole hour.",
+            "We talked during a whole hour."
+          ],
+          "answers": [
+            "We talked for a whole hour."
+          ],
+          "explanation": "Длительность — for.",
+          "rule_anchor": "difference"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "by-until",
+      "title": "by / until",
+      "level": "B1",
+      "sort_order": 8,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| by | until (till) |\n| --- | --- |\n| не позже, к сроку (однократное действие) | вплоть до, длится до момента |\n| *Send it **by** Friday.* — к пятнице | *Wait **until** Friday.* — до пятницы |\n| *I'll be home by six.* | *I'll be at work until six.* |\n\n## С отрицанием {#not-until}\n*not … until* — «только когда»: *I didn't go to bed **until** midnight.* (лёг только в полночь)\n\n## by the time {#by-the-time}\n*by the time + предложение* — к тому моменту, как: *By the time we arrived, the film had started.*",
+      "exercises": [
+        {
+          "key": "by-until-01",
+          "type": "choose_form",
+          "prompt": "You must finish the report ___ Monday.",
+          "options": [
+            "for",
+            "by",
+            "until",
+            "till"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Срок — by.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-02",
+          "type": "choose_form",
+          "prompt": "The shop is open ___ 10 p.m.",
+          "options": [
+            "for",
+            "until",
+            "by",
+            "to the"
+          ],
+          "answers": [
+            "until"
+          ],
+          "explanation": "Длится до момента — until.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-03",
+          "type": "choose_form",
+          "prompt": "I'll be back ___ seven, I promise.",
+          "options": [
+            "since",
+            "until",
+            "for",
+            "by"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Не позже — by.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-04",
+          "type": "choose_form",
+          "prompt": "___ the time we got to the cinema, the film had started.",
+          "options": [
+            "For",
+            "Until",
+            "Till",
+            "By"
+          ],
+          "answers": [
+            "By"
+          ],
+          "explanation": "By the time — к моменту.",
+          "rule_anchor": "by-the-time"
+        },
+        {
+          "key": "by-until-05",
+          "type": "word_order",
+          "prompt": "Подожди здесь, пока я не позвоню.",
+          "options": [
+            "wait",
+            "call",
+            "I",
+            "until",
+            "here"
+          ],
+          "answers": [
+            "wait here until I call"
+          ],
+          "explanation": "Until + предложение (Present).",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-06",
+          "type": "word_order",
+          "prompt": "Я лёг спать только в два часа.",
+          "options": [
+            "to",
+            "two",
+            "until",
+            "go",
+            "didn't",
+            "I",
+            "bed"
+          ],
+          "answers": [
+            "I didn't go to bed until two"
+          ],
+          "explanation": "Not … until — только когда.",
+          "rule_anchor": "not-until"
+        },
+        {
+          "key": "by-until-07",
+          "type": "word_order",
+          "prompt": "Заплатите до конца месяца.",
+          "options": [
+            "the",
+            "by",
+            "pay",
+            "of",
+            "month",
+            "the",
+            "end"
+          ],
+          "answers": [
+            "pay by the end of the month"
+          ],
+          "explanation": "Срок — by.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-08",
+          "type": "find_error",
+          "prompt": "I'll stay here by Friday.",
+          "options": [
+            "I'll",
+            "stay",
+            "here",
+            "by",
+            "Friday"
+          ],
+          "answers": [
+            "by"
+          ],
+          "explanation": "Длится до пятницы — until Friday.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-09",
+          "type": "find_error",
+          "prompt": "Please send the documents until tomorrow.",
+          "options": [
+            "Please",
+            "send",
+            "the",
+            "documents",
+            "until",
+            "tomorrow"
+          ],
+          "answers": [
+            "until"
+          ],
+          "explanation": "Срок — by tomorrow.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-10",
+          "type": "find_error",
+          "prompt": "Until the time we arrived, everyone had left.",
+          "options": [
+            "Until",
+            "the",
+            "time",
+            "we",
+            "arrived",
+            "everyone",
+            "had",
+            "left"
+          ],
+          "answers": [
+            "Until"
+          ],
+          "explanation": "К моменту — By the time.",
+          "rule_anchor": "by-the-time"
+        },
+        {
+          "key": "by-until-11",
+          "type": "translate_choice",
+          "prompt": "Я буду работать до пяти.",
+          "options": [
+            "I'll be working for five.",
+            "I'll be working since five.",
+            "I'll be working by five.",
+            "I'll be working until five."
+          ],
+          "answers": [
+            "I'll be working until five."
+          ],
+          "explanation": "Длится до момента — until.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "by-until-12",
+          "type": "translate_choice",
+          "prompt": "Он не звонил до вечера.",
+          "options": [
+            "He didn't call until the evening.",
+            "He didn't call since the evening.",
+            "He called until the evening not.",
+            "He didn't call by the evening until."
+          ],
+          "answers": [
+            "He didn't call until the evening."
+          ],
+          "explanation": "Not … until — только вечером.",
+          "rule_anchor": "not-until"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "adjective-preposition",
+      "title": "Прилагательное + предлог",
+      "level": "B1",
+      "sort_order": 9,
+      "is_comparison": false,
+      "theory_md": "## Частые сочетания {#list}\n| Предлог | Прилагательные |\n| --- | --- |\n| at | good / bad / brilliant at, surprised at |\n| of | afraid / scared / proud / tired / jealous / fond / aware of, full of |\n| in | interested in, involved in |\n| about | worried / excited / angry (о чём-то) / sorry / sure about |\n| with | angry / pleased / bored / satisfied / happy with (кем-то, чем-то), familiar with |\n| for | famous / responsible / ready / late for |\n| to | married / similar / kind / nice / polite to |\n| from | different from |\n\n## После предлога — V-ing {#ing}\n*I'm good at **swimming**. She's afraid of **flying**.*\n\n## Типичные ошибки {#mistakes}\n~~interested about~~ → interested in; ~~married with~~ → married to; ~~depend of~~ (глагол) → depend on.",
+      "exercises": [
+        {
+          "key": "adjective-preposition-01",
+          "type": "choose_form",
+          "prompt": "She's very good ___ maths.",
+          "options": [
+            "with",
+            "on",
+            "in",
+            "at"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Good at.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-02",
+          "type": "choose_form",
+          "prompt": "I'm not interested ___ politics.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "about"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Interested in.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-03",
+          "type": "choose_form",
+          "prompt": "He's married ___ a doctor.",
+          "options": [
+            "on",
+            "with",
+            "to",
+            "for"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Married to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-04",
+          "type": "choose_form",
+          "prompt": "My sister is afraid ___ spiders.",
+          "options": [
+            "for",
+            "of",
+            "about",
+            "from"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Afraid of.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-05",
+          "type": "word_order",
+          "prompt": "Я горжусь тобой.",
+          "options": [
+            "you",
+            "I",
+            "of",
+            "am",
+            "proud"
+          ],
+          "answers": [
+            "I am proud of you"
+          ],
+          "explanation": "Proud of.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-06",
+          "type": "word_order",
+          "prompt": "Он плохо готовит.",
+          "options": [
+            "cooking",
+            "is",
+            "at",
+            "he",
+            "bad"
+          ],
+          "answers": [
+            "he is bad at cooking"
+          ],
+          "explanation": "Bad at + V-ing.",
+          "rule_anchor": "ing"
+        },
+        {
+          "key": "adjective-preposition-07",
+          "type": "word_order",
+          "prompt": "Этот город славится своими мостами.",
+          "options": [
+            "its",
+            "famous",
+            "city",
+            "is",
+            "for",
+            "bridges",
+            "this"
+          ],
+          "answers": [
+            "this city is famous for its bridges"
+          ],
+          "explanation": "Famous for.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-08",
+          "type": "find_error",
+          "prompt": "Are you interested about art?",
+          "options": [
+            "Are",
+            "you",
+            "interested",
+            "about",
+            "art"
+          ],
+          "answers": [
+            "about"
+          ],
+          "explanation": "Interested in.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "adjective-preposition-09",
+          "type": "find_error",
+          "prompt": "She is different with her sister.",
+          "options": [
+            "She",
+            "is",
+            "different",
+            "with",
+            "her",
+            "sister"
+          ],
+          "answers": [
+            "with"
+          ],
+          "explanation": "Different from.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-10",
+          "type": "find_error",
+          "prompt": "I'm tired of wait for the bus.",
+          "options": [
+            "I'm",
+            "tired",
+            "of",
+            "wait",
+            "for",
+            "the",
+            "bus"
+          ],
+          "answers": [
+            "wait"
+          ],
+          "explanation": "После предлога — V-ing: tired of waiting.",
+          "rule_anchor": "ing"
+        },
+        {
+          "key": "adjective-preposition-11",
+          "type": "translate_choice",
+          "prompt": "Я беспокоюсь об экзамене.",
+          "options": [
+            "I'm worried with the exam.",
+            "I'm worried about the exam.",
+            "I'm worried for the exam.",
+            "I'm worried of the exam."
+          ],
+          "answers": [
+            "I'm worried about the exam."
+          ],
+          "explanation": "Worried about.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "adjective-preposition-12",
+          "type": "translate_choice",
+          "prompt": "Я не доволен результатом.",
+          "options": [
+            "I'm not happy to the result.",
+            "I'm not happy of the result.",
+            "I'm not happy with the result.",
+            "I'm not happy at the result."
+          ],
+          "answers": [
+            "I'm not happy with the result."
+          ],
+          "explanation": "Happy with.",
+          "rule_anchor": "list"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "verb-preposition",
+      "title": "Глагол + предлог",
+      "level": "B1",
+      "sort_order": 10,
+      "is_comparison": false,
+      "theory_md": "## Частые сочетания {#list}\n| Предлог | Глаголы |\n| --- | --- |\n| for | wait, look, ask, pay, apologise, search |\n| to | listen, talk, belong, happen, explain (sth to sb), reply |\n| on | depend, rely, concentrate, insist, spend (money on) |\n| about | think, talk, worry, complain, dream, hear |\n| of | think (мнение: What do you think of…?), consist, accuse |\n| at | look, laugh, stare, arrive (at a place) |\n| in | believe, succeed, specialise |\n| with | agree, deal |\n\n## Без предлога {#no-prep}\nВ отличие от русского, без предлога: *discuss sth* (обсуждать что-то, ~~discuss about~~), *enter the room, call sb, answer the question, marry sb, approach sb.*\n\n## Предлог в вопросе {#questions}\nПредлог остаётся с глаголом в конце вопроса: *What are you looking **for**? Who are you waiting **for**?*",
+      "exercises": [
+        {
+          "key": "verb-preposition-01",
+          "type": "choose_form",
+          "prompt": "We're waiting ___ the bus.",
+          "options": [
+            "to",
+            "for",
+            "on",
+            "at"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Wait for.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-02",
+          "type": "choose_form",
+          "prompt": "It depends ___ the weather.",
+          "options": [
+            "on",
+            "of",
+            "from",
+            "at"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Depend on.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-03",
+          "type": "choose_form",
+          "prompt": "I don't agree ___ you.",
+          "options": [
+            "on",
+            "to",
+            "with",
+            "about"
+          ],
+          "answers": [
+            "with"
+          ],
+          "explanation": "Agree with.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-04",
+          "type": "choose_form",
+          "prompt": "Let's discuss ___ tomorrow.",
+          "options": [
+            "of the plan",
+            "about the plan",
+            "the plan",
+            "on the plan"
+          ],
+          "answers": [
+            "the plan"
+          ],
+          "explanation": "Discuss — без предлога.",
+          "rule_anchor": "no-prep"
+        },
+        {
+          "key": "verb-preposition-05",
+          "type": "word_order",
+          "prompt": "Послушай меня.",
+          "options": [
+            "to",
+            "listen",
+            "me"
+          ],
+          "answers": [
+            "listen to me"
+          ],
+          "explanation": "Listen to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-06",
+          "type": "word_order",
+          "prompt": "Кого ты ищешь?",
+          "options": [
+            "looking",
+            "for",
+            "who",
+            "are",
+            "you"
+          ],
+          "answers": [
+            "who are you looking for"
+          ],
+          "explanation": "Предлог в конце вопроса.",
+          "rule_anchor": "questions"
+        },
+        {
+          "key": "verb-preposition-07",
+          "type": "word_order",
+          "prompt": "Я верю в тебя.",
+          "options": [
+            "I",
+            "in",
+            "you",
+            "believe"
+          ],
+          "answers": [
+            "I believe in you"
+          ],
+          "explanation": "Believe in.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-08",
+          "type": "find_error",
+          "prompt": "Can you explain me this rule?",
+          "options": [
+            "Can",
+            "you",
+            "explain",
+            "me",
+            "this",
+            "rule"
+          ],
+          "answers": [
+            "me"
+          ],
+          "explanation": "Explain something to someone: explain this rule to me.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-09",
+          "type": "find_error",
+          "prompt": "She entered into the room quietly.",
+          "options": [
+            "She",
+            "entered",
+            "into",
+            "the",
+            "room",
+            "quietly"
+          ],
+          "answers": [
+            "into"
+          ],
+          "explanation": "Enter — без предлога: entered the room.",
+          "rule_anchor": "no-prep"
+        },
+        {
+          "key": "verb-preposition-10",
+          "type": "find_error",
+          "prompt": "This book belongs at my brother.",
+          "options": [
+            "This",
+            "book",
+            "belongs",
+            "at",
+            "my",
+            "brother"
+          ],
+          "answers": [
+            "at"
+          ],
+          "explanation": "Belong to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-11",
+          "type": "translate_choice",
+          "prompt": "Не смейся надо мной!",
+          "options": [
+            "Don't laugh at me!",
+            "Don't laugh on me!",
+            "Don't laugh about me at!",
+            "Don't laugh over me!"
+          ],
+          "answers": [
+            "Don't laugh at me!"
+          ],
+          "explanation": "Laugh at.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "verb-preposition-12",
+          "type": "translate_choice",
+          "prompt": "Я заплачу за ужин.",
+          "options": [
+            "I'll pay to the dinner.",
+            "I'll pay the dinner for.",
+            "I'll pay for the dinner.",
+            "I'll pay on the dinner."
+          ],
+          "answers": [
+            "I'll pay for the dinner."
+          ],
+          "explanation": "Pay for.",
+          "rule_anchor": "list"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "prepositions-in-questions",
+      "title": "Предлог в конце вопроса",
+      "level": "B1",
+      "sort_order": 11,
+      "is_comparison": false,
+      "theory_md": "## Правило {#rule}\nВ вопросах и придаточных предлог обычно стоит **в конце**, рядом с глаголом:\n*Who are you talking **to**? What are you looking **at**? Where are you **from**?*\n*This is the house I grew up **in**.*\n\n## Формальный вариант {#formal}\nВ официальном стиле предлог можно поставить перед *whom / which*: *To whom should I send it?* *The company for which I work…*\nПосле предлога — **whom**, не who.\n\n## Частые вопросы {#common}\n*What is it for?* (для чего?) *What's it about?* (о чём?) *Who is it from?* (от кого?) *What are you afraid of?*",
+      "exercises": [
+        {
+          "key": "prepositions-in-questions-01",
+          "type": "choose_form",
+          "prompt": "Who are you waiting ___?",
+          "options": [
+            "at",
+            "on",
+            "for",
+            "—"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Wait for — предлог в конце.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-in-questions-02",
+          "type": "choose_form",
+          "prompt": "What is this film ___?",
+          "options": [
+            "of",
+            "about",
+            "on",
+            "for about"
+          ],
+          "answers": [
+            "about"
+          ],
+          "explanation": "О чём — about.",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "prepositions-in-questions-03",
+          "type": "choose_form",
+          "prompt": "Where do you come ___?",
+          "options": [
+            "to",
+            "from",
+            "of",
+            "at"
+          ],
+          "answers": [
+            "from"
+          ],
+          "explanation": "Откуда — from.",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "prepositions-in-questions-04",
+          "type": "choose_form",
+          "prompt": "To ___ did you send the letter?",
+          "options": [
+            "who",
+            "which",
+            "that",
+            "whom"
+          ],
+          "answers": [
+            "whom"
+          ],
+          "explanation": "После предлога — whom.",
+          "rule_anchor": "formal"
+        },
+        {
+          "key": "prepositions-in-questions-05",
+          "type": "word_order",
+          "prompt": "О чём ты думаешь?",
+          "options": [
+            "you",
+            "thinking",
+            "about",
+            "what",
+            "are"
+          ],
+          "answers": [
+            "what are you thinking about"
+          ],
+          "explanation": "Предлог в конце.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-in-questions-06",
+          "type": "word_order",
+          "prompt": "Для чего это?",
+          "options": [
+            "what",
+            "for",
+            "it",
+            "is"
+          ],
+          "answers": [
+            "what is it for"
+          ],
+          "explanation": "What … for? — для чего?",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "prepositions-in-questions-07",
+          "type": "word_order",
+          "prompt": "С кем ты живёшь?",
+          "options": [
+            "do",
+            "with",
+            "who",
+            "you",
+            "live"
+          ],
+          "answers": [
+            "who do you live with"
+          ],
+          "explanation": "Предлог with в конце.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-in-questions-08",
+          "type": "find_error",
+          "prompt": "About what are you talking?",
+          "options": [
+            "About",
+            "what",
+            "are",
+            "you",
+            "talking"
+          ],
+          "answers": [
+            "About"
+          ],
+          "explanation": "Разговорно: What are you talking about?",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-in-questions-09",
+          "type": "find_error",
+          "prompt": "To who did you give the keys?",
+          "options": [
+            "To",
+            "who",
+            "did",
+            "you",
+            "give",
+            "the",
+            "keys"
+          ],
+          "answers": [
+            "who"
+          ],
+          "explanation": "После предлога — whom: To whom… или Who did you give the keys to?",
+          "rule_anchor": "formal"
+        },
+        {
+          "key": "prepositions-in-questions-10",
+          "type": "find_error",
+          "prompt": "What are you afraid?",
+          "options": [
+            "What",
+            "are",
+            "you",
+            "afraid"
+          ],
+          "answers": [
+            "afraid"
+          ],
+          "explanation": "Нужен предлог: What are you afraid of?",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "prepositions-in-questions-11",
+          "type": "translate_choice",
+          "prompt": "На что ты смотришь?",
+          "options": [
+            "What you look at?",
+            "At what you are looking?",
+            "What are you looking at?",
+            "What are you looking?"
+          ],
+          "answers": [
+            "What are you looking at?"
+          ],
+          "explanation": "Предлог at в конце вопроса.",
+          "rule_anchor": "rule"
+        },
+        {
+          "key": "prepositions-in-questions-12",
+          "type": "translate_choice",
+          "prompt": "Это дом, в котором я вырос.",
+          "options": [
+            "This is the house where I grew up in.",
+            "This is the house I grew up in.",
+            "This is the house I grew up.",
+            "This is the house in I grew up."
+          ],
+          "answers": [
+            "This is the house I grew up in."
+          ],
+          "explanation": "Предлог в конце придаточного.",
+          "rule_anchor": "rule"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "noun-preposition",
+      "title": "Существительное + предлог",
+      "level": "B2",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Частые сочетания {#list}\n| Предлог | Существительные |\n| --- | --- |\n| for | reason, demand, need, cure, respect, recipe |\n| of | cause, example, photo, advantage, lack, fear |\n| in | increase, decrease, rise, fall, change, interest, difference (between = между) |\n| to | answer, solution, key, invitation, reaction, attitude |\n| with | problem, relationship, contact (with sb) |\n| on | effect, influence, impact, tax, advice |\n| between | difference, relationship, link |\n\n## Причина и следствие {#cause}\n*the reason **for** sth* (причина чего-то), но *the cause **of** sth*: *the reason for the delay — the cause of the accident.*\n*an increase **in** prices* (рост чего) — *an increase **of** 5%* (на сколько).",
+      "exercises": [
+        {
+          "key": "noun-preposition-01",
+          "type": "choose_form",
+          "prompt": "What's the reason ___ the delay?",
+          "options": [
+            "of",
+            "to",
+            "about",
+            "for"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Reason for.",
+          "rule_anchor": "cause"
+        },
+        {
+          "key": "noun-preposition-02",
+          "type": "choose_form",
+          "prompt": "There's been a big increase ___ prices.",
+          "options": [
+            "with",
+            "on",
+            "of",
+            "in"
+          ],
+          "answers": [
+            "in"
+          ],
+          "explanation": "Рост чего — increase in.",
+          "rule_anchor": "cause"
+        },
+        {
+          "key": "noun-preposition-03",
+          "type": "choose_form",
+          "prompt": "I've found the answer ___ the problem.",
+          "options": [
+            "for",
+            "on",
+            "to",
+            "of"
+          ],
+          "answers": [
+            "to"
+          ],
+          "explanation": "Answer to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-04",
+          "type": "choose_form",
+          "prompt": "Smoking has a bad effect ___ your health.",
+          "options": [
+            "at",
+            "to",
+            "on",
+            "for"
+          ],
+          "answers": [
+            "on"
+          ],
+          "explanation": "Effect on.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-05",
+          "type": "word_order",
+          "prompt": "У меня проблема с компьютером.",
+          "options": [
+            "I",
+            "my",
+            "problem",
+            "have",
+            "a",
+            "with",
+            "computer"
+          ],
+          "answers": [
+            "I have a problem with my computer"
+          ],
+          "explanation": "Problem with.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-06",
+          "type": "word_order",
+          "prompt": "Какая разница между ними?",
+          "options": [
+            "difference",
+            "is",
+            "what",
+            "the",
+            "between",
+            "them"
+          ],
+          "answers": [
+            "what is the difference between them"
+          ],
+          "explanation": "Difference between.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-07",
+          "type": "word_order",
+          "prompt": "Спасибо за приглашение на свадьбу.",
+          "options": [
+            "invitation",
+            "thanks",
+            "to",
+            "the",
+            "the",
+            "wedding",
+            "for"
+          ],
+          "answers": [
+            "thanks for the invitation to the wedding"
+          ],
+          "explanation": "Invitation to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-08",
+          "type": "find_error",
+          "prompt": "Nobody knows the cause for the fire.",
+          "options": [
+            "Nobody",
+            "knows",
+            "the",
+            "cause",
+            "for",
+            "the",
+            "fire"
+          ],
+          "answers": [
+            "for"
+          ],
+          "explanation": "Cause of: the cause of the fire.",
+          "rule_anchor": "cause"
+        },
+        {
+          "key": "noun-preposition-09",
+          "type": "find_error",
+          "prompt": "We expect an increase of prices next year.",
+          "options": [
+            "We",
+            "expect",
+            "an",
+            "increase",
+            "of",
+            "prices",
+            "next",
+            "year"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Рост чего — increase in: an increase in prices.",
+          "rule_anchor": "cause"
+        },
+        {
+          "key": "noun-preposition-10",
+          "type": "find_error",
+          "prompt": "There's a great demand of nurses.",
+          "options": [
+            "There's",
+            "a",
+            "great",
+            "demand",
+            "of",
+            "nurses"
+          ],
+          "answers": [
+            "of"
+          ],
+          "explanation": "Demand for.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-11",
+          "type": "translate_choice",
+          "prompt": "Ключ к успеху — упорство.",
+          "options": [
+            "The key of success is hard work.",
+            "The key to success is hard work.",
+            "The key at success is hard work.",
+            "The key for success is hard work."
+          ],
+          "answers": [
+            "The key to success is hard work."
+          ],
+          "explanation": "Key to.",
+          "rule_anchor": "list"
+        },
+        {
+          "key": "noun-preposition-12",
+          "type": "translate_choice",
+          "prompt": "Каково ваше отношение к этому?",
+          "options": [
+            "What is your attitude of this?",
+            "What is your attitude on this to?",
+            "What is your attitude to this?",
+            "What is your attitude at this?"
+          ],
+          "answers": [
+            "What is your attitude to this?"
+          ],
+          "explanation": "Attitude to (towards).",
+          "rule_anchor": "list"
+        }
+      ]
+    },
+    {
+      "section": "prepositions",
+      "slug": "like-as",
+      "title": "like / as",
+      "level": "B2",
+      "sort_order": 13,
+      "is_comparison": true,
+      "theory_md": "## Сравнение и роль {#difference}\n| like | as |\n| --- | --- |\n| **похож на, как** (сравнение) | **в качестве, будучи** (реальная роль) |\n| *She works like a slave.* (не раб, но работает так же тяжело) | *She works as a teacher.* (она учитель) |\n| *He sounds like his father.* | *As your friend, I must warn you.* |\n\n## Перед предложением {#clause}\nПеред подлежащим + глаголом — **as** (в формальном стиле), в разговорном часто *like*:\n*Do it as I told you.* *As you know, …* (как вы знаете)\n*as if / as though* — как будто: *He looks as if he's tired.*\n\n## Примеры {#such}\n*like* = «например»: *sports like tennis* (= such as).",
+      "exercises": [
+        {
+          "key": "like-as-01",
+          "type": "choose_form",
+          "prompt": "She works ___ a nurse at the city hospital.",
+          "options": [
+            "as like",
+            "as",
+            "like",
+            "such as"
+          ],
+          "answers": [
+            "as"
+          ],
+          "explanation": "Реальная профессия — as.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-02",
+          "type": "choose_form",
+          "prompt": "He runs ___ the wind.",
+          "options": [
+            "such",
+            "like",
+            "as if",
+            "as"
+          ],
+          "answers": [
+            "like"
+          ],
+          "explanation": "Сравнение — like.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-03",
+          "type": "choose_form",
+          "prompt": "___ you know, the meeting is cancelled.",
+          "options": [
+            "As like",
+            "Such as",
+            "As",
+            "Like"
+          ],
+          "answers": [
+            "As"
+          ],
+          "explanation": "Устойчивое: As you know.",
+          "rule_anchor": "clause"
+        },
+        {
+          "key": "like-as-04",
+          "type": "choose_form",
+          "prompt": "You look ___ you haven't slept for days.",
+          "options": [
+            "such as",
+            "as if",
+            "as",
+            "like as"
+          ],
+          "answers": [
+            "as if"
+          ],
+          "explanation": "Как будто — as if.",
+          "rule_anchor": "clause"
+        },
+        {
+          "key": "like-as-05",
+          "type": "word_order",
+          "prompt": "Он использовал книгу как подставку.",
+          "options": [
+            "stand",
+            "as",
+            "a",
+            "book",
+            "he",
+            "used",
+            "the"
+          ],
+          "answers": [
+            "he used the book as a stand"
+          ],
+          "explanation": "В качестве — as.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-06",
+          "type": "word_order",
+          "prompt": "Ты похож на своего брата.",
+          "options": [
+            "your",
+            "like",
+            "look",
+            "brother",
+            "you"
+          ],
+          "answers": [
+            "you look like your brother"
+          ],
+          "explanation": "Сравнение — like.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-07",
+          "type": "word_order",
+          "prompt": "Я люблю такие фрукты, как манго.",
+          "options": [
+            "I",
+            "as",
+            "like",
+            "mango",
+            "fruit",
+            "such"
+          ],
+          "answers": [
+            "I like fruit such as mango"
+          ],
+          "explanation": "Например — such as.",
+          "rule_anchor": "such"
+        },
+        {
+          "key": "like-as-08",
+          "type": "find_error",
+          "prompt": "I worked like a waiter last summer.",
+          "options": [
+            "I",
+            "worked",
+            "like",
+            "a",
+            "waiter",
+            "last",
+            "summer"
+          ],
+          "answers": [
+            "like"
+          ],
+          "explanation": "Реальная работа — as a waiter.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-09",
+          "type": "find_error",
+          "prompt": "She sings as an angel.",
+          "options": [
+            "She",
+            "sings",
+            "as",
+            "an",
+            "angel"
+          ],
+          "answers": [
+            "as"
+          ],
+          "explanation": "Сравнение — like an angel.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-10",
+          "type": "find_error",
+          "prompt": "Do it like if you mean it.",
+          "options": [
+            "Do",
+            "it",
+            "like",
+            "if",
+            "you",
+            "mean",
+            "it"
+          ],
+          "answers": [
+            "like"
+          ],
+          "explanation": "Как будто — as if.",
+          "rule_anchor": "clause"
+        },
+        {
+          "key": "like-as-11",
+          "type": "translate_choice",
+          "prompt": "Как твой учитель, я советую тебе больше читать.",
+          "options": [
+            "As your teacher, I advise you to read more.",
+            "Such as your teacher, I advise you to read more.",
+            "Like your teacher, I advise you to read more.",
+            "As like your teacher, I advise you to read more."
+          ],
+          "answers": [
+            "As your teacher, I advise you to read more."
+          ],
+          "explanation": "Реальная роль — as.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "like-as-12",
+          "type": "translate_choice",
+          "prompt": "Пахнет как розы.",
+          "options": [
+            "It smells like roses.",
+            "It smells as roses.",
+            "It smells such as roses.",
+            "It smells as if roses."
+          ],
+          "answers": [
+            "It smells like roses."
+          ],
+          "explanation": "Сравнение с существительным — like.",
+          "rule_anchor": "difference"
+        }
+      ]
+    }
+  ]
+}

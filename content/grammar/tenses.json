@@ -8,8 +8,8 @@
       "level": "A1",
       "sort_order": 1,
       "is_comparison": false,
-      "section_cheatsheet_md": "| Время | + | − | ? | Когда |\n| --- | --- | --- | --- | --- |\n| Present Simple | She works. | She doesn't work. | Does she work? | привычки, факты, расписания |\n| Present Continuous | She is working. | She isn't working. | Is she working? | сейчас, временно, договорённости |\n| Present Perfect | She has worked. | She hasn't worked. | Has she worked? | результат сейчас, опыт, «уже/ещё не» |\n| Present Perfect Continuous | She has been working. | She hasn't been working. | Has she been working? | длится до сих пор, важна длительность |\n| Past Simple | She worked. | She didn't work. | Did she work? | факт в прошлом, время названо |\n| Past Continuous | She was working. | She wasn't working. | Was she working? | процесс в момент прошлого |\n| Past Perfect | She had worked. | She hadn't worked. | Had she worked? | раньше другого события в прошлом |\n| Past Perfect Continuous | She had been working. | She hadn't been working. | Had she been working? | длилось до момента в прошлом |\n| Future Simple | She will work. | She won't work. | Will she work? | решение сейчас, прогноз, обещание |\n| be going to | She is going to work. | She isn't going to work. | Is she going to work? | план, прогноз по признакам |\n| Future Continuous | She will be working. | She won't be working. | Will she be working? | процесс в момент будущего |\n| Future Perfect | She will have worked. | She won't have worked. | Will she have worked? | завершится к сроку |\n| Future Perfect Continuous | She will have been working. | She won't have been working. | Will she have been working? | будет длиться к сроку |\n\nV-s — глагол с окончанием -s (he/she/it), V2 — прошедшая форма, V3 — третья форма (причастие), V-ing — форма с -ing.",
       "theory_md": "## Когда используем {#usage}\n- Привычки и регулярные действия: *I drink coffee every morning.*\n- Факты: *Water boils at 100 °C.*\n- Расписания: *The train leaves at seven.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | I/you/we/they + V; he/she/it + V-s | She works. |\n| − | don't / doesn't + V | She doesn't work. |\n| ? | Do / Does + подлежащее + V? | Does she work? |\n\nПосле does и doesn't глагол без -s: *Does he play? He doesn't play.*\n\n## Маркеры времени {#markers}\nalways, usually, often, sometimes, never, every day, on Mondays. Наречия частоты ставим перед смысловым глаголом, но после am/is/are: *He is always late.*\n\n## Примеры {#examples}\n- I live in Kazan. — Я живу в Казани.\n- My brother doesn't eat meat. — Мой брат не ест мясо.\n- Do you speak English? — Ты говоришь по-английски?\n- The shop opens at nine. — Магазин открывается в девять.\n\n## Типичные ошибки {#mistakes}\n- Забываем -s: ~~He like~~ → He likes.\n- Вопрос без do/does: ~~You like tea?~~ → Do you like tea?\n- Лишний to be: ~~I am work~~ → I work. Am/is/are нужны перед прилагательным или существительным: *I am tired. I am a teacher.*",
+      "section_cheatsheet_md": "| Время | + | − | ? | Когда |\n| --- | --- | --- | --- | --- |\n| Present Simple | She works. | She doesn't work. | Does she work? | привычки, факты, расписания |\n| Present Continuous | She is working. | She isn't working. | Is she working? | сейчас, временно, договорённости |\n| Present Perfect | She has worked. | She hasn't worked. | Has she worked? | результат сейчас, опыт, «уже/ещё не» |\n| Present Perfect Continuous | She has been working. | She hasn't been working. | Has she been working? | длится до сих пор, важна длительность |\n| Past Simple | She worked. | She didn't work. | Did she work? | факт в прошлом, время названо |\n| Past Continuous | She was working. | She wasn't working. | Was she working? | процесс в момент прошлого |\n| Past Perfect | She had worked. | She hadn't worked. | Had she worked? | раньше другого события в прошлом |\n| Past Perfect Continuous | She had been working. | She hadn't been working. | Had she been working? | длилось до момента в прошлом |\n| Future Simple | She will work. | She won't work. | Will she work? | решение сейчас, прогноз, обещание |\n| be going to | She is going to work. | She isn't going to work. | Is she going to work? | план, прогноз по признакам |\n| Future Continuous | She will be working. | She won't be working. | Will she be working? | процесс в момент будущего |\n| Future Perfect | She will have worked. | She won't have worked. | Will she have worked? | завершится к сроку |\n| Future Perfect Continuous | She will have been working. | She won't have been working. | Will she have been working? | будет длиться к сроку |\n\nV-s — глагол с окончанием -s (he/she/it), V2 — прошедшая форма, V3 — третья форма (причастие), V-ing — форма с -ing.",
       "exercises": [
         {
           "key": "present-simple-01",
@@ -1105,10 +1105,231 @@
     },
     {
       "section": "tenses",
+      "slug": "used-to",
+      "title": "used to",
+      "level": "A2",
+      "sort_order": 5,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\n**used to + глагол** — то, что было регулярно или постоянно в прошлом, **а теперь нет**:\n*I used to smoke.* (Раньше курил, теперь нет.) *There used to be a cinema here.*\n\n## Формы {#forms}\n| | Пример |\n| --- | --- |\n| + | She used to live in Paris. |\n| − | She didn't use to like coffee. |\n| ? | Did you use to play football? |\n\nПосле did — **use** (без d).\n\n## Не путайте {#mistakes}\n- Для настоящего used to нет: ~~I use to get up early.~~ → I usually get up early.\n- Для одного события не используем: ~~I used to go to Paris in 2015.~~ → I went to Paris in 2015.",
+      "exercises": [
+        {
+          "key": "used-to-01",
+          "type": "choose_form",
+          "prompt": "I ___ long hair when I was at school.",
+          "options": [
+            "use to have",
+            "used to having",
+            "used to have",
+            "was used to have"
+          ],
+          "answers": [
+            "used to have"
+          ],
+          "explanation": "Прошлое постоянное состояние: used to + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "used-to-02",
+          "type": "choose_form",
+          "prompt": "Did you ___ go to the same school as Tom?",
+          "options": [
+            "used to",
+            "using to",
+            "uses to",
+            "use to"
+          ],
+          "answers": [
+            "use to"
+          ],
+          "explanation": "После did — use to (без d).",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-03",
+          "type": "choose_form",
+          "prompt": "We ___ to like vegetables, but now we love them.",
+          "options": [
+            "didn't use",
+            "don't use",
+            "didn't used",
+            "weren't used"
+          ],
+          "answers": [
+            "didn't use"
+          ],
+          "explanation": "Отрицание: didn't use to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-04",
+          "type": "choose_form",
+          "prompt": "I ___ to bed at eleven every day now.",
+          "options": [
+            "usually go",
+            "used to go",
+            "am used go",
+            "use to go"
+          ],
+          "answers": [
+            "usually go"
+          ],
+          "explanation": "Для настоящего — usually, used to нет.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "used-to-05",
+          "type": "word_order",
+          "prompt": "Раньше он много курил.",
+          "options": [
+            "used",
+            "smoke",
+            "he",
+            "lot",
+            "to",
+            "a"
+          ],
+          "answers": [
+            "he used to smoke a lot"
+          ],
+          "explanation": "Привычка в прошлом: used to + глагол.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "used-to-06",
+          "type": "word_order",
+          "prompt": "Здесь раньше был парк.",
+          "options": [
+            "used",
+            "here",
+            "to",
+            "there",
+            "a",
+            "park",
+            "be"
+          ],
+          "answers": [
+            "there used to be a park here"
+          ],
+          "explanation": "There used to be — «раньше здесь был».",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "used-to-07",
+          "type": "word_order",
+          "prompt": "Ты раньше играл в футбол?",
+          "options": [
+            "did",
+            "play",
+            "to",
+            "you",
+            "football",
+            "use"
+          ],
+          "answers": [
+            "did you use to play football"
+          ],
+          "explanation": "Вопрос: did + you + use to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-08",
+          "type": "find_error",
+          "prompt": "I use to walk to work, but now I drive.",
+          "options": [
+            "I",
+            "use",
+            "to",
+            "walk",
+            "to",
+            "work",
+            "but",
+            "now",
+            "I",
+            "drive"
+          ],
+          "answers": [
+            "use"
+          ],
+          "explanation": "О прошлом: I used to walk.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-09",
+          "type": "find_error",
+          "prompt": "Did she used to work here?",
+          "options": [
+            "Did",
+            "she",
+            "used",
+            "to",
+            "work",
+            "here"
+          ],
+          "answers": [
+            "used"
+          ],
+          "explanation": "После did — use: Did she use to work here?",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-10",
+          "type": "find_error",
+          "prompt": "I used to visit London in 2018.",
+          "options": [
+            "I",
+            "used",
+            "to",
+            "visit",
+            "London",
+            "in",
+            "2018"
+          ],
+          "answers": [
+            "used"
+          ],
+          "explanation": "Одно событие — Past Simple: I visited London in 2018.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "used-to-11",
+          "type": "translate_choice",
+          "prompt": "Раньше я не любил рыбу.",
+          "options": [
+            "I wasn't used to like fish.",
+            "I didn't used to like fish.",
+            "I didn't use to like fish.",
+            "I used not like fish."
+          ],
+          "answers": [
+            "I didn't use to like fish."
+          ],
+          "explanation": "Отрицание: didn't use to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "used-to-12",
+          "type": "translate_choice",
+          "prompt": "Раньше мы жили в деревне.",
+          "options": [
+            "We were used to live in a village.",
+            "We used to living in a village.",
+            "We used to live in a village.",
+            "We use to live in a village."
+          ],
+          "answers": [
+            "We used to live in a village."
+          ],
+          "explanation": "Used to + глагол.",
+          "rule_anchor": "usage"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
       "slug": "future-simple",
       "title": "Future Simple (will / going to)",
       "level": "A2",
-      "sort_order": 5,
+      "sort_order": 6,
       "is_comparison": false,
       "theory_md": "## will {#will}\n- Решение в момент речи: *I'll open the window.*\n- Прогноз-мнение: *I think it will rain.*\n- Обещание, предложение помощи: *I'll help you.*\n\n## going to {#going-to}\n- План, решённый заранее: *I'm going to buy a car.*\n- Прогноз по признакам: *Look at the clouds! It's going to rain.*\n\n## Формулы {#formula}\n| Форма | will | going to |\n| --- | --- | --- |\n| + | will + V | am/is/are going to + V |\n| − | won't + V | am/is/are not going to + V |\n| ? | Will + подлежащее + V? | Am/Is/Are + подлежащее + going to + V? |\n\n## Маркеры времени {#markers}\ntomorrow, next week, in two days, soon, I think, probably.\n\n## Примеры {#examples}\n- I'll call you later. — Я позвоню тебе позже.\n- We're going to visit Kazan in May. — В мае мы собираемся в Казань.\n- Will you come to the party? — Ты придёшь на вечеринку?\n\n## Типичные ошибки {#mistakes}\n- will + to: ~~I will to go~~ → I will go.\n- will после when/if о будущем: ~~when I will come~~ → when I come.\n- Пропуск to be: ~~I going to~~ → I'm going to.",
       "exercises": [
@@ -1394,7 +1615,7 @@
       "slug": "present-perfect",
       "title": "Present Perfect",
       "level": "A2",
-      "sort_order": 6,
+      "sort_order": 7,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\n- Результат важен сейчас: *I've lost my keys* (их нет).\n- Опыт без указания времени: *Have you ever been to Paris?*\n- Действие длится до сих пор (с for/since): *We've known each other for ten years.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | have/has + V3 | She has finished. |\n| − | haven't/hasn't + V3 | She hasn't finished. |\n| ? | Have/Has + подлежащее + V3? | Has she finished? |\n\nV3 — третья форма: worked, seen, done, been, written.\n\n## Маркеры времени {#markers}\never, never, already, just, yet, today, this week, for, since. Already и just ставим перед V3, yet — в конце отрицаний и вопросов.\n\n## Примеры {#examples}\n- I've just eaten. — Я только что поел.\n- Have you finished the report yet? — Ты уже закончил отчёт?\n- She has never seen snow. — Она никогда не видела снег.\n- They've lived here since 2019. — Они живут здесь с 2019 года.\n\n## Типичные ошибки {#mistakes}\n- С точным временем в прошлом нельзя: ~~I have seen him yesterday~~ → I saw him yesterday.\n- has для he/she/it: ~~She have done~~ → She has done.\n- «Живу здесь пять лет»: ~~I live here for five years~~ → I've lived here for five years.",
       "exercises": [
@@ -1676,7 +1897,7 @@
       "slug": "past-simple-vs-present-perfect",
       "title": "Past Simple vs Present Perfect",
       "level": "B1",
-      "sort_order": 7,
+      "sort_order": 8,
       "is_comparison": true,
       "theory_md": "## В чём разница {#difference}\n| Past Simple | Present Perfect |\n| --- | --- |\n| Время прошло и названо: yesterday, in 2020 | Время не названо: важен результат, опыт или период до сих пор |\n| I lost my keys yesterday. | I've lost my keys (их нет сейчас). |\n| I went to Rome in 2019. | I've been to Rome (опыт). |\n\n## Формулы {#formula}\n| Форма | Past Simple | Present Perfect |\n| --- | --- | --- |\n| + | She called. | She has called. |\n| − | She didn't call. | She hasn't called. |\n| ? | Did she call? | Has she called? |\n\n## Маркеры {#markers}\nPast Simple: yesterday, ago, last…, in 2015. Present Perfect: ever, never, just, already, yet, since, for (до сих пор), this week.\n\n## Вопрос When {#when}\nС When? — только Past Simple: *When did you arrive?*\n\n## Примеры {#examples}\n- Have you ever tried kimchi? — Yes, I tried it last year. — Ты пробовал кимчи? — Да, в прошлом году.\n- She has worked here since May. — Она работает здесь с мая.\n- She worked here for two years and then left. — Она проработала здесь два года и ушла.\n\n## Типичные ошибки {#mistakes}\nВ русском «сделал» — одна форма. Есть точное время — Past Simple: ~~I've finished it yesterday~~ → I finished it yesterday. Разговор часто начинается с Present Perfect (опыт), а детали идут в Past Simple.",
       "exercises": [
@@ -1961,7 +2182,7 @@
       "slug": "past-continuous",
       "title": "Past Continuous",
       "level": "A2",
-      "sort_order": 8,
+      "sort_order": 9,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\n- Действие длилось в определённый момент прошлого: *At 8 pm I was having dinner.*\n- Длительное действие прервано коротким (Past Simple): *I was walking home when it started to rain.*\n- Два параллельных процесса: *She was reading while he was cooking.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | was/were + V-ing | They were sleeping. |\n| − | wasn't/weren't + V-ing | He wasn't listening. |\n| ? | Was/Were + подлежащее + V-ing? | Were you working? |\n\n## Маркеры времени {#markers}\nat 5 o'clock yesterday, at that moment, all evening, this time yesterday, when, while. После while обычно Continuous, после when — короткое действие в Past Simple.\n\n## Примеры {#examples}\n- What were you doing at ten last night? — Что ты делал вчера в десять вечера?\n- The phone rang while I was taking a shower. — Телефон зазвонил, когда я был в душе.\n- We weren't sleeping. — Мы не спали.\n\n## Типичные ошибки {#mistakes}\n- was с they/we/you: ~~They was playing~~ → They were playing.\n- Короткое действие в Continuous: ~~When I was arriving, she was cooking~~ → When I arrived, she was cooking.\n- Глаголы состояния: ~~I was knowing~~ → I knew.",
       "exercises": [
@@ -2244,10 +2465,240 @@
     },
     {
       "section": "tenses",
+      "slug": "past-simple-vs-past-continuous",
+      "title": "Past Simple vs Past Continuous",
+      "level": "A2",
+      "sort_order": 10,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n| Past Simple | Past Continuous |\n| --- | --- |\n| Завершённое действие, факт: *I cooked dinner.* | Процесс в определённый момент прошлого: *At 7 I was cooking dinner.* |\n| Цепочка действий: *He came in, sat down and opened a book.* | Фон, обстановка: *The sun was shining.* |\n\n## Прерванное действие {#when-while}\nДлинное действие (Past Continuous) прерывается коротким (Past Simple):\n*I was having a shower **when** the phone rang.*\n*While I was walking home, I met Tom.*\nДва параллельных процесса — оба в Continuous: *While she was reading, he was watching TV.*\n\n## Глаголы состояния {#state}\nknow, like, want, believe, own не используются в Continuous: *I knew the answer.* (не ~~was knowing~~)",
+      "exercises": [
+        {
+          "key": "past-simple-vs-past-continuous-01",
+          "type": "choose_form",
+          "prompt": "I ___ a bath when the lights went out.",
+          "options": [
+            "am having",
+            "have had",
+            "had",
+            "was having"
+          ],
+          "answers": [
+            "was having"
+          ],
+          "explanation": "Длительное действие прервано коротким: was having.",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-02",
+          "type": "choose_form",
+          "prompt": "When she arrived, we ___ dinner.",
+          "options": [
+            "had",
+            "are having",
+            "have",
+            "were having"
+          ],
+          "answers": [
+            "were having"
+          ],
+          "explanation": "В момент её прихода ужин был в процессе.",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-03",
+          "type": "choose_form",
+          "prompt": "He ___ his keys, so he couldn't get in.",
+          "options": [
+            "has lost",
+            "was losing",
+            "lost",
+            "is losing"
+          ],
+          "answers": [
+            "lost"
+          ],
+          "explanation": "Завершённый факт в прошлом: lost.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-04",
+          "type": "choose_form",
+          "prompt": "At that time I ___ his name.",
+          "options": [
+            "didn't know",
+            "wasn't knowing",
+            "haven't known",
+            "don't know"
+          ],
+          "answers": [
+            "didn't know"
+          ],
+          "explanation": "Know — глагол состояния, без Continuous.",
+          "rule_anchor": "state"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-05",
+          "type": "word_order",
+          "prompt": "Когда зазвонил телефон, я спал.",
+          "options": [
+            "when",
+            "rang",
+            "I",
+            "was",
+            "sleeping",
+            "the",
+            "phone"
+          ],
+          "answers": [
+            "I was sleeping when the phone rang"
+          ],
+          "explanation": "Длительное — was sleeping, прерывание — rang.",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-06",
+          "type": "word_order",
+          "prompt": "Пока я ждал автобус, пошёл дождь.",
+          "options": [
+            "the",
+            "I",
+            "waiting",
+            "for",
+            "was",
+            "rain",
+            "while",
+            "it",
+            "bus",
+            "started",
+            "to"
+          ],
+          "answers": [
+            "while I was waiting for the bus it started to rain"
+          ],
+          "explanation": "While + Past Continuous, короткое — Past Simple.",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-07",
+          "type": "word_order",
+          "prompt": "Он открыл дверь и вошёл.",
+          "options": [
+            "he",
+            "and",
+            "came",
+            "door",
+            "opened",
+            "in",
+            "the"
+          ],
+          "answers": [
+            "he opened the door and came in"
+          ],
+          "explanation": "Цепочка действий — Past Simple.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-08",
+          "type": "find_error",
+          "prompt": "While I walked to work, I saw an accident.",
+          "options": [
+            "While",
+            "I",
+            "walked",
+            "to",
+            "work",
+            "I",
+            "saw",
+            "an",
+            "accident"
+          ],
+          "answers": [
+            "walked"
+          ],
+          "explanation": "Длительный фон после while: While I was walking…",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-09",
+          "type": "find_error",
+          "prompt": "When I came home, my sister was cook dinner.",
+          "options": [
+            "When",
+            "I",
+            "came",
+            "home",
+            "my",
+            "sister",
+            "was",
+            "cook",
+            "dinner"
+          ],
+          "answers": [
+            "cook"
+          ],
+          "explanation": "Past Continuous: was cooking.",
+          "rule_anchor": "when-while"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-10",
+          "type": "find_error",
+          "prompt": "I was wanting a new phone last year.",
+          "options": [
+            "I",
+            "was",
+            "wanting",
+            "a",
+            "new",
+            "phone",
+            "last",
+            "year"
+          ],
+          "answers": [
+            "wanting"
+          ],
+          "explanation": "Want — глагол состояния: I wanted.",
+          "rule_anchor": "state"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-11",
+          "type": "translate_choice",
+          "prompt": "Что ты делал вчера в восемь вечера?",
+          "options": [
+            "What were you doing at eight last night?",
+            "What was you doing at eight last night?",
+            "What did you do at eight last night?",
+            "What you were doing at eight last night?"
+          ],
+          "answers": [
+            "What were you doing at eight last night?"
+          ],
+          "explanation": "Процесс в момент прошлого — Past Continuous.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-simple-vs-past-continuous-12",
+          "type": "translate_choice",
+          "prompt": "Я увидел его, когда переходил улицу.",
+          "options": [
+            "I saw him when I was crossing the street.",
+            "I was seeing him when I was crossing the street.",
+            "I saw him when I crossing the street.",
+            "I was seeing him when I crossed the street."
+          ],
+          "answers": [
+            "I saw him when I was crossing the street."
+          ],
+          "explanation": "Короткое — saw, длительный фон — was crossing.",
+          "rule_anchor": "when-while"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
       "slug": "future-continuous",
       "title": "Future Continuous",
       "level": "B1",
-      "sort_order": 9,
+      "sort_order": 11,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\n- Действие будет в процессе в определённый момент будущего: *This time tomorrow I'll be flying to Sochi.*\n- Само собой разумеющееся будущее: *I'll be seeing Anna at work anyway.*\n- Вежливый вопрос о планах: *Will you be using the car tonight?*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will be + V-ing | She'll be working. |\n| − | won't be + V-ing | She won't be working. |\n| ? | Will + подлежащее + be + V-ing? | Will she be working? |\n\n## Маркеры времени {#markers}\nthis time tomorrow, at 10 o'clock tomorrow, at this time next week, all day tomorrow.\n\n## Примеры {#examples}\n- Don't call at nine — we'll be having dinner. — Не звони в девять: мы будем ужинать.\n- At noon tomorrow I'll be sitting in a meeting. — Завтра в полдень я буду на совещании.\n- Will you be working on Saturday? — Ты будешь работать в субботу?\n\n## Типичные ошибки {#mistakes}\n- Пропуск be: ~~I will working~~ → I will be working.\n- Глаголы состояния: ~~I'll be knowing~~ → I'll know.\n- После when/if — настоящее время: ~~when you will arrive~~ → when you arrive.",
       "exercises": [
@@ -2539,10 +2990,233 @@
     },
     {
       "section": "tenses",
+      "slug": "present-for-future",
+      "title": "Present Simple и Present Continuous о будущем",
+      "level": "B1",
+      "sort_order": 12,
+      "is_comparison": false,
+      "theory_md": "## Present Continuous: договорённости {#arrangements}\nЛичные планы, о которых уже договорились (есть время, место, билеты):\n*I'm meeting Anna at six. We're flying to Rome on Friday.*\n\n## Present Simple: расписания {#timetables}\nПоезда, фильмы, уроки, официальные графики: *The train leaves at 7:15. The concert starts at eight.*\n\n## Сравнение с will и going to {#compare}\n| Форма | Значение |\n| --- | --- |\n| I'm seeing the dentist tomorrow. | договорённость (записан) |\n| I'm going to see the dentist. | намерение |\n| I'll see the dentist, then. | решение в момент речи |\n\n## Типичные ошибки {#mistakes}\n~~I will meet my friends tonight~~ (если встреча уже назначена) → I'm meeting my friends tonight.",
+      "exercises": [
+        {
+          "key": "present-for-future-01",
+          "type": "choose_form",
+          "prompt": "What ___ this evening? Would you like to come to the cinema?",
+          "options": [
+            "will you do",
+            "do you do",
+            "are you doing",
+            "have you done"
+          ],
+          "answers": [
+            "are you doing"
+          ],
+          "explanation": "Спрашиваем о планах — Present Continuous.",
+          "rule_anchor": "arrangements"
+        },
+        {
+          "key": "present-for-future-02",
+          "type": "choose_form",
+          "prompt": "Hurry up! The film ___ in ten minutes.",
+          "options": [
+            "will starts",
+            "starts",
+            "start",
+            "is starting to"
+          ],
+          "answers": [
+            "starts"
+          ],
+          "explanation": "Расписание — Present Simple.",
+          "rule_anchor": "timetables"
+        },
+        {
+          "key": "present-for-future-03",
+          "type": "choose_form",
+          "prompt": "I ___ my grandparents this Sunday. I've already told them.",
+          "options": [
+            "am visiting",
+            "visited",
+            "have visited",
+            "visit"
+          ],
+          "answers": [
+            "am visiting"
+          ],
+          "explanation": "Договорённость — Present Continuous.",
+          "rule_anchor": "arrangements"
+        },
+        {
+          "key": "present-for-future-04",
+          "type": "choose_form",
+          "prompt": "Our plane ___ at 6:40 tomorrow morning.",
+          "options": [
+            "take off",
+            "took off",
+            "is take off",
+            "takes off"
+          ],
+          "answers": [
+            "takes off"
+          ],
+          "explanation": "Расписание рейса — Present Simple.",
+          "rule_anchor": "timetables"
+        },
+        {
+          "key": "present-for-future-05",
+          "type": "word_order",
+          "prompt": "Завтра я встречаюсь с Анной.",
+          "options": [
+            "I",
+            "am",
+            "Anna",
+            "tomorrow",
+            "meeting"
+          ],
+          "answers": [
+            "I am meeting Anna tomorrow"
+          ],
+          "explanation": "Договорённость: am meeting.",
+          "rule_anchor": "arrangements"
+        },
+        {
+          "key": "present-for-future-06",
+          "type": "word_order",
+          "prompt": "Во сколько отправляется поезд?",
+          "options": [
+            "does",
+            "the",
+            "what",
+            "time",
+            "train",
+            "leave"
+          ],
+          "answers": [
+            "what time does the train leave"
+          ],
+          "explanation": "Расписание: Present Simple.",
+          "rule_anchor": "timetables"
+        },
+        {
+          "key": "present-for-future-07",
+          "type": "word_order",
+          "prompt": "В пятницу мы летим в Рим.",
+          "options": [
+            "on",
+            "are",
+            "to",
+            "Friday",
+            "we",
+            "Rome",
+            "flying"
+          ],
+          "answers": [
+            "we are flying to Rome on Friday"
+          ],
+          "explanation": "Запланированная поездка: are flying.",
+          "rule_anchor": "arrangements"
+        },
+        {
+          "key": "present-for-future-08",
+          "type": "find_error",
+          "prompt": "I will meet my friends tonight at the café. We booked a table.",
+          "options": [
+            "I",
+            "will",
+            "meet",
+            "my",
+            "friends",
+            "tonight",
+            "at",
+            "the",
+            "café",
+            "We",
+            "booked",
+            "a",
+            "table"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "Договорённость (столик заказан): I'm meeting.",
+          "rule_anchor": "mistakes"
+        },
+        {
+          "key": "present-for-future-09",
+          "type": "find_error",
+          "prompt": "The lesson is start at nine tomorrow.",
+          "options": [
+            "The",
+            "lesson",
+            "is",
+            "start",
+            "at",
+            "nine",
+            "tomorrow"
+          ],
+          "answers": [
+            "is"
+          ],
+          "explanation": "Расписание: The lesson starts at nine.",
+          "rule_anchor": "timetables"
+        },
+        {
+          "key": "present-for-future-10",
+          "type": "find_error",
+          "prompt": "Are you do anything on Saturday?",
+          "options": [
+            "Are",
+            "you",
+            "do",
+            "anything",
+            "on",
+            "Saturday"
+          ],
+          "answers": [
+            "do"
+          ],
+          "explanation": "Present Continuous: Are you doing…?",
+          "rule_anchor": "arrangements"
+        },
+        {
+          "key": "present-for-future-11",
+          "type": "translate_choice",
+          "prompt": "Музей закрывается в шесть.",
+          "options": [
+            "The museum will closes at six.",
+            "The museum closes at six.",
+            "The museum is closing at six.",
+            "The museum close at six."
+          ],
+          "answers": [
+            "The museum closes at six."
+          ],
+          "explanation": "Расписание — Present Simple.",
+          "rule_anchor": "timetables"
+        },
+        {
+          "key": "present-for-future-12",
+          "type": "translate_choice",
+          "prompt": "В субботу я играю в теннис с Майком.",
+          "options": [
+            "I'm playing tennis with Mike on Saturday.",
+            "I'll be play tennis with Mike on Saturday.",
+            "I play tennis with Mike on Saturday.",
+            "I playing tennis with Mike on Saturday."
+          ],
+          "answers": [
+            "I'm playing tennis with Mike on Saturday."
+          ],
+          "explanation": "Личная договорённость — Present Continuous.",
+          "rule_anchor": "arrangements"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
       "slug": "past-perfect",
       "title": "Past Perfect",
       "level": "B1",
-      "sort_order": 10,
+      "sort_order": 13,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\nДействие произошло раньше другого момента или действия в прошлом: *When I arrived, the train had left* (поезд ушёл до моего прихода).\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | had + V3 | She had finished. |\n| − | hadn't + V3 | She hadn't finished. |\n| ? | Had + подлежащее + V3? | Had she finished? |\n\nHad одинаков для всех лиц.\n\n## Маркеры времени {#markers}\nby the time, before, after, already, just, never… before, by 5 o'clock yesterday.\n\n## Past Simple или Past Perfect {#sequence}\nЕсли события идут по порядку, хватит Past Simple: *I came home and cooked dinner.* Past Perfect нужен, когда «возвращаемся назад»: *I cooked the fish that I had bought.*\n\n## Примеры {#examples}\n- By the time we got to the cinema, the film had started. — Когда мы добрались до кино, фильм уже начался.\n- I had never seen the sea before that trip. — До той поездки я никогда не видел моря.\n- Had you met him before the party? — Ты был знаком с ним до вечеринки?\n\n## Типичные ошибки {#mistakes}\n- Present Perfect в рассказе о прошлом: ~~When I came, he has left~~ → he had left.\n- Неверная V3: ~~had went~~ → had gone.",
       "exercises": [
@@ -2830,10 +3504,238 @@
     },
     {
       "section": "tenses",
+      "slug": "past-perfect-vs-past-simple",
+      "title": "Past Perfect vs Past Simple",
+      "level": "B1",
+      "sort_order": 14,
+      "is_comparison": true,
+      "theory_md": "## Разница {#difference}\n**Past Simple** — события в том порядке, в котором они происходили: *I got up, had breakfast and left.*\n**Past Perfect** (had + V3) — действие, которое произошло **раньше** другого прошлого момента: *When I arrived, the train **had** already **left**.*\n\n## Сравните {#compare}\n- *When I arrived, the film started.* — пришёл, и (после этого) начался фильм.\n- *When I arrived, the film had started.* — фильм начался до моего прихода.\n\n## Когда Past Perfect не обязателен {#optional}\nС *before / after*, где порядок ясен, часто достаточно Past Simple: *After he finished work, he went home.*",
+      "exercises": [
+        {
+          "key": "past-perfect-vs-past-simple-01",
+          "type": "choose_form",
+          "prompt": "When we got to the station, the train ___.",
+          "options": [
+            "was already leaving",
+            "has already left",
+            "already left",
+            "had already left"
+          ],
+          "answers": [
+            "had already left"
+          ],
+          "explanation": "Поезд ушёл раньше нашего прихода: had left.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-02",
+          "type": "choose_form",
+          "prompt": "She ___ the door, turned off the light and went to bed.",
+          "options": [
+            "locked",
+            "had locked",
+            "was locking",
+            "has locked"
+          ],
+          "answers": [
+            "locked"
+          ],
+          "explanation": "Цепочка последовательных действий — Past Simple.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-03",
+          "type": "choose_form",
+          "prompt": "I didn't recognise him because he ___ a lot.",
+          "options": [
+            "has changed",
+            "had changed",
+            "was changing",
+            "changed"
+          ],
+          "answers": [
+            "had changed"
+          ],
+          "explanation": "Изменение произошло раньше момента встречи.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-04",
+          "type": "choose_form",
+          "prompt": "When I arrived, they ___ dinner, so I ate alone.",
+          "options": [
+            "already having",
+            "already have",
+            "had already had",
+            "have already had"
+          ],
+          "answers": [
+            "had already had"
+          ],
+          "explanation": "Ужин закончился до моего прихода.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-05",
+          "type": "word_order",
+          "prompt": "Я понял, что забыл паспорт.",
+          "options": [
+            "passport",
+            "forgotten",
+            "that",
+            "my",
+            "I",
+            "had",
+            "realised",
+            "I"
+          ],
+          "answers": [
+            "I realised that I had forgotten my passport"
+          ],
+          "explanation": "Забыл раньше, чем понял: had forgotten.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-06",
+          "type": "word_order",
+          "prompt": "Она никогда раньше не видела моря.",
+          "options": [
+            "sea",
+            "before",
+            "the",
+            "she",
+            "seen",
+            "never",
+            "had"
+          ],
+          "answers": [
+            "she had never seen the sea before"
+          ],
+          "explanation": "До того момента в прошлом: had never seen.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-07",
+          "type": "word_order",
+          "prompt": "После того как он поел, он лёг спать.",
+          "options": [
+            "he",
+            "went",
+            "bed",
+            "after",
+            "he",
+            "to",
+            "ate"
+          ],
+          "answers": [
+            "after he ate he went to bed"
+          ],
+          "explanation": "С after порядок ясен — можно Past Simple.",
+          "rule_anchor": "optional"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-08",
+          "type": "find_error",
+          "prompt": "When I came back, somebody has taken my bike.",
+          "options": [
+            "When",
+            "I",
+            "came",
+            "back",
+            "somebody",
+            "has",
+            "taken",
+            "my",
+            "bike"
+          ],
+          "answers": [
+            "has"
+          ],
+          "explanation": "Раньше другого прошлого: had taken.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-09",
+          "type": "find_error",
+          "prompt": "He told me he had saw the film.",
+          "options": [
+            "He",
+            "told",
+            "me",
+            "he",
+            "had",
+            "saw",
+            "the",
+            "film"
+          ],
+          "answers": [
+            "saw"
+          ],
+          "explanation": "Past Perfect: had + V3 (seen).",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-10",
+          "type": "find_error",
+          "prompt": "Yesterday I had got up early and went to work.",
+          "options": [
+            "Yesterday",
+            "I",
+            "had",
+            "got",
+            "up",
+            "early",
+            "and",
+            "went",
+            "to",
+            "work"
+          ],
+          "answers": [
+            "had"
+          ],
+          "explanation": "Цепочка действий — Past Simple: I got up early and went to work.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-11",
+          "type": "translate_choice",
+          "prompt": "Когда я пришёл, все уже ушли.",
+          "options": [
+            "When I had come, everyone left.",
+            "When I came, everyone has already left.",
+            "When I came, everyone already left.",
+            "When I came, everyone had already left."
+          ],
+          "answers": [
+            "When I came, everyone had already left."
+          ],
+          "explanation": "Ушли раньше моего прихода: had left.",
+          "rule_anchor": "compare"
+        },
+        {
+          "key": "past-perfect-vs-past-simple-12",
+          "type": "translate_choice",
+          "prompt": "Мы опоздали: концерт уже начался.",
+          "options": [
+            "We were late: the concert has already started.",
+            "We were late: the concert had already started.",
+            "We were late: the concert already started.",
+            "We had been late: the concert started."
+          ],
+          "answers": [
+            "We were late: the concert had already started."
+          ],
+          "explanation": "Начался раньше момента нашего прихода.",
+          "rule_anchor": "compare"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
       "slug": "future-perfect",
       "title": "Future Perfect",
       "level": "B2",
-      "sort_order": 11,
+      "sort_order": 15,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\nДействие завершится к определённому моменту в будущем: *By June I will have finished the course.* Важен результат «к сроку».\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will have + V3 | She'll have left. |\n| − | won't have + V3 | She won't have left. |\n| ? | Will + подлежащее + have + V3? | Will she have left? |\n\n## Маркеры времени {#markers}\nby tomorrow, by Friday, by the end of the year, by the time you come, by then. by = «не позже, к».\n\n## Примеры {#examples}\n- By 2030 I will have paid off the loan. — К 2030 году я выплачу кредит.\n- Come at eight — I will have cooked dinner by then. — Приходи в восемь: к тому времени я приготовлю ужин.\n- Will you have finished the report by Monday? — Ты закончишь отчёт к понедельнику?\n- They won't have arrived by noon. — К полудню они ещё не приедут.\n\n## Типичные ошибки {#mistakes}\n- Пропуск have: ~~I will finished~~ → I will have finished.\n- has после will: ~~She will has done~~ → She will have done.\n- После by the time — настоящее время: ~~by the time you will come~~ → by the time you come.\n- by ≠ until: by Friday = не позже пятницы.",
       "exercises": [
@@ -3129,7 +4031,7 @@
       "slug": "present-perfect-continuous",
       "title": "Present Perfect Continuous",
       "level": "B1",
-      "sort_order": 12,
+      "sort_order": 16,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\n- Действие началось в прошлом и продолжается сейчас, важна длительность: *I've been learning English for two years.*\n- Процесс недавно закончился, виден след: *You're wet. Have you been running?*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | have/has been + V-ing | She has been working. |\n| − | haven't/hasn't been + V-ing | She hasn't been working. |\n| ? | Have/Has + подлежащее + been + V-ing? | Has she been working? |\n\n## Маркеры времени {#markers}\nfor (two hours), since (Monday, 2020), all day, lately, recently, How long…?\n\n## Perfect или Perfect Continuous {#vs-perfect}\nРезультат, количество → Present Perfect: *I've written three emails.* Процесс, длительность → Continuous: *I've been writing emails all morning.* Глаголы состояния — только Present Perfect: *I've known him for years.*\n\n## Примеры {#examples}\n- How long have you been waiting? — Сколько ты уже ждёшь?\n- It has been raining since morning. — Дождь идёт с утра.\n- We've been living here for five years. — Мы живём здесь пять лет.\n\n## Типичные ошибки {#mistakes}\n- «Я учу английский два года»: ~~I learn / am learning English for two years~~ → I've been learning English for two years.\n- has для he/she/it: ~~He have been~~ → He has been.",
       "exercises": [
@@ -3420,7 +4322,7 @@
       "slug": "past-perfect-continuous",
       "title": "Past Perfect Continuous",
       "level": "B2",
-      "sort_order": 13,
+      "sort_order": 17,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\nДлительное действие продолжалось до определённого момента в прошлом: *She had been working there for ten years before she left.* Часто объясняет причину: *His eyes were red because he had been crying.*\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | had been + V-ing | They had been waiting. |\n| − | hadn't been + V-ing | They hadn't been waiting. |\n| ? | Had + подлежащее + been + V-ing? | Had they been waiting? |\n\n## Маркеры времени {#markers}\nfor, since, all day, how long, before, when, by the time.\n\n## Past Perfect или Continuous {#vs-past-perfect}\nРезультат или количество — Past Perfect: *She had written two letters.* Процесс и длительность — Continuous: *She had been writing letters for hours.* Глаголы состояния — только Past Perfect: *They had known each other for years.*\n\n## Примеры {#examples}\n- We had been driving for six hours when the car broke down. — Мы ехали уже шесть часов, когда сломалась машина.\n- How long had you been living in Omsk before you moved? — Сколько ты прожил в Омске до переезда?\n- The ground was wet. It had been raining. — Земля была мокрой: шёл дождь.\n\n## Типичные ошибки {#mistakes}\n- Past Continuous вместо этого времени с for: ~~I was waiting for two hours when he came~~ → I had been waiting for two hours when he came.\n- Пропуск been: ~~had waiting~~ → had been waiting.",
       "exercises": [
@@ -3720,7 +4622,7 @@
       "slug": "future-perfect-continuous",
       "title": "Future Perfect Continuous",
       "level": "B2",
-      "sort_order": 14,
+      "sort_order": 18,
       "is_comparison": false,
       "theory_md": "## Когда используем {#usage}\nПоказываем, как долго действие будет длиться к определённому моменту в будущем: *By May I will have been working here for ten years.* Время редкое, обычно с for.\n\n## Формулы {#formula}\n| Форма | Формула | Пример |\n| --- | --- | --- |\n| + | will have been + V-ing | She'll have been studying. |\n| − | won't have been + V-ing | She won't have been studying. |\n| ? | Will + подлежащее + have been + V-ing? | Will she have been studying? |\n\n## Маркеры времени {#markers}\nby + момент + for + период: by next year… for five years; by the time…, by then, in May.\n\n## Future Perfect или Continuous {#vs-future-perfect}\nРезультат к сроку — Future Perfect: *By six I'll have written the report.* Длительность к сроку — Continuous: *By six I'll have been writing it for five hours.*\n\n## Примеры {#examples}\n- In June we will have been living here for three years. — В июне будет три года, как мы здесь живём.\n- By the time you arrive, I will have been waiting for two hours. — К твоему приезду я прожду уже два часа.\n- Next month she will have been teaching for 20 years. — В следующем месяце будет 20 лет, как она преподаёт.\n\n## Типичные ошибки {#mistakes}\n- Пропуск been или have: ~~will have working~~, ~~will been working~~ → will have been working.\n- will после by the time: ~~by the time you will arrive~~ → by the time you arrive.\n- Глаголы состояния: ~~will have been knowing~~ → will have known.",
       "exercises": [
@@ -4033,6 +4935,449 @@
           ],
           "explanation": "После when — Present Simple; длительность — will have been + V-ing.",
           "rule_anchor": "mistakes"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "used-to-vs-would",
+      "title": "used to vs would: привычки в прошлом",
+      "level": "B2",
+      "sort_order": 19,
+      "is_comparison": true,
+      "theory_md": "## Общее {#common}\nПовторяющиеся **действия** в прошлом можно описать и *used to*, и *would*:\n*When I was a child, we used to / would go to the sea every summer.*\n\n## Разница {#difference}\n| used to | would |\n| --- | --- |\n| действия и **состояния** | только повторяющиеся **действия** |\n| *I used to have a dog.* | ~~I would have a dog.~~ |\n| можно начать рассказ | обычно после того, как время уже задано |\n\nС глаголами состояния (be, have в значении «иметь», know, like, live) — только *used to*: *She used to be shy.*\n\n## Не путайте с Past Simple {#past-simple}\nЕсли указано, **сколько раз** или **как долго**, — Past Simple: *I went there three times. He lived there for ten years.*",
+      "exercises": [
+        {
+          "key": "used-to-vs-would-01",
+          "type": "choose_form",
+          "prompt": "My grandfather ___ a big black moustache.",
+          "options": [
+            "would have",
+            "used to have",
+            "would has",
+            "was used to have"
+          ],
+          "answers": [
+            "used to have"
+          ],
+          "explanation": "Состояние (иметь) — только used to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-02",
+          "type": "choose_form",
+          "prompt": "Every evening my dad ___ us a story before bed.",
+          "options": [
+            "would reading",
+            "would read",
+            "use to read",
+            "was used to read"
+          ],
+          "answers": [
+            "would read"
+          ],
+          "explanation": "Повторяющееся действие — можно would.",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "used-to-vs-would-03",
+          "type": "choose_form",
+          "prompt": "I ___ in that city for five years.",
+          "options": [
+            "lived",
+            "used to live",
+            "was used to live",
+            "would live"
+          ],
+          "answers": [
+            "lived"
+          ],
+          "explanation": "Указана длительность — Past Simple.",
+          "rule_anchor": "past-simple"
+        },
+        {
+          "key": "used-to-vs-would-04",
+          "type": "choose_form",
+          "prompt": "She ___ very shy when she was a teenager.",
+          "options": [
+            "would being",
+            "would be",
+            "used to being",
+            "used to be"
+          ],
+          "answers": [
+            "used to be"
+          ],
+          "explanation": "Be — состояние: used to be.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-05",
+          "type": "word_order",
+          "prompt": "По субботам мы ходили на рыбалку.",
+          "options": [
+            "go",
+            "on",
+            "fishing",
+            "would",
+            "we",
+            "Saturdays"
+          ],
+          "answers": [
+            "on Saturdays we would go fishing"
+          ],
+          "explanation": "Повторяющееся действие: would + глагол.",
+          "rule_anchor": "common"
+        },
+        {
+          "key": "used-to-vs-would-06",
+          "type": "word_order",
+          "prompt": "Раньше у меня была кошка.",
+          "options": [
+            "used",
+            "I",
+            "a",
+            "have",
+            "cat",
+            "to"
+          ],
+          "answers": [
+            "I used to have a cat"
+          ],
+          "explanation": "Состояние — used to.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-07",
+          "type": "word_order",
+          "prompt": "Я был там четыре раза.",
+          "options": [
+            "four",
+            "times",
+            "there",
+            "I",
+            "went"
+          ],
+          "answers": [
+            "I went there four times"
+          ],
+          "explanation": "Указано число раз — Past Simple.",
+          "rule_anchor": "past-simple"
+        },
+        {
+          "key": "used-to-vs-would-08",
+          "type": "find_error",
+          "prompt": "We would live in a small flat in the city centre.",
+          "options": [
+            "We",
+            "would",
+            "live",
+            "in",
+            "a",
+            "small",
+            "flat",
+            "in",
+            "the",
+            "city",
+            "centre"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "Live — состояние: We used to live.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-09",
+          "type": "find_error",
+          "prompt": "He would know all the answers at school.",
+          "options": [
+            "He",
+            "would",
+            "know",
+            "all",
+            "the",
+            "answers",
+            "at",
+            "school"
+          ],
+          "answers": [
+            "would"
+          ],
+          "explanation": "Know — состояние: He used to know.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-10",
+          "type": "find_error",
+          "prompt": "I used to visit Rome twice in 2019.",
+          "options": [
+            "I",
+            "used",
+            "to",
+            "visit",
+            "Rome",
+            "twice",
+            "in",
+            "2019"
+          ],
+          "answers": [
+            "used"
+          ],
+          "explanation": "Число раз и год — Past Simple: I visited Rome twice.",
+          "rule_anchor": "past-simple"
+        },
+        {
+          "key": "used-to-vs-would-11",
+          "type": "translate_choice",
+          "prompt": "Раньше она была блондинкой.",
+          "options": [
+            "She was used to be blonde.",
+            "She use to be blonde.",
+            "She would be blonde.",
+            "She used to be blonde."
+          ],
+          "answers": [
+            "She used to be blonde."
+          ],
+          "explanation": "Состояние — used to be.",
+          "rule_anchor": "difference"
+        },
+        {
+          "key": "used-to-vs-would-12",
+          "type": "translate_choice",
+          "prompt": "Каждое лето бабушка пекла нам пироги.",
+          "options": [
+            "Every summer Grandma would baked pies for us.",
+            "Every summer Grandma was used to bake pies for us.",
+            "Every summer Grandma would has baked pies for us.",
+            "Every summer Grandma would bake pies for us."
+          ],
+          "answers": [
+            "Every summer Grandma would bake pies for us."
+          ],
+          "explanation": "Повторяющееся действие: would + глагол.",
+          "rule_anchor": "common"
+        }
+      ]
+    },
+    {
+      "section": "tenses",
+      "slug": "future-in-the-past",
+      "title": "Будущее в прошедшем",
+      "level": "B2",
+      "sort_order": 20,
+      "is_comparison": false,
+      "theory_md": "## Значение {#usage}\nКогда мы говорим о прошлом, а действие было **будущим относительно того момента**:\n*She said she **would** call.* (Сказала, что позвонит.) *I **was going to** call you, but I forgot.*\n\n## Формы {#forms}\n| Обычное будущее | Будущее в прошедшем |\n| --- | --- |\n| will | would |\n| am/is/are going to | was/were going to |\n| am/is/are + V-ing (план) | was/were + V-ing |\n| is about to | was about to |\n\n## was going to: несостоявшийся план {#plans}\n*We were going to fly, but the flight was cancelled.* — Собирались, но не получилось.\n*I was about to leave when he called.* — Уже почти уходил.",
+      "exercises": [
+        {
+          "key": "future-in-the-past-01",
+          "type": "choose_form",
+          "prompt": "He promised he ___ me with the project.",
+          "options": [
+            "is going to help",
+            "would help",
+            "helps",
+            "will help"
+          ],
+          "answers": [
+            "would help"
+          ],
+          "explanation": "Обещание в прошлом: would + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "future-in-the-past-02",
+          "type": "choose_form",
+          "prompt": "I ___ call you yesterday, but my phone died.",
+          "options": [
+            "was going to",
+            "would have",
+            "am going to",
+            "will"
+          ],
+          "answers": [
+            "was going to"
+          ],
+          "explanation": "Несостоявшийся план: was going to.",
+          "rule_anchor": "plans"
+        },
+        {
+          "key": "future-in-the-past-03",
+          "type": "choose_form",
+          "prompt": "She was ___ go out when it started to rain.",
+          "options": [
+            "about",
+            "going",
+            "would",
+            "about to"
+          ],
+          "answers": [
+            "about to"
+          ],
+          "explanation": "Уже почти: was about to.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "future-in-the-past-04",
+          "type": "choose_form",
+          "prompt": "I knew the exam ___ difficult.",
+          "options": [
+            "would be",
+            "is",
+            "will be",
+            "would being"
+          ],
+          "answers": [
+            "would be"
+          ],
+          "explanation": "В прошлом думали о будущем: would be.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-in-the-past-05",
+          "type": "word_order",
+          "prompt": "Он сказал, что приедет в понедельник.",
+          "options": [
+            "would",
+            "said",
+            "he",
+            "on",
+            "come",
+            "he",
+            "Monday"
+          ],
+          "answers": [
+            "he said he would come on Monday"
+          ],
+          "explanation": "Say в прошлом → would.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-in-the-past-06",
+          "type": "word_order",
+          "prompt": "Мы собирались поехать на море.",
+          "options": [
+            "seaside",
+            "to",
+            "we",
+            "to",
+            "were",
+            "going",
+            "go",
+            "the"
+          ],
+          "answers": [
+            "we were going to go to the seaside"
+          ],
+          "explanation": "Намерение в прошлом: were going to.",
+          "rule_anchor": "plans"
+        },
+        {
+          "key": "future-in-the-past-07",
+          "type": "word_order",
+          "prompt": "Я как раз собирался уходить.",
+          "options": [
+            "was",
+            "I",
+            "leave",
+            "about",
+            "to"
+          ],
+          "answers": [
+            "I was about to leave"
+          ],
+          "explanation": "Was about to + глагол.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "future-in-the-past-08",
+          "type": "find_error",
+          "prompt": "She told me she will be late.",
+          "options": [
+            "She",
+            "told",
+            "me",
+            "she",
+            "will",
+            "be",
+            "late"
+          ],
+          "answers": [
+            "will"
+          ],
+          "explanation": "После told в прошлом: she would be late.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "future-in-the-past-09",
+          "type": "find_error",
+          "prompt": "I was going to calling you, but I forgot.",
+          "options": [
+            "I",
+            "was",
+            "going",
+            "to",
+            "calling",
+            "you",
+            "but",
+            "I",
+            "forgot"
+          ],
+          "answers": [
+            "calling"
+          ],
+          "explanation": "После going to — глагол: was going to call.",
+          "rule_anchor": "plans"
+        },
+        {
+          "key": "future-in-the-past-10",
+          "type": "find_error",
+          "prompt": "We thought it would rains.",
+          "options": [
+            "We",
+            "thought",
+            "it",
+            "would",
+            "rains"
+          ],
+          "answers": [
+            "rains"
+          ],
+          "explanation": "После would — начальная форма: would rain.",
+          "rule_anchor": "forms"
+        },
+        {
+          "key": "future-in-the-past-11",
+          "type": "translate_choice",
+          "prompt": "Я думал, что ты не придёшь.",
+          "options": [
+            "I thought you weren't come.",
+            "I thought you wouldn't come.",
+            "I thought you won't come.",
+            "I thought you don't come."
+          ],
+          "answers": [
+            "I thought you wouldn't come."
+          ],
+          "explanation": "Будущее в прошедшем: wouldn't.",
+          "rule_anchor": "usage"
+        },
+        {
+          "key": "future-in-the-past-12",
+          "type": "translate_choice",
+          "prompt": "Мы собирались купить машину, но передумали.",
+          "options": [
+            "We were going to buy a car, but we changed our minds.",
+            "We are going to buy a car, but we changed our minds.",
+            "We would buy a car, but we changed our minds.",
+            "We was going to buy a car, but we changed our minds."
+          ],
+          "answers": [
+            "We were going to buy a car, but we changed our minds."
+          ],
+          "explanation": "Несостоявшийся план: were going to.",
+          "rule_anchor": "plans"
         }
       ]
     }
