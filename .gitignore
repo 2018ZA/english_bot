@@ -14,3 +14,6 @@ tools/content-pipeline/.cache
 tools/content-pipeline/out
 dump.rdb
 backups/
+
+# Локальные настройки Docker Compose для разработки (порты БД и Redis)
+compose.override.yaml
