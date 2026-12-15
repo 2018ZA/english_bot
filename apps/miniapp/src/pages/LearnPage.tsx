@@ -1,5 +1,5 @@
 import { LEVELS, type Level } from '@english-bot/api-contract/client';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useSearchParams } from 'react-router';
 import { useGrammar, useTopics } from '../api/queries';
@@ -116,25 +116,45 @@ function GrammarSections() {
   const grammar = useGrammar();
   const { launch, pending } = useLaunchLesson();
 
+  // Разделов 15, уроков 200: раскрыт раздел с первым непройденным уроком, остальные — по нажатию.
+  const firstOpen = useMemo(
+    () =>
+      grammar.data?.sections.find((s) => s.lessons_passed < s.lessons_total)?.id ??
+      grammar.data?.sections[0]?.id,
+    [grammar.data],
+  );
+  const [toggled, setToggled] = useState<Record<number, boolean>>({});
+  const isOpen = (id: number) => toggled[id] ?? id === firstOpen;
+
   if (grammar.isPending) return <SkeletonList />;
   if (grammar.isError)
     return (
       <ErrorState message={errorMessage(grammar.error)} onRetry={() => void grammar.refetch()} />
     );
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       {grammar.data.sections.map((section) => (
         <section key={section.id} data-testid={`section-${section.type}`}>
           <div className="mb-2 flex items-center justify-between gap-2">
-            <div>
-              <h2 className="text-lg font-bold">{section.title}</h2>
-              <p className="text-sm text-hint">
+            <button
+              type="button"
+              aria-expanded={isOpen(section.id)}
+              onClick={() => setToggled((m) => ({ ...m, [section.id]: !isOpen(section.id) }))}
+              className="min-h-tap min-w-0 flex-1 text-left"
+            >
+              <h2 className="text-lg font-bold">
+                <span aria-hidden className="mr-1 inline-block w-4 text-hint">
+                  {isOpen(section.id) ? '▾' : '▸'}
+                </span>
+                {section.title}
+              </h2>
+              <p className="pl-5 text-sm text-hint">
                 {t('learn.lessons_passed', {
                   passed: section.lessons_passed,
                   total: section.lessons_total,
                 })}
               </p>
-            </div>
+            </button>
             <button
               type="button"
               onClick={() => navigate(`/grammar/cheatsheet/${section.type}`)}
@@ -143,7 +163,7 @@ function GrammarSections() {
               {t('learn.cheatsheet')}
             </button>
           </div>
-          {section.grammar_review_available && (
+          {isOpen(section.id) && section.grammar_review_available && (
             <button
               type="button"
               disabled={pending}
@@ -153,43 +173,45 @@ function GrammarSections() {
               {t('learn.mixed_practice')}
             </button>
           )}
-          <ul className="space-y-2">
-            {section.lessons.map((lesson) => (
-              <li key={lesson.id}>
-                <Card
-                  onClick={() => navigate(`/grammar/lessons/${lesson.id}`)}
-                  testId={`lesson-${lesson.slug}`}
-                >
-                  <div className="flex items-center gap-3">
-                    <span
-                      aria-hidden
-                      className={cx(
-                        'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm',
-                        lesson.status === 'passed'
-                          ? 'bg-success text-white'
-                          : lesson.status === 'failed'
-                            ? 'bg-error text-white'
-                            : 'bg-bg',
-                      )}
-                    >
-                      {lesson.status === 'passed' ? '✓' : lesson.status === 'failed' ? '!' : ''}
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      <p className="font-semibold">{lesson.title}</p>
-                      <p className="text-sm text-hint">
-                        {lesson.level}
-                        {lesson.is_comparison && ` · ${t('learn.comparison')}`}
-                        {lesson.status === 'failed' && ` · ${t('learn.status_failed')}`}
-                        {lesson.status === 'passed' && ` · ${t('learn.status_passed')}`}
-                        {lesson.best_accuracy !== null &&
-                          ` · ${t('learn.best', { pct: Math.round(lesson.best_accuracy * 100) })}`}
-                      </p>
+          {isOpen(section.id) && (
+            <ul className="space-y-2">
+              {section.lessons.map((lesson) => (
+                <li key={lesson.id}>
+                  <Card
+                    onClick={() => navigate(`/grammar/lessons/${lesson.id}`)}
+                    testId={`lesson-${lesson.slug}`}
+                  >
+                    <div className="flex items-center gap-3">
+                      <span
+                        aria-hidden
+                        className={cx(
+                          'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm',
+                          lesson.status === 'passed'
+                            ? 'bg-success text-white'
+                            : lesson.status === 'failed'
+                              ? 'bg-error text-white'
+                              : 'bg-bg',
+                        )}
+                      >
+                        {lesson.status === 'passed' ? '✓' : lesson.status === 'failed' ? '!' : ''}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="font-semibold">{lesson.title}</p>
+                        <p className="text-sm text-hint">
+                          {lesson.level}
+                          {lesson.is_comparison && ` · ${t('learn.comparison')}`}
+                          {lesson.status === 'failed' && ` · ${t('learn.status_failed')}`}
+                          {lesson.status === 'passed' && ` · ${t('learn.status_passed')}`}
+                          {lesson.best_accuracy !== null &&
+                            ` · ${t('learn.best', { pct: Math.round(lesson.best_accuracy * 100) })}`}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </Card>
-              </li>
-            ))}
-          </ul>
+                  </Card>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       ))}
     </div>

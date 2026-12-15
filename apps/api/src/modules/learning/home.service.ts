@@ -92,7 +92,7 @@ export class HomeService {
       today,
     );
     const levelUp =
-      level !== 'B2' &&
+      level !== LEVELS[LEVELS.length - 1] &&
       shouldSuggestLevelUp(recent.map((r) => (r.total ? (r.correct ?? 0) / r.total : 0)));
 
     return {

@@ -6,9 +6,11 @@ import type {
 import { fireEvent, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ApiError } from '../src/api/client';
+import { LearnPage } from '../src/pages/LearnPage';
 import LeaderboardPage from '../src/pages/LeaderboardPage';
 import OnboardingPage from '../src/pages/OnboardingPage';
 import SettingsPage from '../src/pages/SettingsPage';
+import TopicPage, { groupByLevel } from '../src/pages/TopicPage';
 import { useApp } from '../src/store/app';
 import { apiMock, resetApiMock } from './helpers/api-mock';
 import { currentPath, renderAt } from './helpers/render';
@@ -198,5 +200,83 @@ describe('OnboardingPage', () => {
       },
     });
     expect(useApp.getState().user?.level).toBe('A2');
+  });
+});
+
+describe('LearnPage: грамматика', () => {
+  const lesson = (id: number, status: 'passed' | 'not_started') => ({
+    id,
+    slug: `l${id}`,
+    title: `Lesson ${id}`,
+    level: 'A1' as const,
+    is_comparison: false,
+    status,
+    best_accuracy: null,
+  });
+  const section = (
+    id: number,
+    type: 'basics' | 'tenses',
+    lessons: ReturnType<typeof lesson>[],
+  ) => ({
+    id,
+    type,
+    title: type,
+    lessons_total: lessons.length,
+    lessons_passed: lessons.filter((l) => l.status === 'passed').length,
+    grammar_review_available: false,
+    lessons,
+  });
+
+  it('раскрыт раздел с первым непройденным уроком, остальные раскрываются по нажатию', async () => {
+    apiMock.get.mockResolvedValue({
+      sections: [
+        section(1, 'basics', [lesson(1, 'passed')]),
+        section(2, 'tenses', [lesson(2, 'not_started')]),
+      ],
+    });
+    renderAt('/learn?tab=grammar', [{ path: '/learn', element: <LearnPage /> }]);
+    expect(await screen.findByTestId('lesson-l2')).toBeInTheDocument();
+    expect(screen.queryByTestId('lesson-l1')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /basics/ }));
+    expect(screen.getByTestId('lesson-l1')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /tenses/ }));
+    expect(screen.queryByTestId('lesson-l2')).not.toBeInTheDocument();
+  });
+});
+
+describe('TopicPage', () => {
+  it('группирует слова по уровням в порядке темы', async () => {
+    const word = (id: number, level: 'A1' | 'B2') => ({
+      id,
+      text_en: `w${id}`,
+      ipa: '/w/',
+      translations_ru: ['с'],
+      part_of_speech: 'noun',
+      level,
+      audio_url: null,
+      status: 'new' as const,
+    });
+    expect(
+      groupByLevel([word(1, 'A1'), word(2, 'B2'), word(3, 'A1')]).map(([l, w]) => [l, w.length]),
+    ).toEqual([
+      ['A1', 2],
+      ['B2', 1],
+    ]);
+    apiMock.get.mockResolvedValue({
+      id: 7,
+      slug: 'food',
+      title: 'Еда',
+      description: 'd',
+      icon: 'i',
+      level: 'A1',
+      words_total: 2,
+      words_learned: 0,
+      progress_pct: 0,
+      words_new: 2,
+      words: [word(1, 'A1'), word(2, 'B2')],
+    });
+    renderAt('/topics/7', [{ path: '/topics/:id', element: <TopicPage /> }]);
+    expect(await screen.findByTestId('level-A1')).toHaveTextContent('w1');
+    expect(screen.getByTestId('level-B2')).toHaveTextContent('w2');
   });
 });

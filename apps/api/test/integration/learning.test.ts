@@ -59,7 +59,7 @@ describe('уроки, XP, серия, рейтинг', () => {
   it('каталог тем: фильтр по уровню и поиск', async () => {
     const all = await ctx.http.get(`${API}/topics`).set(bearer(u.token));
     expect(all.status).toBe(200);
-    expect(all.body.items.length).toBe(20);
+    expect(all.body.items.length).toBe(50);
     const a1 = await ctx.http.get(`${API}/topics?level=A1`).set(bearer(u.token));
     expect(a1.body.items.every((t: { level: string }) => t.level === 'A1')).toBe(true);
     const bad = await ctx.http.get(`${API}/topics?level=Z9`).set(bearer(u.token));

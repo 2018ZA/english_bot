@@ -16,6 +16,13 @@ import { MainAction } from '../telegram/buttons';
 
 const STATUS_CLASS = { new: 'text-hint', learning: 'text-brand', learned: 'text-success' } as const;
 
+/** Слова темы по уровням в порядке темы (тема охватывает несколько уровней, ADR-0011). */
+export function groupByLevel<T extends { level: string }>(words: T[]): [string, T[]][] {
+  const groups = new Map<string, T[]>();
+  for (const w of words) groups.set(w.level, [...(groups.get(w.level) ?? []), w]);
+  return [...groups.entries()];
+}
+
 /** Сколько слов в уроке из каталога (FE-06). */
 export const CATALOG_LESSON_WORDS = 10;
 
@@ -41,25 +48,32 @@ export default function TopicPage() {
             </p>
             <ProgressBar value={topic.data.progress_pct} max={100} />
           </Card>
-          <ul className="space-y-2">
-            {topic.data.words.map((w) => (
-              <li
-                key={w.id}
-                className="flex items-center gap-3 rounded-card bg-bg-secondary px-4 py-2"
-              >
-                <div className="min-w-0 flex-1">
-                  <p className="font-semibold" lang="en">
-                    {w.text_en} <span className="font-normal text-hint">{w.ipa}</span>
-                  </p>
-                  <p className="text-sm">{w.translations_ru.join(', ')}</p>
-                </div>
-                <span className={cx('text-xs', STATUS_CLASS[w.status])}>
-                  {t(`learn.word_${w.status}`)}
-                </span>
-                <AudioButton url={w.audio_url} />
-              </li>
-            ))}
-          </ul>
+          {groupByLevel(topic.data.words).map(([level, words]) => (
+            <section key={level} className="mb-4" data-testid={`level-${level}`}>
+              <h2 className="mb-2 text-sm font-semibold text-hint">
+                {level} · {t('common.words_count', { count: words.length })}
+              </h2>
+              <ul className="space-y-2">
+                {words.map((w) => (
+                  <li
+                    key={w.id}
+                    className="flex items-center gap-3 rounded-card bg-bg-secondary px-4 py-2"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <p className="font-semibold" lang="en">
+                        {w.text_en} <span className="font-normal text-hint">{w.ipa}</span>
+                      </p>
+                      <p className="text-sm">{w.translations_ru.join(', ')}</p>
+                    </div>
+                    <span className={cx('text-xs', STATUS_CLASS[w.status])}>
+                      {t(`learn.word_${w.status}`)}
+                    </span>
+                    <AudioButton url={w.audio_url} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
           {topic.data.words_new > 0 ? (
             <MainAction
               text={t('learn.learn_n', {

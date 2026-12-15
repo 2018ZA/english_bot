@@ -44,7 +44,26 @@ export const ERROR_CODES = {
 export type ErrorCode = keyof typeof ERROR_CODES;
 export const ERROR_CODE_LIST = Object.keys(ERROR_CODES) as ErrorCode[];
 
-export const LEVELS = ['A1', 'A2', 'B1', 'B2'] as const;
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
+
+/** Разделы грамматики (совпадает с GRAMMAR_SECTIONS из @english-bot/content-schema). */
+export const GRAMMAR_SECTION_TYPES = [
+  'basics',
+  'tenses',
+  'modals',
+  'nouns',
+  'pronouns',
+  'adjectives',
+  'prepositions',
+  'verb-patterns',
+  'passive',
+  'conditionals',
+  'reported-speech',
+  'clauses',
+  'word-formation',
+  'advanced',
+  'phrasal-verbs',
+] as const;
 
 export const GOALS = ['travel', 'work', 'study', 'self'] as const;
 

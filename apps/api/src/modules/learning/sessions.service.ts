@@ -144,7 +144,11 @@ export class SessionsService {
           JOIN words w ON w.id = tw.word_id AND w.is_published
           WHERE tw.topic_id = ${req.topic_id}
             AND NOT EXISTS (SELECT 1 FROM user_words uw WHERE uw.user_id = ${user.id} AND uw.word_id = w.id)
-          ORDER BY tw.sort_order, w.id
+          -- Тема охватывает несколько уровней (ADR-0011): сначала слова уровня пользователя,
+          -- затем ниже (от близких к простым), затем выше; внутри уровня — порядок темы.
+          ORDER BY CASE WHEN w.level <= ${user.level} THEN 0 ELSE 1 END,
+                   CASE WHEN w.level <= ${user.level} THEN w.level END DESC,
+                   w.level, tw.sort_order, w.id
           LIMIT ${req.count}`);
         if (fresh.rows.length === 0)
           throw new AppError('TOPIC_COMPLETED', 'Все слова темы уже изучаются');

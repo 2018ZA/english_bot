@@ -10,6 +10,7 @@ import {
   roleSchema,
   timezoneSchema,
 } from './common';
+import { grammarSectionTypeSchema } from './content';
 
 export const featuresSchema = z.object({ reminders: z.boolean() });
 
@@ -149,7 +150,7 @@ export const statsResponseSchema = z.object({
     ),
     grammar: z.array(
       z.object({
-        section: z.enum(['tenses', 'modals']),
+        section: grammarSectionTypeSchema,
         lessons_passed: z.number().int(),
         lessons_total: z.number().int(),
         progress_pct: z.number().int(),
@@ -192,7 +193,7 @@ export const homeResponseSchema = z.object({
   level_up_suggestion: z.boolean(),
   next_level: levelSchema.nullable(),
   next_grammar_lesson: z
-    .object({ id: z.number().int(), title: z.string(), section: z.enum(['tenses', 'modals']) })
+    .object({ id: z.number().int(), title: z.string(), section: grammarSectionTypeSchema })
     .nullable(),
   daily_plan: z.array(dailyPlanStepSchema),
 });

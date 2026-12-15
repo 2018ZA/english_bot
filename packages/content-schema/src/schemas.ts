@@ -1,7 +1,10 @@
 import { z } from 'zod';
 
-/** Уровни CEFR, доступные в MVP (C1 — этап 3, ТЗ 16 и аудит декомпозиции п. 6). */
-export const LEVELS = ['A1', 'A2', 'B1', 'B2'] as const;
+/**
+ * Уровни CEFR. A1–B2 — CEFR-J 1.5, C1–C2 — Octanove C1/C2 1.0 (ADR-0011): без них открытых
+ * списков не хватает на словарь в 10 000 слов.
+ */
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 export type Level = (typeof LEVELS)[number];
 
 export const PARTS_OF_SPEECH = [
@@ -19,8 +22,43 @@ export const PARTS_OF_SPEECH = [
 ] as const;
 export type PartOfSpeech = (typeof PARTS_OF_SPEECH)[number];
 
-export const GRAMMAR_SECTIONS = ['tenses', 'modals'] as const;
+/** Разделы грамматики в порядке курса (ADR-0011). Заголовки — в {@link GRAMMAR_SECTION_TITLES}. */
+export const GRAMMAR_SECTIONS = [
+  'basics',
+  'tenses',
+  'modals',
+  'nouns',
+  'pronouns',
+  'adjectives',
+  'prepositions',
+  'verb-patterns',
+  'passive',
+  'conditionals',
+  'reported-speech',
+  'clauses',
+  'word-formation',
+  'advanced',
+  'phrasal-verbs',
+] as const;
 export type GrammarSectionType = (typeof GRAMMAR_SECTIONS)[number];
+
+export const GRAMMAR_SECTION_TITLES: Record<GrammarSectionType, string> = {
+  basics: 'Основы: to be, вопросы, порядок слов',
+  tenses: 'Времена',
+  modals: 'Модальные глаголы',
+  nouns: 'Существительные и артикли',
+  pronouns: 'Местоимения и определители',
+  adjectives: 'Прилагательные и наречия',
+  prepositions: 'Предлоги',
+  'verb-patterns': 'Инфинитив и герундий',
+  passive: 'Страдательный залог',
+  conditionals: 'Условные предложения',
+  'reported-speech': 'Косвенная речь',
+  clauses: 'Сложные предложения и связки',
+  'word-formation': 'Словообразование и трудные слова',
+  advanced: 'Продвинутые конструкции',
+  'phrasal-verbs': 'Фразовые глаголы',
+};
 
 export const GRAMMAR_EXERCISE_TYPES = [
   'choose_form',
@@ -64,7 +102,7 @@ export const wordSchema = z
     ipa: nonEmpty,
     translations_ru: z.array(nonEmpty).min(1).max(3),
     part_of_speech: z.enum(PARTS_OF_SPEECH),
-    level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2' }),
+    level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2, C1, C2' }),
     frequency_rank: z.number().int().positive(),
     image_url: z.url().nullable().optional(),
     audio_url: z.url().nullable().optional(),
@@ -92,7 +130,7 @@ export const topicSchema = z.strictObject({
   title_ru: nonEmpty.max(60),
   description_ru: nonEmpty.max(200),
   icon: nonEmpty.max(32),
-  level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2' }),
+  level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2, C1, C2' }),
   sort_order: z.number().int().nonnegative(),
   is_published: z.boolean(),
   words: z.array(nonEmpty).min(1),
@@ -119,7 +157,7 @@ export const grammarLessonSchema = z
     section: z.enum(GRAMMAR_SECTIONS),
     slug: slugSchema,
     title: nonEmpty.max(80),
-    level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2' }),
+    level: z.enum(LEVELS, { message: 'Допустимо A1, A2, B1, B2, C1, C2' }),
     sort_order: z.number().int().positive(),
     is_comparison: z.boolean(),
     section_cheatsheet_md: nonEmpty.optional(),

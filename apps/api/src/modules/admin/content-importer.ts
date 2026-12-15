@@ -1,6 +1,9 @@
 import {
   type ContentError,
   type ContentType,
+  GRAMMAR_SECTION_TITLES,
+  GRAMMAR_SECTIONS,
+  type GrammarSectionType,
   type ItemOf,
   type Level,
   parseContentFile,
@@ -33,10 +36,11 @@ export interface ImportOutcome {
   needAudio: { kind: 'word' | 'example'; id: number; text: string }[];
 }
 
-const SECTION_TITLES: Record<'tenses' | 'modals', { title: string; sort: number }> = {
-  tenses: { title: 'Времена', sort: 1 },
-  modals: { title: 'Модальные глаголы', sort: 2 },
-};
+/** Заголовок и порядок раздела — из пакета content-schema (порядок курса). */
+const sectionMeta = (type: GrammarSectionType) => ({
+  title: GRAMMAR_SECTION_TITLES[type],
+  sort: GRAMMAR_SECTIONS.indexOf(type) + 1,
+});
 
 /** Каноническое представление для сравнения «изменилось ли» (повторный импорт → unchanged). */
 const fingerprint = (value: unknown): string => JSON.stringify(value);
@@ -249,10 +253,10 @@ export class ContentImporter {
 
   private async sectionId(
     tx: DbTx,
-    type: 'tenses' | 'modals',
+    type: GrammarSectionType,
     cheatsheet: string | undefined,
   ): Promise<{ id: number; changed: boolean }> {
-    const meta = SECTION_TITLES[type];
+    const meta = sectionMeta(type);
     const [existing] = await tx
       .select()
       .from(grammarSections)
@@ -264,10 +268,17 @@ export class ContentImporter {
         .returning({ id: grammarSections.id });
       return { id: (created as { id: number }).id, changed: true };
     }
-    if (cheatsheet !== undefined && cheatsheet !== existing.cheatsheetMd) {
+    const patch = {
+      ...(cheatsheet !== undefined && cheatsheet !== existing.cheatsheetMd
+        ? { cheatsheetMd: cheatsheet }
+        : {}),
+      ...(existing.titleRu !== meta.title ? { titleRu: meta.title } : {}),
+      ...(existing.sortOrder !== meta.sort ? { sortOrder: meta.sort } : {}),
+    };
+    if (Object.keys(patch).length > 0) {
       await tx
         .update(grammarSections)
-        .set({ cheatsheetMd: cheatsheet, updatedAt: new Date() })
+        .set({ ...patch, updatedAt: new Date() })
         .where(eq(grammarSections.id, existing.id));
       return { id: existing.id, changed: true };
     }

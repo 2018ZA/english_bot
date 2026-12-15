@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { levelSchema } from './common';
+import { GRAMMAR_SECTION_TYPES } from './constants';
 
 export const wordStatusSchema = z.enum(['new', 'learning', 'learned']);
 export type WordStatus = z.infer<typeof wordStatusSchema>;
@@ -30,6 +31,7 @@ export const topicWordSchema = z.object({
   ipa: z.string(),
   translations_ru: z.array(z.string()),
   part_of_speech: z.string(),
+  level: levelSchema,
   audio_url: z.string().nullable(),
   status: wordStatusSchema,
 });
@@ -56,7 +58,8 @@ export type SourcesResponse = z.infer<typeof sourcesResponseSchema>;
 
 // --- Грамматика ---------------------------------------------------------------------------------
 
-export const grammarSectionTypeSchema = z.enum(['tenses', 'modals']);
+export const grammarSectionTypeSchema = z.enum(GRAMMAR_SECTION_TYPES);
+export type GrammarSectionType = z.infer<typeof grammarSectionTypeSchema>;
 export const lessonStatusSchema = z.enum(['not_started', 'failed', 'passed']);
 
 export const grammarLessonCardSchema = z.object({

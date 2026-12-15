@@ -1,6 +1,7 @@
 import { Inject, Injectable } from '@nestjs/common';
 import type {
   GrammarLessonResponse,
+  GrammarSectionType,
   GrammarSectionsResponse,
   Level,
   SourcesResponse,
@@ -31,12 +32,14 @@ type TopicRow = {
   words_total: number;
   words_learned: number;
   words_started: number;
+  /** Слова не выше уровня пользователя, которые он ещё не начал (только при переданном уровне). */
+  words_open: number;
 };
 
 type LessonRow = {
   id: number;
   section_id: number;
-  section_type: 'tenses' | 'modals';
+  section_type: GrammarSectionType;
   section_title: string;
   slug: string;
   title: string;
@@ -58,12 +61,19 @@ export const escapeLike = (value: string): string => value.replace(/[\\%_]/g, (c
 export class ContentService {
   constructor(@Inject(DB) private readonly db: Db) {}
 
-  private async topicRows(executor: DbExecutor, userId: number, where: SQL = sql`TRUE`): Promise<TopicRow[]> {
+  private async topicRows(
+    executor: DbExecutor,
+    userId: number,
+    where: SQL = sql`TRUE`,
+    userLevel?: Level,
+  ): Promise<TopicRow[]> {
+    const openFilter = userLevel ? sql`w.level <= ${userLevel}` : sql`FALSE`;
     const result = await executor.execute<TopicRow>(sql`
       SELECT t.id, t.slug, t.title_ru, t.description_ru, t.icon, t.level,
              COUNT(w.id)::int AS words_total,
              COUNT(uw.word_id) FILTER (WHERE uw.status = 'learned')::int AS words_learned,
-             COUNT(uw.word_id)::int AS words_started
+             COUNT(uw.word_id)::int AS words_started,
+             COUNT(w.id) FILTER (WHERE uw.word_id IS NULL AND ${openFilter})::int AS words_open
       FROM topics t
       LEFT JOIN topic_words tw ON tw.topic_id = t.id
       LEFT JOIN words w ON w.id = tw.word_id AND w.is_published
@@ -90,7 +100,11 @@ export class ContentService {
 
   async listTopics(userId: number, filter: { level?: Level; q?: string }): Promise<{ items: TopicCard[] }> {
     const conditions: SQL[] = [];
-    if (filter.level) conditions.push(sql`t.level = ${filter.level}`);
+    // Тема охватывает несколько уровней (ADR-0011): фильтр — «в теме есть слова этого уровня».
+    if (filter.level)
+      conditions.push(sql`EXISTS (
+        SELECT 1 FROM topic_words ftw JOIN words fw ON fw.id = ftw.word_id AND fw.is_published
+        WHERE ftw.topic_id = t.id AND fw.level = ${filter.level})`);
     if (filter.q) conditions.push(sql`t.title_ru ILIKE ${`%${escapeLike(filter.q)}%`}`);
     const where = conditions.length ? sql.join(conditions, sql` AND `) : sql`TRUE`;
     const rows = await this.topicRows(this.db, userId, where);
@@ -106,10 +120,11 @@ export class ContentService {
       ipa: string;
       translations_ru: string[];
       part_of_speech: string;
+      level: Level;
       audio_url: string | null;
       status: 'learning' | 'learned' | null;
     }>(sql`
-      SELECT w.id, w.text_en, w.ipa, w.translations_ru, w.part_of_speech, w.audio_url, uw.status
+      SELECT w.id, w.text_en, w.ipa, w.translations_ru, w.part_of_speech, w.level, w.audio_url, uw.status
       FROM topic_words tw
       JOIN words w ON w.id = tw.word_id AND w.is_published
       LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ${userId}
@@ -123,24 +138,14 @@ export class ContentService {
   }
 
   /**
-   * Рекомендованная тема (BE-13): тема уровня пользователя с прогрессом < 100% — сначала
-   * начатая, затем первая по sort_order. Если на уровне пользователя тем нет (например, B1
-   * при стартовом контенте A1–A2), берётся ближайший уровень ниже.
+   * Рекомендованная тема (BE-13): тема, где у пользователя есть новые слова его уровня или ниже —
+   * сначала начатая, затем первая по sort_order. Уровень темы — уровень входа (ADR-0011), поэтому
+   * отбор идёт по словам, а не по уровню темы.
    */
   async recommendedTopic(executor: DbExecutor, userId: number, level: Level): Promise<RecommendedTopic | null> {
-    const allowed = LEVELS.slice(0, LEVELS.indexOf(level) + 1);
-    const rows = (await this.topicRows(executor, userId)).filter(
-      (r) => allowed.includes(r.level) && r.words_total > 0 && r.words_learned < r.words_total,
-    );
-    const levelRank = (l: Level) => LEVELS.indexOf(l);
-    const best = rows
-      .map((r, order) => ({ r, order }))
-      .sort((a, b) => {
-        const lvl = levelRank(b.r.level) - levelRank(a.r.level);
-        if (lvl !== 0) return lvl;
-        const started = Number(b.r.words_started > 0) - Number(a.r.words_started > 0);
-        return started !== 0 ? started : a.order - b.order;
-      })[0]?.r;
+    const rows = await this.topicRows(executor, userId, sql`TRUE`, level);
+    const best =
+      rows.find((r) => r.words_open > 0 && r.words_started > 0) ?? rows.find((r) => r.words_open > 0);
     if (!best) return null;
     return { id: best.id, title: best.title_ru, level: best.level, progress_pct: progressPct(best.words_learned, best.words_total) };
   }
@@ -168,7 +173,7 @@ export class ContentService {
   }
 
   async sections(userId: number): Promise<GrammarSectionsResponse> {
-    const sections = await this.db.execute<{ id: number; type: 'tenses' | 'modals'; title_ru: string }>(
+    const sections = await this.db.execute<{ id: number; type: GrammarSectionType; title_ru: string }>(
       sql`SELECT id, type, title_ru FROM grammar_sections ORDER BY sort_order, id`,
     );
     const lessons = await this.lessonRows(this.db, userId);
@@ -222,7 +227,7 @@ export class ContentService {
     };
   }
 
-  async cheatsheet(section: 'tenses' | 'modals') {
+  async cheatsheet(section: GrammarSectionType) {
     const result = await this.db.execute<{ title_ru: string; cheatsheet_md: string }>(
       sql`SELECT title_ru, cheatsheet_md FROM grammar_sections WHERE type = ${section}`,
     );

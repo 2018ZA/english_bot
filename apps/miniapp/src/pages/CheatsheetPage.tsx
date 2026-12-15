@@ -1,3 +1,4 @@
+import { GRAMMAR_SECTION_TYPES } from '@english-bot/api-contract/client';
 import { useParams } from 'react-router';
 import { useCheatsheet } from '../api/queries';
 import Markdown from '../components/Markdown';
@@ -6,7 +7,8 @@ import { errorMessage } from '../i18n';
 
 /** Шпаргалка раздела: сводная таблица прокручивается по горизонтали на 320 px (FE-07). */
 export default function CheatsheetPage() {
-  const section = useParams().section === 'modals' ? 'modals' : 'tenses';
+  const param = useParams().section;
+  const section = GRAMMAR_SECTION_TYPES.find((s) => s === param) ?? 'tenses';
   const sheet = useCheatsheet(section);
   return (
     <Page back title={sheet.data?.title}>

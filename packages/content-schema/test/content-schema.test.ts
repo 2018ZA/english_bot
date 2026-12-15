@@ -97,8 +97,13 @@ describe('words', () => {
   });
 
   it('неверный уровень', () => {
-    const r = parseContentFile('words', 'w.json', json('words', [word({ level: 'C2' as never })]));
-    expect(r.errors[0]).toMatchObject({ field: 'level', message: 'Допустимо A1, A2, B1, B2' });
+    const r = parseContentFile('words', 'w.json', json('words', [word({ level: 'D1' as never })]));
+    expect(r.errors[0]).toMatchObject({
+      field: 'level',
+      message: 'Допустимо A1, A2, B1, B2, C1, C2',
+    });
+    const c2 = parseContentFile('words', 'w.json', json('words', [word({ level: 'C2' })]));
+    expect(c2.errors).toEqual([]);
   });
 
   it('ключ должен совпадать с text_en#pos', () => {
@@ -314,17 +319,36 @@ describe('validateBundle', () => {
       words,
     }) as ItemOf<'topics'>;
 
-  it('слово выше уровня темы и отсутствующее слово', () => {
+  const loose = {
+    minTopicWords: 1,
+    maxTopicWords: 5,
+    placementMinimum: { A1: 0, A2: 0, B1: 0 },
+  };
+
+  it('уровень темы — уровень самых простых слов; отсутствующее слово', () => {
     const words = [word({ key: 'b#noun', text_en: 'b', level: 'B1' })] as ItemOf<'words'>[];
-    const errors = validateBundle({ words, topics: [t(['b#noun', 'x#noun'])] }, new Map(), {
-      minTopicWords: 1,
-      maxTopicWords: 5,
-      placementMinimum: { A1: 0, A2: 0, B1: 0 },
-    });
+    const errors = validateBundle({ words, topics: [t(['b#noun', 'x#noun'])] }, new Map(), loose);
     expect(errors.map((e) => e.message)).toEqual([
-      'Слово "b#noun" (B1) выше уровня темы',
       'Слово "x#noun" не найдено',
+      'Уровень темы должен совпадать с уровнем её самых простых слов (B1)',
     ]);
+    expect(validateBundle({ words, topics: [t(['b#noun'], 'B1')] }, new Map(), loose)).toEqual([]);
+  });
+
+  it('слова темы идут от простых к сложным', () => {
+    const known = new Map([
+      ['a#noun', 'A1' as const],
+      ['c#noun', 'C2' as const],
+      ['b#noun', 'B2' as const],
+    ]);
+    expect(validateBundle({ topics: [t(['a#noun', 'b#noun', 'c#noun'])] }, known, loose)).toEqual(
+      [],
+    );
+    expect(
+      validateBundle({ topics: [t(['a#noun', 'c#noun', 'b#noun'])] }, known, loose).map(
+        (e) => e.message,
+      ),
+    ).toEqual(['Слово "b#noun" (B2) стоит после слов уровня C2']);
   });
 
   it('размер темы и уровни из БД', () => {

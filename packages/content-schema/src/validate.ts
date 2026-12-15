@@ -101,13 +101,13 @@ export interface BundleRules {
 
 export const DEFAULT_BUNDLE_RULES: BundleRules = {
   minTopicWords: 30,
-  maxTopicWords: 50,
+  maxTopicWords: 400,
   placementMinimum: { A1: 12, A2: 9, B1: 9 },
 };
 
 /**
- * Межфайловые проверки: слова тем существуют и не выше уровня темы (ТЗ 15.1),
- * размер тем, распределение пула стартового теста.
+ * Межфайловые проверки: слова тем существуют и идут от простых к сложным, уровень темы —
+ * уровень входа (самые простые слова темы; ADR-0011), размер тем, пул стартового теста.
  * `knownWordLevels` — уровни слов, уже находящихся в БД (для импорта тем отдельным файлом).
  */
 export function validateBundle(
@@ -130,14 +130,31 @@ export function validateBundle(
         err(row, 'words', `В теме должно быть ${rules.minTopicWords}–${rules.maxTopicWords} слов`),
       );
     }
+    let minLevel: Level | null = null;
+    let prevLevel: Level | null = null;
     topic.words.forEach((key, j) => {
       const level = levels.get(key);
       if (!level) {
         errors.push(err(row, `words[${j}]`, `Слово "${key}" не найдено`));
-      } else if (levelIndex(level) > levelIndex(topic.level)) {
-        errors.push(err(row, `words[${j}]`, `Слово "${key}" (${level}) выше уровня темы`));
+        return;
       }
+      if (prevLevel && levelIndex(level) < levelIndex(prevLevel)) {
+        errors.push(
+          err(row, `words[${j}]`, `Слово "${key}" (${level}) стоит после слов уровня ${prevLevel}`),
+        );
+      }
+      prevLevel = level;
+      if (!minLevel || levelIndex(level) < levelIndex(minLevel)) minLevel = level;
     });
+    if (minLevel && minLevel !== topic.level) {
+      errors.push(
+        err(
+          row,
+          'level',
+          `Уровень темы должен совпадать с уровнем её самых простых слов (${minLevel})`,
+        ),
+      );
+    }
   });
 
   if (bundle.placement) {

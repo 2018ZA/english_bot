@@ -53,12 +53,34 @@ describe('схема БД', () => {
 
   it('миграции откатываются и применяются повторно', async () => {
     expect(await pendingMigrations(pool, MIGRATIONS_DIR)).toEqual([]);
+    // Разделы новых типов не теряются молча: откат останавливается.
+    await pool.query('TRUNCATE grammar_sections CASCADE');
+    await pool.query(
+      "INSERT INTO grammar_sections (type, title_ru, sort_order) VALUES ('passive', 'x', 9)",
+    );
+    await expect(migrateDown(pool, MIGRATIONS_DIR, 1)).rejects.toThrow(/Откат 0002 невозможен/);
+    await pool.query("DELETE FROM grammar_sections WHERE type = 'passive'");
+    expect(await migrateDown(pool, MIGRATIONS_DIR, 1)).toEqual(['0002_levels_sections']);
+    await expect(
+      pool.query(
+        "INSERT INTO grammar_sections (type, title_ru, sort_order) VALUES ('passive', 'x', 9)",
+      ),
+    ).rejects.toThrow(/grammar_sections_type_check/);
     const reverted = await migrateDown(pool, MIGRATIONS_DIR, 1);
     expect(reverted).toEqual(['0001_init']);
     const { rows } = await pool.query(
       "SELECT count(*)::int AS n FROM information_schema.tables WHERE table_schema = 'public' AND table_name <> 'schema_migrations'",
     );
     expect(rows[0].n).toBe(0);
-    expect(await migrateUp(pool, MIGRATIONS_DIR)).toEqual(['0001_init']);
+    expect(await migrateUp(pool, MIGRATIONS_DIR)).toEqual(['0001_init', '0002_levels_sections']);
+    await pool.query(
+      "INSERT INTO grammar_sections (type, title_ru, sort_order) VALUES ('verb-patterns', 'x', 9)",
+    );
+    await expect(
+      pool.query(
+        "INSERT INTO grammar_sections (type, title_ru, sort_order) VALUES ('Bad Type', 'x', 9)",
+      ),
+    ).rejects.toThrow(/grammar_sections_type_check/);
+    await pool.query("DELETE FROM grammar_sections WHERE type = 'verb-patterns'");
   });
 });
